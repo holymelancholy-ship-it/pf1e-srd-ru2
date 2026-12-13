@@ -100,7 +100,7 @@ const schoolGroups = {
             <div
               class="school-card"
               style={`border-left: 5px solid ${school.color}`}
-              onclick={`window.location.href='/spells/schools/${school.id}/'`}
+              onclick={`window.location.href='${import.meta.env.BASE_URL}spells/schools/${school.id}/'`}
             >
               <h3 class="school-card-name">
                 {school.name}

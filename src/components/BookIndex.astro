@@ -27,7 +27,7 @@ const books = Object.entries(bookModules)
   <div class="book-index-grid">
     {books.map((book) => {
       const isTranslated = !!book.name_ru;
-      const href = `/books/${book.slug}/`;
+      const href = ``${import.meta.env.BASE_URL}books/${book.slug}/``;
       
       return (
         <a href={href} class="book-index-item" class:list={{ translated: isTranslated }}>

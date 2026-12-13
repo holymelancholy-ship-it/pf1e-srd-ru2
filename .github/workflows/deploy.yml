@@ -1,13 +1,10 @@
 name: Deploy to GitHub Pages
 
 on:
-  # Запускать при пуше в ветку main
   push:
     branches: [ main ]
-  # Позволяет запускать workflow вручную из вкладки Actions
   workflow_dispatch:
 
-# Разрешения, необходимые для деплоя на GitHub Pages
 permissions:
   contents: read
   pages: write
@@ -17,15 +14,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout your repository using git
+      - name: Checkout
         uses: actions/checkout@v4
-      
       - name: Install, build, and upload your site
         uses: withastro/action@v3
-        # Если ваш проект находится в подпапке, раскомментируйте и укажите путь:
-        # with:
-        #   path: .
-        #   node-version: 20
+        with:
+          package-manager: npm # Добавил явное указание, раз есть package-lock.json
 
   deploy:
     needs: build

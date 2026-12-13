@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FeatCard from '../components/FeatCard.astro';
+
+const { name, type, prerequisite, benefit, normal } = Astro.props.frontmatter;
+---
+
+<BaseLayout title={name}>
+  <header style="margin-bottom: 30px;">
+    <a href="/" style="color: var(--accent-brown); text-decoration: none; font-size: 1.1em; font-weight: bold;">
+      ← Вернуться на главную
+    </a>
+  </header>
+  
+  <FeatCard 
+    name={name}
+    type={type}
+    prerequisite={prerequisite}
+    benefit={benefit}
+    normal={normal}
+  >
+    <slot />
+  </FeatCard>
+</BaseLayout>

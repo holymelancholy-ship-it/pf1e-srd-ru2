@@ -1,16 +1,84 @@
 ---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const sections = [
+  { title: 'Классы', icon: '⚔️', path: '/classes/', desc: 'Архетипы, особенности и прогрессия всех базовых и альтернативных классов.' },
+  { title: 'Расы', icon: '🧝', path: '/races/', desc: 'Люди, эльфы, дварфы и другие народы, их расовые особенности.' },
+  { title: 'Черты', icon: '📜', path: '/feats/', desc: 'Боевые, общие, метамагические черты и штрихи.' },
+  { title: 'Заклинания', icon: '✨', path: '/spells/', desc: 'Полный список заклинаний для всех классов.' },
+  { title: 'Снаряжение', icon: '🛡️', path: '/equipment/', desc: 'Оружие, броня, товары и услуги.' },
+  { title: 'Монстры', icon: '🐉', path: '/monsters/', desc: 'Бестиарий с характеристиками и тактикой.' },
+  { title: 'Мир и правила', icon: '🌍', path: '/world/', desc: 'Основы игрового процесса, навыки и мастерские советы.' }
+];
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout title="Главная">
+  <header style="margin-bottom: 40px; text-align: center; border-bottom: 3px double var(--accent-brown); padding-bottom: 20px;">
+    <h1 style="color: var(--accent-dark); font-size: 2.5em; margin: 0 0 10px 0;">
+      Pathfinder First Edition
+    </h1>
+    <p style="font-size: 1.2em; color: var(--accent-brown); font-style: italic; margin: 0;">
+      Система справочных документов (SRD) на русском языке
+    </p>
+  </header>
+
+  <section>
+    <h2 style="color: var(--accent-dark); border-bottom: 1px solid var(--accent-brown); padding-bottom: 8px; margin-bottom: 24px;">
+      📚 Разделы справочника
+    </h2>
+    
+    <div class="sections-grid">
+      {sections.map((section) => (
+        <a href={section.path} class="section-card">
+          <div class="card-icon">{section.icon}</div>
+          <h3 class="card-title">{section.title}</h3>
+          <p class="card-desc">{section.desc}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <footer style="margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--accent-brown); text-align: center; color: #666; font-size: 0.9em;">
+    <p>Неофициальный перевод. Pathfinder является зарегистрированной торговой маркой Paizo Inc.</p>
+    <p>Материалы используются в соответствии с лицензией Open Game License (OGL).</p>
+  </footer>
+</BaseLayout>
+
+<style>
+  .sections-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+  }
+  .section-card {
+    display: block;
+    background-color: var(--bg-card);
+    border: 2px solid var(--accent-brown);
+    border-radius: 8px;
+    padding: 24px;
+    text-decoration: none;
+    color: var(--text-main);
+    transition: all 0.3s ease;
+    box-shadow: 3px 3px 0px rgba(139, 69, 19, 0.2);
+  }
+  .section-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 5px 5px 0px rgba(139, 69, 19, 0.4);
+    background-color: #fff8dc;
+  }
+  .card-icon {
+    font-size: 2.5em;
+    margin-bottom: 12px;
+  }
+  .card-title {
+    margin: 0 0 10px 0;
+    color: var(--accent-dark);
+    font-size: 1.4em;
+  }
+  .card-desc {
+    margin: 0;
+    font-size: 0.95em;
+    line-height: 1.5;
+    color: #555;
+  }
+</style>

@@ -1,0 +1,426 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+// Находим все .md файлы в папке feats
+const featModules = import.meta.glob('./*.md', { eager: true });
+
+// Преобразуем в массив и сортируем по-русски
+const feats = Object.entries(featModules)
+  .map(([path, module]) => {
+    const slug = path.split('/').pop()?.replace('.md', '');
+    return {
+      slug,
+      name: module.frontmatter.name,
+      name_en: module.frontmatter.name_en,
+      type: module.frontmatter.type,
+      prerequisite: module.frontmatter.prerequisite,
+      benefit: module.frontmatter.benefit,
+      normal: module.frontmatter.normal,
+      special: module.frontmatter.special,
+    };
+  })
+  .sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+
+// Извлекаем все уникальные типы черт
+const allTypes = [...new Set(feats.map(f => f.type))].sort();
+
+// Русские буквы алфавита
+const ruLetters = 'АБВГДЕЖЗИКЛМНОПРСТУФХЦЧШЩЭЮЯ'.split('');
+
+// Английские буквы (только те, что реально есть в названиях)
+const enLetters = [...new Set(
+  feats
+    .map(f => f.name_en?.charAt(0).toUpperCase())
+    .filter(l => l && /[A-Z]/.test(l))
+)].sort();
+---
+
+<BaseLayout title="Черты">
+  <header style="margin-bottom: 30px; border-bottom: 3px double var(--accent-brown); padding-bottom: 20px;">
+    <h1 style="color: var(--accent-dark); font-size: 2.2em; margin: 0 0 10px 0;">
+      📜 Черты
+    </h1>
+    <p style="font-size: 1.1em; color: var(--accent-brown); margin: 0;">
+      Боевые, общие, метамагические черты и штрихи для настройки вашего персонажа
+    </p>
+  </header>
+
+  <!-- ПАНЕЛЬ ФИЛЬТРОВ -->
+  <div class="filter-panel">
+    <!-- Фильтр по алфавиту -->
+    <div class="filter-group">
+      <h3 class="filter-title">🔤 По алфавиту</h3>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="letter" data-value="all">Все</button>
+        <div class="letter-group">
+          <span class="letter-label">Рус:</span>
+          {ruLetters.map(letter => (
+            <button class="filter-btn letter-btn" data-filter="letter" data-value={letter}>
+              {letter}
+            </button>
+          ))}
+        </div>
+        <div class="letter-group">
+          <span class="letter-label">Eng:</span>
+          {enLetters.map(letter => (
+            <button class="filter-btn letter-btn" data-filter="letter" data-value={letter}>
+              {letter}
+            </button>
+          ))}
+        </div>
+      </div>
+    </div>
+
+    <!-- Фильтр по типу -->
+    <div class="filter-group">
+      <h3 class="filter-title">🏷️ По типу</h3>
+      <div class="filter-buttons type-buttons">
+        <button class="filter-btn active" data-filter="type" data-value="all">Все</button>
+        {allTypes.map(type => (
+          <button class="filter-btn" data-filter="type" data-value={type}>
+            {type}
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <!-- Счётчик и сброс -->
+    <div class="filter-info">
+      <span class="count-text">Показано: <strong id="feat-count">{feats.length}</strong> из {feats.length}</span>
+      <button class="reset-btn" id="reset-filters">✕ Сбросить фильтры</button>
+    </div>
+  </div>
+
+  <!-- СПИСОК ЧЕРТ -->
+  <div class="feats-list" id="feats-list">
+    {feats.map((feat) => {
+      // Извлекаем первую букву русского и английского названия
+      const firstLetterRu = feat.name?.charAt(0).toUpperCase() || '';
+      const firstLetterEn = feat.name_en?.charAt(0).toUpperCase() || '';
+      
+      return (
+        <a 
+          href={`/feats/${feat.slug}/`} 
+          class="feat-item"
+          data-letter-ru={firstLetterRu}
+          data-letter-en={firstLetterEn}
+          data-type={feat.type}
+        >
+          <div class="feat-header">
+            <h3 class="feat-name">{feat.name}</h3>
+            <span class="feat-type">{feat.type}</span>
+          </div>
+          {feat.prerequisite && feat.prerequisite.trim() && (
+            <p class="feat-field">
+              <strong>Требуется:</strong> {feat.prerequisite}
+            </p>
+          )}
+          <p class="feat-field">
+            <strong>Выгода:</strong> {feat.benefit}
+          </p>
+        </a>
+      );
+    })}
+  </div>
+
+  <!-- Сообщение "ничего не найдено" -->
+  <div class="no-results" id="no-results" style="display: none;">
+    <p>😔 По выбранным фильтрам ничего не найдено.</p>
+  </div>
+</BaseLayout>
+
+<style>
+  /* Панель фильтров */
+  .filter-panel {
+    background-color: var(--bg-card);
+    border: 2px solid var(--accent-brown);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 2px 2px 0px rgba(139, 69, 19, 0.15);
+  }
+
+  .filter-group {
+    margin-bottom: 20px;
+  }
+
+  .filter-group:last-of-type {
+    margin-bottom: 15px;
+  }
+
+  .filter-title {
+    color: var(--accent-dark);
+    margin: 0 0 12px 0;
+    font-size: 1.1em;
+    border-bottom: 1px solid var(--accent-brown);
+    padding-bottom: 6px;
+  }
+
+  .filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: flex-start;
+  }
+
+  .letter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    align-items: center;
+    margin-left: 8px;
+  }
+
+  .letter-label {
+    font-size: 0.85em;
+    color: var(--accent-brown);
+    font-weight: bold;
+    margin-right: 4px;
+  }
+
+  .type-buttons {
+    gap: 8px;
+  }
+
+  .filter-btn {
+    background-color: #fff8dc;
+    border: 1px solid var(--accent-brown);
+    color: var(--accent-dark);
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Georgia', serif;
+    font-size: 0.9em;
+    transition: all 0.15s ease;
+  }
+
+  .filter-btn:hover {
+    background-color: #f5e6d3;
+    transform: translateY(-1px);
+  }
+
+  .filter-btn.active {
+    background-color: var(--accent-brown);
+    color: white;
+    font-weight: bold;
+  }
+
+  .letter-btn {
+    padding: 4px 8px;
+    min-width: 28px;
+    text-align: center;
+  }
+
+  .filter-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    border-top: 1px dashed var(--accent-brown);
+    font-size: 0.95em;
+    color: var(--accent-dark);
+  }
+
+  .reset-btn {
+    background: none;
+    border: 1px solid var(--accent-brown);
+    color: var(--accent-brown);
+    padding: 4px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Georgia', serif;
+    font-size: 0.9em;
+    transition: all 0.15s ease;
+  }
+
+  .reset-btn:hover {
+    background-color: var(--accent-brown);
+    color: white;
+  }
+
+  /* Список черт */
+  .feats-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .feat-item {
+    display: block;
+    background-color: var(--bg-card);
+    border: 2px solid var(--accent-brown);
+    border-radius: 8px;
+    padding: 20px;
+    text-decoration: none;
+    color: var(--text-main);
+    transition: all 0.2s ease;
+    box-shadow: 2px 2px 0px rgba(139, 69, 19, 0.15);
+  }
+
+  .feat-item:hover {
+    transform: translateX(5px);
+    box-shadow: 4px 4px 0px rgba(139, 69, 19, 0.3);
+    background-color: #fff8dc;
+  }
+
+  .feat-item.hidden {
+    display: none;
+  }
+
+  .feat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--accent-brown);
+  }
+
+  .feat-name {
+    margin: 0;
+    color: var(--accent-dark);
+    font-size: 1.4em;
+  }
+
+  .feat-type {
+    background: var(--accent-brown);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+
+  .feat-field {
+    margin: 8px 0;
+    line-height: 1.6;
+    font-size: 0.95em;
+  }
+
+  .feat-field strong {
+    color: var(--accent-dark);
+  }
+
+  .no-results {
+    text-align: center;
+    padding: 40px;
+    background-color: var(--bg-card);
+    border: 2px dashed var(--accent-brown);
+    border-radius: 8px;
+    color: var(--accent-dark);
+    font-size: 1.1em;
+  }
+
+  @media (max-width: 768px) {
+    .filter-buttons {
+      gap: 4px;
+    }
+    .filter-btn {
+      padding: 4px 8px;
+      font-size: 0.85em;
+    }
+    .letter-btn {
+      padding: 3px 6px;
+      min-width: 24px;
+      font-size: 0.85em;
+    }
+  }
+</style>
+
+<!-- КЛИЕНТСКИЙ СКРИПТ ФИЛЬТРАЦИИ -->
+<script>
+  // Состояние фильтров
+  const activeFilters = {
+    letter: 'all',
+    type: 'all',
+  };
+
+  const featItems = document.querySelectorAll('.feat-item');
+  const countElement = document.getElementById('feat-count');
+  const noResults = document.getElementById('no-results');
+  const resetBtn = document.getElementById('reset-filters');
+
+  // Обработчик клика по кнопкам фильтра
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const filterType = btn.dataset.filter;
+      const filterValue = btn.dataset.value;
+
+      // Снимаем активность с кнопок той же группы
+      document.querySelectorAll(`.filter-btn[data-filter="${filterType}"]`).forEach(b => {
+        b.classList.remove('active');
+      });
+
+      // Делаем текущую кнопку активной
+      btn.classList.add('active');
+
+      // Обновляем состояние
+      activeFilters[filterType] = filterValue;
+
+      // Применяем фильтры
+      applyFilters();
+    });
+  });
+
+  // Сброс фильтров
+  resetBtn.addEventListener('click', () => {
+    activeFilters.letter = 'all';
+    activeFilters.type = 'all';
+
+    document.querySelectorAll('.filter-btn').forEach(b => {
+      b.classList.remove('active');
+    });
+    document.querySelectorAll('.filter-btn[data-value="all"]').forEach(b => {
+      b.classList.add('active');
+    });
+
+    applyFilters();
+  });
+
+  // Применение фильтров
+  function applyFilters() {
+    let visibleCount = 0;
+
+    featItems.forEach(item => {
+      const letterRu = item.dataset.letterRu;
+      const letterEn = item.dataset.letterEn;
+      const type = item.dataset.type;
+
+      // Проверяем фильтр по букве
+      let letterMatch = false;
+      if (activeFilters.letter === 'all') {
+        letterMatch = true;
+      } else {
+        // Проверяем и русскую, и английскую букву
+        letterMatch = letterRu === activeFilters.letter || letterEn === activeFilters.letter;
+      }
+
+      // Проверяем фильтр по типу
+      let typeMatch = false;
+      if (activeFilters.type === 'all') {
+        typeMatch = true;
+      } else {
+        typeMatch = type === activeFilters.type;
+      }
+
+      // Показываем или скрываем
+      if (letterMatch && typeMatch) {
+        item.classList.remove('hidden');
+        visibleCount++;
+      } else {
+        item.classList.add('hidden');
+      }
+    });
+
+    // Обновляем счётчик
+    countElement.textContent = visibleCount;
+
+    // Показываем сообщение, если ничего не найдено
+    if (visibleCount === 0) {
+      noResults.style.display = 'block';
+    } else {
+      noResults.style.display = 'none';
+    }
+  }
+</script>

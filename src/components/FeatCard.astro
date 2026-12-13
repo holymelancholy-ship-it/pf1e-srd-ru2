@@ -1,0 +1,130 @@
+---
+export interface Props {
+  name: string;
+  name_en?: string;
+  type: string;
+  prerequisite?: string;
+  benefit: string;
+  normal?: string;
+  special?: string;
+  source?: string;
+  translator?: string;
+}
+
+const { name, name_en, type, prerequisite, benefit, normal, special, source, translator } = Astro.props;
+---
+
+<div class="feat-card">
+  <div class="feat-header">
+    <div>
+      <h3 class="feat-name">{name}</h3>
+      {name_en && <div class="feat-name-en">{name_en}</div>}
+    </div>
+    <span class="feat-type">{type}</span>
+  </div>
+  
+  {prerequisite && (
+    <p class="feat-field">
+      <strong>Требуется:</strong> {prerequisite}
+    </p>
+  )}
+  
+  <p class="feat-field">
+    <strong>Выгода:</strong> {benefit}
+  </p>
+  
+  {normal && normal.trim() && (
+    <p class="feat-field">
+      <strong>Нормальные условия:</strong> {normal}
+    </p>
+  )}
+  
+  {special && special.trim() && (
+    <p class="feat-field special">
+      <strong>Особое:</strong> {special}
+    </p>
+  )}
+  
+  {(source || translator) && (
+    <div class="feat-source">
+      {source && <span>📖 {source}</span>}
+      {translator && <span>✍️ Перевод: {translator}</span>}
+    </div>
+  )}
+</div>
+
+<style>
+  .feat-card {
+    border: 2px solid #8b4513;
+    border-radius: 8px;
+    padding: 24px;
+    background-color: #fdf5e6;
+    margin: 20px 0;
+    font-family: 'Georgia', serif;
+    box-shadow: 3px 3px 0px rgba(139, 69, 19, 0.2);
+    max-width: 800px;
+  }
+  
+  .feat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid #8b4513;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    gap: 16px;
+  }
+  
+  .feat-name {
+    margin: 0;
+    color: #5c2e0e;
+    font-size: 1.6em;
+    line-height: 1.2;
+  }
+  
+  .feat-name-en {
+    color: #8b4513;
+    font-size: 0.9em;
+    font-style: italic;
+    margin-top: 4px;
+  }
+  
+  .feat-type {
+    background: #8b4513;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+  
+  .feat-field {
+    margin: 12px 0;
+    line-height: 1.6;
+    font-size: 1em;
+  }
+  
+  .feat-field strong {
+    color: #5c2e0e;
+  }
+  
+  .feat-field.special {
+    background-color: rgba(139, 69, 19, 0.08);
+    padding: 10px 14px;
+    border-left: 3px solid #8b4513;
+    border-radius: 4px;
+    margin-top: 16px;
+  }
+  
+  .feat-source {
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px dashed #8b4513;
+    font-size: 0.85em;
+    color: #666;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+</style>

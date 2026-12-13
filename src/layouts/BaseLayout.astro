@@ -1,0 +1,54 @@
+---
+import Sidebar from '../components/Sidebar.astro';
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} — Pathfinder 1e SRD</title>
+  </head>
+  <body>
+    <Sidebar />
+    <main class="main-content">
+      <slot />
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --bg-paper: #f5f5dc;
+    --bg-card: #fdf5e6;
+    --text-main: #333;
+    --accent-brown: #8b4513;
+    --accent-dark: #5c2e0e;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: var(--bg-paper);
+    color: var(--text-main);
+    display: grid !important;
+    grid-template-columns: 260px 1fr;
+    min-height: 100vh;
+  }
+  
+  .main-content {
+    padding: 40px;
+    max-width: 1000px;
+  }
+
+  @media (max-width: 768px) {
+    body {
+      grid-template-columns: 1fr !important;
+    }
+    .main-content {
+      padding: 20px;
+    }
+  }
+</style>

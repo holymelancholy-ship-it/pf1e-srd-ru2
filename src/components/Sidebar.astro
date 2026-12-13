@@ -1,0 +1,140 @@
+---
+// Определяем текущий путь
+const currentPath = Astro.url.pathname;
+
+// Разделы меню
+const sections = [
+  { name: 'Главная', path: '/', icon: '🏠' },
+  { name: 'Классы', path: '/classes/', icon: '⚔️' },
+  { name: 'Расы', path: '/races/', icon: '🧝' },
+  { name: 'Черты', path: '/feats/', icon: '📜' },
+  { name: 'Заклинания', path: '/spells/', icon: '✨' },
+  { name: 'Снаряжение', path: '/equipment/', icon: '🛡️' },
+  { name: 'Монстры', path: '/monsters/', icon: '🐉' },
+  { name: 'Мир', path: '/world/', icon: '🌍' },
+];
+---
+
+<nav class="sidebar">
+  <div class="sidebar-header">
+    <h2>Pathfinder 1e</h2>
+    <p class="subtitle">SRD на русском</p>
+  </div>
+  
+  <ul class="nav-list">
+    {sections.map((section) => {
+      // Проверяем активность: точное совпадение или начало пути
+      const isActive = currentPath === section.path || 
+                       (section.path !== '/' && currentPath.startsWith(section.path));
+      
+      // Формируем класс: если активен — добавляем "active"
+      const linkClass = isActive ? 'nav-link active' : 'nav-link';
+      
+      return (
+        <li>
+          <a href={section.path} class={linkClass}>
+            <span class="icon">{section.icon}</span>
+            <span class="name">{section.name}</span>
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+</nav>
+
+<style>
+  .sidebar {
+    background: linear-gradient(to bottom, #fdf5e6, #f5e6d3);
+    border-right: 3px solid #8b4513;
+    padding: 0;
+    min-height: 100vh;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+  }
+  
+  .sidebar-header {
+    padding: 30px 20px 20px;
+    border-bottom: 2px solid #8b4513;
+    background-color: rgba(139, 69, 19, 0.1);
+    text-align: center;
+  }
+  
+  .sidebar-header h2 {
+    margin: 0 0 5px 0;
+    color: #5c2e0e;
+    font-size: 1.5em;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+  
+  .sidebar-header .subtitle {
+    margin: 0;
+    color: #8b4513;
+    font-size: 0.9em;
+    font-style: italic;
+  }
+  
+  .nav-list {
+    list-style: none;
+    padding: 20px 0;
+    margin: 0;
+  }
+  
+  .nav-link {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    color: #333;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border-left: 4px solid transparent;
+  }
+  
+  .nav-link:hover {
+    background-color: rgba(139, 69, 19, 0.15);
+    border-left-color: #8b4513;
+  }
+  
+  .nav-link.active {
+    background-color: rgba(139, 69, 19, 0.2);
+    border-left-color: #8b4513;
+    color: #5c2e0e;
+    font-weight: bold;
+  }
+  
+  .icon {
+    font-size: 1.3em;
+    margin-right: 12px;
+    width: 30px;
+    text-align: center;
+  }
+  
+  .name {
+    font-size: 1.05em;
+  }
+  
+  @media (max-width: 768px) {
+    .sidebar {
+      border-right: none;
+      border-bottom: 3px solid #8b4513;
+      min-height: auto;
+    }
+    
+    .nav-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 10px;
+    }
+    
+    .nav-link {
+      padding: 8px 12px;
+      border-left: none;
+      border-bottom: 3px solid transparent;
+    }
+    
+    .nav-link.active {
+      border-left: none;
+      border-bottom-color: #8b4513;
+    }
+  }
+</style>

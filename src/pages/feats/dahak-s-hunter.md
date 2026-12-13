@@ -2,7 +2,7 @@
 layout: ../../layouts/FeatLayout.astro
 name: "Охотник Дахака"
 name_en: "Dahak's Hunter"
-type: "Общая черта"
+type: "Общая"
 prerequisite: "Заклятый враг (дракон), поклонение Дахаку."
 benefit: "Ваши любимые вражеские бонусы увеличиваются на +2 против металлических драконов."
 normal: ""

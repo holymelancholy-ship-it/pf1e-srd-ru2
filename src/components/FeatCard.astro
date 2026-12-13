@@ -1,4 +1,41 @@
 ---
+import { parseFeatTypes } from '../lib/featTypes.js';
+
+// Читаем все книги из MD-файлов и строим маппинг
+const bookModules = import.meta.glob('../pages/books/*.md', { eager: true });
+
+const booksMap = new Map();
+Object.entries(bookModules).forEach(([path, module]) => {
+  const fm = module.frontmatter || {};
+  if (fm.title && fm.abbr) {
+    // Ключ — очищенное название книги
+    const key = fm.title.trim().toLowerCase();
+    booksMap.set(key, {
+      abbr: fm.abbr.trim(),
+      slug: path.split('/').pop()?.replace('.md', ''),
+      name_ru: fm.name_ru?.trim() || '',
+    });
+  }
+});
+
+// Функция поиска книги по source
+function findBook(source) {
+  if (!source) return null;
+  const key = source.trim().toLowerCase();
+  
+  // Точное совпадение
+  if (booksMap.has(key)) return booksMap.get(key);
+  
+  // Частичное совпадение (если source содержит название книги)
+  for (const [bookKey, bookData] of booksMap) {
+    if (key.includes(bookKey) || bookKey.includes(key)) {
+      return bookData;
+    }
+  }
+  
+  return null;
+}
+
 export interface Props {
   name: string;
   name_en?: string;
@@ -12,43 +49,45 @@ export interface Props {
 }
 
 const { name, name_en, type, prerequisite, benefit, normal, special, source, translator } = Astro.props;
+const types = parseFeatTypes(type);
+const book = findBook(source);
 ---
 
 <div class="feat-card">
   <div class="feat-header">
-    <div>
-      <h3 class="feat-name">{name}</h3>
+    <div class="feat-title-block">
+      <h3 class="feat-name">
+        {name}
+        {book && (
+          <a href={`/books/${book.slug}/`} class="feat-book-link" title={book.name_ru || book.abbr}>
+            {book.abbr}
+          </a>
+        )}
+      </h3>
       {name_en && <div class="feat-name-en">{name_en}</div>}
     </div>
-    <span class="feat-type">{type}</span>
+    <div class="feat-types">
+      {types.map((t) => <span class="feat-type">{t}</span>)}
+    </div>
   </div>
   
   {prerequisite && (
-    <p class="feat-field">
-      <strong>Требуется:</strong> {prerequisite}
-    </p>
+    <p class="feat-field"><strong>Требуется:</strong> {prerequisite}</p>
   )}
   
-  <p class="feat-field">
-    <strong>Выгода:</strong> {benefit}
-  </p>
+  <p class="feat-field"><strong>Выгода:</strong> {benefit}</p>
   
   {normal && normal.trim() && (
-    <p class="feat-field">
-      <strong>Нормальные условия:</strong> {normal}
-    </p>
+    <p class="feat-field"><strong>Нормальные условия:</strong> {normal}</p>
   )}
   
   {special && special.trim() && (
-    <p class="feat-field special">
-      <strong>Особое:</strong> {special}
-    </p>
+    <p class="feat-field special"><strong>Особое:</strong> {special}</p>
   )}
   
-  {(source || translator) && (
+  {translator && (
     <div class="feat-source">
-      {source && <span>📖 {source}</span>}
-      {translator && <span>✍️ Перевод: {translator}</span>}
+      <span>✍️ Перевод: {translator}</span>
     </div>
   )}
 </div>
@@ -64,7 +103,6 @@ const { name, name_en, type, prerequisite, benefit, normal, special, source, tra
     box-shadow: 3px 3px 0px rgba(139, 69, 19, 0.2);
     max-width: 800px;
   }
-  
   .feat-header {
     display: flex;
     justify-content: space-between;
@@ -74,41 +112,57 @@ const { name, name_en, type, prerequisite, benefit, normal, special, source, tra
     margin-bottom: 16px;
     gap: 16px;
   }
-  
-  .feat-name {
-    margin: 0;
-    color: #5c2e0e;
-    font-size: 1.6em;
+  .feat-title-block {
+    flex-grow: 1;
+  }
+  .feat-name { 
+    margin: 0; 
+    color: #5c2e0e; 
+    font-size: 1.6em; 
     line-height: 1.2;
+    display: inline;
   }
-  
-  .feat-name-en {
-    color: #8b4513;
-    font-size: 0.9em;
-    font-style: italic;
-    margin-top: 4px;
+  .feat-book-link {
+    display: inline-block;
+    vertical-align: super;
+    font-size: 0.5em;
+    background: #8b4513;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 3px;
+    text-decoration: none;
+    margin-left: 6px;
+    font-weight: bold;
+    line-height: 1;
+    transition: all 0.15s ease;
   }
-  
+  .feat-book-link:hover {
+    background: #5c2e0e;
+    transform: translateY(-1px);
+  }
+  .feat-name-en { 
+    color: #8b4513; 
+    font-size: 0.9em; 
+    font-style: italic; 
+    margin-top: 4px; 
+  }
+  .feat-types { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 6px; 
+    justify-content: flex-end; 
+  }
   .feat-type {
     background: #8b4513;
     color: white;
-    padding: 6px 14px;
+    padding: 6px 12px;
     border-radius: 4px;
     font-size: 0.85em;
     font-weight: bold;
     white-space: nowrap;
   }
-  
-  .feat-field {
-    margin: 12px 0;
-    line-height: 1.6;
-    font-size: 1em;
-  }
-  
-  .feat-field strong {
-    color: #5c2e0e;
-  }
-  
+  .feat-field { margin: 12px 0; line-height: 1.6; font-size: 1em; }
+  .feat-field strong { color: #5c2e0e; }
   .feat-field.special {
     background-color: rgba(139, 69, 19, 0.08);
     padding: 10px 14px;
@@ -116,7 +170,6 @@ const { name, name_en, type, prerequisite, benefit, normal, special, source, tra
     border-radius: 4px;
     margin-top: 16px;
   }
-  
   .feat-source {
     margin-top: 20px;
     padding-top: 12px;

@@ -1,0 +1,34 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import SpellCard from '../components/SpellCard.astro';
+
+const fm = Astro.props.frontmatter;
+---
+
+<BaseLayout title={fm.name}>
+  <header style="margin-bottom: 30px;">
+    <a href="/spells/" style="color: var(--accent-brown); text-decoration: none; font-size: 1.1em; font-weight: bold;">
+      ← Вернуться к списку заклинаний
+    </a>
+  </header>
+
+  <SpellCard
+    name={fm.name}
+    name_en={fm.name_en}
+    school={fm.school}
+    subschool={fm.subschool}
+    descriptors={fm.descriptors}
+    levels={fm.levels}
+    components={fm.components}
+    casting_time={fm.casting_time}
+    range={fm.range}
+    target={fm.target}
+    duration={fm.duration}
+    saving_throw={fm.saving_throw}
+    spell_resistance={fm.spell_resistance}
+    source={fm.source}
+    translator={fm.translator}
+  >
+    <slot />
+  </SpellCard>
+</BaseLayout>

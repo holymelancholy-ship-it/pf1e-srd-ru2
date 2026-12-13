@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BookList from '../../components/BookList.astro';
+import BookIndex from '../../components/BookIndex.astro';
+---
+
+<BaseLayout title="Список книг">
+  <header style="margin-bottom: 30px; border-bottom: 3px double var(--accent-brown); padding-bottom: 20px;">
+    <h1 style="color: var(--accent-dark); font-size: 2.2em; margin: 0 0 10px 0;">
+      📖 Список книг
+    </h1>
+    <p style="font-size: 1.1em; color: var(--accent-brown); margin: 0;">
+      Полная библиография источников Pathfinder 1e, использованных для переводов
+    </p>
+  </header>
+
+  <section style="margin-bottom: 30px;">
+    <p style="line-height: 1.6; color: #555;">
+      Здесь собраны все официальные книги Pathfinder First Edition, материалы из которых 
+      используются на этом сайте. Зелёным цветом отмечены книги, для которых уже есть переводы.
+    </p>
+  </section>
+
+  <!-- Список всех книг -->
+  <BookIndex />
+
+  <!-- Статистика и категории -->
+  <div style="margin-top: 40px;">
+    <BookList />
+  </div>
+</BaseLayout>

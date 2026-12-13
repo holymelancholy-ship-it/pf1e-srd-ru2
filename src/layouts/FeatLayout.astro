@@ -1,24 +1,41 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import BaseLayout from './BaseLayout.astro';
 import FeatCard from '../components/FeatCard.astro';
 
-const { name, type, prerequisite, benefit, normal } = Astro.props.frontmatter;
+// ⚠️ ВАЖНО: для layout-файлов данные Markdown приходят через Astro.props.frontmatter
+const {
+  name,
+  name_en,
+  type,
+  prerequisite,
+  benefit,
+  normal,
+  special,
+  source,
+  translator
+} = Astro.props.frontmatter;
 ---
 
 <BaseLayout title={name}>
   <header style="margin-bottom: 30px;">
-    <a href="/" style="color: var(--accent-brown); text-decoration: none; font-size: 1.1em; font-weight: bold;">
-      ← Вернуться на главную
+    <a href="/feats/" style="color: var(--accent-brown); text-decoration: none; font-size: 1.1em; font-weight: bold;">
+      ← Вернуться к списку черт
     </a>
   </header>
-  
-  <FeatCard 
+
+  <!-- Передаём данные в компонент карточки -->
+  <FeatCard
     name={name}
+    name_en={name_en}
     type={type}
     prerequisite={prerequisite}
     benefit={benefit}
     normal={normal}
+    special={special}
+    source={source}
+    translator={translator}
   >
+    <!-- Сюда попадёт тело Markdown (description и т.д.) -->
     <slot />
   </FeatCard>
 </BaseLayout>

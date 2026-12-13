@@ -1,0 +1,171 @@
+---
+import { SCHOOL_COLORS } from '../lib/spellData.js';
+
+export interface Props {
+  name: string;
+  name_en?: string;
+  school: string;
+  subschool?: string;
+  descriptors?: string[];
+  levels: Record<string, number>;
+  components: string;
+  casting_time: string;
+  range: string;
+  target?: string;
+  duration: string;
+  saving_throw: string;
+  spell_resistance: string;
+  source?: string;
+  translator?: string;
+}
+
+const {
+  name, name_en, school, subschool, descriptors, levels,
+  components, casting_time, range, target, duration,
+  saving_throw, spell_resistance, source, translator
+} = Astro.props;
+
+const schoolColor = SCHOOL_COLORS[school] || '#8b4513';
+const levelEntries = Object.entries(levels || {});
+---
+
+<div class="spell-card">
+  <div class="spell-header">
+    <div>
+      <h3 class="spell-name">{name}</h3>
+      {name_en && <div class="spell-name-en">{name_en}</div>}
+    </div>
+    <div class="spell-school" style={`background: ${schoolColor}`}>
+      {school}
+      {subschool && <span class="subschool"> ({subschool})</span>}
+    </div>
+  </div>
+
+  {descriptors && descriptors.length > 0 && (
+    <div class="spell-descriptors">
+      {descriptors.map(d => <span class="descriptor">{d}</span>)}
+    </div>
+  )}
+
+  <!-- Сетка характеристик -->
+  <div class="spell-stats">
+    <div class="stat-row"><span class="stat-label">Школа</span><span class="stat-value">{school}{subschool ? ` (${subschool})` : ''}</span></div>
+    <div class="stat-row"><span class="stat-label">Компоненты</span><span class="stat-value">{components}</span></div>
+    <div class="stat-row"><span class="stat-label">Время</span><span class="stat-value">{casting_time}</span></div>
+    <div class="stat-row"><span class="stat-label">Дистанция</span><span class="stat-value">{range}</span></div>
+    {target && <div class="stat-row"><span class="stat-label">Цель/Эффект</span><span class="stat-value">{target}</span></div>}
+    <div class="stat-row"><span class="stat-label">Длительность</span><span class="stat-value">{duration}</span></div>
+    <div class="stat-row"><span class="stat-label">Спасбросок</span><span class="stat-value">{saving_throw}</span></div>
+    <div class="stat-row"><span class="stat-label">Сопр. магии</span><span class="stat-value">{spell_resistance}</span></div>
+  </div>
+
+  <!-- Уровни по классам -->
+  {levelEntries.length > 0 && (
+    <div class="spell-levels">
+      <div class="levels-title">Уровни в списках классов:</div>
+      <div class="levels-grid">
+        {levelEntries.map(([cls, lvl]) => (
+          <span class="level-chip">
+            <strong>{cls}</strong> {lvl}
+          </span>
+        ))}
+      </div>
+    </div>
+  )}
+
+  <div class="spell-description">
+    <slot />
+  </div>
+
+  {(source || translator) && (
+    <div class="spell-source">
+      {source && <span>📖 {source}</span>}
+      {translator && <span>✍️ Перевод: {translator}</span>}
+    </div>
+  )}
+</div>
+
+<style>
+  .spell-card {
+    border: 2px solid #8b4513;
+    border-radius: 8px;
+    padding: 24px;
+    background-color: #fdf5e6;
+    margin: 20px 0;
+    font-family: 'Georgia', serif;
+    box-shadow: 3px 3px 0px rgba(139, 69, 19, 0.2);
+    max-width: 850px;
+  }
+  .spell-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid #8b4513;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    gap: 16px;
+  }
+  .spell-name { margin: 0; color: #5c2e0e; font-size: 1.6em; line-height: 1.2; }
+  .spell-name-en { color: #8b4513; font-size: 0.9em; font-style: italic; margin-top: 4px; }
+  .spell-school {
+    color: white;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+  .subschool { font-weight: normal; opacity: 0.9; }
+  .spell-descriptors {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+  .descriptor {
+    background: #e8d5b5;
+    color: #5c2e0e;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    border: 1px solid #8b4513;
+  }
+  .spell-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 8px 20px;
+    margin-bottom: 16px;
+    padding: 16px;
+    background: rgba(139, 69, 19, 0.06);
+    border-radius: 6px;
+  }
+  .stat-row { display: flex; gap: 8px; font-size: 0.95em; line-height: 1.5; }
+  .stat-label { font-weight: bold; color: #5c2e0e; min-width: 130px; flex-shrink: 0; }
+  .stat-value { color: #333; }
+  .spell-levels { margin-bottom: 16px; }
+  .levels-title { font-weight: bold; color: #5c2e0e; margin-bottom: 8px; font-size: 0.95em; }
+  .levels-grid { display: flex; flex-wrap: wrap; gap: 6px; }
+  .level-chip {
+    background: #fff8dc;
+    border: 1px solid #8b4513;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 0.85em;
+  }
+  .level-chip strong { color: #5c2e0e; }
+  .spell-description {
+    line-height: 1.7;
+    font-size: 1em;
+    margin-bottom: 16px;
+  }
+  .spell-source {
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px dashed #8b4513;
+    font-size: 0.85em;
+    color: #666;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+</style>

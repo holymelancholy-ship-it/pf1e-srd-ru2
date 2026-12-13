@@ -1,18 +1,50 @@
 ---
-// Определяем текущий путь
 const currentPath = Astro.url.pathname;
 
-// Разделы меню
 const sections = [
   { name: 'Главная', path: '/', icon: '🏠' },
+];
+
+const creationSections = [
+  { name: 'Народы', path: '/races/', icon: '🧝' },
   { name: 'Классы', path: '/classes/', icon: '⚔️' },
-  { name: 'Расы', path: '/races/', icon: '🧝' },
+  { name: 'Архетипы', path: '/archetypes/', icon: '🎭' },
+  { name: 'Престиж-классы', path: '/prestige-classes/', icon: '👑' },
+  { name: 'Персонажи ведущего', path: '/npcs/', icon: '🎲' },
+  { name: 'Навыки', path: '/skills/', icon: '📚' },
   { name: 'Черты', path: '/feats/', icon: '📜' },
-  { name: 'Заклинания', path: '/spells/', icon: '✨' },
+  { name: 'Штрихи', path: '/traits/', icon: '✨' },
+];
+
+const spellSections = [
+  { name: 'Все заклинания', path: '/spells/', icon: '✨' },
+  { name: 'Школы', path: '/spells/schools/', icon: '🏛️' },
+];
+
+const mainSections = [
   { name: 'Снаряжение', path: '/equipment/', icon: '🛡️' },
   { name: 'Монстры', path: '/monsters/', icon: '🐉' },
   { name: 'Мир', path: '/world/', icon: '🌍' },
 ];
+
+const infoSections = [
+  { name: 'Список книг', path: '/books/', icon: '📖' },
+  { name: 'Контакты', path: '/contacts/', icon: '✉️' },
+  { name: 'Список благодарностей', path: '/thanks/', icon: '🙏' },
+  { name: 'Лицензия OGL', path: '/ogl/', icon: '📄' },
+];
+
+const isCreationActive = creationSections.some(s => 
+  currentPath === s.path || (s.path !== '/' && currentPath.startsWith(s.path))
+);
+
+const isSpellActive = spellSections.some(s => 
+  currentPath === s.path || (s.path !== '/' && currentPath.startsWith(s.path))
+);
+
+const isInfoActive = infoSections.some(s => 
+  currentPath === s.path || (s.path !== '/' && currentPath.startsWith(s.path))
+);
 ---
 
 <nav class="sidebar">
@@ -23,11 +55,7 @@ const sections = [
   
   <ul class="nav-list">
     {sections.map((section) => {
-      // Проверяем активность: точное совпадение или начало пути
-      const isActive = currentPath === section.path || 
-                       (section.path !== '/' && currentPath.startsWith(section.path));
-      
-      // Формируем класс: если активен — добавляем "active"
+      const isActive = currentPath === section.path;
       const linkClass = isActive ? 'nav-link active' : 'nav-link';
       
       return (
@@ -39,6 +67,97 @@ const sections = [
         </li>
       );
     })}
+    
+    <!-- Раздел "Создание" -->
+    <li class="nav-group">
+      <div class="nav-group-header" id="creation-toggle" data-active={isCreationActive}>
+        <span class="icon">🛠️</span>
+        <span class="name">Создание</span>
+        <span class="arrow" id="creation-arrow">▼</span>
+      </div>
+      <ul class="nav-sublist" id="creation-sublist">
+        {creationSections.map((section) => {
+          const isActive = currentPath === section.path || 
+                          (section.path !== '/' && currentPath.startsWith(section.path));
+          const linkClass = isActive ? 'nav-link active' : 'nav-link';
+          
+          return (
+            <li>
+              <a href={section.path} class={linkClass}>
+                <span class="icon">{section.icon}</span>
+                <span class="name">{section.name}</span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </li>
+    
+    <!-- Раздел "Заклинания" -->
+    <li class="nav-group">
+      <div class="nav-group-header" id="spell-toggle" data-active={isSpellActive}>
+        <span class="icon">✨</span>
+        <span class="name">Заклинания</span>
+        <span class="arrow" id="spell-arrow">▼</span>
+      </div>
+      <ul class="nav-sublist" id="spell-sublist">
+        {spellSections.map((section) => {
+          const isActive = currentPath === section.path || 
+                          (section.path !== '/' && currentPath.startsWith(section.path));
+          const linkClass = isActive ? 'nav-link active' : 'nav-link';
+          
+          return (
+            <li>
+              <a href={section.path} class={linkClass}>
+                <span class="icon">{section.icon}</span>
+                <span class="name">{section.name}</span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </li>
+    
+    <!-- Основные разделы -->
+    {mainSections.map((section) => {
+      const isActive = currentPath === section.path || 
+                      (section.path !== '/' && currentPath.startsWith(section.path));
+      const linkClass = isActive ? 'nav-link active' : 'nav-link';
+      
+      return (
+        <li>
+          <a href={section.path} class={linkClass}>
+            <span class="icon">{section.icon}</span>
+            <span class="name">{section.name}</span>
+          </a>
+        </li>
+      );
+    })}
+    
+    <!-- Раздел "Инфо" -->
+    <li class="nav-group">
+      <div class="nav-group-header" id="info-toggle" data-active={isInfoActive}>
+        <span class="icon">ℹ️</span>
+        <span class="name">Инфо</span>
+        <span class="arrow" id="info-arrow">▼</span>
+      </div>
+      <ul class="nav-sublist" id="info-sublist">
+        {infoSections.map((section) => {
+          const isActive = currentPath === section.path || 
+                          (section.path !== '/' && currentPath.startsWith(section.path));
+          const linkClass = isActive ? 'nav-link active' : 'nav-link';
+          
+          return (
+            <li>
+              <a href={section.path} class={linkClass}>
+                <span class="icon">{section.icon}</span>
+                <span class="name">{section.name}</span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </li>
   </ul>
 </nav>
 
@@ -79,6 +198,10 @@ const sections = [
     margin: 0;
   }
   
+  .nav-list li {
+    margin: 0;
+  }
+  
   .nav-link {
     display: flex;
     align-items: center;
@@ -101,15 +224,74 @@ const sections = [
     font-weight: bold;
   }
   
-  .icon {
+  .nav-link .icon {
     font-size: 1.3em;
     margin-right: 12px;
     width: 30px;
     text-align: center;
   }
   
-  .name {
+  .nav-link .name {
     font-size: 1.05em;
+  }
+  
+  .nav-group {
+    margin: 0;
+  }
+  
+  .nav-group-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-left: 4px solid transparent;
+    user-select: none;
+  }
+  
+  .nav-group-header:hover {
+    background-color: rgba(139, 69, 19, 0.15);
+    border-left-color: #8b4513;
+  }
+  
+  .nav-group-header .icon {
+    font-size: 1.3em;
+    margin-right: 12px;
+    width: 30px;
+    text-align: center;
+  }
+  
+  .nav-group-header .name {
+    font-size: 1.05em;
+    flex-grow: 1;
+  }
+  
+  .nav-group-header .arrow {
+    font-size: 0.8em;
+    transition: transform 0.3s ease;
+  }
+  
+  .nav-group-header .arrow.expanded {
+    transform: rotate(180deg);
+  }
+  
+  .nav-sublist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  
+  .nav-sublist.open {
+    max-height: 500px;
+  }
+  
+  .nav-sublist .nav-link {
+    padding-left: 60px;
+    font-size: 0.95em;
   }
   
   @media (max-width: 768px) {
@@ -136,5 +318,50 @@ const sections = [
       border-left: none;
       border-bottom-color: #8b4513;
     }
+    
+    .nav-sublist .nav-link {
+      padding-left: 12px;
+    }
   }
 </style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const dropdowns = [
+      {
+        toggleId: 'creation-toggle',
+        sublistId: 'creation-sublist',
+        arrowId: 'creation-arrow'
+      },
+      {
+        toggleId: 'spell-toggle',
+        sublistId: 'spell-sublist',
+        arrowId: 'spell-arrow'
+      },
+      {
+        toggleId: 'info-toggle',
+        sublistId: 'info-sublist',
+        arrowId: 'info-arrow'
+      }
+    ];
+    
+    dropdowns.forEach(({ toggleId, sublistId, arrowId }) => {
+      const toggle = document.getElementById(toggleId);
+      const sublist = document.getElementById(sublistId);
+      const arrow = document.getElementById(arrowId);
+      
+      if (!toggle || !sublist || !arrow) return;
+      
+      const isActive = toggle.dataset.active === 'true';
+      if (isActive) {
+        sublist.classList.add('open');
+        arrow.classList.add('expanded');
+      }
+      
+      toggle.addEventListener('click', () => {
+        sublist.classList.toggle('open');
+        arrow.classList.toggle('expanded');
+      });
+    });
+  });
+</script>

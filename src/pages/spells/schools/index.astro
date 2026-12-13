@@ -1,0 +1,264 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { ALL_SCHOOLS } from '../../../lib/schoolData.js';
+
+// === Маппинг книг из MD-файлов ===
+const bookModules = import.meta.glob('../../books/*.md', { eager: true });
+
+const booksMap = new Map();
+Object.entries(bookModules).forEach(([path, module]) => {
+  const bfm = module.frontmatter || {};
+  if (bfm.title && bfm.abbr) {
+    const key = String(bfm.title).trim().toLowerCase();
+    booksMap.set(key, {
+      abbr: String(bfm.abbr).trim(),
+      slug: path.split('/').pop()?.replace('.md', ''),
+      name_ru: bfm.name_ru ? String(bfm.name_ru).trim() : '',
+    });
+  }
+});
+
+function findBook(source) {
+  if (!source) return null;
+  const key = String(source).trim().toLowerCase();
+  if (booksMap.has(key)) return booksMap.get(key);
+  for (const [bookKey, bookData] of booksMap) {
+    if (key.includes(bookKey) || bookKey.includes(key)) return bookData;
+  }
+  return null;
+}
+
+// === Описания категорий школ ===
+const categoryDescriptions = {
+  'Стандартные': 'Почти любое заклинание принадлежит к одной из восьми школ магии. Каждая школа — это группа заклинаний со схожим принципом работы. Существует несколько универсальных заклинаний (желание, мистическая метка, мелкие фокусы, ограниченное желание и постоянство), не принадлежащих ни к одной из восьми школ.',
+  
+  'Сфокусированные': 'Волшебники, которые специализируются в одной из школ магии, могут вместо этого сосредоточить свои исследования еще дальше. Волшебники, которые выбирают Сфокусированную Школу Магии, сохраняют бонусные заклинания из своей школы и должны выбрать две запрещенные школы как обычно, но сфокусированная школа меняет одну или несколько способностей, предоставленных их Школой Магии. Волшебник должен взять все Заменяемые способности, связанные с его сфокусированной Школой Магии. Как только сфокусированная Школа Магии выбрана, ее нельзя изменить.',
+  
+  'Тассилонские': 'Тассилонская руническая магия — это древняя форма магии, основанная на семи смертных грехах. Каждый из семи владык рун Тассилона специализировался на одной из школ магии, связанной с их грехом. Современные волшебники могут изучать эти школы, чтобы получить доступ к уникальным способностям и заклинаниям, но ценой отказа от других школ магии.',
+  
+  'У-син': 'В некоторых землях учёные маги настаивают, что материальные вещи состоят не из четырёх, а из пяти элементов: огонь, земля, металл, вода и дерево. Эти пять элементов противодействуют и порождают друг друга в циклической системе: дерево преодолевает землю, земля преодолевает воду, вода преодолевает огонь, огонь преодолевает металл, а металл преодолевает дерево. Волшебники, специализирующиеся в школах У-син, получают способности, основанные на этих элементах.',
+  
+  'Элементальные': 'Вместо специализации в одной из восьми стандартных школ магии, волшебник может выбрать специализацию в одной из четырёх элементальных школ магии. Как и обычная школа, элементальная школа предоставляет ряд школьных способностей и один бонусный слот заклинания каждого уровня, который может использовать волшебник. Этот бонусный слот должен использоваться для подготовки заклинания из списка заклинаний элементальной школы. В отличие от обычной школы, каждая элементальная школа требует, чтобы волшебник выбрал противоположный элемент в качестве своей запрещённой школы (воздух противопоставлен земле, огонь противопоставлен воде).'
+};
+
+// === Группировка школ ===
+const schoolGroups = {
+  'Стандартные': {
+    desc: 'Восемь классических школ магии волшебника из Core Rulebook',
+    schools: ALL_SCHOOLS.filter(s => s.category === 'Стандартные'),
+  },
+  'Сфокусированные': {
+    desc: "Узкоспециализированные школы из Advanced Player's Guide",
+    schools: ALL_SCHOOLS.filter(s => s.category === 'Сфокусированные'),
+  },
+  'Тассилонские': {
+    desc: 'Школы магии грехов древнего Тассилона из Rise of the Runelords',
+    schools: ALL_SCHOOLS.filter(s => s.category === 'Тассилонские'),
+  },
+  'У-син': {
+    desc: 'Психические школы из Occult Adventures',
+    schools: ALL_SCHOOLS.filter(s => s.category === 'У-син'),
+  },
+  'Элементальные': {
+    desc: "Школы стихий из Advanced Player's Guide",
+    schools: ALL_SCHOOLS.filter(s => s.category === 'Элементальные'),
+  },
+};
+---
+
+<BaseLayout title="Школы магии">
+  <header class="page-header">
+    <h1>Школы магии</h1>
+    <p>Классификация заклинаний Pathfinder 1e по школам магии</p>
+  </header>
+
+  <!-- Общее введение -->
+  <section class="intro-section">
+    <p class="intro-text">
+      Подчиняя реальность своей воле посредством тщательного изучения, волшебники являются воплощением фразы "разум над материей", меняя целые миры только с помощью своего острого интеллекта и древних знаний. В своём стремлении разгадать и переделать фундаментальные законы бытия многие волшебники начинают ценить преимущества узкой специализации своих знаний.
+    </p>
+  </section>
+
+  {Object.entries(schoolGroups).map(([groupName, groupData]) => (
+    <section class="group-section">
+      <h2 class="group-title">
+        {groupName}
+        <span class="group-count">({groupData.schools.length})</span>
+      </h2>
+      <p class="group-desc">{groupData.desc}</p>
+      
+      {categoryDescriptions[groupName] && (
+        <div class="category-description">
+          <p>{categoryDescriptions[groupName]}</p>
+        </div>
+      )}
+
+      <div class="schools-grid">
+        {groupData.schools.map((school) => {
+          const book = findBook(school.source);
+          return (
+            <div
+              class="school-card"
+              style={`border-left: 5px solid ${school.color}`}
+              onclick={`window.location.href='/spells/schools/${school.id}/'`}
+            >
+              <h3 class="school-card-name">
+                {school.name}
+                {book && (
+                  <a
+                    href={`/books/${book.slug}/`}
+                    class="school-book-link"
+                    title={book.name_ru || book.abbr}
+                    onclick="event.stopPropagation()"
+                  >
+                    {book.abbr}
+                  </a>
+                )}
+              </h3>
+              <p class="school-card-desc">{school.short_desc}</p>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  ))}
+</BaseLayout>
+
+<style>
+  .page-header {
+    margin-bottom: 30px;
+    border-bottom: 3px double var(--accent-brown);
+    padding-bottom: 20px;
+  }
+  .page-header h1 {
+    color: var(--accent-dark);
+    font-size: 2.2em;
+    margin: 0 0 10px 0;
+  }
+  .page-header p {
+    font-size: 1.1em;
+    color: var(--accent-brown);
+    margin: 0;
+  }
+
+  .intro-section {
+    margin-bottom: 40px;
+    padding: 20px;
+    background: var(--bg-card);
+    border: 2px solid var(--accent-brown);
+    border-radius: 8px;
+    box-shadow: 2px 2px 0px rgba(139, 69, 19, 0.15);
+  }
+  .intro-text {
+    margin: 0;
+    line-height: 1.7;
+    color: #333;
+    font-size: 1.05em;
+  }
+
+  .group-section {
+    margin-bottom: 40px;
+  }
+  .group-title {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    color: var(--accent-dark);
+    font-size: 1.5em;
+    margin: 0 0 10px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent-brown);
+  }
+  .group-count {
+    font-size: 0.65em;
+    color: var(--accent-brown);
+    font-weight: normal;
+    margin-left: auto;
+  }
+  .group-desc {
+    color: #666;
+    margin: 0 0 15px 0;
+    line-height: 1.6;
+    font-style: italic;
+  }
+
+  .category-description {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: rgba(139, 69, 19, 0.05);
+    border-left: 4px solid var(--accent-brown);
+    border-radius: 4px;
+  }
+  .category-description p {
+    margin: 0;
+    line-height: 1.7;
+    color: #444;
+    font-size: 0.95em;
+  }
+
+  .schools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    align-items: start;
+  }
+
+  .school-card {
+    background: var(--bg-card);
+    border: 2px solid var(--accent-brown);
+    border-radius: 8px;
+    padding: 18px 16px;
+    box-shadow: 2px 2px 0px rgba(139, 69, 19, 0.15);
+    transition: all 0.2s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+  }
+  .school-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 4px 4px 0px rgba(139, 69, 19, 0.3);
+    background: #fff8dc;
+  }
+
+  .school-card-name {
+    color: var(--accent-dark);
+    margin: 0 0 8px 0;
+    font-size: 1.25em;
+    line-height: 1.4;
+  }
+
+  .school-book-link {
+    display: inline-block;
+    vertical-align: 0.45em;
+    font-size: 0.5em;
+    line-height: 1.3;
+    background: #8b4513;
+    color: #fff;
+    padding: 2px 7px;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-left: 6px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: background 0.15s ease;
+  }
+  .school-book-link:hover {
+    background: #5c2e0e;
+  }
+
+  .school-card-desc {
+    margin: 0;
+    color: #666;
+    font-size: 0.9em;
+    line-height: 1.5;
+    flex-grow: 1;
+  }
+
+  @media (max-width: 768px) {
+    .schools-grid {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .group-title { font-size: 1.2em; }
+  }
+</style>

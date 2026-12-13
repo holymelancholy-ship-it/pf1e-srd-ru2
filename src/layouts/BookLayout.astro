@@ -1,0 +1,128 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+const { title, name_ru, abbr, category } = Astro.props.frontmatter;
+---
+
+<BaseLayout title={title}>
+  <header style="margin-bottom: 30px;">
+    <a href="/books/" style="color: var(--accent-brown); text-decoration: none; font-size: 1.1em; font-weight: bold;">
+      ← Вернуться к списку книг
+    </a>
+  </header>
+
+  <div class="book-page">
+    <div class="book-header">
+      <div class="book-abbr-large">{abbr}</div>
+      <div class="book-info">
+        <h1 class="book-title-en">{title}</h1>
+        {name_ru && <div class="book-title-ru">{name_ru}</div>}
+        <div class="book-category">{category}</div>
+      </div>
+    </div>
+
+    <div class="book-content">
+      <slot />
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .book-page {
+    max-width: 900px;
+  }
+
+  .book-header {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 3px double var(--accent-brown);
+  }
+
+  .book-abbr-large {
+    flex-shrink: 0;
+    width: 100px;
+    height: 100px;
+    background: var(--accent-brown);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.5em;
+    text-align: center;
+    padding: 8px;
+    box-shadow: 3px 3px 0px rgba(139, 69, 19, 0.3);
+  }
+
+  .book-info {
+    flex-grow: 1;
+  }
+
+  .book-title-en {
+    margin: 0 0 8px 0;
+    color: var(--accent-dark);
+    font-size: 2em;
+    line-height: 1.2;
+  }
+
+  .book-title-ru {
+    font-size: 1.3em;
+    color: var(--accent-brown);
+    font-style: italic;
+    margin-bottom: 8px;
+  }
+
+  .book-category {
+    display: inline-block;
+    background: #fff8dc;
+    border: 1px solid var(--accent-brown);
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    color: var(--accent-dark);
+  }
+
+  .book-content {
+    line-height: 1.7;
+    color: #333;
+  }
+
+  .book-content h2 {
+    color: var(--accent-dark);
+    border-bottom: 1px solid var(--accent-brown);
+    padding-bottom: 8px;
+    margin-top: 30px;
+  }
+
+  .book-content ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .book-content li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+  }
+
+  .book-content li::before {
+    content: '📜';
+    position: absolute;
+    left: 0;
+  }
+
+  .book-content a {
+    color: var(--accent-brown);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .book-content a:hover {
+    text-decoration: underline;
+    color: var(--accent-dark);
+  }
+</style>

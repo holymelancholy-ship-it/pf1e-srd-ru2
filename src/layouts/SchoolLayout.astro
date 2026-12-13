@@ -1,0 +1,394 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+const fm = Astro.props.frontmatter;
+const abilities = fm.abilities || [];
+
+// Читаем все книги из MD-файлов и строим маппинг
+const bookModules = import.meta.glob('../pages/books/*.md', { eager: true });
+
+const booksMap = new Map();
+Object.entries(bookModules).forEach(([path, module]) => {
+  const bookFm = module.frontmatter || {};
+  if (bookFm.title && bookFm.abbr) {
+    // Нормализуем ключ: убираем пробелы, приводим к нижнему регистру
+    const key = bookFm.title.trim().toLowerCase();
+    booksMap.set(key, {
+      abbr: bookFm.abbr.trim(),
+      slug: path.split('/').pop()?.replace('.md', ''),
+      name_ru: bookFm.name_ru?.trim() || '',
+    });
+  }
+});
+
+// Функция поиска книги по source
+function findBook(source) {
+  if (!source) return null;
+  const key = source.trim().toLowerCase();
+  
+  // Точное совпадение
+  if (booksMap.has(key)) return booksMap.get(key);
+  
+  // Частичное совпадение
+  for (const [bookKey, bookData] of booksMap) {
+    if (key.includes(bookKey) || bookKey.includes(key)) {
+      return bookData;
+    }
+  }
+  
+  return null;
+}
+
+const book = findBook(fm.source);
+
+// Маппинг английских аббревиатур в русские
+const typeMap = {
+  'Ex': 'Экс',
+  'Su': 'Св',
+  'Sp': 'Пс',
+  'Sa': 'Св',
+  'Na': 'Ест',
+};
+---
+
+<BaseLayout title={fm.name}>
+  <header style="margin-bottom: 30px;">
+    <a href="/spells/schools/" style="color: var(--accent-brown); text-decoration: none; font-size: 1.1em; font-weight: bold;">
+      ← Вернуться к списку школ
+    </a>
+  </header>
+
+  <div class="school-page">
+    <div class="school-header">
+      <div class="school-icon" style={`background: ${fm.color || '#8b4513'}`}>
+        {fm.icon || '📚'}
+      </div>
+      <div class="school-info">
+        <h1 class="school-name">
+          {fm.name}
+          {book && (
+            <a href={`/books/${book.slug}/`} class="school-book-link" title={book.name_ru || book.abbr}>
+              {book.abbr}
+            </a>
+          )}
+        </h1>
+        {fm.name_en && <div class="school-name-en">{fm.name_en}</div>}
+        <div class="school-meta">
+          <span class="school-category">{fm.category}</span>
+                {fm.associated_school_slug && (
+          <div class="school-relations">
+            <div class="relation-row">
+              <span class="relation-label">Ассоциированная школа:</span>
+              <a href={`/spells/schools/${fm.associated_school_slug}/`} class="relation-link">
+                {fm.associated_school}
+              </a>
+            </div>
+            {fm.replaces_school_slug && (
+              <div class="relation-row">
+                <span class="relation-label">Заменяет способности школы:</span>
+                <a href={`/spells/schools/${fm.replaces_school_slug}/`} class="relation-link">
+                  {fm.replaces_school}
+                </a>
+                {fm.replaces_abilities && (
+                  <span class="replaces-abilities">
+                    ({fm.replaces_abilities})
+                  </span>
+                )}
+              </div>
+            )}
+          </div>
+        )}
+        </div>
+      </div>
+    </div>
+
+    <div class="school-content">
+      <slot />
+    </div>
+
+    {abilities.length > 0 && (
+      <section class="abilities-section">
+        <h2 class="abilities-title">🎯 Способности школы</h2>
+        <div class="abilities-list">
+          {abilities.map((ability) => (
+            <div class="ability-card">
+              <div class="ability-header">
+                <div class="ability-names">
+                  <h3 class="ability-name">{ability.name_ru}</h3>
+                  {ability.name_en && (
+                    <span class="ability-name-en">{ability.name_en}</span>
+                  )}
+                </div>
+                <div class="ability-badges">
+                  <span class="ability-type-badge">
+                    [{typeMap[ability.type_abbr] || ability.type_abbr || ability.type}]
+                  </span>
+                  {ability.level && (
+                    <span class="ability-level-badge">
+                      Уровень {ability.level}
+                    </span>
+                  )}
+                </div>
+              </div>
+              <div class="ability-description">
+                {ability.description}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</BaseLayout>
+
+<style>
+  .school-page {
+    max-width: 900px;
+  }
+
+  .school-header {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 3px double var(--accent-brown);
+  }
+
+  .school-icon {
+    flex-shrink: 0;
+    width: 100px;
+    height: 100px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 3em;
+    box-shadow: 3px 3px 0px rgba(139, 69, 19, 0.3);
+  }
+
+  .school-info {
+    flex-grow: 1;
+  }
+
+  .school-name {
+    margin: 0 0 8px 0;
+    color: var(--accent-dark);
+    font-size: 2em;
+    line-height: 1.2;
+    display: inline;
+  }
+
+  .school-book-link {
+    display: inline-block;
+    vertical-align: super;
+    font-size: 0.5em;
+    background: #8b4513;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 3px;
+    text-decoration: none;
+    margin-left: 6px;
+    font-weight: bold;
+    line-height: 1;
+    transition: all 0.15s ease;
+  }
+
+  .school-book-link:hover {
+    background: #5c2e0e;
+    transform: translateY(-1px);
+  }
+
+  .school-name-en {
+    font-size: 1.1em;
+    color: var(--accent-brown);
+    font-style: italic;
+    margin-bottom: 12px;
+  }
+
+  .school-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .school-category {
+    background: #fff8dc;
+    border: 1px solid var(--accent-brown);
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    color: var(--accent-dark);
+  }
+
+  .school-content {
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 30px;
+  }
+
+  .school-content h2 {
+    color: var(--accent-dark);
+    border-bottom: 1px solid var(--accent-brown);
+    padding-bottom: 8px;
+    margin-top: 30px;
+  }
+
+  .school-content p {
+    margin-bottom: 16px;
+  }
+
+  .abilities-section {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 2px solid var(--accent-brown);
+  }
+
+  .abilities-title {
+    color: var(--accent-dark);
+    font-size: 1.6em;
+    margin: 0 0 20px 0;
+  }
+
+  .abilities-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .ability-card {
+    background: var(--bg-card);
+    border: 2px solid var(--accent-brown);
+    border-left: 5px solid var(--accent-brown);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 2px 2px 0px rgba(139, 69, 19, 0.15);
+    transition: all 0.2s ease;
+  }
+
+  .ability-card:hover {
+    box-shadow: 4px 4px 0px rgba(139, 69, 19, 0.3);
+    transform: translateX(3px);
+  }
+
+  .ability-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #d4a574;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .ability-names {
+    flex-grow: 1;
+  }
+
+  .ability-name {
+    margin: 0 0 4px 0;
+    color: var(--accent-dark);
+    font-size: 1.3em;
+    line-height: 1.2;
+  }
+
+  .ability-name-en {
+    color: var(--accent-brown);
+    font-size: 0.9em;
+    font-style: italic;
+  }
+
+  .ability-badges {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .ability-type-badge {
+    background: var(--accent-brown);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+
+  .ability-level-badge {
+    background: #fff8dc;
+    border: 1px solid var(--accent-brown);
+    color: var(--accent-dark);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    white-space: nowrap;
+  }
+
+  .ability-description {
+    line-height: 1.7;
+    color: #333;
+    font-size: 0.95em;
+  }
+
+  .ability-description p {
+    margin: 8px 0;
+  }
+
+  @media (max-width: 768px) {
+    .school-header {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .ability-header {
+      flex-direction: column;
+    }
+
+    .ability-badges {
+      justify-content: flex-start;
+    }
+  }
+
+    /* Блок связей для сфокусированных школ */
+  .school-relations {
+    margin-top: 16px;
+    padding: 12px 16px;
+    background: rgba(139, 69, 19, 0.06);
+    border-left: 4px solid var(--accent-brown);
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .relation-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 0.95em;
+  }
+  .relation-label {
+    color: var(--accent-brown);
+    font-weight: bold;
+    flex-shrink: 0;
+  }
+  .relation-link {
+    color: var(--accent-dark);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--accent-brown);
+    transition: all 0.15s ease;
+    font-weight: bold;
+  }
+  .relation-link:hover {
+    color: var(--accent-brown);
+    border-bottom-style: solid;
+  }
+  .replaces-abilities {
+    color: #666;
+    font-size: 0.9em;
+    font-style: italic;
+  }
+</style>

@@ -1,0 +1,99 @@
+{
+  "name": "Защита от смерти",
+  "alias": "deathWard",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Дает защиту от смертельных эффектов и негативной энергии.",
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 5
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 4
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

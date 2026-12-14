@@ -1,0 +1,36 @@
+{
+  "alias": "efreetiStyle",
+  "name": "Стиль Ифрита",
+  "engName": "Efreeti Style",
+  "description": "Получите +1 использование <a href=\"/feat/elementalFist\" class=\"link\">Стихийного Кулака</a> в день и бонус к урону от огня",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 15, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +9 или <a href=\"/class/monk\" class=\"link\">монах</a> 5 уровня.",
+  "fullDescription": "Ваше мастерство в непредсказуемой силе пламени позволяет вам наносить огненные удары, которые сжигают ваших врагов, даже когда вы не можете войти в контакт.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 15, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +9 или <a href=\"/class/monk\" class=\"link\">монах</a> 5 уровня.",
+  "benefit": "Вы получаете один дополнительный раз на использование <a href=\"/feat/elementalFist\" class=\"link\">Стихийного Кулака</a> в день. Используя этот стиль и <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a> для нанесения урона от огня, вы получаете бонус к броскам урона от огня, равный вашему Бонусу <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>. Кроме того, если ваша атака <a href=\"/feat/elementalFist\" class=\"link\">Стихийного Кулака</a> в ближнем бою не проходит, пока вы используете ее для нанесения урона от огня, вы по прежнему наносите своей цели <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона от огня.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

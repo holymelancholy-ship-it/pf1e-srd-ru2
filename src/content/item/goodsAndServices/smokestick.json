@@ -1,0 +1,28 @@
+{
+  "alias": "smokestick",
+  "name": "Дымовая Шашка",
+  "engName": "Smokestick",
+  "equipmentSubType": null,
+  "cost": 20,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 0.5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": 20,
+  "description": "Сгорая, эта пропитанная алхимическими составами деревянная палочка создает облако густого черного дыма в объеме, достаточном для того, чтобы заполнить куб со стороной 10 футов (как заклинание <a href=\"/spell/fogCloud\" class=\"link\">облако тумана</a>; но если подует хотя бы умеренный ветер, облако развеется за 1 раунд). Палочка сгорает за 1 раунд, а дым оседает сам собой через 1 минуту.",
+  "type": {
+    "name": "Алхимические Инструменты",
+    "alias": "alchemicalTools",
+    "description": "Алхимические инструменты - это предметы, которые могут оказаться чрезвычайно полезными в самых разных ситуациях, включая сражения, исследования подземелий или создание других алхимических предметов. Все эти инструменты может изготовить персонаж с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 551,
+  "name": "Холод Марида",
+  "alias": "maridColdsnap",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 17, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/maridSpirit\" class=\"link\">Дух Марида</a>, <a href=\"/feat/maridStyle\" class=\"link\">Стиль Марида</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +13 или <a href=\"/class/monk\" class=\"link\">монах</a> 11-го уровня.",
+  "description": "Выпустите 30-футовую линию холодной воды",
+  "parentFeatId": 550,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

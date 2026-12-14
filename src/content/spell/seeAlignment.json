@@ -1,0 +1,98 @@
+{
+  "alias": "seeAlignment",
+  "name": "Видеть Мировоззрение",
+  "engName": "See Alignment",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (глаз тритона)",
+  "description": "Когда вы сотворяете это заклинание, выберите одно мировоззрение (например, принципиальное доброе или хаотическое злое). Существа с таким мировоззрением светятся призрачным сиянием, пока они находятся в поле вашего зрения. Хотя вы можете видеть это сияние, другие существа не могут.\nЗаклинания и эффекты, которые скрывают мировоззрение, такие как <a href=\"/spell/undetectableAlignment\" class=\"link\">скрытое мировоззрение</a>, также скрывают эффекты этого заклинания.",
+  "shortDescription": "Выберите мировоззрение и на ваших глазах существа и предметы с таким мировоззрением испускают призрачное сияние.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 413,
+  "name": "Мистический Шаг",
+  "alias": "mysticStride",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая Поступь</a>, классовая черта в лесу как дома",
+  "description": "Двигайтесь на полной скорости даже сквозь волшебные заросли",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

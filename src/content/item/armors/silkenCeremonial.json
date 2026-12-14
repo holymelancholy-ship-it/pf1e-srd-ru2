@@ -1,0 +1,24 @@
+{
+  "alias": "silkenCeremonial",
+  "name": "Шелковый Церемониальный",
+  "engName": "Silken ceremonial",
+  "armorBonus": 1,
+  "maxDexBonus": null,
+  "armorCheckPenalty": 0,
+  "cost": 30,
+  "arcaneSpellFailureChance": 0,
+  "speed30": 30,
+  "speed20": 20,
+  "weight": 4,
+  "description": "Используемые для церемоний или иногда (хотя и без дополнительных преимуществ) надетые поверх более тяжелой брони, эти мантии состоят из нескольких слоев ткани и внешнего слоя шелка, замысловато сотканного с орнаментом из золотой парчи и покрытого металлическими заклепками.",
+  "type": {
+    "name": "Легкая броня",
+    "alias": "lightArmor"
+  },
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  }
+}

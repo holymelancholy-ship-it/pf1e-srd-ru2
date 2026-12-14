@@ -1,0 +1,49 @@
+{
+  "name": "Сокрытие разума",
+  "alias": "mindBlank",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Защищает существо от магии разума и тайновидения.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

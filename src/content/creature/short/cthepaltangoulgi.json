@@ -1,0 +1,32 @@
+{
+  "id": 1068,
+  "alias": "cthepaltangoulgi",
+  "name": "Катеполтэнгулги",
+  "engName": "Cthepaltangoulgi",
+  "cr": 4,
+  "description": "",
+  "exp": 1200,
+  "fullCreatureType": "<a href=\"/bestiary/beast/schir\" class=\"link\">Схир</a>. Хаотичное злое среднее потустороннее существо (злой, хаотичный, экстрапланарный демон).",
+  "names": "Катеполтэнгулги",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

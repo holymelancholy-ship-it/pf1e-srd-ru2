@@ -1,0 +1,59 @@
+{
+  "name": "Мерцание",
+  "alias": "blink",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Заставляет вас случайным образом появляться и исчезать в течение 1 раунда/УЗ.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

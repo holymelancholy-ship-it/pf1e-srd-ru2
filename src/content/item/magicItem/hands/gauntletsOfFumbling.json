@@ -1,0 +1,19 @@
+{
+  "alias": "gauntletsOfFumbling",
+  "name": "Перчатки криворукости",
+  "engName": "Gauntlets of fumbling",
+  "slot": {
+    "name": "Руки",
+    "alias": "hands"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

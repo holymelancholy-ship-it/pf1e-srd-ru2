@@ -1,0 +1,19 @@
+{
+  "alias": "robeOfBones",
+  "name": "Одеяние костей",
+  "engName": "Robe of bones",
+  "slot": {
+    "name": "Одежда",
+    "alias": "body"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

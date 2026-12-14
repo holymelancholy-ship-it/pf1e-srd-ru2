@@ -1,0 +1,32 @@
+{
+  "alias": "intimidatingGaze",
+  "name": "Пугающий Взгляд",
+  "engName": "Intimidating Gaze",
+  "description": "Когда используете <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a>, бросьте дважды и возьмите лучший результат",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13+, Классовая черта Непреклонный Взор, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 5 рангов",
+  "fullDescription": "В твоих глазах есть что-то, что пугает людей.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 13+, Классовая черта Непреклонный Взор, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 5 рангов.",
+  "benefit": "Раз в день, выполняя проверку навыка <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, вы можете бросить два кубика и получить более высокий результат.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

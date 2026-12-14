@@ -1,0 +1,32 @@
+{
+  "alias": "esotericLinguistics",
+  "name": "Эзотерическое языкознание",
+  "engName": "Esoteric Linguistics",
+  "description": "Используйте <a href=\"/skill/linguistics\" class=\"link\">Языкознание</a> вместо некоторых проверок <a href=\"/skill/useMagicDevice\" class=\"link\">Использования магических устройств</a> и <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a>.",
+  "requirements": "<a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/linguistics\" class=\"link\">Языкознание</a>)",
+  "fullDescription": "Вы можете расшифровать даже самые экзотические письмена, в том числе и те, что содержат магию.",
+  "prerequisites": "<a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/linguistics\" class=\"link\">Языкознание</a>).",
+  "benefit": "Вы можете пройти проверку <a href=\"/skill/linguistics\" class=\"link\">Языкознания</a> вместо проверки <a href=\"/skill/useMagicDevice\" class=\"link\">Использования магических устройств</a>, чтобы активировать свиток, или вместо проверки <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a>, чтобы идентифицировать его. У вас по-прежнему должно быть (или вы должны имитировать) значение характеристики, необходимое для сотворения заклинания желаемого уровня, и вы не можете использовать <a href=\"/skill/linguistics\" class=\"link\">Языкознание</a> при проверке, чтобы имитировать требуемое значение характеристики.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 0,
+    "abbreviation": "ACG"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

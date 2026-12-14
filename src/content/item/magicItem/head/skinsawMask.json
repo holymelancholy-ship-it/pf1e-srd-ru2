@@ -1,0 +1,19 @@
+{
+  "alias": "skinsawMask",
+  "name": "Маска Живодера",
+  "engName": "Skinsaw mask",
+  "slot": {
+    "name": "Голова",
+    "alias": "head"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

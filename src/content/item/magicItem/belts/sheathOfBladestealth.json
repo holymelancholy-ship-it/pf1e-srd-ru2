@@ -1,0 +1,19 @@
+{
+  "alias": "sheathOfBladestealth",
+  "name": "Ножны Скрытого Ношения",
+  "engName": "Sheath of bladestealth",
+  "slot": {
+    "name": "Пояс",
+    "alias": "belts"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

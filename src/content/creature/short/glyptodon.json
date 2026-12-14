@@ -1,0 +1,32 @@
+{
+  "id": 1427,
+  "alias": "glyptodon",
+  "name": "Глиптодон",
+  "engName": "Glyptodon",
+  "cr": 6,
+  "description": "Это бронированное существо имеет костяной черепаший панцирь, из которого торчат короткие конечности, тупая голова и короткий остроконечный хвост.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Глиптодон",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

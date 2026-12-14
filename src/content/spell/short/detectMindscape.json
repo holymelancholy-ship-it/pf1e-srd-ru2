@@ -1,0 +1,54 @@
+{
+  "name": "Обнаружить пространство разума",
+  "alias": "detectMindscape",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Ощутите присутствие и атрибуты пространства разума.",
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

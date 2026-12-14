@@ -1,0 +1,20 @@
+{
+  "id": 229,
+  "name": "Любимая стихия",
+  "alias": "elementalFocus",
+  "requirements": "-",
+  "description": "+1 бонус к СЛ проверок для одного типа энергии",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

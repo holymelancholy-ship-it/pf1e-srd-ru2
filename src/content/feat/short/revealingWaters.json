@@ -1,0 +1,20 @@
+{
+  "id": 832,
+  "name": "Проявляющие воды",
+  "alias": "revealingWaters",
+  "requirements": "<a href=\"/feat/blessedWaters\" class=\"link\">Освящённые воды</a>, БМА+9",
+  "description": "Верните перевёртышей в истинную форму своей святой водой.",
+  "parentFeatId": 825,
+  "types": [
+    {
+      "name": "Техника охотника на вампиров",
+      "alias": "vampireHunterTechnique"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

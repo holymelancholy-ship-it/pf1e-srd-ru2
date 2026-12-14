@@ -1,0 +1,24 @@
+{
+  "alias": "arcaneArchivist",
+  "name": "Арканный архивариус",
+  "engName": "Arcane Archivist",
+  "benefit": "Вы годами обращались с волшебными предметами и умеете проверять их свойства, избегая катастрофических последствий. Вы получаете бонус (штрих) +1 на проверки <a href=\"/skill/useMagicDevice\" class=\"link\">Использования магических устройств</a> и это навык становится для вас классовым.",
+  "prerequisites": "",
+  "type": {
+    "name": "Темный архив",
+    "alias": "darkArchive",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

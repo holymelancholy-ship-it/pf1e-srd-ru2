@@ -1,0 +1,103 @@
+{
+  "alias": "momentOfGreatness",
+  "name": "Момент Величия",
+  "engName": "Moment Of Greatness",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (мех кролика)",
+  "description": "Каждое существо, затронутое этим заклинанием, получает потенциал для большего успеха и славы. Если пораженное существо получает бонус боевого духа любого типа, оно может удвоить этот бонус боевого духа на один бросок или проверку, прежде чем делать бросок. Как только затронутое существо использует эффект этого заклинания, заклинание заканчивается для этого субъекта.",
+  "shortDescription": "Удваивает бонус боевого духа.",
+  "shortDescriptionComponents": "",
+  "range": "50 футов",
+  "target": "Заклинатель и союзники в пределах 50-футового взрыва сосредоточенном на заклинателе",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ или пока не сработает",
+  "savingThrow": "нет",
+  "spellResistance": 2,
+  "subSchool": "принуждения,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "alias": "cannon",
+  "name": "Пушка",
+  "engName": "Cannon",
+  "type": "Д и К",
+  "cost": 6000,
+  "damageS": "<a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a>",
+  "damageM": "<a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x4",
+  "range": "100",
+  "misfire": "1 (5 футов)",
+  "capacity": 1,
+  "weight": 3000,
+  "special": "",
+  "description": "Одно из самых крупных огнестрельных орудий. Пушки стреляют металлическими ядрами со страшным грохотом. Большинство пушек, конечно, слишком тяжелы, чтобы существа среднего размера могли их использовать как личное оружие. Пушку заряжают пушечным ядром и 10 порциями черного пороха.",
+  "proficientCategory": {
+    "name": "Раннее Огнестрельное",
+    "alias": "earlyFirearm"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": {
+    "name": "Осадное",
+    "alias": "siege"
+  },
+  "parents": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "childs": [
+    {
+      "alias": "cannonBall",
+      "name": "Пушечное ядро",
+      "engName": "Cannon ball",
+      "type": null,
+      "cost": 30,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 25,
+      "special": null,
+      "description": "Боеприпас для пушки и многих других осадных орудий. На то, чтобы поднять или достать пушечное ядро, средние и небольшие существа тратят сопутствующее действие, а для существ крупного размера или больше это свободное действие.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Пушка"
+      ],
+      "book": {
+        "alias": "innerSeaWorldGuide",
+        "name": "Inner Sea World Guide",
+        "order": 30,
+        "abbreviation": "ISWG"
+      },
+      "childs": null
+    },
+    {
+      "alias": "blackPowder",
+      "name": "Черный порох",
+      "engName": "Black powder",
+      "type": null,
+      "cost": 10,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": null,
+      "special": null,
+      "description": "Черный порох главное взрывчатое вещество для огнестрельного оружия, но в больших количествах он может быть еще более разрушительным. Одной порции черного пороха достаточно для одного выстрела из большинства видов одноручного и двуручного огнестрельного оружия, а для выстрела из пушки нужно 10 порций. Черный порох часто хранят и перевозят в бочонках вмещающих 100 порций, но в таких объёмах порох становится опасным. От огня, электричества или искры от осечки черный порох может взорваться - один взорвавшийся бочонок наносит 5d6 урона огнём любому в радиусе 20 футов (испытание Реакции со СЛ 15 снижает урон вдвое).",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Пистолет-Перечница",
+        "Пистолет",
+        "Мушкет",
+        "Пушка",
+        "Баклер-Пушка",
+        "Пистолет, скрытый",
+        "Пистолет-Кинжал",
+        "Пистолет, двуствольный",
+        "Пистолет-Дракон",
+        "Пистолет-Меч трость",
+        "Мушкет-топор",
+        "Мушкетон",
+        "Калверин",
+        "Двойная Аркебуза",
+        "Мушкет, двуствольный",
+        "Огненное копье",
+        "Мушкет-боевой молот",
+        "Револьвер",
+        "Дробовик, двуствольный",
+        "Винтовка-Перечница",
+        "Винтовка",
+        "Дробовик"
+      ],
+      "book": {
+        "alias": "ultimateCombat",
+        "name": "Ultimate Combat",
+        "order": 4,
+        "abbreviation": "UC"
+      },
+      "childs": null
+    }
+  ]
+}

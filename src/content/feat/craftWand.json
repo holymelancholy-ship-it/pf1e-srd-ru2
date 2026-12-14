@@ -1,0 +1,26 @@
+{
+  "alias": "craftWand",
+  "name": "Создание жезлов",
+  "engName": null,
+  "description": "Позволяет создавать волшебные жезлы",
+  "requirements": "УЗ 5",
+  "fullDescription": "Вы можете создавать <a href=\"/magicItems/wands\" class=\"link\">волшебные жезлы</a>.",
+  "prerequisites": "УЗ 5.",
+  "benefit": "Вы можете создавать <a href=\"/magicItems/wands\" class=\"link\">жезлы</a>, вкладывая в них любые известные вам заклинания до 4 круга включительно. Работа занимает 1 день за каждые 1 000 зм его цены, для нее требуются материалы, стоящие половину от этой цены. У только что созданного жезла 50 зарядов. Подробности смотрите в <a href=\"/magicItems/magicItemCreation\" class=\"link\">правилах создания волшебных предметов</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

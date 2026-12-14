@@ -1,0 +1,19 @@
+{
+  "alias": "reservoirTattoo",
+  "name": "Татуировка-резервуар",
+  "engName": "Reservoir tattoo",
+  "slot": {
+    "name": "Магическая татуировка",
+    "alias": "magicalTattoo"
+  },
+  "type": {
+    "name": "Магическая татуировка",
+    "alias": "magicalTattoo"
+  },
+  "book": {
+    "alias": "innerSeaMagic",
+    "name": "Inner Sea Magic",
+    "order": 30,
+    "abbreviation": "ISM"
+  }
+}

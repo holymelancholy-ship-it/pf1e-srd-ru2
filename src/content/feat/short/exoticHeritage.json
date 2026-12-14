@@ -1,0 +1,20 @@
+{
+  "id": 838,
+  "name": "Экзотическое наследие",
+  "alias": "exoticHeritage",
+  "requirements": null,
+  "description": "Получите +2 к проверкам навыка по вашему выбору и измените требования для черты <a href=\"/feat/eldritchHeritage\" class=\"link\">Сверхъестественное наследие</a>.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateWilderness",
+    "name": "Ultimate Wilderness",
+    "order": 100,
+    "abbreviation": "UW"
+  }
+}

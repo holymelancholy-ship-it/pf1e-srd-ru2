@@ -1,0 +1,79 @@
+{
+  "name": "Безмятежность",
+  "alias": "serenity",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Мирные чувства останавливают тех, кто пытается использовать насилие.",
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 5
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 5
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 5
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 5
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

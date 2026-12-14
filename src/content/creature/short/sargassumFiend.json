@@ -1,0 +1,32 @@
+{
+  "id": 2434,
+  "alias": "sargassumFiend",
+  "name": "Саргассовая бестия",
+  "engName": "Sargassum Fiend",
+  "cr": 9,
+  "description": "Эта постоянно меняющаяся масса зелёных водорослей трансформируется из человекоподобной фигуры обратно в скопление водорослей, непрерывно претерпевая изменения.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Саргассовая бестия",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

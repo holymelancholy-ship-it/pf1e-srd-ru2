@@ -1,0 +1,34 @@
+{
+  "id": 1466,
+  "alias": "whale",
+  "name": "Кит",
+  "engName": "Whale",
+  "cr": 10,
+  "description": "Этот огромный кит медленно движется по воде с грацией, которая кажется нелепой, учитывая его огромные размеры.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральное гигантское <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Кит",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1467
+  ]
+}

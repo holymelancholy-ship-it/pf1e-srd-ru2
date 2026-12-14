@@ -1,0 +1,11 @@
+{
+  "alias": "arcaneArcher",
+  "name": "Мистический лучник",
+  "description": "Этот мистический заклинатель практикует древнее эльфийское искусство разить врага смертоносной магией при помощи лука и стрел.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

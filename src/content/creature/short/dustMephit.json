@@ -1,0 +1,37 @@
+{
+  "id": 594,
+  "alias": "dustMephit",
+  "name": "Пылевой мефит",
+  "engName": "Dust mephit",
+  "cr": 3,
+  "description": "Пылевые мефиты обычно встречаются на плане Воздуха. Они надоедливы и приставучи. ",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное небольшое потустороннее существо (воздушный).",
+  "names": "Пылевой мефит",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

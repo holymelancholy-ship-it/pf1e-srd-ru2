@@ -1,0 +1,20 @@
+{
+  "id": 839,
+  "name": "Бурлящая кровь",
+  "alias": "ragingBlood",
+  "requirements": "<a href=\"/feat/eldritchHeritage\" class=\"link\">Сверхъестественное наследие</a> или классовая особенность <a href=\"/class/sorcerer\" class=\"link\">чародея</a> наследие",
+  "description": "Ваша кровь кипит от скрытой энергии, наполняя вас сильной яростью.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateWilderness",
+    "name": "Ultimate Wilderness",
+    "order": 100,
+    "abbreviation": "UW"
+  }
+}

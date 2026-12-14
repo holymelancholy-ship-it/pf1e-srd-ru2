@@ -1,0 +1,20 @@
+{
+  "id": 526,
+  "name": "Повержение Детей Земли",
+  "alias": "earthChildTopple",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/race/dwarf\" class=\"link\">дварф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>, умение народа Умение Защищаться, <a href=\"/feat/earthChildStyle\" class=\"link\">Стиль Детей Земли</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 6 рангов.",
+  "description": "Вы можете сбить с ног гиганта до огромного размера",
+  "parentFeatId": 525,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

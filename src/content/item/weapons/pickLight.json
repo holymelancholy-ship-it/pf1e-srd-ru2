@@ -1,0 +1,37 @@
+{
+  "alias": "pickLight",
+  "name": "Легкий клевец",
+  "engName": "Pick, light",
+  "type": "К",
+  "cost": 4,
+  "damageS": "1d3",
+  "damageM": "1d4",
+  "criticalRoll": null,
+  "criticalDamage": "x4",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": null,
+  "description": "Это оружие, заимствованное форму у кирки, имеет наконечник со слегка изогнутым бронебойным шипом и противовес, похожий на молот.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

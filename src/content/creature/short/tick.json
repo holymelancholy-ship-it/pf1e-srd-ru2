@@ -1,0 +1,35 @@
+{
+  "id": 1318,
+  "alias": "tick",
+  "name": "Клещ",
+  "engName": "Tick",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1320,
+    1319
+  ]
+}

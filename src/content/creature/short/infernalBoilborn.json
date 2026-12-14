@@ -1,0 +1,32 @@
+{
+  "id": 1657,
+  "alias": "infernalBoilborn",
+  "name": "Дьявольский гнойнорожденный",
+  "engName": "Infernal Boilborn",
+  "cr": 3,
+  "description": "В сопровождении запаха серы этот черный гнойнорожденный заражает жертвы, хлопая или обрызгивая <a href=\"/afflictions?menu=alphabet_Д&scroll=devilChills\" class=\"link\">дьявольским жаром</a>.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральная маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a>",
+  "names": "Дьявольский гнойнорожденный",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

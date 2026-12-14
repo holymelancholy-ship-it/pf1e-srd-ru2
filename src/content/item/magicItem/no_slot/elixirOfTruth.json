@@ -1,0 +1,16 @@
+{
+  "alias": "elixirOfTruth",
+  "name": "Эликсир правды",
+  "engName": "Elixir of truth",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "poisonedSpikedPit",
+  "name": "Яма с отравленными шипами",
+  "engName": "Poisoned spiked pit",
+  "cr": 5,
+  "type": "механическая",
+  "dcPerception": 15,
+  "dcDisableDevice": 12,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "несколько целей; яма глубиной 10 фунтов (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона от падения, испытание Реакции со СЛ 20, чтобы избежать); шипы (атака в ближнем бою +15, <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> шипов на цель, <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+5 урона каждый и яд), яд (яд паука-людоеда - ранение; Испытание: Стойкости со СЛ 18; Частота: 1/раунд до 6 раундов; Действие: <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона <a href=\"/ability/strength\" class=\"link\">Силе</a> и <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона <a href=\"/ability/dexterity\" class=\"link\">Лвк</a>; Лечение: 1 испытание).",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

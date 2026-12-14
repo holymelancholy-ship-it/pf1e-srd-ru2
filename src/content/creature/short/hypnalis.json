@@ -1,0 +1,29 @@
+{
+  "id": 2849,
+  "alias": "hypnalis",
+  "name": "Гипналис",
+  "engName": "Hypnalis",
+  "cr": 5,
+  "description": "Это змееподобное существо, которое то появляется, то исчезает, имеет огромный полосатый капюшон, как у кобры.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потусторонний</a> (экстрапланарный).",
+  "names": "Гипналис",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

@@ -1,0 +1,30 @@
+{
+  "alias": "bathHot",
+  "name": "Ванна, горячая",
+  "engName": "Bath, hot",
+  "equipmentSubType": null,
+  "cost": 0.06,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Горячая ванна для одного человека, заполняется горячей водой по одной кастрюле за раз.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": [
+    "Ванна"
+  ],
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

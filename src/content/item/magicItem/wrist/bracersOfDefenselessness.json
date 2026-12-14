@@ -1,0 +1,19 @@
+{
+  "alias": "bracersOfDefenselessness",
+  "name": "Наручи беззащитности",
+  "engName": "Bracers of defenselessness",
+  "slot": {
+    "name": "Предплечья",
+    "alias": "wrist"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

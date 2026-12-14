@@ -1,0 +1,24 @@
+{
+  "id": 762,
+  "name": "Деморализующий взгляд",
+  "alias": "demoralizingStare",
+  "requirements": "<a href=\"/class/mesmerist\" class=\"link\">Гипнотизёр</a> 9 уровня, классовая способность Болезненный взгляд",
+  "description": "Болезненный взгляд вызывает потрясение",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта взгляда",
+      "alias": "stare"
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

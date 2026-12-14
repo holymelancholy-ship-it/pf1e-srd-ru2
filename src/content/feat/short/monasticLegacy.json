@@ -1,0 +1,20 @@
+{
+  "id": 657,
+  "name": "Монашеское Наследие",
+  "alias": "monasticLegacy",
+  "requirements": "Классовая черта Непоколебимый Разум, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "description": "Считайте половину ваших уровней не-<a href=\"/class/monk\" class=\"link\">монаха</a> уровнями <a href=\"/class/monk\" class=\"link\">монаха</a> для урона от невооруженного удара",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

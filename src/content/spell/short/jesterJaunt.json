@@ -1,0 +1,39 @@
+{
+  "name": "Перепрыжка",
+  "alias": "jesterJaunt",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Телепортация цели в пределах 30 футов от себя.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

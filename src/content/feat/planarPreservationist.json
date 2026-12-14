@@ -1,0 +1,32 @@
+{
+  "alias": "planarPreservationist",
+  "name": "Планарный Хранитель",
+  "engName": "Planar Preservationist",
+  "description": "С каждым экстрактом призыва природного союзника, который узнаете, выучите соответствующий экстракт призыва монстра",
+  "requirements": "Архетип алхимика <a href=\"/class/archetype/alchemist/preservationist\" class=\"link\">Консервщик</a>",
+  "fullDescription": "Вы знаете, как сохранить и воссоздать внеплановых монстров, а также обычных животных.",
+  "prerequisites": "Архетип алхимика <a href=\"/class/archetype/alchemist/preservationist\" class=\"link\">Консервщик</a>.",
+  "benefit": "Для каждого экстракта призыв природного союзаника который вы знаете, вы изучаете эквивалент призыв чудовища в качестве экстракта. Если вы позже изучите другие экстракты призыв природного союзаника, вы автоматически выучите эквивалентное заклинание призыв чудовища в качестве экстракта.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 495,
+  "name": "Шифрованные письмена",
+  "alias": "cypherScript",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) 1, <a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a>, <a href=\"/skill/linguistics\" class=\"link\">Языкознание</a> 1, книга заклинаний (особенность класса).",
+  "description": "Вы более эффективно используете книгу заклинаний",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

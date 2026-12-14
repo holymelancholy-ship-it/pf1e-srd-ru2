@@ -1,0 +1,32 @@
+{
+  "id": 1685,
+  "alias": "starMonarch",
+  "name": "Звёздный монарх",
+  "engName": "Star Monarch",
+  "cr": 9,
+  "description": "Эта ярко окрашенная бабочка поднимается выше дома. За существом тянется длинный хвост, напоминающий павлиньи перья.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичный добрый огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>",
+  "names": "Звёздный монарх",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "innerSeaBestiary",
+    "name": "Inner Sea Bestiary",
+    "order": 100,
+    "abbreviation": "ISB"
+  },
+  "childs": null
+}

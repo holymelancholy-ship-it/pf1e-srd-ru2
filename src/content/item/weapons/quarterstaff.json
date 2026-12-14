@@ -1,0 +1,37 @@
+{
+  "alias": "quarterstaff",
+  "name": "Боевой посох",
+  "engName": "Quarterstaff",
+  "type": "Д",
+  "cost": null,
+  "damageS": "1d4/1d4",
+  "damageM": "1d6/1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 4,
+  "special": "двустороннее, монашеское",
+  "description": "Прочная деревянная палка около 5 футов в длину. В бою его держат одной рукой за край, а другой на четверть высоты посоха, что позволяет блокировать удары и наносить быстрые удары.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

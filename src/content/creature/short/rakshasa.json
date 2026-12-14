@@ -1,0 +1,39 @@
+{
+  "id": 1811,
+  "alias": "rakshasa",
+  "name": "Ракшаса",
+  "engName": "Rakshasa",
+  "cr": null,
+  "description": "Реинкарнации манипуляторов, предателей и тиранов, одержимых земными удовольствиями, ракшасы являются воплощениями самой природы материалистического зла.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Ракшаса",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    678,
+    1812,
+    1813,
+    1814,
+    1815,
+    1816
+  ]
+}

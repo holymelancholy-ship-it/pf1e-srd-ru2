@@ -1,0 +1,35 @@
+{
+  "alias": "efreetiTouch",
+  "name": "Касание Ифрита",
+  "engName": "Efreeti Touch",
+  "description": "Можете испустить конус огня, который может поджечь противников",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 17, <a href=\"/feat/efreetiStyle\" class=\"link\">Стиль Ифрита</a>, <a href=\"/feat/efreetiStance\" class=\"link\">Стойка Ифрита</a>, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +13 или <a href=\"/class/monk\" class=\"link\">монах</a> 11 уровня.",
+  "fullDescription": "Ваше знание секретов палящего ветра и палящего солнца позволяет вам собирать пламя в свои руки и высвобождать их в пучину стихийного огня.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 17, <a href=\"/feat/efreetiStyle\" class=\"link\">Стиль Ифрита</a>, <a href=\"/feat/efreetiStance\" class=\"link\">Стойка Ифрита</a>, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +13 или <a href=\"/class/monk\" class=\"link\">монах</a> 11 уровня.",
+  "benefit": "При использовании Стиля Ифрита в качестве основного действия вы можете потратить два использования <a href=\"/feat/elementalFist\" class=\"link\">Стихийного Кулака</a> на то, чтобы выпустить 15-футовый конусообразный взрыв пламени. Существа, пойманные в конус, получают урон от невооруженного удара и урон от огня от вашего <a href=\"/feat/elementalFist\" class=\"link\">Стихийного Кулака</a> и загораются. Успешное испытание Реакция (СЛ 10 + 1/2 уровня вашего персонажа + ваш модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>) уменьшает урон вдвое и предотвращает возгорание.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стойка Ифрита",
+    "alias": "efreetiStance"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "alias": "greatclub",
+  "name": "Дубина",
+  "engName": "Greatclub",
+  "type": "Д",
+  "cost": 5,
+  "damageS": "1d8",
+  "damageM": "1d10",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 8,
+  "special": null,
+  "description": null,
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

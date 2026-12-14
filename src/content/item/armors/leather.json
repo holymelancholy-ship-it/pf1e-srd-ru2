@@ -1,0 +1,24 @@
+{
+  "alias": "leather",
+  "name": "Кожаный доспех",
+  "engName": "Leather",
+  "armorBonus": 2,
+  "maxDexBonus": 6,
+  "armorCheckPenalty": 0,
+  "cost": 10,
+  "arcaneSpellFailureChance": 10,
+  "speed30": 30,
+  "speed20": 20,
+  "weight": 15,
+  "description": "Кожаные доспехи шьют из вываренной в дубильном масле и тщательно отформованной кожи. Хотя она не такая прочная, как металлическая броня, гибкость, которую она дает владельцам, делает ее одним из наиболее широко используемых типов брони.",
+  "type": {
+    "name": "Легкая броня",
+    "alias": "lightArmor"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "alias": "boStaff",
+  "name": "Посох Бо",
+  "engName": "Bo Staff",
+  "type": "Д",
+  "cost": 1,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>/<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>/<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": "блокирующее, двустороннее, монашеское",
+  "description": "Подобно Боевому посоху, только чуть более тонкому и сужающемуся на одном конце, посох бо является одновременно защитным устройством и оружием.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

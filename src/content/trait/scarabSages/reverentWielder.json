@@ -1,0 +1,24 @@
+{
+  "alias": "reverentWielder",
+  "name": "Почтительный владелец",
+  "engName": "Reverent Wielder",
+  "benefit": "Некоторые из самых мощных оружий бесценные и древние, и вы защищаете свое снаряжение так же, как себя. Вы получаете бонус (штрих) +1 к вашей защите от боевых маневров против разоружения, кражи и разрушения, и ваше снаряжение получает бонус (штрих) +1 на все испытания.",
+  "prerequisites": "",
+  "type": {
+    "name": "Мудрецы скарабея",
+    "alias": "scarabSages",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

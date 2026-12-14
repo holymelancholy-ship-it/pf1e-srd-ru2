@@ -1,0 +1,20 @@
+{
+  "id": 623,
+  "name": "Кошмарный Ткач",
+  "alias": "nightmareWeaver",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/nightmareFist\" class=\"link\">Кошмарный Кулак</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 2 ранга, умение создавать тьму.",
+  "description": "Может деморализовать врагов, используя <a href=\"/spell/darkness\" class=\"link\">тьму</a>",
+  "parentFeatId": 622,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

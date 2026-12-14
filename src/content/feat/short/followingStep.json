@@ -1,0 +1,20 @@
+{
+  "id": 245,
+  "name": "Следующий Шаг",
+  "alias": "followingStep",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/stepUp\" class=\"link\">Преграда</a>",
+  "description": "Переместитесь на 10 футов прерывающим действием",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

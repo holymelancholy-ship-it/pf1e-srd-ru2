@@ -1,0 +1,37 @@
+{
+  "alias": "improvedReposition",
+  "name": "Перестановка+",
+  "engName": "Improved Reposition",
+  "description": "Вы знаете, как заставить ваших противников двигаться по полю боя.",
+  "requirements": "Инт 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>.",
+  "fullDescription": "Вы знаете, как заставить ваших противников двигаться по полю боя.",
+  "prerequisites": "Инт 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>.",
+  "benefit": "Вы не провоцируете внеочередные атаки, переставляя противников. Вы получаете +2 к проверкам маневра перестановки и +2 к ЗБМ против чужих попыток переставить вас.",
+  "normal": "При попытке перестановки вы провоцируете внеочередные атаки.",
+  "special": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "veryfnnice",
+      "alias": "https://vk.com/veryfnnice",
+      "isMain": true
+    },
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

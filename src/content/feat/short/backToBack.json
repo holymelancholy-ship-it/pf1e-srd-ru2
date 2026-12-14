@@ -1,0 +1,20 @@
+{
+  "id": 728,
+  "name": "Спина К Спине",
+  "alias": "backToBack",
+  "requirements": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> 3 ранга.",
+  "description": "Получите +2 к КБ против противников, которые взяли вас в тиски",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "alias": "mantisWisdom",
+  "name": "Мудрость Богомола",
+  "engName": "Mantis Wisdom",
+  "description": "Считайте половину своих уровней не-<a href=\"/class/monk\" class=\"link\">монаха</a> уровнями <a href=\"/class/monk\" class=\"link\">монаха</a> для эффектов <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a>.",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/mantisStyle\" class=\"link\">Стиль Богомола</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/heal\" class=\"link\">Лечение</a> 6 рангов.",
+  "fullDescription": "Ваше знание жизненно важных областей позволяет вам наносить изнурительные удары с точностью.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/mantisStyle\" class=\"link\">Стиль Богомола</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/heal\" class=\"link\">Лечение</a> 6 рангов.",
+  "benefit": "Относитесь к половине ваших уровней в классах, отличных от <a href=\"/class/monk\" class=\"link\">монаха</a>, как к уровням <a href=\"/class/monk\" class=\"link\">монаха</a> для определения эффектов, которые вы можете применить к цели вашего <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a>. Вы также можете использовать основное действие и успешную касательную атаку в ближнем бою, чтобы удалить любой эффект <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a>, который вы применили к цели.\nПри использовании стиля Богомола вы получаете бонус +2 к броскам безоружной атаки, с которыми вы используете попытки <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стиль Богомола",
+    "alias": "mantisStyle"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

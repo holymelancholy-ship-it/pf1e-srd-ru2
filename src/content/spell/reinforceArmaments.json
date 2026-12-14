@@ -1,0 +1,103 @@
+{
+  "alias": "reinforceArmaments",
+  "name": "Укрепить Вооружение",
+  "engName": "Reinforce Armaments",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (металлическая булавка)",
+  "description": "Вы усиливаете оружие или броню, чтобы временно улучшить или ослабить качество хрупкое. Броня или оружие, к которому прикоснулись и которое имеет качество хрупкое, не считается хрупким в течение всего времени действия заклинания. Обычные броня или оружие, подвергаемые этому заклинанию, вместо этого приобретают качество искусно сделанных на время действия заклинания, а их твердость удваивается. Если это заклинание наложено на искусно сделанную или магическую броню или оружие, их твердость удваивается на время действия заклинания.",
+  "shortDescription": "Временно смягчает хрупкое качество целевого оружия или брони.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "броня или оружие, которых коснулись",
+  "area": null,
+  "effect": null,
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "Воля отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

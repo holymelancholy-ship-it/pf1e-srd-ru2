@@ -1,0 +1,34 @@
+{
+  "name": "Дискордантный Взрыв",
+  "alias": "discordantBlast",
+  "shortDescriptionComponents": "",
+  "shortDescription": "<a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> звуковой урон в 10-футовом взрыве или 30-футовом конусе также может привести к Тарану.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

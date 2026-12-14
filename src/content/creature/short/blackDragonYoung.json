@@ -1,0 +1,41 @@
+{
+  "id": 455,
+  "alias": "blackDragonYoung",
+  "name": "Молодой чёрный дракон",
+  "engName": "Young black dragon",
+  "cr": 7,
+  "description": "Из усеянной клыками пасти этого рогатого чёрного дракона сочится пузырящаяся зелёная кислота.",
+  "exp": 3200,
+  "fullCreatureType": "Хаотичный злой средний дракон (водяной).",
+  "names": "Молодой чёрный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

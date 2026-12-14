@@ -1,0 +1,32 @@
+{
+  "id": 1185,
+  "alias": "badgerDire",
+  "name": "Свирепый Барсук",
+  "engName": "Badger, Dire",
+  "cr": 2,
+  "description": "Огромный барсук рычит и царапает землю своими, похожими на лопату когтями. Коренастые мышцы дрожат под его полосатой и косматой шерстью.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Свирепый Барсук",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

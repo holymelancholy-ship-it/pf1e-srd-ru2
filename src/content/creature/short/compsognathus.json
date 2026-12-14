@@ -1,0 +1,32 @@
+{
+  "id": 1231,
+  "alias": "compsognathus",
+  "name": "Компсогнат",
+  "engName": "Compsognathus",
+  "cr": 0.5,
+  "description": "У этой маленькой рептилии змееподобные шея и голова, птицеподобное тело с сильными ногами для бега и хлыстоподобный хвост.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное маленькое животное.",
+  "names": "Компсогнат",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

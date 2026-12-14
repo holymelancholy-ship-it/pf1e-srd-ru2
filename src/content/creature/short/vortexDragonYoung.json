@@ -1,0 +1,35 @@
+{
+  "id": 2697,
+  "alias": "vortexDragonYoung",
+  "name": "Молодой вихревой дракон",
+  "engName": "Young Vortex Dragon",
+  "cr": 10,
+  "description": "Этот дракон крутится и перемещается с почти неуловимой скоростью. Его рога, гребни на шее и крылья излучают свечение, подобное звёздному свету.",
+  "exp": 9600,
+  "fullCreatureType": "Принципиальный нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (огонь).",
+  "names": "Молодой вихревой дракон",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "magicPitTrap",
+  "name": "Волшебная яма",
+  "engName": "Magic pit trap",
+  "cr": 3,
+  "type": "магическая",
+  "dcPerception": 27,
+  "dcDisableDevice": 27,
+  "trigger": "касание (1 раунд после первого контакта с крышкой ямы)",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "яма глубиной 30 футов (<a href=\"/spell/createPit\" class=\"link\">создание ямы</a>; <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> урона от падения); испытание Реакции со СЛ 15, чтобы избежать; несколько целей (все цели в 10-футовом квадрате).",
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

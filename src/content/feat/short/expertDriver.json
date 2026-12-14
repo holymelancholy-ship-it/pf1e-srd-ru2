@@ -1,0 +1,20 @@
+{
+  "id": 675,
+  "name": "Эксперт Водитель",
+  "alias": "expertDriver",
+  "requirements": "<a href=\"/feat/skilledDriver\" class=\"link\">Опытный водитель</a> с выбранным типом транспортного средства.",
+  "description": "Маневрируйте транспортным средством выбранного типа как сопутствующее действие, и вы можете немедленно остановиться",
+  "parentFeatId": 674,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

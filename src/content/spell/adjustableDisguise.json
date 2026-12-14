@@ -1,0 +1,127 @@
+{
+  "alias": "adjustableDisguise",
+  "name": "Регулируемая маскировка",
+  "engName": "Adjustable Disguise",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание действует как <a href=\"/spell/disguiseSelf\" class=\"link\">изменение облика</a>, за исключением того, что вы можете изменить маскировку быстрым действием (в пределах ограничений <a href=\"/spell/disguiseSelf\" class=\"link\">изменения облика</a>). Например, вы можете выглядеть как молодой человек-стражник города, затем старый эльфийский волшебник противоположного пола, затем вор-полурослик и так далее. Вы можете менять маскировку количество раз, равное вашему уровню заклинателя.",
+  "shortDescription": "Как <a href=\"/spell/disguiseSelf\" class=\"link\">изменение облика</a>, но вы можете изменить маскировку быстрым действием.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/уровень (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

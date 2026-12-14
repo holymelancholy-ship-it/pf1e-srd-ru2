@@ -1,0 +1,32 @@
+{
+  "id": 1206,
+  "alias": "giantMaggot",
+  "name": "Гигантская личинка",
+  "engName": "Giant Maggot",
+  "cr": 0.5,
+  "description": "У этой огромной личинки жирная, бледная плоть и круглый рот, заполненный крошечными острыми зубами.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральный средний вредитель.",
+  "names": "Гигантская личинка",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

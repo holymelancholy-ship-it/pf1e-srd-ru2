@@ -1,0 +1,32 @@
+{
+  "id": 655,
+  "alias": "leechSwarm",
+  "name": "Стая пиявок",
+  "engName": "Leech swarm",
+  "cr": 4,
+  "description": "Стоячая вода словно бурлит от массы извивающихся чёрных червей размером с палец, которые облепляют жертву.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный миниатюрный вредитель (подводный, стая).",
+  "names": "Стая пиявок",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

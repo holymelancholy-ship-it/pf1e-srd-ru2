@@ -1,0 +1,32 @@
+{
+  "alias": "wandDancer",
+  "name": "Танцующий с жезлом",
+  "engName": "Wand Dancer",
+  "description": "Двигайтесь до и после использования предмета для активации заклинаний",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 5, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>.",
+  "fullDescription": "Вы обучены традиции гарундийских куртизанок и придворных магов, которые совмещают танец с использованием волшебных жезлов.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 5, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>.",
+  "benefit": "при использовании предмета для активации заклинаний вы можете перемещаться как до, так и после активации, при условии что общее пройденное расстояние не превышает вашу скорость. Выберите одно существо, на которое хотите направить действие предмета для активации заклинаний. Ваше перемещение не провоцирует внеочередной атаки со стороны этого существа. Чтобы воспользоваться преимуществами данной черты, вы должны пройти минимум 5 футов до и после использования предмета для активации заклинаний.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

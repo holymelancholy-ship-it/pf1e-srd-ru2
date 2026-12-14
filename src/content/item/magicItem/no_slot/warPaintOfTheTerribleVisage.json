@@ -1,0 +1,16 @@
+{
+  "alias": "warPaintOfTheTerribleVisage",
+  "name": "Боевая Краска Ужасного Вида",
+  "engName": "War paint of the terrible visage",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

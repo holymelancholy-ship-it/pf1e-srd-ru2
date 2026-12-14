@@ -1,0 +1,36 @@
+{
+  "alias": "bleedingStare",
+  "name": "Кровоточащий взгляд",
+  "engName": "Bleeding Stare",
+  "description": "Болезненный взгляд вызывает кровотечение",
+  "requirements": "<a href=\"/class/mesmerist\" class=\"link\">Гипнотизёр</a> 5 уровня, классовая способность Болезненный взгляд",
+  "fullDescription": "Ваш взгляд заставляет глаза вашего врага кровоточить.",
+  "prerequisites": "<a href=\"/class/mesmerist\" class=\"link\">Гипнотизёр</a> 5 уровня, классовая способность Болезненный взгляд",
+  "benefit": "Когда вы активируете свой болезненный взгляд, цель получает урон от кровотечения, равный 1/3 вашего уровня <a href=\"/class/mesmerist\" class=\"link\">гипнотизёра</a>. Урон от кровотечения при многократном использовании Кровоточащего Взгляда не складывается.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта взгляда",
+      "alias": "stare"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 0,
+    "abbreviation": "OA"
+  },
+  "helpers": [
+    {
+      "name": "Андрей Игнатьев",
+      "alias": "https://vk.com/id236176443",
+      "isMain": true
+    }
+  ]
+}

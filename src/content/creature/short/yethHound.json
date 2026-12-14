@@ -1,0 +1,39 @@
+{
+  "id": 511,
+  "alias": "yethHound",
+  "name": "Йет-гончая",
+  "engName": "Yeth hound",
+  "cr": 3,
+  "description": "Этот исхудавший лысый пёс выглядит на удивление зловеще и опасно.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное злое среднее потустороннее существо (злой, экстрапланарный).",
+  "names": "Йет-гончая",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    827
+  ]
+}

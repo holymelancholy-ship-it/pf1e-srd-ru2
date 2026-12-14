@@ -1,0 +1,32 @@
+{
+  "alias": "luckyHalfling",
+  "name": "Счастливый полурослик",
+  "engName": "Lucky halfling",
+  "description": "Вы можете сделать спасбросок для союзника один раз в день",
+  "requirements": "<a href=\"/race/halfling\" class=\"link\">Полурослик</a>",
+  "fullDescription": "Вы приносите удачу тем, с кем путешествуете.",
+  "prerequisites": "<a href=\"/race/halfling\" class=\"link\">Полурослик</a>.",
+  "benefit": "Один раз в день, когда один из ваших союзников в пределах 30 футов проходит испытание, вы можете бросить то же испытание, как если бы вы были тем, кто подвергался эффекту, требующему этого. Вы можете использовать эту способность после того, как ваш союзник бросил, но до того, как ведущий объявит, был ли бросок успешным или неудачным. Ваш союзник может использовать ваш результат испытания вместо своего.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

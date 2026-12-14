@@ -1,0 +1,37 @@
+{
+  "alias": "mattock",
+  "name": "Мотыга",
+  "engName": "Mattock",
+  "type": "К",
+  "cost": 12,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x4",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 12,
+  "special": "хрупкое",
+  "description": "Мотыга похожа на двуручное лезвие, но с долотом вместо острия.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

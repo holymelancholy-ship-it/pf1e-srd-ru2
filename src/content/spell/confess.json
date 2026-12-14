@@ -1,0 +1,78 @@
+{
+  "alias": "confess",
+  "name": "Исповедь",
+  "engName": "Confess",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы задаете цели заклинания один вопрос. Своим следующим действием субъект должен ответить правдиво на том же языке, что и вопрос, или получить <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона за два уровня заклинателя (максимум <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a>) и быть дезориентированным в течение <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> раундов. Успешное испытание Воли сводит на нет эффект дезориентации и уменьшает урон вдвое. Существо, которое не может ответить, получает урон.",
+  "shortDescription": "Существо правдиво отвечает на вопрос или получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона/2 УЗ (максимум <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a>).",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд",
+  "savingThrow": "Воли частично; см. текст",
+  "spellResistance": 1,
+  "subSchool": "принуждение,язык,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2709,
+  "alias": "corpseLotus",
+  "name": "Трупный лотос",
+  "engName": "Corpse Lotus",
+  "cr": 13,
+  "description": "Этот гигантский кроваво-красный цветок растёт в удобренной трупами почве и окружён колючими лианами.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a>.",
+  "names": "Трупный лотос",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

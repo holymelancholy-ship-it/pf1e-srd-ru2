@@ -1,0 +1,113 @@
+{
+  "alias": "sandsOfTime",
+  "name": "Пески Времени",
+  "engName": "Sands Of Time",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы временно стареете цель, немедленно продвигая ее к следующей возрастной категории. Цель немедленно получает возрастные штрафы к <a href=\"/ability/strength\" class=\"link\">Силе</a>, <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> для своей новой возрастной категории, но не получает бонусы для этой категории. Существо, чей возраст неизвестен, рассматривается, как если бы заклинание переводит его в средний возраст. Нестареющие или бессмертные существа невосприимчивы к этому заклинанию.\nЕсли вы накладываете это на объект, конструкцию или существо, оно получает <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> пунктов урона + 1 пункт за уровень заклинателя (максимум +15), когда время выветривается и разъедает его. Эта версия заклинания имеет мгновенное время действия.",
+  "shortDescription": "Цель временно стареет.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо или объект которого коснулись",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/1 УЗ или мгновенное (см. текст)",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

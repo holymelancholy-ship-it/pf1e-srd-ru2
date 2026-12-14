@@ -1,0 +1,19 @@
+{
+  "alias": "iounStoneEmeraldEllipsoid",
+  "name": "Камень иуна, изумрудный эллипсоид",
+  "engName": "Ioun stone, emerald ellipsoid",
+  "slot": {
+    "name": "Камень Иуна",
+    "alias": "iounStone"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "seekersOfSecrets",
+    "name": "Seekers of Secrets",
+    "order": 1000,
+    "abbreviation": "SOS"
+  }
+}

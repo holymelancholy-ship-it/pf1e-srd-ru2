@@ -1,0 +1,32 @@
+{
+  "alias": "rendingClaws",
+  "name": "Раздирающие Когти",
+  "engName": "Rending claws",
+  "description": "Нанесите <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> дополнительного урона, если попадаете обоими когтями",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, две атаки когтями, БМА +6",
+  "fullDescription": "Ваши атаки когтями наносят больший вред вашему врагу.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, две атаки когтями как естественное оружие, БМА +6.",
+  "benefit": "Если вы попали в существо двумя атаками когтей в один ход, вторая атака когтями наносит дополнительно <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона. Этот урон является точным уроном и не умножается при критическом попадании. Вы можете использовать эту черту один раз за раунд.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

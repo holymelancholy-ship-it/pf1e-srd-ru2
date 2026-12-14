@@ -1,0 +1,88 @@
+{
+  "alias": "surmountAffliction",
+  "name": "Преодолеть Недуг",
+  "engName": "Surmount Affliction",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы временно преодолеваете одно вредное состояние. Это не заканчивает эффект вызывающий условие; он просто приостанавливает действие эффекта этого условия на время действия заклинания. Вы можете преодолеть любое из следующих условий: слепота, замешательство, ступор, растерянность, глухота, утомление, испуг, паралич, потрясение или дезориентация.",
+  "shortDescription": "Временно подавить одно условие.",
+  "shortDescriptionComponents": "",
+  "range": "вы",
+  "target": "персонально",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": null,
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 956,
+  "alias": "wardensOfThunder",
+  "name": "Страж грома",
+  "engName": "Wardens of thunder",
+  "cr": 14,
+  "description": "",
+  "exp": 38400,
+  "fullCreatureType": "Усиленный <a href=\"/bestiary/beast/stormGiant\" class=\"link\">штормовой великан</a>. Хаотичный добрый огромный гуманоид (великан).",
+  "names": "Страж грома",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

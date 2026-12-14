@@ -1,0 +1,63 @@
+{
+  "alias": "playInstrument",
+  "name": "Игровой Инструмент",
+  "engName": "Play Instrument",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы можете играть на одном инструменте по вашему выбору, как если бы вы имели 1 ранг в соответствующем навыке <a href=\"/skill/perform\" class=\"link\">Исполнения</a>. Вместо обычного инструмента вы можете использовать предмет в качестве импровизированного инструмента, например, использовать бочку в качестве барабана или лук в качестве арфы, играть на нем, как если бы он был музыкальным инструментом.",
+  "shortDescription": "Играть на инструменте, как если бы вы были опытными.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": "вы",
+  "area": null,
+  "effect": null,
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": null,
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

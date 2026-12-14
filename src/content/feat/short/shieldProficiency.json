@@ -1,0 +1,20 @@
+{
+  "id": 89,
+  "name": "Обращение со щитом",
+  "alias": "shieldProficiency",
+  "requirements": null,
+  "description": "Нет штрафов к атакам при использовании щита",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

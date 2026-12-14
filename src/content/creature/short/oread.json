@@ -1,0 +1,37 @@
+{
+  "id": 1434,
+  "alias": "oread",
+  "name": "Ореад",
+  "engName": "Oread",
+  "cr": 0.5,
+  "description": "Эта крупная воительница кажется тяжелой и твёрдой, с точёными угловатыми чертами лица, которые делают её похожей на ожившую статую.",
+  "exp": 200,
+  "fullCreatureType": "<a href=\"/race/oread\" class=\"link\">Ореад</a> <a href=\"/class/fighter\" class=\"link\">воин</a> 1. Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>).",
+  "names": "Ореад",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

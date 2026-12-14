@@ -1,0 +1,69 @@
+{
+  "name": "Огнебрюх",
+  "alias": "firebelly",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Вы можете выдохнуть 15-футовый конус пламени.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "innerSeaGods",
+    "name": "Inner Sea Gods",
+    "order": 30,
+    "abbreviation": "ISG"
+  }
+}

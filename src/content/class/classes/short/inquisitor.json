@@ -1,0 +1,11 @@
+{
+  "alias": "inquisitor",
+  "name": "Инквизитор",
+  "description": "Бич неверных и охотник за ужасами, инквизитор искореняет врагов своей веры мрачным убеждением и множеством божественных благословений.",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  }
+}

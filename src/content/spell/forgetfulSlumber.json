@@ -1,0 +1,92 @@
+{
+  "alias": "forgetfulSlumber",
+  "name": "Забывчивый сон",
+  "engName": "Forgetful Slumber",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р (несколько капель речной воды)",
+  "description": "Это заклинание действует как заклинание <a href=\"deepSlumber\" class=\"link\">глубокий сон</a>, но действует только на одно существо с 10 КЗ или меньше. Кроме того, существо, на которое воздействует это заклинание, просыпается, не зная о событиях, которые привели к наложению заклинания. Цель теряет все воспоминания за 5 минут до засыпания. Никакой эффект, кроме <a href=\"/spell/miracle\" class=\"link\">чуда</a> или <a href=\"/spell/wish\" class=\"link\">желания</a>, не может восстановить воспоминания, утраченные этим заклинанием.",
+  "shortDescription": "Это заклинание работает так же, как <a href=\"deepSlumber\" class=\"link\">глубокий сон</a>, но действует на одно существо с 10 КЗ или меньше.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": [
+    {
+      "name": "Полуэльф",
+      "alias": "halfElf"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,72 @@
+{
+  "alias": "truePrognostication",
+  "name": "Истинное предсказание",
+  "engName": "True Prognostication",
+  "castingTime": "1 неделя",
+  "components": "С, Ж, Р (редкие благовония и подношения стоимостью 1000 зм)",
+  "description": "Истинное предсказание действует как <a href=\"/spell/divination\" class=\"link\">прорицание</a>, за исключением того, что заклинание может заглянуть в будущее на 100 лет. Из-за крайней непредсказуемости далекого будущего истинное предсказание невероятно загадочно, когда они используются для изучения событий такого масштаба.",
+  "shortDescription": "Получите невероятно загадочную информацию из далекого будущего.",
+  "shortDescriptionComponents": "Р",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенно",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": null,
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 8
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 8
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 8
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 8
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

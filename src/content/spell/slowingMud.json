@@ -1,0 +1,62 @@
+{
+  "alias": "slowingMud",
+  "name": "Замедляющая грязь",
+  "engName": "Slowing Mud",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (земля и вода)",
+  "description": "Вы покрываете цели густой липкой грязью. Грязь действует как <a href=\"/spell/slow\" class=\"link\">замедление</a>, а также <a href=\"/conditions?scroll=blinded\" class=\"link\">ослепляет</a> цели. Существо может использовать основное действие, чтобы удалить грязь из своих глаз или глаз соседнего существа, прекращая <a href=\"/conditions?scroll=blinded\" class=\"link\">ослепление</a> этого существа. Удаление достаточного количества грязи, чтобы прекратить эффект <a href=\"/spell/slow\" class=\"link\">замедления</a>, - это действие полного хода. Прыжок в озеро или действие эффекта, создающего много воды (например, <a href=\"/spell/createWater\" class=\"link\">создание воды</a> или <a href=\"/spell/hydraulicPush\" class=\"link\">гидравлический толчок</a>), удаляет всю грязь за 1 раунд.\nЭффект <a href=\"/spell/haste\" class=\"link\">ускорения</a>, наложенный на существо, замедленное грязью, позволяет ему вести себя как обычно на время действия <a href=\"/spell/haste\" class=\"link\">ускорения</a>. <a href=\"/spell/slow\" class=\"link\">Замедление</a> не суммируется с эффектом замедляющей грязи. Это заклинание не может отменить или развеять <a href=\"/spell/haste\" class=\"link\">ускорение</a>.",
+  "shortDescription": "Цели покрываются грязью, которая ослепляет их и действует как <a href=\"/spell/slow\" class=\"link\">замедление</a>.",
+  "shortDescriptionComponents": null,
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо/1 УЗ; все в пределах 30 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ (см. текст)",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "созидание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

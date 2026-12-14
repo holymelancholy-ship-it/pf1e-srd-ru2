@@ -1,0 +1,19 @@
+{
+  "alias": "bootsOfStridingAndSpringing",
+  "name": "Сапоги-скороходы",
+  "engName": "Boots of striding and springing",
+  "slot": {
+    "name": "Ноги",
+    "alias": "feet"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

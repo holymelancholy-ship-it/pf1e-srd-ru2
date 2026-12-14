@@ -1,0 +1,52 @@
+{
+  "id": 389,
+  "alias": "demon",
+  "name": "Демон",
+  "engName": "Demon",
+  "cr": null,
+  "description": "Всё существование демонов подчинено одной-единственной цели: разрушению.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Демон",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2718,
+    2687,
+    862,
+    2724,
+    390,
+    391,
+    392,
+    393,
+    394,
+    395,
+    396,
+    397,
+    398,
+    399,
+    400,
+    401,
+    829,
+    830,
+    863,
+    864,
+    1146,
+    1232,
+    1234,
+    1273,
+    1361
+  ]
+}

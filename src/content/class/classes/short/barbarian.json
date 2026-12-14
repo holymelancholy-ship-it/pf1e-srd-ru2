@@ -1,0 +1,11 @@
+{
+  "alias": "barbarian",
+  "name": "Варвар",
+  "description": "Суровый берсерк с окраин цивилизованного мира.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

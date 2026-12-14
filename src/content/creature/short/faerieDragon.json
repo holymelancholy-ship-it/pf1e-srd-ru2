@@ -1,0 +1,37 @@
+{
+  "id": 1635,
+  "alias": "faerieDragon",
+  "name": "Волшебный дракончик",
+  "engName": "Faerie Dragon",
+  "cr": 2,
+  "description": "Пара ярких крыльев бабочки растёт из спины этого миниатюрного дракона.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичный добрый маленький <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a>",
+  "names": "Волшебный дракончик",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "lowProfile",
+  "name": "Низкорослый",
+  "engName": "Low profile",
+  "description": "+1 бонус уворота к КБ против дальних атак",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, размер небольшой или меньше",
+  "fullDescription": "Ваш маленький рост поможет вам избежать дальних атак.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, размер небольшой или меньше.",
+  "benefit": "Вы получаете +1 бонус к уклонению КБ против дальних атак. Кроме того, вы не предоставляете укрытие существам, когда атаки дальнего боя проходят через ваш квадрат.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

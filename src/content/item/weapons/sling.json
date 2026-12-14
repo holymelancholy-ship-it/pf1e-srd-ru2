@@ -1,0 +1,72 @@
+{
+  "alias": "sling",
+  "name": "Праща",
+  "engName": "Sling",
+  "type": "Д",
+  "cost": null,
+  "damageS": "1d3",
+  "damageM": "1d4",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "50",
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": null,
+  "description": "Длинный шнур с кожаной чашечкой посередине. К урону от пращи прибавляется модификатор Силы стрелка, как если бы речь шла о метательном оружии. Из пращи можно выстрелить и одной рукой, но зарядить - только двумя. Зарядка пращи - сопутствующее действие, провоцирующее внеочередные атаки.\nВместо пращных ядер можно использовать обыкновенные камни, но последние обычно имеют неправильную форму и меньшую (по сравнению с металлическими ядрами) плотность, так что метающий камни из пращи наносит урон, как если бы праща была на размер меньше, и получает штраф -1 к атакам.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "bulletsSling10",
+      "name": "Пращные ядра (10)",
+      "engName": "Bullets, sling (10)",
+      "type": null,
+      "cost": 0.1,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 5,
+      "special": null,
+      "description": "Литые металлические шарики, предназначенные для стрельбы из пращи или полуросличьего посоха-пращи. Обычно они продаются в небольших кожаных мешочках по 10 штук.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Праща",
+        "Полуросличий посох-праща"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

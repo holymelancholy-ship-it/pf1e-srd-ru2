@@ -1,0 +1,20 @@
+{
+  "id": 673,
+  "name": "Одноразовое Оружие",
+  "alias": "disposableWeapon",
+  "requirements": "БМА +1, обращение с оружием.",
+  "description": "Сломайте хрупкое оружие, чтобы подтвердить критическое попадание",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

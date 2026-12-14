@@ -1,0 +1,20 @@
+{
+  "id": 15,
+  "name": "Быстрая перезарядка",
+  "alias": "rapidReload",
+  "requirements": "Оращение с оружием (арбалет)",
+  "description": "Быстрая перезарядка арбалета",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Литания Зрения",
+  "alias": "litanyOfSight",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Вы можете видеть невидимых существ и предметы в пределах 30 футов от вас.",
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

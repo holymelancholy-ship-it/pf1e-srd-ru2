@@ -1,0 +1,44 @@
+{
+  "name": "Разъединить плоть",
+  "alias": "unlockFlesh",
+  "shortDescriptionComponents": null,
+  "shortDescription": "<a href=\"/conditions?scroll=staggered\" class=\"link\">Ошеломляет</a> живое существо или наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона/уровень телесной нежити.",
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  }
+}

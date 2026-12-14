@@ -1,0 +1,68 @@
+{
+  "alias": "persuasiveGoad",
+  "name": "Убедительный Мотив",
+  "engName": "Persuasive Goad",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Ваши глаза вспыхивают, и цель получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов несмертельного урона. В течение следующей минуты вы получаете +4 ситуативный бонус при проверке <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> против цели.",
+  "shortDescription": "Цель получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> несмертельного урона; Вы получаете бонус к <a href=\"/skill/intimidate\" class=\"link\">Запугиванию</a>.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное и 1 минута",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "боль",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 281,
+  "name": "Мастер Алхимик",
+  "alias": "masterAlchemist",
+  "requirements": "5 пунктов в навыке <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимия)",
+  "description": "+2 к проверкам <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) и вы можете создавать алхимические предметы и яды быстрее",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

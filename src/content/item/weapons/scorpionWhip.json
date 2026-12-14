@@ -1,0 +1,37 @@
+{
+  "alias": "scorpionWhip",
+  "name": "Скорпионий Кнут",
+  "engName": "Scorpion Whip",
+  "type": "Р",
+  "cost": 5,
+  "damageS": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "damageM": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": "постановочное",
+  "description": "Этот кнут имеет ряд острых как бритва лезвий, вставленных вдоль его конца. Он наносит смертельный урон даже существам с бонусами брони. Если вы хорошо владеете кнутом, вы можете использовать скорпионий кнут обычным способом (как легкое оружие). Когда вы используете скорпионий кнут как обычный кнут, он эквивалентен кнуту, но наносит смертельный урон и может повреждать существ независимо от их бонуса брони.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

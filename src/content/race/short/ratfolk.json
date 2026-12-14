@@ -1,0 +1,10 @@
+{
+  "alias": "ratfolk",
+  "name": "Крысолюд",
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 0,
+    "abbreviation": "ARG"
+  }
+}

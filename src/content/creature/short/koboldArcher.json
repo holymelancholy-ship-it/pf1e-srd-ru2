@@ -1,0 +1,32 @@
+{
+  "id": 1063,
+  "alias": "koboldArcher",
+  "name": "Кобольд-лучник",
+  "engName": "Kobold archer",
+  "cr": 2,
+  "description": "",
+  "exp": 600,
+  "fullCreatureType": "<a href=\"/bestiary/beast/kobold\" class=\"link\">Кобольд</a>, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 3. Принципиальный злой небольшой гуманоид (рептилоид).",
+  "names": "Кобольд-лучник",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

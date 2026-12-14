@@ -1,0 +1,32 @@
+{
+  "alias": "fightOn",
+  "name": "До Конца",
+  "engName": "Fight on",
+  "description": "Получите временные ПЗ при уменьшении до 0",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13; <a href=\"/race/dwarf\" class=\"link\">дварф</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/orc\" class=\"link\">орк</a>",
+  "fullDescription": "Вы можете продолжать сражаться даже после смерти.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13; <a href=\"/race/dwarf\" class=\"link\">Дварф</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/orc\" class=\"link\">орк</a>.",
+  "benefit": "Один раз в день вы можете получить временные ПЗ, равные вашему модификатору <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>. Вы можете активировать эту черту как прерывающее действие, если количество ПЗ уменьшено до 0 или меньше. Вы можете использовать эту черту, чтобы предотвратить смерть. Эти временные очки жизни длятся 1 минуту. Если ваши очки жизни падают ниже 0 из-за потери этих временных очков жизни, вы падаете без сознания и умираете как обычно. Если у вас также есть расовый штрих Свирепость, вы можете использовать ее после потери временных ПЗ от этой черты.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1109,
+  "alias": "roldare",
+  "name": "Рольдар",
+  "engName": "Roldare",
+  "cr": 1,
+  "description": "",
+  "exp": 400,
+  "fullCreatureType": "Мужчина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/npc/expert\" class=\"link\">умелец</a> 3. Нейтральный добрый средний гуманоид (человек).",
+  "names": "Рольдар",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "cryptOfTheEverflame",
+    "name": "Crypt of the Everflame",
+    "order": 30,
+    "abbreviation": "CE"
+  },
+  "childs": null
+}

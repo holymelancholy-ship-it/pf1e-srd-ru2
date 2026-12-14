@@ -1,0 +1,34 @@
+{
+  "alias": "bolas",
+  "name": "Болас",
+  "engName": "Bolas",
+  "type": "Д",
+  "cost": 5,
+  "damageS": "1d3",
+  "damageM": "1d4",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": "несмертельное, сбивающее",
+  "description": "Это пара гирек, соединенных тонкой веревкой или шнуром. При помощи этого оружия вы можете попытаться сбить врага с ног дистанционной атакой, не подвергаясь риску самому оказаться сбитым с ног.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 257,
+  "name": "Бой Вслепую++",
+  "alias": "greaterBlindFight",
+  "requirements": "15 пунктов навыка <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/feat/improvedBlindFight\" class=\"link\">Бой Вслепую+</a>",
+  "description": "Полное сокрытие считается нормальным сокрытием",
+  "parentFeatId": 256,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

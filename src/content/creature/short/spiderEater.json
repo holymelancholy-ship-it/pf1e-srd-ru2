@@ -1,0 +1,32 @@
+{
+  "id": 1500,
+  "alias": "spiderEater",
+  "name": "Пожиратель пауков",
+  "engName": "Spider eater",
+  "cr": 5,
+  "description": "Этот странный зверь напоминает осу размером с лошадь, но с головой паука и двумя длинными придатками, оканчивающимися клешнями.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Пожиратель пауков",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

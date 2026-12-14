@@ -1,0 +1,64 @@
+{
+  "name": "Звуковой вопль",
+  "alias": "sonicScream",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Создавайте конус разрушающего звука по желанию.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  }
+}

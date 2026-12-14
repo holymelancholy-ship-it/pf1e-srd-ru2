@@ -1,0 +1,32 @@
+{
+  "id": 1677,
+  "alias": "algea",
+  "name": "Алгея",
+  "engName": "Algea",
+  "cr": 11,
+  "description": "Этот пронзительный рой козодоев летает по спирали, их виражи пронизаны струйками бледно-голубого тумана.",
+  "exp": 12800,
+  "fullCreatureType": "Нейтральное миниатюрное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=psychopomp\" class=\"link\">психопомп</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=swarm\" class=\"link\">стая</a>)",
+  "names": "Алгея",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

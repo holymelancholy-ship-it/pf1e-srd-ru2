@@ -1,0 +1,32 @@
+{
+  "id": 1209,
+  "alias": "cockroachSwarm",
+  "name": "Стая тараканов",
+  "engName": "Cockroach Swarm",
+  "cr": 2,
+  "description": "Как ядовитый черный прилив, хищная орда из тысяч крошечных щелкающих тараканов смывает всё на своём пути.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный миниатюрный вредитель (стая).",
+  "names": "Стая тараканов",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

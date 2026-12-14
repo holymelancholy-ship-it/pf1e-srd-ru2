@@ -1,0 +1,32 @@
+{
+  "id": 1820,
+  "alias": "kordaitraDestaid",
+  "name": "Кордаитра Дестейд",
+  "engName": "Kordaitra Destaid",
+  "cr": 10,
+  "description": null,
+  "exp": 9600,
+  "fullCreatureType": "Женщина <a href=\"/race/human\" class=\"link\">человек</a> <a href=\"https://pathfinder.family/class/archetype/cavalier/constable\" class=\"link\">констебль</a> 11. Принципиальный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>)",
+  "names": "Кордаитра Дестейд",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

@@ -1,0 +1,26 @@
+{
+  "alias": "improvedChannel",
+  "name": "Великая божественная сила",
+  "engName": null,
+  "description": "+2 к СЛ испытаний против проводимой вами энергии",
+  "requirements": "Классовая особенность,позволяющая проводить энергию",
+  "fullDescription": "Проводимой вами энергии трудно противостоять.",
+  "prerequisites": "Классовая способность, позволяющая проводить энергию.",
+  "benefit": "СЛ испытаний против проводимой вами энергии увеличивается на 2.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

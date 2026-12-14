@@ -1,0 +1,37 @@
+{
+  "id": 760,
+  "alias": "shoggoth",
+  "name": "Шоггот",
+  "engName": "Shoggoth",
+  "cr": 19,
+  "description": "Этот огромный ком чёрной слизи катится вперёд, а на его вспучивающемся теле то и дело появляются глаза, рты и куда более странные вещи.",
+  "exp": 204800,
+  "fullCreatureType": "Хаотичная нейтральная огромная жижа (подводный).",
+  "names": "Шоггот",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Вуаль Позитивной Энергии",
+  "alias": "veilOfPositiveEnergy",
+  "shortDescriptionComponents": "",
+  "shortDescription": "+2 КБ, +2 к испытаниям против нежити.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

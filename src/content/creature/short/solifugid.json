@@ -1,0 +1,29 @@
+{
+  "id": 1449,
+  "alias": "solifugid",
+  "name": "Сольпуга",
+  "engName": "Solifugid",
+  "cr": 0,
+  "description": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Сольпуга",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1450,
+    1451
+  ]
+}

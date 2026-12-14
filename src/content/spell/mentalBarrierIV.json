@@ -1,0 +1,52 @@
+{
+  "alias": "mentalBarrierIV",
+  "name": "Ментальный барьер IV",
+  "engName": "Mental Barrier IV",
+  "castingTime": "1 прерывающее действие",
+  "components": "С",
+  "description": "Вы ставите барьер из ментальной энергии, защищающий вас от вреда. Этот барьер дает вам бонус щита +8 к КБ. Если по вам попадают критическим ударом или атакой исподтишка, есть 25% шанс, что дополнительный урон будет сведен на нет (как <a href=\"/magicItems/armor\" class=\"link\">легко укрепленный</a>). Это не складывается с аналогичными эффектами, которые сводят на нет дополнительный урон от критического удара или атаки исподтишка. Кроме того, вы невосприимчивы к <a href=\"/spell/mindThrustI\" class=\"link\">удару разума I</a> и <a href=\"/spell/mindThrustII\" class=\"link\">удару разума II</a> и получаете половину урона от <a href=\"/spell/mindThrustIII\" class=\"link\">удара разума III</a>, <a href=\"/spell/mindThrustIV\" class=\"link\">удара разума IV</a> и <a href=\"/spell/mindThrustV\" class=\"link\">удара разума V</a> (уменьшается до 1/4 при успешном испытании Воли). Это заклинание может быть занижено.",
+  "shortDescription": "Получите бонус щита +8 к КД, сопротивление удару разума на 1 раунд в качестве прерывающего действия и шанс 25% предотвратить критические удары и атаки исподтишка.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "flameStaff",
+  "name": "Посох пламени",
+  "engName": "Flame staff",
+  "slot": null,
+  "type": {
+    "name": "Посох",
+    "alias": "stave"
+  },
+  "book": {
+    "alias": "starter",
+    "name": "Starter",
+    "order": 30,
+    "abbreviation": "S"
+  }
+}

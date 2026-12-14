@@ -1,0 +1,63 @@
+{
+  "alias": "chameleonStride",
+  "name": "Шаг Хамелеона",
+  "engName": "Chameleon Stride",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы уходите на задний план, и хотя вы не совсем невидимы, вас трудно точно определить из-за вашего полупрозрачного состояния.\nНаходясь под воздействием этого заклинания, вы получаете бонус +4 к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> и имеете сокрытие от существ, находящихся на расстоянии более 5 футов (у шансов 20% шанс промаха).",
+  "shortDescription": "Дает бонус +4 к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

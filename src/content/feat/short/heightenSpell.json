@@ -1,0 +1,20 @@
+{
+  "id": 176,
+  "name": "Повышенное заклинание",
+  "alias": "heightenSpell",
+  "requirements": null,
+  "description": "Круг заклинания повышается",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

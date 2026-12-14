@@ -1,0 +1,108 @@
+{
+  "alias": "contagionGreater",
+  "name": "Болезнь, Высшая",
+  "engName": "Contagion, Greater",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Заклинание заражает существо одной из следующих болезней: слепящий недуг, бубонная чума, горячечный кашель, заражение крови, проказа, воспаление мозга, красная ломота, трясучка или склизкая погибель. Болезнь начинается немедленно без инкубационного периода. Далее используйте указанные в описании болезни эффекты, частоту и сложности испытаний Стойкости. Жертва не может преодолеть болезнь без магии - количество требуемых успешных испытаний не излечивает болезнь. СЛ для исцеления болезни магией равна СЛ испытания +5.",
+  "shortDescription": "Заразить субъект магической болезнью.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 0,
+  "subSchool": "болезнь,зло",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 5
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 5
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 5
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 5
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

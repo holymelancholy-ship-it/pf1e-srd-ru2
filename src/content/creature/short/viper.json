@@ -1,0 +1,32 @@
+{
+  "id": 499,
+  "alias": "viper",
+  "name": "Гадюка",
+  "engName": "Viper",
+  "cr": 0.5,
+  "description": "Гадюки не особенно агрессивны, но их яд может быть смертельно опасен.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное маленькое животное.",
+  "names": "Гадюка",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

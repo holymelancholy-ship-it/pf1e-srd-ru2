@@ -1,0 +1,83 @@
+{
+  "alias": "archonAura",
+  "name": "Аура Архона",
+  "engName": "Archon's Aura",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы получаете мощную ауру, похожую на ауру угрозы <a href=\"/bestiary/beast/archon\" class=\"link\">архона</a>. Любое враждебное существо в радиусе 20 футов от вас должно пройти испытания Воли, чтобы противостоять эффектам этой ауры. При провале, существо получает штраф -2 к броскам атаки и испытаниям, и КБ до конца действия заклинания или до тех пор, пока оно не ударит вас успешно атакой. Существо, которое успешно сопротивляется эффекту или прервавшее его, больше не может быть затронуто конкретно этой Аурой архонта.",
+  "shortDescription": "Аура снижает вражеские атаки и КБ.",
+  "shortDescriptionComponents": "",
+  "range": "20 футов",
+  "target": null,
+  "area": "эманация радиусом 20 футов с центром на вас",
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "добро,принципиальность",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

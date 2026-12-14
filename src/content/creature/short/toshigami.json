@@ -1,0 +1,37 @@
+{
+  "id": 2388,
+  "alias": "toshigami",
+  "name": "Тошигами",
+  "engName": "Toshigami",
+  "cr": 15,
+  "description": "Эта необычайно красивая старуха полностью состоит из цветов, коры и ветвей, похожих на рога.",
+  "exp": 51200,
+  "fullCreatureType": "Нейтральное доброе среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=kami\" class=\"link\">ками</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>).",
+  "names": "Тошигами;Цветочная ками",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

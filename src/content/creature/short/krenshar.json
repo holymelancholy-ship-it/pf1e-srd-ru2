@@ -1,0 +1,37 @@
+{
+  "id": 1188,
+  "alias": "krenshar",
+  "name": "Креншар",
+  "engName": "Krenshar",
+  "cr": 1,
+  "description": "Этот безухий, похожий на пантеру зверь рычит, когда кожа его лица вздрагивает, затем отрывается, обнажая кость и плоть под ней.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный средний волшебный зверь.",
+  "names": "Креншар",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

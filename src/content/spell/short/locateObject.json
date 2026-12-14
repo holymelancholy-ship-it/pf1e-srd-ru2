@@ -1,0 +1,109 @@
+{
+  "name": "Поиск предмета",
+  "alias": "locateObject",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Указывает направление к предмету (конкретному или определенного типа).",
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

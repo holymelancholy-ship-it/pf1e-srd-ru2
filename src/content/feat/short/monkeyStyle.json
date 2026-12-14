@@ -1,0 +1,24 @@
+{
+  "id": 552,
+  "name": "Стиль Обезьяны",
+  "alias": "monkeyStyle",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 5 разрядов, <a href=\"/skill/climb\" class=\"link\">Лазание</a> 5 разрядов.",
+  "description": "Добавьте бонус <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> и не получайте штраф за атаку лежа",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

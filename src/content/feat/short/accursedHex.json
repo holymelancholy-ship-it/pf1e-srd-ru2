@@ -1,0 +1,20 @@
+{
+  "id": 361,
+  "name": "Наговор Проклятия",
+  "alias": "accursedHex",
+  "requirements": "Классовая черта Наговор",
+  "description": "Нацельте на существо наговор во второй раз в этот день, если оно прошло испытание в первый раз.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

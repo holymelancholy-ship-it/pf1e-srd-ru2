@@ -1,0 +1,20 @@
+{
+  "id": 302,
+  "name": "Второй Шанс+",
+  "alias": "improvedSecondChance",
+  "requirements": "<a href=\"/feat/secondChance\" class=\"link\">Второй Шанс</a>, БМА +11",
+  "description": "Получите штраф -5 на последующие атаки, чтобы перебросить атаку, которой промахнулись",
+  "parentFeatId": 301,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

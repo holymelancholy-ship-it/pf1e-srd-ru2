@@ -1,0 +1,32 @@
+{
+  "alias": "tenaciousTransmutation",
+  "name": "Стойкое Превращение",
+  "engName": "Tenacious transmutation",
+  "description": "+2 к СЛ, чтобы развеять ваши превращения",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/transmutation\" class=\"link\">превращение</a>)",
+  "fullDescription": "Ваше мастерство в магии превращения делает ваши заклинания более долговечными.",
+  "prerequisites": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/transmutation\" class=\"link\">превращение</a>).",
+  "benefit": "СЛ проверки уровня заклинателя для рассеивания или удаления ваших превращений увеличивается на 2; даже если заклинание отменено, его эффекты сохраняются в течение 1 дополнительного раунда до рассеивания.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

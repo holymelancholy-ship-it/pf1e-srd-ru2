@@ -1,0 +1,29 @@
+{
+  "alias": "twoWeaponRend",
+  "name": "Двойной удар",
+  "engName": null,
+  "description": "Вы наносите дополнительный урон, если успешны две атаки сразу",
+  "requirements": "Сила двух рук, Парное оружие+, БМА +11",
+  "fullDescription": "Совершив одновременно две успешные атаки, вы наносите особо серьезные ранения.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 17, <a href=\"/ability/strength\" class=\"link\">Сила</a> двух рук, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное оружие</a>, <a href=\"/feat/improvedTwoWeaponFighting\" class=\"link\">Парное оружие+</a>‚ БМА +11.",
+  "benefit": "Если вы разом попадаете по противнику оружием и в ведущей, и в неведущей руке, то наносите дополнительные <a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a> урона плюс ваш модификатор <a href=\"/ability/strength\" class=\"link\">Силы</a> х 1,5. Вы можете наносить этот дополнительный урон только один раз за раунд.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Сила двух рук",
+    "alias": "doubleSlice"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

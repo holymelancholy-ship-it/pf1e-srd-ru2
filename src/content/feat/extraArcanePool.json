@@ -1,0 +1,32 @@
+{
+  "alias": "extraArcanePool",
+  "name": "Дополнительный Магический Запас",
+  "engName": "Extra Arcane Pool",
+  "description": "Магический Запас увеличивается на 2",
+  "requirements": "Классовая черта Магический Запас",
+  "fullDescription": "Вы узнали, как извлечь больше энергии из своего магического запаса.",
+  "prerequisites": "Классовая черта Магический Запас.",
+  "benefit": "Ваш магический запас увеличивается на 2.",
+  "normal": "",
+  "special": "Вы можете получить эту черту несколько раз. Эффект суммируется, увеличивая ваш магический запас каждый раз, когда вы берете эту черту.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

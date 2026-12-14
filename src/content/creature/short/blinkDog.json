@@ -1,0 +1,37 @@
+{
+  "id": 1200,
+  "alias": "blinkDog",
+  "name": "Мерцающая Собака",
+  "engName": "Blink Dog",
+  "cr": 2,
+  "description": "У этой гладкой собаки грубая рыжеватая шерсть, заостренные уши и светлые глаза. Слабый голубой нимб, кажется, танцует на его шерсти.",
+  "exp": 600,
+  "fullCreatureType": "Принципиальный добрый средний волшебный зверь.",
+  "names": "Мерцающая Собака",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

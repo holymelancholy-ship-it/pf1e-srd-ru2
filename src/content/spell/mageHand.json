@@ -1,0 +1,112 @@
+{
+  "alias": "mageHand",
+  "name": "Магическая рука",
+  "engName": "Mage Hand",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Указывая пальцем на предмет, вы можете поднимать эту вещь и двигать на расстоянии. В качестве сопутствующего действия вы можете переместить его на расстояние до 15 футов в любом направлении, но если предмет оказывается за пределами дистанции действия заклинания, оно прекращает действовать.",
+  "shortDescription": "Телекинез (5 фунтов).",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один немагический бесхозный предмет, весящий до 5 фунтов концентрация",
+  "area": "",
+  "effect": "",
+  "duration": "",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 0
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 0
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 0
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 0
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 0
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 0
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 0
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 0
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 0
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 0
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 0
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 0
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

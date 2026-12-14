@@ -1,0 +1,20 @@
+{
+  "id": 46,
+  "name": "Финт++",
+  "alias": "greaterFeint",
+  "requirements": "Финт+, БМА +6",
+  "description": "Финт нивелирует бонус от Ловкости врага на 1 раунд",
+  "parentFeatId": 45,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 431,
+  "name": "Награда Жизнью",
+  "alias": "rewardOfLife",
+  "requirements": "Классовая черта Возложение Рук",
+  "description": "С каждым использование возложения рук получите количество ПЗ, равных вашей <a href=\"/ability/charisma\" class=\"link\">Харизме</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

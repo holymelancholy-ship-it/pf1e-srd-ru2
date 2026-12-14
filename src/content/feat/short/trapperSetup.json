@@ -1,0 +1,20 @@
+{
+  "id": 661,
+  "name": "Настройка Ловушки",
+  "alias": "trapperSetup",
+  "requirements": "<a href=\"/skill/craft\" class=\"link\">Ремесло</a> (мастер ловушек) 5 рангов.",
+  "description": "Вручную активируйте ловушки, чтобы получить +2 к броскам атаки и СЛ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

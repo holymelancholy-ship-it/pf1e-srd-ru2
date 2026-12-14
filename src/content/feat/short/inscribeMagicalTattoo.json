@@ -1,0 +1,20 @@
+{
+  "id": 197,
+  "name": "Нанесение магической татуировки",
+  "alias": "inscribeMagicalTattoo",
+  "requirements": "5 пунктов в <a href=\"/skill/craft\" class=\"link\">Ремесле</a> (каллиграфия, живопись или татуировки), УЗ 5",
+  "description": "Позволяет создавать магические татуировки",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaMagic",
+    "name": "Inner Sea Magic",
+    "order": 30,
+    "abbreviation": "ISM"
+  }
+}

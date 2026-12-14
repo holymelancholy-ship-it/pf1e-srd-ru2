@@ -1,0 +1,20 @@
+{
+  "id": 811,
+  "name": "Криминальная репутация",
+  "alias": "criminalReputation",
+  "requirements": "<a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> 5 пунктов, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 5 пунктов",
+  "description": "Влиять на преступников становится легче.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

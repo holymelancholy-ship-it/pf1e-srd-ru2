@@ -1,0 +1,133 @@
+{
+  "alias": "vocalAlteration",
+  "name": "Вокальное Изменение",
+  "engName": "Vocal Alteration",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы изменяете голос цели на что-то другое. Например, вы могли бы сделать голос цели высоким, хриплым или гнусавым, или изменить его акцент на акцент, который вам знаком. Если это заклинание используется как часть маскировки, цель получает +10 бонус на проверку <a href=\"/skill/disguise\" class=\"link\">Маскировка</a> при попытке обмануть слушателя.\nЦель может изменять замаскированный голос так же, как обычный голос. Например, женщина-халфлинг, обладающая голосом и акцентом дворянина мужчины, могла говорить фальцетом, с сельским халфлингом и так далее.",
+  "shortDescription": "Маскировка голоса цели.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один гуманоид",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Стойкость отменяет",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

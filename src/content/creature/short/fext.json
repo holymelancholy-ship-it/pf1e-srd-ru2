@@ -1,0 +1,39 @@
+{
+  "id": 1827,
+  "alias": "fext",
+  "name": "Фекст",
+  "engName": "Fext",
+  "cr": 10,
+  "description": "Бледная кожа и мёртвые, пустые глаза этого существа противоречат его здоровому, мощному телосложению, закованному в грозные доспехи.",
+  "exp": 9600,
+  "fullCreatureType": "Принципиальная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>.",
+  "names": "Фекст",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": [
+    2748
+  ]
+}

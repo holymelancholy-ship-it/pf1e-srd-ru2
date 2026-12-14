@@ -1,0 +1,26 @@
+{
+  "alias": "arcaneArmorTraining",
+  "name": "Мистический доспех",
+  "engName": null,
+  "description": "Вероятность провала заклинания из-за надетых доспехов уменьшается на 10%",
+  "requirements": "Ношение легкой брони, УЗ 3",
+  "fullDescription": "Вы умеете колдовать в доспехах.",
+  "prerequisites": "<a href=\"/feat/armorProficiencyLight\" class=\"link\">Ношение легкой брони</a>, УЗ 3.",
+  "benefit": "Совершив быстрое действие, вы можете на один раунд снизить вероятность провала мистических заклинаний из-за доспеха на 10%.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

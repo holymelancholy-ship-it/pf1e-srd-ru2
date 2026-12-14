@@ -1,0 +1,17 @@
+{
+  "alias": "jousting",
+  "name": "Состязания",
+  "engName": "Jousting",
+  "aura": "Слабое превращение",
+  "cl": 5,
+  "bonusPrice": null,
+  "moneyPrice": 3750,
+  "description": "Этот доспех помогает своему владельцу оставаться в седле и контролировать его скакуна. Владелец получает бонус 5 компетенций при проверке навыков <a href=\"/skill/ride\" class=\"link\">Верховой езды</a>.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, у создателя должно быть 5 рангов в навыке <a href=\"/skill/ride\" class=\"link\">Верховая Езда</a>",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

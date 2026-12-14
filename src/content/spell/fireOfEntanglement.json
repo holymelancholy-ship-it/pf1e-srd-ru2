@@ -1,0 +1,58 @@
+{
+  "alias": "fireOfEntanglement",
+  "name": "Опутывающее Пламя",
+  "engName": "Fire of Entanglement",
+  "castingTime": "1 быстрое действие",
+  "components": "С, Ж",
+  "description": "Следующее существо, на которое вы нападаете, используя свою классовую способность сокрушение зла, окружено пламенем, которое препятствует его движению.\nДо конца действия заклинания цель Опутана.\nЕсли цель начинает свой ход в соседнем с вами квадрате, она считается Опутанной в неподвижном объекте (вас) и не может двигаться. Цель, которая спасается от этого заклинания, затрагивается только 1 раунд.",
+  "shortDescription": "Ваша способность сокрушение зла также запутывает вашего врага.",
+  "shortDescriptionComponents": "",
+  "range": "специальная; см. текст",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Реакции ослабляет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

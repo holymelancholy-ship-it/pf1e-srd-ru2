@@ -1,0 +1,32 @@
+{
+  "alias": "shakeItOff",
+  "name": "Избавиться От Этого",
+  "engName": "Shake It Off",
+  "description": "Получите +1 ко всем спасброскам за каждого соседнего союзника",
+  "requirements": "",
+  "fullDescription": "Вы поддерживаете своих союзников и помогаете им оправиться от вредных эффектов.",
+  "prerequisites": "",
+  "benefit": "Когда вы находитесь рядом с одним или несколькими союзниками, у которых также есть эта черта, вы получаете бонус +1 к испытаниям за такого союзника (максимум +4).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "cartwheelDodge",
+  "name": "Кувырок С Уклонением",
+  "engName": "Cartwheel Dodge",
+  "description": "При успешном уклонении вы можете двигаться вдвое быстрее",
+  "requirements": "классовая черта Уклонение, классовая черта Уклонение+, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 12 рангов.",
+  "fullDescription": "Вы используете свою ловкость, чтобы избежать повреждения и изменить положение в бою.",
+  "prerequisites": "классовая черта Уклонение, классовая черта Уклонение+, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 12 рангов.",
+  "benefit": "Когда вы успешно используете Уклонение+, чтобы избежать получения урона, вы можете переместиться до половины вашей скорости в качестве прерывающего действия. Это движение провоцирует внеочередные атаки как обычно.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

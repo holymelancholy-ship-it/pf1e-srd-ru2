@@ -1,0 +1,32 @@
+{
+  "id": 636,
+  "alias": "waspSwarm",
+  "name": "Рой ос",
+  "engName": "Wasp swarm",
+  "cr": 3,
+  "description": "Низкий гул предвещает приближение тысяч рассерженных ядовитых ос.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный миниатюрный вредитель (стая).",
+  "names": "Рой ос",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

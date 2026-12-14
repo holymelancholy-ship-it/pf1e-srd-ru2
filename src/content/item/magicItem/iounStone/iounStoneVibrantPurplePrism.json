@@ -1,0 +1,19 @@
+{
+  "alias": "iounStoneVibrantPurplePrism",
+  "name": "Камень иуна, пурпурный кристалл",
+  "engName": "Ioun stone, vibrant purple prism",
+  "slot": {
+    "name": "Камень Иуна",
+    "alias": "iounStone"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

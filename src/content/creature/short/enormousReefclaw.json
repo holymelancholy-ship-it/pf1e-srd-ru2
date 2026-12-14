@@ -1,0 +1,32 @@
+{
+  "id": 1714,
+  "alias": "enormousReefclaw",
+  "name": "Громадный илохват",
+  "engName": "Enormous Reefclaw",
+  "cr": 10,
+  "description": null,
+  "exp": 9600,
+  "fullCreatureType": "Уникальный <a href=\"/bestiary/beast/reefclaw\" class=\"link\">илохват</a>. Хаотичная нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Громадный илохват",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

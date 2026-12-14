@@ -1,0 +1,39 @@
+{
+  "name": "Уменьшение животного",
+  "alias": "reduceAnimal",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Уменьшает одно согласное на это животное.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

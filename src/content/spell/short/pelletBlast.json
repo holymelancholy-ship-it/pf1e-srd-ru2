@@ -1,0 +1,64 @@
+{
+  "name": "Взрыв Шрапнели",
+  "alias": "pelletBlast",
+  "shortDescriptionComponents": "Р",
+  "shortDescription": "Создает взрыв металлических гранул.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 3
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

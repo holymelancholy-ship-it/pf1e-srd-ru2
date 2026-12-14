@@ -1,0 +1,107 @@
+{
+  "alias": "restoreMythicPower",
+  "name": "Восстановить мифическую силу",
+  "engName": "Restore Mythic Power",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Возлагая руки на цель, вы можете передать ей часть своей мифической сущности. Вы тратите три использования своей мифической силы, чтобы восстановить одно использование мифической силы цели.",
+  "shortDescription": "Восстановите мифическую силу цели за счет своей.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "вы и одно мифическое существо",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "mythicAdventures",
+    "name": "Mythic Adventures",
+    "order": 100,
+    "abbreviation": "MA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

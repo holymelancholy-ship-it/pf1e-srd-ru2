@@ -1,0 +1,39 @@
+{
+  "id": 1521,
+  "alias": "yangethe",
+  "name": "Янгете",
+  "engName": "Yangethe",
+  "cr": 9,
+  "description": "Этот шестиглазый ужас смутно напоминает мёртвое дерево, но с когтями, щупальцами и паучьими ногами.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Янгете",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": [
+    1090
+  ]
+}

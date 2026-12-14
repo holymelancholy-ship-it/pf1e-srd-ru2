@@ -1,0 +1,34 @@
+{
+  "alias": "boomerang",
+  "name": "Бумеранг",
+  "engName": "Boomerang",
+  "type": "Д",
+  "cost": 3,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "30",
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": "см. текст",
+  "description": "Бумеранг - это, прежде всего, охотничий инструмент, но нередки случаи, когда это универсальное метательное оружие используется в бою. Бумеранг сделан из дерева и является плоским, представляющий собой изогнутую пластину с нижней плоской поверхностью и верхней - крыловидно выпуклой. Брошенный бумеранг не летит по пути возвращения; возвращающиеся бумеранги являются исключительно развлекательными.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

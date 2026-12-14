@@ -1,0 +1,35 @@
+{
+  "alias": "stoneSense",
+  "name": "Чувство Камня",
+  "engName": "Stone sense",
+  "description": "Получаете виброчувствительность 10 футов",
+  "requirements": "10 пунктов в навыке <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/feat/improvedStonecunning\" class=\"link\">Знание Камня+</a>",
+  "fullDescription": "Вы можете чувствовать движение в самой земле и камнях вокруг вас.",
+  "prerequisites": "10 пунктов в навыке <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/feat/improvedStonecunning\" class=\"link\">Знание Камня+</a>.",
+  "benefit": "Вы чувствуете дрожь до 10 футов.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Знание Камня+",
+    "alias": "improvedStonecunning"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

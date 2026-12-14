@@ -1,0 +1,206 @@
+{
+  "id": 375,
+  "isUnique": false,
+  "alias": "golem",
+  "name": "Голем",
+  "engName": "Golem",
+  "description": "Големы - магически созданные автоматоны, обладающие огромной мощью. Они отличаются от прочих конструкций тем, что их приводит в движение элементальный дух. ",
+  "names": "Голем",
+  "rootPageDescription": "<p class=\"indent\">Големы - магически созданные автоматоны, обладающие огромной мощью. Они отличаются от прочих конструкций тем, что их приводит в движение элементальный дух. Обычно для того, чтобы вдохнуть в голема жизнь, используется дух элементаля земли, подчинённый воле создателя голема. В процессе сотворения голема этот дух соединяют с искусственным телом. Големы неразумны и не могут действовать без приказа создателя. Они буквально следуют полученным указаниям и не способны понимать сложную стратегию или тактику. Создатель может отдавать приказы, если голем находится в пределах 60 футов, а также видит и слышит своего создателя. Голем, оставшийся без указаний, продолжает выполнять последний полученный приказ по мере своих способностей и будет защищаться, если на него напасть. Создатель может поручить голему действовать определённым образом в его отсутствие или подчиняться командам кого-то другого. Создатель всегда может вернуть себе контроль над големом, приказав ему подчиняться лишь себе.</p>\n<h2 class=\"commonPage\">Создание голема</h2>\n<p class=\"indent\">В стоимость создания голема включена стоимость его тела и все материалы и ингредиенты, используемые в процессе. В описании каждого голема указаны материалы, требуемые для его сотворения, и общая стоимость голема.</p>\n<span class=\"textSubheader\">Обратите внимание:</span> рыночная стоимость голема с большим числом КЗ, чем указано в описании, увеличивается на 5 000 зм за каждую КЗ сверх указанных для големов этого типа и ещё на 50 000 зм, если увеличивается размер голема. Если при создании голема используется шаблон «усиленный», его стоимость увеличивается на 15 000 зм.",
+  "cr": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": null,
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Свинцовый голем",
+      "alias": "leadGolem"
+    },
+    {
+      "name": "Трупный голем",
+      "alias": "carrionGolem"
+    },
+    {
+      "name": "Стеклянный голем",
+      "alias": "glassGolem"
+    },
+    {
+      "name": "Механический голем",
+      "alias": "clockworkGolem"
+    },
+    {
+      "name": "Голем-страж",
+      "alias": "shieldGuardians"
+    },
+    {
+      "name": "Глиняный голем",
+      "alias": "clayGolem"
+    },
+    {
+      "name": "Деревянный голем",
+      "alias": "woodGolem"
+    },
+    {
+      "name": "Каменный голем",
+      "alias": "stoneGolem"
+    },
+    {
+      "name": "Ледяной голем",
+      "alias": "iceGolem"
+    },
+    {
+      "name": "Мясной голем",
+      "alias": "fleshGolem"
+    },
+    {
+      "name": "Голем Масок",
+      "alias": "maskGolem"
+    },
+    {
+      "name": "Кассенов Голем",
+      "alias": "kassenGolem"
+    },
+    {
+      "name": "Алхимический Голем",
+      "alias": "alchemicalGolem"
+    },
+    {
+      "name": "Мусорный Голем",
+      "alias": "junkGolem"
+    },
+    {
+      "name": "Адамантиновый голем",
+      "alias": "adamantineGolem"
+    },
+    {
+      "name": "Мифраловый голем",
+      "alias": "mithralGolem"
+    },
+    {
+      "name": "Костяной голем",
+      "alias": "boneGolem"
+    },
+    {
+      "name": "Латунный голем",
+      "alias": "brassGolem"
+    },
+    {
+      "name": "Пушечный голем",
+      "alias": "cannonGolem"
+    },
+    {
+      "name": "Ископаемый голем",
+      "alias": "fossilGolem"
+    }
+  ]
+}

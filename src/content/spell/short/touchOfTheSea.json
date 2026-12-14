@@ -1,0 +1,80 @@
+{
+  "name": "Прикосновение моря",
+  "alias": "touchOfTheSea",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Скорость плавания становится 30 футов.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "water",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "wuXingWater",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

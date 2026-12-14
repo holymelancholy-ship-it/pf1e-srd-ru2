@@ -1,0 +1,31 @@
+{
+  "alias": "purpleWormPoison",
+  "name": "Яд пурпурного червя",
+  "engName": "Purple worm poison",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 24",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "1d3 урона <a href=\"/ability/strength\" class=\"link\">Силе</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": 700,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

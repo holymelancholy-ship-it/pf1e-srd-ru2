@@ -1,0 +1,37 @@
+{
+  "id": 836,
+  "alias": "wendigo",
+  "name": "Вендиго",
+  "engName": "Wendigo",
+  "cr": 17,
+  "description": "У этой ужаса голова дикого лося с зазубренными зубами и острыми рогами. Его гуманоидные ноги заканчиваются почерневшими обожженными обрубками.",
+  "exp": 102400,
+  "fullCreatureType": "Хаотичное злое крупное потустороннее существо (местный, холодный).",
+  "names": "Вендиго",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

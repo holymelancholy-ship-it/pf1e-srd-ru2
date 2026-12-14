@@ -1,0 +1,33 @@
+{
+  "alias": "sickeningCritical",
+  "name": "Критическая дезориентация",
+  "engName": null,
+  "description": "Ваши критические удары дезориентируют противников",
+  "requirements": "Критическая точность, БМА +11",
+  "fullDescription": "Вы дезориентируете противника своими критическими ударами.",
+  "prerequisites": "<a href=\"/feat/criticalFocus\" class=\"link\">Критическая точность</a>, БМА +11.",
+  "benefit": "Противник, которому вы нанесли критический удар, становится дезориентированным на 1 минуту. Эффекты от этой черты не складываются. Дополнительные попадания только продлевают их.",
+  "normal": "",
+  "special": "Вы можете применить к каждому критическому удару эффекты только одной критической черты, если у вас нет черты <a href=\"/feat/criticalMastery\" class=\"link\">Мастер критических ударов</a>.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "parent": {
+    "name": "Критическая точность",
+    "alias": "criticalFocus"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

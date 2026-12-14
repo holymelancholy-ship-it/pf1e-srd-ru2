@@ -1,0 +1,47 @@
+{
+  "id": 804,
+  "alias": "sinspawn",
+  "name": "Исчадие греха",
+  "engName": "Sinspawn",
+  "cr": 2,
+  "description": "Этот безволосый гуманоид качается на изогнутых, похожих на собачьи, ногах, его отвратительный рот обрамлён крошечными ручками с трёхпалыми ладонями.",
+  "exp": 600,
+  "fullCreatureType": null,
+  "names": "Исчадие греха",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1180,
+    1182,
+    834,
+    1183,
+    1181,
+    1178,
+    2553,
+    1177,
+    1179
+  ]
+}

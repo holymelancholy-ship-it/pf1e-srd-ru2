@@ -1,0 +1,20 @@
+{
+  "id": 84,
+  "name": "Ношение тяжелой брони",
+  "alias": "armorProficiencyHeavy",
+  "requirements": "Ношение средней брони",
+  "description": "Вы не получаете штрафов к атакам в тяжелой броне",
+  "parentFeatId": 83,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

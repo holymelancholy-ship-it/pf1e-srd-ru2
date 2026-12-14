@@ -1,0 +1,68 @@
+{
+  "alias": "residualTracking",
+  "name": "Остаточное Выслеживание",
+  "engName": "Residual Tracking",
+  "castingTime": "1 минута",
+  "components": "С, Ж, Р (немного штукатурки)",
+  "description": "Прикасаясь к следу, вы получаете ясный мысленный образ человека или существа, которое его сделало. Изображение имеет тот же внешний вид, что и существо, которое сделало отпечаток в момент, когда оно произвело отпечаток, включая любые выразительные признаки или выражения, любое снаряжение или оборудование, или что-либо еще, что существо носило в то время. Например, след лошади показал бы лошадь и любое существо, едущее на нем, когда оно сделало след.",
+  "shortDescription": "Покажите внешность существа по следу.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "след которого коснулись",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

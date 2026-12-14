@@ -1,0 +1,26 @@
+{
+  "alias": "intuitiveSpell",
+  "name": "Интуитивное заклинание",
+  "engName": "Intuitive Spell",
+  "description": "Сотворение заклинания без мысленного компонента.",
+  "requirements": null,
+  "fullDescription": "Вы можете избежать необходимости в мыслельнных компонентах, доверяя своим инстинктам.",
+  "prerequisites": null,
+  "benefit": "Интуитивное заклинание может быть сотворено без мыслельнных компонентов. К заклинаниям, не требующим таковых, эта черта неприменима. Интуитивное заклинание занимает ячейку на круг выше, чем круг самого заклинания.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 0,
+    "abbreviation": "OA"
+  },
+  "helpers": null
+}

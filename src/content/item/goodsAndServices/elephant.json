@@ -1,0 +1,28 @@
+{
+  "alias": "elephant",
+  "name": "Слон",
+  "engName": "Elephant",
+  "equipmentSubType": "Животные И Фамильяры",
+  "cost": 1000,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 11023,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти огромные животные исключительно сильные и быстро обучаются. Некоторые культуры готовят их к битве или работе. Самые известные <a href=\"/bestiary/beast/elephant\" class=\"link\">слоны</a> происходят из саванн или обширных регионов тропических лесов. Они едят так много, что их жильё за пределами родной среды обходится дорого. Более подробную информацию о <a href=\"/bestiary/beast/elephant\" class=\"link\">слонах</a> можно найти на <a href=\"/bestiary/beast/elephant\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

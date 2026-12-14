@@ -1,0 +1,32 @@
+{
+  "id": 1273,
+  "alias": "abrikandilu",
+  "name": "Абрикандилу",
+  "engName": "Abrikandilu",
+  "cr": 3,
+  "description": "У этого деформированного рогатого, горбатого гуманоида раздвоенный крысиный хвост и по два больших пальца на каждой когтистой руке.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичное злое среднее потустороннее существо (хаотичный, демон, злой, экстрапланарный).",
+  "names": "Абрикандилу;Демон-вредитель",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

@@ -1,0 +1,24 @@
+{
+  "id": 848,
+  "name": "Беспощадный оппортунист",
+  "alias": "ruthlessOpportunist",
+  "requirements": "Человек (челиец)",
+  "description": "Когда союзник с этой чертой попадает по врагу внеочередной атакой вы получаете +2 на проверки атаки против этого врага на 1 раунд.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaRaces",
+    "name": "Inner Sea Races",
+    "order": 1000,
+    "abbreviation": "ISR"
+  }
+}

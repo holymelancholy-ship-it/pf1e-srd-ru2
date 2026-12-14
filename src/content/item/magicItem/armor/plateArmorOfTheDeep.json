@@ -1,0 +1,19 @@
+{
+  "alias": "plateArmorOfTheDeep",
+  "name": "Морские латы",
+  "engName": "Plate armor of the deep",
+  "slot": {
+    "name": "Броня",
+    "alias": "armor"
+  },
+  "type": {
+    "name": "Доспех",
+    "alias": "armor"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

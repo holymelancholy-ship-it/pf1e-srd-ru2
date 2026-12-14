@@ -1,0 +1,19 @@
+{
+  "alias": "foldingPlate",
+  "name": "Складная Броня",
+  "engName": "Folding plate",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Доспех",
+    "alias": "armor"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "alias": "unflappable",
+  "name": "Невозмутимый",
+  "engName": "Unflappable",
+  "benefit": "То ли вы настолько преданы делу, то ли у вас кишка не тонка, но ничто не может вас потрясти. Вы получаете бонус (штрих) +1 к испытаниям против страха, и сложность <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы деморализовать вас, повышается на 1.",
+  "prerequisites": "",
+  "type": {
+    "name": "Суверенный двор",
+    "alias": "sovereignCourt",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

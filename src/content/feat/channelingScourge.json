@@ -1,0 +1,32 @@
+{
+  "alias": "channelingScourge",
+  "name": "Божественная Кара",
+  "engName": "Channeling Scourge",
+  "description": "Уровни <a href=\"/class/inquisitor\" class=\"link\">инквизитора</a> считаются уровнями <a href=\"/class/cleric\" class=\"link\">жреца</a> при нанесении урона.",
+  "requirements": "Классовая способность, позволяющая проводить энергию, <a href=\"/class/inquisitor\" class=\"link\">инквизитор</a> 1 уровня",
+  "fullDescription": "Ваше рвение охотиться на врагов своей веры усиливает вашу способность направлять божественную энергию, пока вы направляете эту энергию для разрушения.",
+  "prerequisites": "Классовая способность, позволяющая проводить энергию, <a href=\"/class/inquisitor\" class=\"link\">инквизитор</a> 1 уровня",
+  "benefit": "Когда вы используете божественную силу для нанесения урона, ваши уровни инквизиторов считаются уровнями <a href=\"/class/cleric\" class=\"link\">жреца</a> для определения количества кубиков урона и СЛ проверки испытаний.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

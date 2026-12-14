@@ -1,0 +1,59 @@
+{
+  "name": "Удар боли",
+  "alias": "painStrike",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Наносит 1d6 несмертельного урона 1 раунд/уровень.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

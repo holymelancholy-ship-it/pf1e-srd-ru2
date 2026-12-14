@@ -1,0 +1,20 @@
+{
+  "id": 705,
+  "name": "Разрушительный Удар",
+  "alias": "devastatingStrike",
+  "requirements": "<a href=\"/feat/vitalStrike\" class=\"link\">Жестокий Удар</a>, БМА +9.",
+  "description": "Наносите дополнительный урон при использовании бонуса <a href=\"/feat/vitalStrike\" class=\"link\">Жестокого Удара</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1583,
+  "alias": "petitioner",
+  "name": "Проситель",
+  "engName": "Petitioner",
+  "cr": 1,
+  "description": "Что-то кажется странным и тревожно знакомым в этой тонкой призрачной гуманоидной фигуре.",
+  "exp": 400,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a> <a href=\"/bestiary/appendix/acquiredTemplates?menu=petitioner\" class=\"link\">проситель</a>. Среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> любого мировоззрения (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>)",
+  "names": "Проситель",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

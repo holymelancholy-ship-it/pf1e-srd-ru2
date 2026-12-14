@@ -1,0 +1,32 @@
+{
+  "alias": "orator",
+  "name": "Оратор",
+  "engName": "Orator",
+  "description": "В некоторых случаях используйте <a href=\"/skill/linguistics\" class=\"link\">Языкознание</a> вместо <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>.",
+  "requirements": "<a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/linguistics\" class=\"link\">Языкознание</a>)",
+  "fullDescription": "Вы можете высказывать утверждения и приказы, которые гораздо более убедительны, чем можно было бы предположить по их содержанию.",
+  "prerequisites": "<a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/linguistics\" class=\"link\">Языкознание</a>).",
+  "benefit": "Вы можете использовать проверку <a href=\"/skill/linguistics\" class=\"link\">Языкознания</a> вместо проверки <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, чтобы солгать или скрыть информацию, вместо проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>, чтобы изменить отношение существа, или вместо проверки <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы заставить существо сотрудничать. Ваша попытка должна быть произнесена на языке, который понимает цель.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 0,
+    "abbreviation": "ACG"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2169,
+  "alias": "maroux",
+  "name": "Мару",
+  "engName": "Maroux",
+  "cr": 5,
+  "description": "Женщина, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>, <a href=\"/class/witch\" class=\"link\">ведьма</a> 6.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=orc\" class=\"link\">орк</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Мару",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "shatteredStarCurseOfTheLadyLight",
+    "name": "Shattered Star - Curse of the Lady's Light",
+    "order": 1000,
+    "abbreviation": "SSCLL"
+  },
+  "childs": null
+}

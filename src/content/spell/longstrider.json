@@ -1,0 +1,62 @@
+{
+  "alias": "longstrider",
+  "name": "Скороход",
+  "engName": "Longstrider",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (комок грязи)",
+  "description": "Это заклинание дает вам бонус +10 (усиление) к базовой наземной скорости. На другие способы перемещения, вроде лазания, полета, рытья или плавания, оно не влияет.",
+  "shortDescription": "Повышает вашу скорость на 10 футов",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 час/1 УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

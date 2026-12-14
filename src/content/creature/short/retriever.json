@@ -1,0 +1,37 @@
+{
+  "id": 563,
+  "alias": "retriever",
+  "name": "Ловчий",
+  "engName": "Retriever",
+  "cr": 11,
+  "description": "Паук размером со слона поднимается на четырёх задних ногах, готовясь к нападению, а его глаза светятся от переполняющей их магической энергии.",
+  "exp": 12800,
+  "fullCreatureType": "Хаотичная злая огромная конструкция (экстрапланарный).",
+  "names": "Ловчий",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1821,
+  "alias": "simurgh",
+  "name": "Симург",
+  "engName": "Simurgh",
+  "cr": 18,
+  "description": "У этого массивного существа тело великолепной птицы, но голова царственного пса.",
+  "exp": 153600,
+  "fullCreatureType": "Нейтральный добрый гигантский <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>",
+  "names": "Симург",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

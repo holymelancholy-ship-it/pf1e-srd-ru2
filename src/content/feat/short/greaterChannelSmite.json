@@ -1,0 +1,20 @@
+{
+  "id": 591,
+  "name": "Проводящий Удар+",
+  "alias": "greaterChannelSmite",
+  "requirements": "Классовая черта Божественная сила (проведение энергии), <a href=\"/feat/channelSmite\" class=\"link\">Проводящий Удар</a>, БМА +8.",
+  "description": "Можете обменивать положительную энергию канала для создания пула кубиков урона",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

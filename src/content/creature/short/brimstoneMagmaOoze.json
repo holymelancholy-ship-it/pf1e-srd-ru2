@@ -1,0 +1,32 @@
+{
+  "id": 1573,
+  "alias": "brimstoneMagmaOoze",
+  "name": "Серная магматическая жижа",
+  "engName": "Brimstone Magma ooze",
+  "cr": 8,
+  "description": "Эта бурлящая масса пузырящейся расплавленной породы вспенивается и движется сама по себе.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>).",
+  "names": "Серная магматическая жижа",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,24 @@
+{
+  "id": 744,
+  "name": "Воспользоваться Моментом",
+  "alias": "seizeTheMoment",
+  "requirements": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный Критический Удар</a>.",
+  "description": "Когда союзник подтверждает критический удар, вы получаете внеочередную атаку",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

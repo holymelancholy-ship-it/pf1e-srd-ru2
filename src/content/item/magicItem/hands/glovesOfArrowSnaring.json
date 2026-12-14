@@ -1,0 +1,19 @@
+{
+  "alias": "glovesOfArrowSnaring",
+  "name": "Перчатки ловца стрел",
+  "engName": "Gloves of arrow snaring",
+  "slot": {
+    "name": "Руки",
+    "alias": "hands"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

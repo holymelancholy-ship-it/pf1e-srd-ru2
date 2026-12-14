@@ -1,0 +1,31 @@
+{
+  "alias": "spiderEaterPoison",
+  "name": "Яд Пожирателя пауков",
+  "engName": "Spider eater Poison",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 17",
+  "onset": null,
+  "frequency": "1/минуту до 6 минут",
+  "effect": "<a href=\"/conditions?scroll=paralyzed\" class=\"link\">паралич</a> на 1 минуту",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": null,
+  "description": "",
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  }
+}

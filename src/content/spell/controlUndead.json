@@ -1,0 +1,62 @@
+{
+  "alias": "controlUndead",
+  "name": "Власть над нежитью",
+  "engName": "Control Undead",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (кусочек кости и кусочек сырого мяса)",
+  "description": "С помощью этого заклинания вы можете некоторое время управлять нежитью. Нежить при этом понимает ваши устные приказы, на каком бы языке вы ни говорили. Даже если словесное общение невозможно, подконтрольные на вас не нападают. Когда длительность заклинания кончается, нежить возвращается к своему обычному поведению. Разумная нежить прекрасно помнит, что вы ее брали под контроль, и по окончании длительности заклинания может попытаться отомстить.",
+  "shortDescription": "Не позволяет нежити нападать и вынуждает ее подчиняться приказам.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "до 2 К3 нежити/1 УЗ; все в пределах 30 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

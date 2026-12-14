@@ -1,0 +1,32 @@
+{
+  "id": 874,
+  "alias": "giantTarantula",
+  "name": "Гигантский Тарантул",
+  "engName": "Giant Tarantula",
+  "cr": 8,
+  "description": "Покрытый жёсткими волосками гигантский тарантул неторопливо ползёт вперёд, всеми восемью глазами выискивая добычу.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный гигантский вредитель.",
+  "names": "Гигантский Тарантул",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1495,
+  "alias": "mobogo",
+  "name": "Мобого",
+  "engName": "Mobogo",
+  "cr": 10,
+  "description": "Это гротескное существо похоже на гигантскую жабу с кожистыми крыльями, клыками, рогами и тремя выпуклыми глазами.",
+  "exp": 9600,
+  "fullCreatureType": "Хаотичный злой огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Мобого",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

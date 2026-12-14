@@ -1,0 +1,37 @@
+{
+  "id": 560,
+  "alias": "tarnLinnorm",
+  "name": "Озёрный линнорм",
+  "engName": "Tarn linnorm",
+  "cr": 20,
+  "description": "Этот змееподобный дракон поистине кошмарных размеров имеет две ужасные головы, челюсти которых сочатся кислотой и ядом.",
+  "exp": 307200,
+  "fullCreatureType": "Хаотичный злой колоссальный дракон (подводный).",
+  "names": "Озёрный линнорм",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

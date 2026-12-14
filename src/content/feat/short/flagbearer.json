@@ -1,0 +1,20 @@
+{
+  "id": 475,
+  "name": "Знаменосец",
+  "alias": "flagbearer",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 15.",
+  "description": "Предоставьте бонусы союзникам, который видят ваш флаг",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

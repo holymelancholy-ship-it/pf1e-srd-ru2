@@ -1,0 +1,37 @@
+{
+  "id": 791,
+  "alias": "bythos",
+  "name": "Байтос",
+  "engName": "Bythos",
+  "cr": 16,
+  "description": "Мерцающая бесцветная масса застывшая в форме четырехрукого гуманоида с рисунком глаза на туловище.",
+  "exp": 76800,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aeon\" class=\"link\">вечный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Байтос",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "ukwar",
+  "name": "Уквар",
+  "engName": "Ukwar",
+  "slot": null,
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  }
+}

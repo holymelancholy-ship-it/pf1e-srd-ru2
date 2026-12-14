@@ -1,0 +1,20 @@
+{
+  "id": 812,
+  "name": "Объявить перемирие",
+  "alias": "callTruce",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 15, <a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> 5 пунктов",
+  "description": "Призвать к перемирию в бою.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

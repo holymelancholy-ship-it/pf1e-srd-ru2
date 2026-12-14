@@ -1,0 +1,20 @@
+{
+  "id": 662,
+  "name": "Неудачная Смена Формы",
+  "alias": "shapeshifterFoil",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) 5 рангов или <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (природа) 5 рангов, возможность использовать любой эффект полиморфа.",
+  "description": "Когда вы наносите урон, цель не может использовать любые эффекты полиморфа",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 210,
+  "name": "Детский",
+  "alias": "childlike",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/race/halfling\" class=\"link\">полурослик</a>",
+  "description": "+2 к проверкам <a href=\"/skill/disguise\" class=\"link\">Максировки</a>, чтобы выглядеть как человеческий ребенок, возьмите 10 при проверках <a href=\"/skill/bluff\" class=\"link\">Блефа</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

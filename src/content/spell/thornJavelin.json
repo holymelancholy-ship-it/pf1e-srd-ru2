@@ -1,0 +1,67 @@
+{
+  "alias": "thornJavelin",
+  "name": "Терновый пилум",
+  "engName": "Thorn Javelin",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Деревянный шип размером с пилум (соответствует вашему размеру) появляется в вашей открытой ладони. Вы можете использовать этот шип как <a href=\"/weapons?menu=alphabet_П&scroll=javelin\" class=\"link\">пилум</a>, и вы умеете им пользоваться. Любое существо, пораженное пилумом, должно преуспеть в испытании Стойкости, иначе оно будет <a href=\"/conditions?scroll=sickened\" class=\"link\">дезориентировано</a> на 1 раунд. Если вы метнете пилум, в вашей руке появится еще один. Любой пилум, который покидает вашу хватку, исчезает в конце вашего хода. Каждая ваша атака пилумом уменьшает оставшуюся длительность заклинания на 1 минуту. Если атака сокращает оставшуюся продолжительность до 0 минут или меньше, заклинание заканчивается после завершения этой атаки.",
+  "shortDescription": "Вооружитесь пилумом, который <a href=\"/conditions?scroll=sickened\" class=\"link\">дезориентирует</a> противников при ударе.",
+  "shortDescriptionComponents": null,
+  "range": "0 футов",
+  "target": null,
+  "area": null,
+  "effect": "похожий на пилум шип",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "созидание,яд",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

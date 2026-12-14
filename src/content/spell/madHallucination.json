@@ -1,0 +1,93 @@
+{
+  "alias": "madHallucination",
+  "name": "Безумная Галлюцинация",
+  "engName": "Mad Hallucination",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание вызывает галлюциногенную реальность в уме вашей цели. Поверхности, кажется, плавают, а движение постоянно отвлекает взгляд. Цель получает -2 штраф испытания Воли, проверки уровня заклинателя, проверки умения на основе <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> и <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>.",
+  "shortDescription": "Цель принимает наказания за умственные действия.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (20 футов)",
+  "target": "одно гуманоидное существо",
+  "area": null,
+  "effect": null,
+  "duration": "5 минут/1 УЗ (максимум 1 час)",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "фантазм",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

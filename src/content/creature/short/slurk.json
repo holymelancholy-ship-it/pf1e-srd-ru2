@@ -1,0 +1,37 @@
+{
+  "id": 1066,
+  "alias": "slurk",
+  "name": "Сларк",
+  "engName": "Slurk",
+  "cr": 2,
+  "description": "Этот отвратительный зверь похож на покрытую слизью жабу, но с двумя моржовыми клыками, торчащими из верхней челюсти.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный средний волшебный зверь.",
+  "names": "Сларк",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

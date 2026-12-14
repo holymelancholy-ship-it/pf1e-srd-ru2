@@ -1,0 +1,32 @@
+{
+  "id": 1127,
+  "alias": "calikang",
+  "name": "Каликанг",
+  "engName": "Calikang",
+  "cr": 12,
+  "description": "Синекожий шестирукий великан возвращается к жизни. Его броня и парные клинки сверкают драгоценными камнями.",
+  "exp": 19200,
+  "fullCreatureType": "Принципиальное нейтральное крупное гуманоидное чудовище",
+  "names": null,
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "childs": null
+}

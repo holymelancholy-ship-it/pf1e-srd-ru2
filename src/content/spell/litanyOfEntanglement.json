@@ -1,0 +1,78 @@
+{
+  "alias": "litanyOfEntanglement",
+  "name": "Литания Запутывания",
+  "engName": "Litany Of Entanglement",
+  "castingTime": "1 быстрое действие",
+  "components": "С, Ж, СФ",
+  "description": "Произнеся эту короткую молитву, вы вызываете цепочки энергии, которые поднимаются вверх от земли и препятствуют движению цели. Цель опутывается. Это заклинание не влияет на летающих существ или существ, не стоящих на твердой земле.\nНаходясь под воздействием этого заклинания, цель не может быть целью другого заклинания, в названии которого есть слово «литания».",
+  "shortDescription": "Опутывает существо на 1 раунд.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд",
+  "savingThrow": "Воля отменяет",
+  "spellResistance": 1,
+  "subSchool": "воззвание,язык",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

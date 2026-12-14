@@ -1,0 +1,20 @@
+{
+  "id": 264,
+  "name": "Перемещающий Удар",
+  "alias": "repositioningStrike",
+  "requirements": "<a href=\"/feat/improvedReposition\" class=\"link\">Перемещение+</a>, БМА +9",
+  "description": "Попытайтесь переместить врага при успешном критическом ударе",
+  "parentFeatId": 262,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "alias": "aphorite",
+  "name": "Афорит",
+  "book": {
+    "alias": "planarAdventures",
+    "name": "Planar Adventures",
+    "order": 0,
+    "abbreviation": "PA"
+  }
+}

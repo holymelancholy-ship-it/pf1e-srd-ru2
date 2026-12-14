@@ -1,0 +1,16 @@
+{
+  "alias": "metamagicSilentGreater",
+  "name": "Метаскипетр безмолвных заклинаний, великий",
+  "engName": "Metamagic, Silent, greater",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

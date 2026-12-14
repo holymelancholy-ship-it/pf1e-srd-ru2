@@ -1,0 +1,20 @@
+{
+  "id": 344,
+  "name": "Постоянное Заклинание",
+  "alias": "persistentSpell",
+  "requirements": "-",
+  "description": "Существа, которые прошли испытание против заклинания, должны снова пройти испытание",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

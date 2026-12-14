@@ -1,0 +1,20 @@
+{
+  "id": 541,
+  "name": "Выпад Змеи",
+  "alias": "snakeSidewind",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/snakeStyle\" class=\"link\">Стиль Змеи</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 3 ранга, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 6 рангов.",
+  "description": "Получите бонус, чтобы не быть сбитым с ног, и используйте проверку <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> для подтверждения критических ударов",
+  "parentFeatId": 540,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

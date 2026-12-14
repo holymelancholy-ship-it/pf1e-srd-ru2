@@ -1,0 +1,112 @@
+{
+  "alias": "savageMaw",
+  "name": "Дикая пасть",
+  "engName": "Savage Maw",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Ваши зубы расширяются и точатся, превращая ваш рот в пасть с острыми как бритва клыками. Вы получаете атаку укусом, которая наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> единиц урона плюс ваш модификатор <a href=\"/ability/strength\" class=\"link\">Силы</a>. Если вы подтвердите критическое попадание этой атакой, она также нанесет 1 единицу урона от кровотечения. Если у вас уже есть атака укусом, ваш укус наносит 2 единицы урона от кровотечения при критическом ударе. Вы считаетесь опытным в этой атаке. Если используется как часть действия полной атаки, укус считается вторичной атакой, совершается с вашим полным БМА - 5 и добавляет половину вашего модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> к его урону.\nВы можете закончить это заклинание до его обычной длительности, издав звериный рев быстрым действием. Когда вы это сделаете, вы можете совершить проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы деморализовать всех противников в радиусе 30 футов, которые могут слышать рев.",
+  "shortDescription": "Превратите ваш рот в пасть с острыми как бритва клыками.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ (П), особая (см. тест)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": [
+    {
+      "name": "Полуорк",
+      "alias": "halfOrc"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

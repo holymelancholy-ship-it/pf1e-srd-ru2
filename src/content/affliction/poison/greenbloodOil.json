@@ -1,0 +1,31 @@
+{
+  "alias": "greenbloodOil",
+  "name": "Масло зеленокровки",
+  "engName": "Greenblood oil",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 13",
+  "onset": null,
+  "frequency": "1/раунд до 4 раундов",
+  "effect": "1 урона <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": 100,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

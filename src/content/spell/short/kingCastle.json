@@ -1,0 +1,29 @@
+{
+  "name": "Королевская Рокировка",
+  "alias": "kingCastle",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Мгновенно поменяйтесь местами с одним союзником.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 4
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

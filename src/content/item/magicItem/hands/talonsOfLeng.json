@@ -1,0 +1,19 @@
+{
+  "alias": "talonsOfLeng",
+  "name": "Когти Ленга",
+  "engName": "Talons of Leng",
+  "slot": {
+    "name": "Руки",
+    "alias": "hands"
+  },
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

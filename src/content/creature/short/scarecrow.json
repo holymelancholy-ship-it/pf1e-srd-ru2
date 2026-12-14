@@ -1,0 +1,32 @@
+{
+  "id": 1592,
+  "alias": "scarecrow",
+  "name": "Пугало",
+  "engName": "Scarecrow",
+  "cr": 4,
+  "description": "Внезапно становится ясно, что это не обычное тыквоголовое чучело, когда глаза начинают светиться, а оно само пробуждается к жизни судорогами.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>",
+  "names": "Пугало",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

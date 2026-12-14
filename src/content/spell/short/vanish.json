@@ -1,0 +1,69 @@
+{
+  "name": "Исчезновение",
+  "alias": "vanish",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Как <a href=\"https://pathfinder.family/spell/invisibility\" class=\"link\">невидимость</a> на 1 раунд/1 УЗ (5 макс).",
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

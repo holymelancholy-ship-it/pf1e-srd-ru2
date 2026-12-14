@@ -1,0 +1,32 @@
+{
+  "id": 2624,
+  "alias": "ceratosaurus",
+  "name": "Цератозавр",
+  "engName": "Ceratosaurus",
+  "cr": 5,
+  "description": "Рога, похожие на лезвия, выступают из морды и надбровных дуг этого зубастого двуногого динозавра.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Цератозавр",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

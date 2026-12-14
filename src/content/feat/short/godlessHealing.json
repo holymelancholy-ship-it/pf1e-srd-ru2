@@ -1,0 +1,20 @@
+{
+  "id": 500,
+  "name": "Безбожное целительство",
+  "alias": "godlessHealing",
+  "requirements": "персонаж не может иметь божество-покровителя.",
+  "description": "Вылечите себе <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> + КЗ ПЗ 1 раз в день",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

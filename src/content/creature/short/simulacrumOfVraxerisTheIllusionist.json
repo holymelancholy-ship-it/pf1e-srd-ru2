@@ -1,0 +1,32 @@
+{
+  "id": 1033,
+  "alias": "simulacrumOfVraxerisTheIllusionist",
+  "name": "Ложный Враксерис",
+  "engName": "Simulacrum of Vraxeris the Illusionist",
+  "cr": 8,
+  "description": "",
+  "exp": 4800,
+  "fullCreatureType": "Мужчина, ацланти, <a href=\"/spell/simulacrum\" class=\"link\">симулякр</a> <a href=\"/race/human\" class=\"link\">человека</a>, <a href=\"/class/wizard\" class=\"link\">волшебник</a> (школа <a href=\"/spell/school/illusion\" class=\"link\">иллюзии</a>) 9. Нейтральный злой средний гуманоид (человек).",
+  "names": "Ложный Враксерис",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

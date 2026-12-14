@@ -1,0 +1,37 @@
+{
+  "id": 2736,
+  "alias": "rolthLamm",
+  "name": "Ролт Ламм",
+  "engName": "Rolth Lamm",
+  "cr": 8,
+  "description": "Будучи сыном одного из самых ненавистных преступников Корвосы и человеком, стоящим за недавними нераскрытыми серийными убийствами в городе, Ролт Ламм безжалостно презираем.",
+  "exp": 4800,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/rogue\" class=\"link\">плут</a> 1 / <a href=\"/class/wizard\" class=\"link\">волшебник</a> (<a href=\"/spell/school/necromancy\" class=\"link\">некромант</a>) 8.</p>\n<p class=\"indent\">Хаотичный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Ролт Ламм",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

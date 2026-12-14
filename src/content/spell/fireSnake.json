@@ -1,0 +1,98 @@
+{
+  "alias": "fireSnake",
+  "name": "Огненная змея",
+  "engName": "Fire Snake",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (змеиная чешуя)",
+  "description": "Вы создаете извилистую линию пламени, которую вы можете сформировать по своему желанию. Огненная змея влияет на один 5-футовый квадрат за уровень заклинателя, и каждый квадрат должен быть смежным с предыдущим, начиная от вас. Огненная змея не может выходить за пределы своей максимальной дальности. Существа на пути огненной змеи получают 1d6 пунктов урона от огня за уровень заклинателя (максимум 15d6).",
+  "shortDescription": "Создает звеевидный путь огня длиной 5 футов/уровень, который наносит 1d6/уровень урона от огня.",
+  "shortDescriptionComponents": "",
+  "range": "60 футов",
+  "target": "",
+  "area": "см. текст",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Реакции 1/2 урона",
+  "spellResistance": 1,
+  "subSchool": "огонь",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 5
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "fire",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "wuXingFire",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

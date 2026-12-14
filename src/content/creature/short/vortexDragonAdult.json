@@ -1,0 +1,35 @@
+{
+  "id": 2698,
+  "alias": "vortexDragonAdult",
+  "name": "Взрослый вихревой дракон",
+  "engName": "Adult Vortex Dragon",
+  "cr": 14,
+  "description": "Этот дракон крутится и перемещается с почти неуловимой скоростью. Его рога, гребни на шее и крылья излучают свечение, подобное звёздному свету.",
+  "exp": 38400,
+  "fullCreatureType": "Принципиальный нейтральный огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (огонь).",
+  "names": "Взрослый вихревой дракон",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

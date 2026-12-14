@@ -1,0 +1,34 @@
+{
+  "id": 368,
+  "alias": "hyena",
+  "name": "Гиена",
+  "engName": "Hyena",
+  "cr": 1,
+  "description": "Тело этой гиены покрыто клочковатой коричневой шерстью с чёрными и бурыми полосами.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Гиена",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    369
+  ]
+}

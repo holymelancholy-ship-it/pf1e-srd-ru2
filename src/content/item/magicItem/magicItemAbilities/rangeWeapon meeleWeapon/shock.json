@@ -1,0 +1,17 @@
+{
+  "alias": "shock",
+  "name": "Грозы",
+  "engName": "Shock",
+  "aura": "Среднее разрушение",
+  "cl": 8,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "По произнесении волшебного слова оружие <dfn>грозы</dfn> окутывается электрическими разрядами, наносящими дополнительно <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона электричеством. Владельцу это электричество не причиняет вреда. Эффект длится, пока не будет сказано второе волшебное слово.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/callLightning\" class=\"link\">вызов молний</a> или <a href=\"/spell/lightningBolt\" class=\"link\">удар молнии</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

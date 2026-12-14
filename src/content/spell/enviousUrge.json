@@ -1,0 +1,82 @@
+{
+  "alias": "enviousUrge",
+  "name": "Импульс зависти",
+  "engName": "Envious urge",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы наполняете существ чувством кипящей зависти. Пострадавшие цели обращаются к ближайшему существу (будь то союзник или враг) и пытаются разоружить его, украсть что-то, что у него есть, или схватить его и лишить его того, что оно ценит (на ваш выбор). Затронутые цели могут пытаться пройти испытание Воли каждый раунд как свободное действие, чтобы отменить этот эффект.",
+  "shortDescription": "Цели воруют или разоружают других.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо/уровень, все в пределах 30 футов друг от друга",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/уровень",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,чувство,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

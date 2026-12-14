@@ -1,0 +1,127 @@
+{
+  "alias": "airStep",
+  "name": "Воздушный шаг",
+  "engName": "Air Step",
+  "castingTime": "1 основное действие ",
+  "components": "С, Ж, Р (гусиное перо)",
+  "description": "Это заклинание действует как <a href=\"/spell/airWalk\" class=\"link\">хождение по воздуху</a>, за исключением того, что вы можете подняться не выше 1 фута над землей, вы не можете пройти над жидкостью, а воздух, по которому вы идете, менее стабилен, чем твердая земля. Когда вы идете по воздуху, вы игнорируете труднопроходимую местность высотой менее 1 фута, вы не активируете эффекты, основанные на весе (например, нажимную пластину), и любое существо, пытающееся отследить вас через области, которые вы пересекли с помощью этого заклинания, получает -10 штраф к проверке <a href=\"/skill/perception\" class=\"link\">Внимания</a> или <a href=\"/skill/survival\" class=\"link\">Выживания</a>. Из-за нестабильности воздуха, по которому вы идете, ваша скорость снижается на 10 футов (минимум до 5 футов), и вы получаете штраф -4 на проверки <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, <a href=\"/skill/climb\" class=\"link\">Лазания</a> и <a href=\"/skill/ride\" class=\"link\">Верховой езды</a>.\nЕсли у вас есть 1 ранг в <a href=\"/skill/fly\" class=\"link\">Полете</a>, ваша скорость не уменьшается при использовании этого заклинания, и вы можете пересекать жидкость с половинной скоростью. Если у вас 5 рангов в <a href=\"/skill/fly\" class=\"link\">Полете</a>, вы можете пересекать жидкость на полной скорости и не получать штрафы к проверкам навыков.",
+  "shortDescription": "Неустойчиво ступайте по воздуху с ограничениями.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "воздух",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

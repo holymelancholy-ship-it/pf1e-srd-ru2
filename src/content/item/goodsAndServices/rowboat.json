@@ -1,0 +1,28 @@
+{
+  "alias": "rowboat",
+  "name": "Лодка",
+  "engName": "Rowboat",
+  "equipmentSubType": "Морской",
+  "cost": 50,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": 0.02,
+  "weight": 100,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Двухвесельная гребная лодка длиной от 8 до 12 футов, на которой можно перевозить двоих-троих пассажиров среднего размера. Крейсерская скорость лодки - 1,5 мили в час.",
+  "type": {
+    "name": "Транспорт",
+    "alias": "transport",
+    "description": "Транспортные средства можно купить или нанять для проезда. Ниже приводится ряд транспортных средств, как обычных, так и экзотических, которые можно купить или взять напрокат. В таблице транспорт отсортирован по наземному и морскому транспорту и включают затраты на покупку этих транспортных средств или аренду."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

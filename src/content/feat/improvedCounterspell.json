@@ -1,0 +1,26 @@
+{
+  "alias": "improvedCounterspell",
+  "name": "Мастер контрзаклинаний",
+  "engName": null,
+  "description": "Вы творите контрзаклинания чарами той же школы",
+  "requirements": null,
+  "fullDescription": "Вы умеете нейтрализовывать одни чары другими.",
+  "prerequisites": "Вы можете применять в качестве контрзаклинаний чары той же школы и более высокого круга, чем нейтрализуемое заклинание.",
+  "benefit": "Вы можете нейтрализовывать заклинание только другим таким же или специально предназначенным для нейтрадизации соответствующего заклинания.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

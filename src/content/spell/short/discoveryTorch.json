@@ -1,0 +1,64 @@
+{
+  "name": "Факел Путешественника",
+  "alias": "discoveryTorch",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Предмет, которого вы коснулись излучает 20-футовый радиус света, дающий бонус к <a href=\"/skill/perception\" class=\"link\">Вниманию</a> и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

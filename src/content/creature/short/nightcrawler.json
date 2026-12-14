@@ -1,0 +1,37 @@
+{
+  "id": 1578,
+  "alias": "nightcrawler",
+  "name": "Ночной ползун",
+  "engName": "Nightcrawler",
+  "cr": 18,
+  "description": "Этот огромный червь покрыт панцирями мёртвенно-чёрной хитиновой брони. Его зубастая пасть зияет, как пещера.",
+  "exp": 153600,
+  "fullCreatureType": "Хаотичная злая гигантская <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=nightshade\" class=\"link\">ночная тень</a>).",
+  "names": "Ночной ползун",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

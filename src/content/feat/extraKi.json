@@ -1,0 +1,26 @@
+{
+  "alias": "extraKi",
+  "name": "Дополнительная ци",
+  "engName": null,
+  "description": "Увеличивает запас ци на 2 пункта",
+  "requirements": "Классовая особенность запас ци",
+  "fullDescription": "Ваш запас энергии ци увеличивается.",
+  "prerequisites": "Классовая особенность запас ци.",
+  "benefit": "Ваш запас ци увеличивается на 2.",
+  "normal": "",
+  "special": "Вы можете взять эту черту несколько раз. Ее эффекты складываются.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "runechillHatchet",
+  "name": "Секира замораживающих рун",
+  "engName": "Runechill hatchet",
+  "slot": null,
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

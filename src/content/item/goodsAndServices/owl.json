@@ -1,0 +1,28 @@
+{
+  "alias": "owl",
+  "name": "Сова",
+  "engName": "Owl",
+  "equipmentSubType": "Животные И Фамильяры;Животные-Защитники И Охотники",
+  "cost": 20,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти маленькие хищные птицы в основном ведут ночной образ жизни и известны своими острыми глазами и почти бесшумным полетом. <a href=\"/bestiary/beast/\" class=\"link\">Совы</a> едят животных и насекомых, и их можно найти практически в любой среде. Некоторые фермеры строят дома <a href=\"/bestiary/beast/\" class=\"link\">сов</a> возле полей и сараев, чтобы контролировать популяции грызунов. Из умнейших <a href=\"/bestiary/beast/\" class=\"link\">сов</a> получаются отличные фамильяры. Более подробную информацию о <a href=\"/bestiary/beast/\" class=\"link\">совах</a> можно найти на <a href=\"/bestiary/beast/\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

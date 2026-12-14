@@ -1,0 +1,37 @@
+{
+  "id": 821,
+  "alias": "blackMonk",
+  "name": "Черный монах",
+  "engName": "Black monk",
+  "cr": 13,
+  "description": null,
+  "exp": 25600,
+  "fullCreatureType": "Ацланти, жуткая мумия, <a href=\"/class/monk\" class=\"link\">монах</a> 11. Принципиальная злая средняя нежить (изменённый человек).",
+  "names": "Черный монах",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1962,
+  "alias": "cavesMoray",
+  "name": "Пещерная мурена",
+  "engName": "Caves Moray",
+  "cr": 2,
+  "description": "Мутировавшая разновидность <a href=\"/bestiary/beast/giantMorayEel\" class=\"link\">гигантской мурены</a>, которая приспособилась к жизни на суше.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Пещерная мурена",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

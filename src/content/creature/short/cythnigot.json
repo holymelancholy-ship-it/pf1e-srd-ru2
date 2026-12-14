@@ -1,0 +1,37 @@
+{
+  "id": 1589,
+  "alias": "cythnigot",
+  "name": "Ситнигот",
+  "engName": "Cythnigot",
+  "cr": 2,
+  "description": "У этого шестиногого ужаса паучья морда и волокнистый стебель, растущий из спины - стебель, оканчивающийся щёлкающей пастью.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичное злое маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=chaotic\" class=\"link\">хаотичный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=qlippoth\" class=\"link\">клипот</a>)",
+  "names": "Ситнигот",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

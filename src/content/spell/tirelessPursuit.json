@@ -1,0 +1,78 @@
+{
+  "alias": "tirelessPursuit",
+  "name": "Неутомимая Погоня",
+  "engName": "Tireless Pursuit",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (твердое печенье)",
+  "description": "Вы укрепляете свое тело от стрессов долгого путешествия. Вы вдвое уменьшаете урон, причиненный спринтом и форсированными маршами. Кроме того, на время действия заклинания вы игнорируете любую усталость, вызванную таким путешествием. Как только заклинание заканчивается, если у вас все еще есть несмертельный урон, вызванный спринтом или маршем, вы Утомлены или в Бессилии, если уже Утомлены.",
+  "shortDescription": "Проигнорируйте усталость, когда торопитесь.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 час/1 УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": 580,
+  "alias": "direBear",
+  "name": "Свирепый медведь",
+  "engName": "Dire bear",
+  "cr": 7,
+  "description": "Из распахнутой пасти этого бешеного медведя капает слюна, а его спутавшаяся шерсть местами разорвана острыми костяными наростами.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Свирепый медведь",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1011
+  ]
+}

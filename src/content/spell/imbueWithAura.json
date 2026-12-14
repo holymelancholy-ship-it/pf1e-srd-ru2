@@ -1,0 +1,73 @@
+{
+  "alias": "imbueWithAura",
+  "name": "Насытить Ауру",
+  "engName": "Imbue With Aura",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы наполняете другое существо своей божественной аурой, заставляя цель излучать ауру, идентичную вашей собственной ауре <a href=\"/class/cleric\" class=\"link\">жреца</a>. Фактическое мировоззрение цели не изменяется, но заклинания, такие как <a href=\"/spell/detectEvil\" class=\"link\">определение мировоззрения (зло)</a> или <a href=\"/spell/detectGood\" class=\"link\">определение мировоззрения (добро)</a>, обнаруживают только ауру, а не фактическое мировоззрение существа. В течение Длительности этого заклинания эффекты влияют на функцию мировоззрения цели в соответствии с наложенной аурой, а не на фактическую ауру существа. Когда заклинание заканчивается, аура цели возвращается к обычному виду, и магия, влияющая на мировоззрение, влияет на нее в соответствии с ее фактическим мировоззрением.",
+  "shortDescription": "Цель подражает вашей ауре <a href=\"/class/cleric\" class=\"link\">жреца</a>.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет (см. текст);",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

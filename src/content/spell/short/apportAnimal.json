@@ -1,0 +1,79 @@
+{
+  "name": "Аппорт животного",
+  "alias": "apportAnimal",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Отправьте или получите маленькое или меньшее животное с помощью телепортации.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

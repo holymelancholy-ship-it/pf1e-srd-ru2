@@ -1,0 +1,82 @@
+{
+  "alias": "awakenConstruct",
+  "name": "Пробуждение конструкции",
+  "engName": "Awaken Construct",
+  "castingTime": "24 часа",
+  "components": "С, Ж, Р (травы и масла стоимостью 2 000 зм за КЗ цели), СФ",
+  "description": "Вы усиливаете оживляющую силу конструкции, чтобы она больше походила на настоящую душу, наделяя конструкцию человеческими чувствами. Для этого вы должны преуспеть в проверке <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> (СЛ = 15 + текущие КЗ конструкции). Если присутствует хозяин конструкции (если есть), это противоположная проверка <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a>. У вас нет особого сочувствия или связи с пробуждаемым вами существом - это существо со свободой воли. Големы, ранее находившиеся под контролем другого существа, будь то <a href=\"/bestiary/beast/shieldGuardians\" class=\"link\">голем-страж</a> или создание создателя големов, разрывают все связи с этим существом. Бросьте <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a>, чтобы определить показатель <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> пробужденной конструкции, и увеличьте его показатель <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> на <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>. Он получает черты и очки навыков в соответствии с его новым показателем <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>, и очки навыков распределяются в соответствии с его функцией, как определено мастером.\nПробужденная конструкция говорит на одном языке, на котором говорил его создатель, плюс еще один язык, который его создатель знал за каждое очко бонуса <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> конструкции (если есть). Его мировоззрение определяется мастером, но обычно оно находится в пределах одного шага от мировоззрения создателя. Это заклинание не действует на конструкции с показателем <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>.",
+  "shortDescription": "Даруйте конструкции человеческий разум.",
+  "shortDescriptionComponents": "Р",
+  "range": "касание",
+  "target": "безмозглая конструкция (которую коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 7
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 7
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

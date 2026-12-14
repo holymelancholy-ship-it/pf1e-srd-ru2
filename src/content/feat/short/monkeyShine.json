@@ -1,0 +1,20 @@
+{
+  "id": 554,
+  "name": "Блеск Обезьяны",
+  "alias": "monkeyShine",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/monkeyMoves\" class=\"link\">Движения Обезьяны</a>, <a href=\"/feat/monkeyStyle\" class=\"link\">Стиль Обезьяны</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 11 рангов, <a href=\"/skill/climb\" class=\"link\">Лазание</a> 11 рангов.",
+  "description": "После успешного использования <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> вы можете войти в соседний квадрат.",
+  "parentFeatId": 553,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

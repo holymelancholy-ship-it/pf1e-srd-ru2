@@ -1,0 +1,93 @@
+{
+  "alias": "deadlyJuggernaut",
+  "name": "Смертельный Джаггернаут",
+  "engName": "Deadly Juggernaut",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "С каждым убитым врагом, вы становитесь все более опасным и трудно остановимым. Во время действия заклинания вы получаете кумулятивный бонус +1 удачи к броскам атаки ближнего боя, броскам урона от оружия ближнего боя, проверкам <a href=\"/ability/strength\" class=\"link\">Силы</a> и проверкам навыков на основе <a href=\"/ability/strength\" class=\"link\">Силы</a>, а также СУ 2/- каждый раз, когда вы уменьшаете пункты здоровья противника до 0 или меньше (максимум +5 бонус и СУ 10/-) рукопашной атакой. У подходящего оппонента число Костей Здоровья должно быть равно или больше, чем ваши Кости Здоровья -4.",
+  "shortDescription": "Ваша мощь увеличивается с каждым убийством, которое вы делаете.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "смерть",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

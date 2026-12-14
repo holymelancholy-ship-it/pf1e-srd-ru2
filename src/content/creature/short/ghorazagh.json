@@ -1,0 +1,37 @@
+{
+  "id": 2343,
+  "alias": "ghorazagh",
+  "name": "Гхоразах",
+  "engName": "Ghorazagh",
+  "cr": 13,
+  "description": "Это существо с бронированным сферическим телом, многочисленными щупальцевыми ногами и многоглазым лицом поистине отвратительно.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Гхоразах",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

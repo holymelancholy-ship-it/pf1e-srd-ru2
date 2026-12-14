@@ -1,0 +1,32 @@
+{
+  "id": 1065,
+  "alias": "bigCrankyTurtle",
+  "name": "Большая злобная черепаха",
+  "engName": "Big cranky turtle",
+  "cr": 0.5,
+  "description": "",
+  "exp": 200,
+  "fullCreatureType": "Усиленная <a href=\"/bestiary/beast/giantSnappingTurtle\" class=\"link\">каймановая черепаха</a>. Нейтральное маленькое животное.",
+  "names": "Большая злобная черепаха",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

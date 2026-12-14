@@ -1,0 +1,16 @@
+{
+  "alias": "zoicFetish",
+  "name": "Звериный Фетиш",
+  "engName": "Zoic Fetish",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1882,
+  "alias": "immortalIchor",
+  "name": "Бессмертный ихор",
+  "engName": "Immortal Ichor",
+  "cr": 17,
+  "description": "Эта странная — почти прекрасная — фиолетовая жидкость гудит от мощной энергии и светится жутким светом.",
+  "exp": 102400,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>)",
+  "names": "Бессмертный ихор",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

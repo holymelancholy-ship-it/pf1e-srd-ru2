@@ -1,0 +1,19 @@
+{
+  "alias": "catBurglarsBoots",
+  "name": "Обувь домушника",
+  "engName": "Cat Burglar's Boots",
+  "slot": {
+    "name": "Ноги",
+    "alias": "feet"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  }
+}

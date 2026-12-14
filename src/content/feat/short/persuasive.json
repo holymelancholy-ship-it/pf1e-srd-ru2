@@ -1,0 +1,20 @@
+{
+  "id": 137,
+  "name": "Убедительность",
+  "alias": "persuasive",
+  "requirements": null,
+  "description": "+2 к проверкам Дипломатии и Запугивания",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

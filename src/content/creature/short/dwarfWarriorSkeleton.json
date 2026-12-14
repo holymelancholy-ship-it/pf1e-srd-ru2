@@ -1,0 +1,32 @@
+{
+  "id": 887,
+  "alias": "dwarfWarriorSkeleton",
+  "name": "Дварф-боец-скелет",
+  "engName": "Dwarf warrior skeleton",
+  "cr": 0.333,
+  "description": "",
+  "exp": 135,
+  "fullCreatureType": "Нейтральная злая средняя нежить.",
+  "names": "Дварф-боец-скелет",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "hollowLastHope",
+    "name": "Hollow's Last Hope",
+    "order": 30,
+    "abbreviation": "HLH"
+  },
+  "childs": null
+}

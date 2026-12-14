@@ -1,0 +1,41 @@
+{
+  "id": 304,
+  "alias": "ghaele",
+  "name": "Гаэль",
+  "engName": "Ghaele",
+  "cr": 13,
+  "description": "Глаза этой воительницы, облачённой в изящный доспех, излучают божественный свет, а клинок буквально искрится от заключённой в нём мощи.",
+  "exp": 25600,
+  "fullCreatureType": "Хаотичное доброе среднее потустороннее существо (азата, добрый, перевёртыш, хаотичный, экстрапланарный).",
+  "names": "Гаэль",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

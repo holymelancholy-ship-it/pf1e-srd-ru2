@@ -1,0 +1,26 @@
+{
+  "alias": "extendSpell",
+  "name": "Длительное заклинание",
+  "engName": null,
+  "description": "Длительность заклинания удваивается",
+  "requirements": null,
+  "fullDescription": "Ваше заклинание может длиться вдвое дольше.",
+  "prerequisites": "",
+  "benefit": "<a href=\"/feat/extendSpell\" class=\"link\">Длительное заклинание</a> работает вдвое дольше своего обычного аналога. Эта черта не применяется к заклинаниям, требующим концентрации, мгновенным или постоянным. <a href=\"/feat/extendSpell\" class=\"link\">Длительное заклинание</a> занимает ячейку на круг выше, чем круг самого заклинания.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

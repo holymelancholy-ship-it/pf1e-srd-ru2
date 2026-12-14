@@ -1,0 +1,24 @@
+{
+  "id": 748,
+  "name": "Цель Внеочередной Атаки",
+  "alias": "targetOfOpportunity",
+  "requirements": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, БМА +6.",
+  "description": "Когда союзник наносит удар дальней атакой, вы можете совершить атаку как немедленное действие",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

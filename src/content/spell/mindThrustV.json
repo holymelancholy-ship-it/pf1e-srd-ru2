@@ -1,0 +1,52 @@
+{
+  "alias": "mindThrustV",
+  "name": "Удар разума V",
+  "engName": "Mind Thrust V",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Вы предугадываете самые уязвимые части разума вашего противника и перегружаете его избытком психической информации. Эта атака наносит <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> единиц урона за уровень заклинателя (максимум <a href=\"/dice?notation=15d8&roll\" class=\"link\">15d8</a>) и цель обессилена на 1 раунд. Цель может пройти испытание Воли для уменьшения урона на половину и снижения эффекта бессилия до утомления. Эта атака не действует на существ без значения <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>. Это заклинание может быть занижено.",
+  "shortDescription": "Ментально нанесите <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> единиц урона за уровень (максимум <a href=\"/dice?notation=15d8&roll\" class=\"link\">15d8</a>) и цель обессилена или утомлена на 1 раунд.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воли 1/2 урона",
+  "spellResistance": 1,
+  "subSchool": "разум",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

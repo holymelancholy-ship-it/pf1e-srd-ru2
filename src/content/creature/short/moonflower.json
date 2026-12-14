@@ -1,0 +1,37 @@
+{
+  "id": 1302,
+  "alias": "moonflower",
+  "name": "Лунный Цветок",
+  "engName": "Moonflower",
+  "cr": 8,
+  "description": "Перекрученный ствол, покрытый луковичными цветами, заканчивается раскрытым ртом, готовым проглотить жертву целиком.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a>.",
+  "names": "Лунный Цветок",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

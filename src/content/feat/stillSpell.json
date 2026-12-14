@@ -1,0 +1,26 @@
+{
+  "alias": "stillSpell",
+  "name": "Безжестовое заклинание",
+  "engName": null,
+  "description": "Сотворение заклинания без жестового компонента",
+  "requirements": null,
+  "fullDescription": "Вы можете творить заклинания не шевелясь.",
+  "prerequisites": "",
+  "benefit": "Такое заклинание можно сотворить без жестовых компонентов. К заклинаниям, не требующим таковых, эта черта неприменима. Безжестовое заклинание занимает ячейку на круг выше, чем круг самого заклинания.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

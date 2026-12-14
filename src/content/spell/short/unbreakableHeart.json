@@ -1,0 +1,74 @@
+{
+  "name": "Несокрушимое Сердце",
+  "alias": "unbreakableHeart",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Существо подавляет негативные эмоции",
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

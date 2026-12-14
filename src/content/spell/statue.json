@@ -1,0 +1,101 @@
+{
+  "alias": "statue",
+  "name": "Статуя",
+  "engName": "Statue",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р (известь, песок, капля воды и железная спица)",
+  "description": "Это заклинание превращает существо вместе со всеми его вещами в камень. Твердость статуи равна 8; количество ПЗ при этом не меняется (и превращается в количество пунктов прочности). Оно может видеть, слышать и чувствовать запахи, но ему не нужно есть или дышать; тактильно оно ощущает только то, что может повлиять на гранит. Откалывание мелких кусочков считается порезом, отламывание конечности - серьезным ранением. Существо в любой момент может возвращаться к своему обычному состоянию (свободное действие), а потом вновь становиться статуей (свободное действие), пока не прекратится действие заклинания.",
+  "shortDescription": "Позволяет существу превращаться в статую.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 час/1 У3(П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 6
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 6
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "earth",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "wuXingEarth",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

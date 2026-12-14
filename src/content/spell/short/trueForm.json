@@ -1,0 +1,59 @@
+{
+  "name": "Истинная Форма",
+  "alias": "trueForm",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Удаляет полиморфные эффекты.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1823,
+  "alias": "giantSkunk",
+  "name": "Гигантский скунс",
+  "engName": "Giant skunk",
+  "cr": 3,
+  "description": "Этот свирепый скунс размером с лошадь издаёт пугающее рычание, продираясь сквозь подлесок.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Гигантский скунс",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

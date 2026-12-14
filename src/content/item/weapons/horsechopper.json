@@ -1,0 +1,37 @@
+{
+  "alias": "horsechopper",
+  "name": "Лошадиный тесак",
+  "engName": "Horsechopper",
+  "type": "К/Р",
+  "cost": 10,
+  "damageS": "1d8",
+  "damageM": "1d10",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 12,
+  "special": "длинное, сбивающее",
+  "description": "Созданное гоблинами для борьбы с лошадьми, это оружие представляет собой алебарду с длинной рукоятью и увеличенным крюком на лезвии. Большинство конек рассчитаны на маленьких существ. Сделано плохо - при чистой 1 оно ломается.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

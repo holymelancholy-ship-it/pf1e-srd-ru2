@@ -1,0 +1,45 @@
+{
+  "id": 1369,
+  "alias": "brineDragon",
+  "name": "Соляной дракон",
+  "engName": "Brine dragon",
+  "cr": 3,
+  "description": "Сине-зеленая оборка на шее отходит от головы этого дракона, образуя тело из блестящей чешуи и гребешков, похожих на плавники.",
+  "exp": 800,
+  "fullCreatureType": null,
+  "names": "Соляной дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1370,
+    1371,
+    1372
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "alias": "fear",
+  "name": "Ужас",
+  "engName": "Fear",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (белое перо и сердце цыпленка)",
+  "description": "Это заклинание создает невидимый конус, ввергающий в панику всех оказавшихся в его пределах живых существ, если только они не пройдут испытание против ужаса. Если паникующее существо зажать в угол, оно впадает в оцепенение. Существо, успешно прошедшее испытание Воли, вместо этого остается потрясенным на один раунд.",
+  "shortDescription": "Заставляет всех существ в области действия заклинания броситься в бегство на 1 раунд/УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов",
+  "target": "",
+  "area": "взрыв в форме конуса",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ или 1 раунд; см. текст",
+  "savingThrow": "Воли ослабляет",
+  "spellResistance": 1,
+  "subSchool": "ужас‚разум",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

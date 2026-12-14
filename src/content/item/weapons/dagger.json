@@ -1,0 +1,37 @@
+{
+  "alias": "dagger",
+  "name": "Кинжал",
+  "engName": "Dagger",
+  "type": "К/Р",
+  "cost": 2,
+  "damageS": "1d3",
+  "damageM": "1d4",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": null,
+  "description": "Кинжал - это клинок около фута длиной. Вы получаете +2 к проверкам Ловкости рук при попытке спрятать кинжал на себе.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

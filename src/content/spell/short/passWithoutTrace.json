@@ -1,0 +1,49 @@
+{
+  "name": "Бесследный шаг",
+  "alias": "passWithoutTrace",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Позволяет одному существу/УЗ ходить, не оставляя следов.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

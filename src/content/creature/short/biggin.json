@@ -1,0 +1,32 @@
+{
+  "id": 991,
+  "alias": "biggin",
+  "name": "Биггин",
+  "engName": "Biggin",
+  "cr": 5,
+  "description": "",
+  "exp": 1600,
+  "fullCreatureType": "<a href=\"/bestiary/beast/ogreSpider\" class=\"link\">Паук-людоед</a>. Нейтральный огромный вредитель.",
+  "names": "Биггин",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

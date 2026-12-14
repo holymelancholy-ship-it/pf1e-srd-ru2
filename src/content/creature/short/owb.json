@@ -1,0 +1,37 @@
+{
+  "id": 2563,
+  "alias": "owb",
+  "name": "Оуб",
+  "engName": "Owb",
+  "cr": 6,
+  "description": "Это создание выглядит как туловище скелета человека, покрытое жидкой тенью, скрывающей кости, но ясно обнажающей форму.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Оуб",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

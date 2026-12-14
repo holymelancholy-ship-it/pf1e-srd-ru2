@@ -1,0 +1,74 @@
+{
+  "name": "Грозные очи",
+  "alias": "eyebite",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Заставляет цель паниковать, дезориентирует или вводит в кому.",
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 6
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 6
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

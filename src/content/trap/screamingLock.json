@@ -1,0 +1,19 @@
+{
+  "alias": "screamingLock",
+  "name": "Вопящий замок",
+  "engName": "Screaming lock",
+  "cr": 3,
+  "type": "магическая",
+  "dcPerception": 26,
+  "dcDisableDevice": 26,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "нет",
+  "effect": "эффект заклинания (<a href=\"/spell/earPiercingScream\" class=\"link\">пронзительный вопль</a>; цель в ступоре на один раунд и получает <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> урона звуком; испытание Стойкости со СЛ 16 уменьшает урон вдвое и отменяет ступор).",
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

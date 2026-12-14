@@ -1,0 +1,20 @@
+{
+  "id": 856,
+  "name": "Расширенный призыв монстра",
+  "alias": "expandedSummonMonster",
+  "requirements": "Способность произносить заклинание <a href=\"/spell/summonMonsterI\" class=\"link\">призыв чудовища</a>",
+  "description": "Вы можете призывать союзников, недоступных большинству заклинателей.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "monsterSummonersHandbook",
+    "name": "Monster Summoner's Handbook",
+    "order": 0,
+    "abbreviation": "MSH"
+  }
+}

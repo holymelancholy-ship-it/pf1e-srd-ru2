@@ -1,0 +1,32 @@
+{
+  "id": 840,
+  "alias": "mountainRoper",
+  "name": "Горный веревочник",
+  "engName": "Mountain roper",
+  "cr": 15,
+  "description": "",
+  "exp": 51200,
+  "fullCreatureType": "Хаотичная злая огромная аберрация (холодный).",
+  "names": "Горный веревочник",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

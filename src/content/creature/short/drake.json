@@ -1,0 +1,39 @@
+{
+  "id": 1241,
+  "alias": "drake",
+  "name": "Дрейк",
+  "engName": "Drake",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Дрейк",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    2635,
+    1670,
+    865,
+    1242,
+    2676,
+    2636,
+    2637,
+    1323,
+    1398,
+    1397,
+    1671,
+    1669
+  ]
+}

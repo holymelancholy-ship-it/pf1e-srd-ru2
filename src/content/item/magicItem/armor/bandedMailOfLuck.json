@@ -1,0 +1,19 @@
+{
+  "alias": "bandedMailOfLuck",
+  "name": "Ламинарный доспех удачи",
+  "engName": "Banded mail of luck",
+  "slot": {
+    "name": "Броня",
+    "alias": "armor"
+  },
+  "type": {
+    "name": "Доспех",
+    "alias": "armor"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

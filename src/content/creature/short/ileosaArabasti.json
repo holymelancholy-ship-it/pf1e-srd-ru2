@@ -1,0 +1,37 @@
+{
+  "id": 2771,
+  "alias": "ileosaArabasti",
+  "name": "Илеоса Арабасти",
+  "engName": "Ileosa Arabasti",
+  "cr": 21,
+  "description": "Королева Корвосы никогда не принимала интересы города близко к сердцу, но только когда влияние Казавона усилило её худшие качества, она стала самой большой угрозой для Корвосы.",
+  "exp": 409600,
+  "fullCreatureType": "ПЗ Средний гуманоид (человек)",
+  "names": "Илеоса Арабасти",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

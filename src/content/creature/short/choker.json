@@ -1,0 +1,43 @@
+{
+  "id": 465,
+  "alias": "choker",
+  "name": "Душитель",
+  "engName": "Choker",
+  "cr": 2,
+  "description": "Руки этой сгорбленной твари крайне гибки и похожи на щупальца. На них по пять широких шипастых когтей.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичная злая небольшая аберрация.",
+  "names": "Душитель",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1710
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "tripwireTrap",
+  "name": "Сбивающий С Ног Шнур",
+  "engName": "Tripwire Trap",
+  "cr": 0.333,
+  "type": "механическая",
+  "dcPerception": 15,
+  "dcDisableDevice": 10,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "автоматически",
+  "effect": "боевой маневр сбивание с ног +5 (+10, если цель бежит).",
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  }
+}

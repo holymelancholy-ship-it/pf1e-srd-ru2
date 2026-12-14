@@ -1,0 +1,80 @@
+{
+  "name": "Каменный Зов",
+  "alias": "stoneCall",
+  "shortDescriptionComponents": "",
+  "shortDescription": "<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона всем существам в области.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "earth",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "wuXingEarth",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

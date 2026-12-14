@@ -1,0 +1,59 @@
+{
+  "name": "Ослабляющий луч",
+  "alias": "rayOfEnfeeblement",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Испускает луч, дающий штраф к Силе, равный 1d6 +1/2 УЗ.",
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

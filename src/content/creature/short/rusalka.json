@@ -1,0 +1,32 @@
+{
+  "id": 876,
+  "alias": "rusalka",
+  "name": "Русалка",
+  "engName": "Rusalka",
+  "cr": 12,
+  "description": "Притягательная женская фигурка частично сокрыта локонами длинных волос, что плавают вокруг, как если бы эта женщина была в воде.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральная злая средняя фея (подводный).",
+  "names": "Русалка",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": 464,
+  "alias": "dreadWraith",
+  "name": "Жуткий дух",
+  "engName": "Dread wraith",
+  "cr": 7,
+  "description": "Это существо выглядит как тёмная полупрозрачная фигура с двумя мерцающими огоньками вместо глаз.",
+  "exp": 3200,
+  "fullCreatureType": "Принципиальная злая крупная нежить (бестелесный).",
+  "names": "Жуткий дух",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

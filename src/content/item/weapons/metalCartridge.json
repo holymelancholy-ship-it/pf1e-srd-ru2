@@ -1,0 +1,40 @@
+{
+  "alias": "metalCartridge",
+  "name": "Металлический Картридж",
+  "engName": "Metal Cartridge",
+  "type": null,
+  "cost": 15,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": null,
+  "description": "Эти более прочные версии алхимического картриджа служат боеприпасами для современного огнестрельного оружия. Они могут удерживать пули или дробь.",
+  "proficientCategory": {
+    "name": "Боеприпас",
+    "alias": "ammunition"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": [
+    "Револьвер",
+    "Дробовик, двуствольный",
+    "Винтовка-Перечница",
+    "Винтовка",
+    "Дробовик"
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

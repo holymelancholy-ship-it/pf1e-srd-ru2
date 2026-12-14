@@ -1,0 +1,32 @@
+{
+  "id": 1756,
+  "alias": "otter",
+  "name": "Выдра",
+  "engName": "Otter",
+  "cr": 0.25,
+  "description": null,
+  "exp": 100,
+  "fullCreatureType": "Нейтральное маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Выдра",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

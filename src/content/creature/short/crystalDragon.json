@@ -1,0 +1,45 @@
+{
+  "id": 1377,
+  "alias": "crystalDragon",
+  "name": "Кристаллический дракон",
+  "engName": "Crystal dragon",
+  "cr": 2,
+  "description": "У этого ярко сверкающего дракона чешуя, зубы и когти из разноцветных кристаллов, а крылья представляют собой листы гибкого стекла.",
+  "exp": 600,
+  "fullCreatureType": null,
+  "names": "Кристаллический дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1378,
+    1379,
+    1380
+  ]
+}

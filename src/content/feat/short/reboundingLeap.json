@@ -1,0 +1,20 @@
+{
+  "id": 711,
+  "name": "Прыжок С Отскоком",
+  "alias": "reboundingLeap",
+  "requirements": "Классовая черта Прыгающее Копье, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 5 рангов, <a href=\"/skill/ride\" class=\"link\">Верховая езда</a> 11 рангов.",
+  "description": "Переоседлайте своего скакуна как быстрое действие с успешной проверкой <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

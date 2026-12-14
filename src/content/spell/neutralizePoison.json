@@ -1,0 +1,137 @@
+{
+  "alias": "neutralizePoison",
+  "name": "Нейтрализация яда",
+  "engName": "Neutralize Poison",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж. Р/СФ (уголь)",
+  "description": "Вы нейтрализуете любой яд в существе или предмете, которого касаетесь. Если вы направляете заклинание на существо, то должны пройти проверку УЗ (1d20 + УЗ) со СЛ для каждого вида яда, который есть в его организме. При успехе яд считается нейтрализованным и вылеченное существо больше не получает от него никаких повреждений; временные состояния отравления при этом снимаются, но результаты мгновенных воздействий вроде урона ПЗ или характеристикам остаются.\nЭтим заклинанием вы также можете нейтрализовать токсичность ядовитого существа или отравленного предмета на 10 минут за УЗ. Существо при этом получает шанс пройти испытание Воли, чтобы отменить эффект.",
+  "shortDescription": "Наделяет невосприимчивостью к яду, производит детоксикацию.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо или предмет до 1 куб. фута/1 УЗ (которых коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное или 10 мин./1 УЗ; см. текст",
+  "savingThrow": "Воли отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": "исцеление",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Адепт",
+      "alias": "adept",
+      "level": 3
+    },
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 4
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

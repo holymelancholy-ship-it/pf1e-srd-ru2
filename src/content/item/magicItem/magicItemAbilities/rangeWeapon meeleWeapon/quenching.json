@@ -1,0 +1,17 @@
+{
+  "alias": "quenching",
+  "name": "Гасящее",
+  "engName": "Quenching",
+  "aura": "Слабое превращение",
+  "cl": 5,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Гасящее оружие, вставленное в немагический огонь Среднего размера или меньше, гасит его. При использовании против существа <a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненного подтипа</a> наносит дополнительные <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> единиц урона. Владелец гасящего оружия получает бонус компетентности +2 к испытаниям от эффектов огня, а само оружие невосприимчиво к урону от огня.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/chillMetal\" class=\"link\">ледяной металл</a>",
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  }
+}

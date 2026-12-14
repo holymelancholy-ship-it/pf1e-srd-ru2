@@ -1,0 +1,32 @@
+{
+  "id": 1283,
+  "alias": "phycomid",
+  "name": "Фикомид",
+  "engName": "Phycomid",
+  "cr": 4,
+  "description": "Этот клубок грибов с фиолетовыми шляпками, выросший из противной зеленой тины, вздрагивает и корчится, выпуская щупальца дыма.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a>.",
+  "names": "Фикомид",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

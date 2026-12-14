@@ -1,0 +1,37 @@
+{
+  "id": 1289,
+  "alias": "bogeyman",
+  "name": "Бугимэн",
+  "engName": "Bogeyman",
+  "cr": 10,
+  "description": "Одетый в длинное темное пальто и высокую шляпу, этот долговязый гуманоид с клыками источает почти осязаемую ауру ужаса.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>.",
+  "names": "Бугимэн",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

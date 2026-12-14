@@ -1,0 +1,98 @@
+{
+  "alias": "certainGrip",
+  "name": "Уверенный Хват",
+  "engName": "Certain Grip",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (маленький шарик дегтя)",
+  "description": "Хват и опора субъекта становятся крепкими, предоставляя +4 бонус мастерства к проверкам <a href=\"/skill/climb\" class=\"link\">Лазания</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, чтобы сбалансироваться, и к ЗБМ против попыток тарана, перетаскивания, перемещения и сбивания с ног. Находясь под воздействием этого заклинания, цель также неуязвима для боевого маневра разоружения.",
+  "shortDescription": "Вы получаете +4 бонус мастерства на проверки <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, <a href=\"/skill/climb\" class=\"link\">Лазания</a> и ЗБМ.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "10 мин./1 УЗ (П)",
+  "savingThrow": "Воля отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

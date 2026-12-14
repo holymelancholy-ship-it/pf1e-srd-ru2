@@ -1,0 +1,107 @@
+{
+  "alias": "discernLies",
+  "name": "Выявление лжи",
+  "engName": "Discern Lies",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Каждый раунд вы концентрируетесь на одном существе, находящемся в пределах дистанции. Если существо намеренно и осознанно говорит неправду, вы немедленно узнаете об этом, наблюдая колебания в его ауре. Это заклинание не помогает выяснить правду, выявить ненамеренные неточности или неполноту ответов. Каждый раунд вы можете концентрироваться на новой цели.",
+  "shortDescription": "Раскрывает намеренную ложь.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо/1 УЗ, все в пределах 30 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "концентрация, до 1 раунда/1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 0,
+  "subSchool": null,
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

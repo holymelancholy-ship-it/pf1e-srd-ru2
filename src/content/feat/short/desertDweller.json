@@ -1,0 +1,20 @@
+{
+  "id": 485,
+  "name": "Пустынный житель",
+  "alias": "desertDweller",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/skill/survival\" class=\"link\">Выживание</a> 1.",
+  "description": "Уменьшите эффекты голода, жажды и сильной жары",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

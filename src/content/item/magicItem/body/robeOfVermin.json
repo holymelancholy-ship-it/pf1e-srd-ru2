@@ -1,0 +1,19 @@
+{
+  "alias": "robeOfVermin",
+  "name": "Вшивая мантия",
+  "engName": "Robe of vermin",
+  "slot": {
+    "name": "Одежда",
+    "alias": "body"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

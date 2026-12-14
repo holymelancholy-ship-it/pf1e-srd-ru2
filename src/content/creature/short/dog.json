@@ -1,0 +1,34 @@
+{
+  "id": 707,
+  "alias": "dog",
+  "name": "Собака",
+  "engName": "Dog",
+  "cr": 0.333,
+  "description": "У этой небольшой собаки жёсткая шерсть, тёмно-коричневые глаза и голодный взгляд.",
+  "exp": 135,
+  "fullCreatureType": "Нейтральное небольшое животное.",
+  "names": "Собака;Койот;Шакал",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    708
+  ]
+}

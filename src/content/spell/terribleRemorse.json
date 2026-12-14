@@ -1,0 +1,123 @@
+{
+  "alias": "terribleRemorse",
+  "name": "Угрызения Совести",
+  "engName": "Terrible Remorse",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы наполняете цель таким глубоким угрызением совести, что она начинает вредить себе. Каждый раунд цель должна проходить проверку Воли или наносить <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> пунктов урона + свой модификатор <a href=\"/ability/strength\" class=\"link\">Силы</a> себе, используя предмет, находящийся в ее руке, или с помощью безоружных атак. Если существо проходит проверку, оно ошеломлено на 1 раунд и получает -2 штраф к классу брони, после чего заклинание заканчивается.",
+  "shortDescription": "Существо вынуждено разрушать себя.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 живое существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воля частично (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "принуждение,эмоция,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

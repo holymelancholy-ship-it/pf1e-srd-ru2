@@ -1,0 +1,37 @@
+{
+  "id": 2719,
+  "alias": "dwiergeth",
+  "name": "Двиргет",
+  "engName": "Dwiergeth",
+  "cr": 13,
+  "description": "Луковицеобразное тело этого зверя поддерживается четырьмя многосуставчатыми ногах с присосками, а по бокам у него две щёлкующие змеиные пасти.",
+  "exp": 25600,
+  "fullCreatureType": "Хаотичная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (экстрапланарный).",
+  "names": "Двиргет",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

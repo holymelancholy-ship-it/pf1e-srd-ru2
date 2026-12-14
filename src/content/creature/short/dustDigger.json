@@ -1,0 +1,32 @@
+{
+  "id": 1528,
+  "alias": "dustDigger",
+  "name": "Пылекопатель",
+  "engName": "Dust digger",
+  "cr": 4,
+  "description": "Из песка появляется огромное существо, похожее на морскую звезду, его пять длинных лап окружают круглую зубастую пасть.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Пылекопатель",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

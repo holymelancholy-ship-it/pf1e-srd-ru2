@@ -1,0 +1,16 @@
+{
+  "alias": "featherTokenSwanBoat",
+  "name": "Чудесное перо, ладья",
+  "engName": "Feather token, swan boat",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

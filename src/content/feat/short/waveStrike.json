@@ -1,0 +1,20 @@
+{
+  "id": 576,
+  "name": "Волновой Удар",
+  "alias": "waveStrike",
+  "requirements": "Классовая черта Мастерство Владения Оружием или <a href=\"/feat/quickDraw\" class=\"link\">Быстрое Выхватывание</a>, <a href=\"/skill/bluff\" class=\"link\">Блеф</a> 1 ранг.",
+  "description": "Проведите быстрое действие, чтобы выполнить проверку <a href=\"/skill/bluff\" class=\"link\">Блефа</a> для финта",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

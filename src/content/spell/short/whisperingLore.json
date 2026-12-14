@@ -1,0 +1,74 @@
+{
+  "name": "Шепчущие знания",
+  "alias": "whisperingLore",
+  "shortDescriptionComponents": "Н",
+  "shortDescription": "Получите +4 к одному типу <a href=\"/skill/knowledge\" class=\"link\">Знаний</a> в зависимости от местности.",
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  }
+}

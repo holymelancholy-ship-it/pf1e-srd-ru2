@@ -1,0 +1,73 @@
+{
+  "alias": "brilliantInspiration",
+  "name": "Блестящее вдохновение",
+  "engName": "Brilliant Inspiration",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Пока действует заклинание, вы устанавливаете связь между своим разумом и разумом цели, давая ей советы и поддержку. Каждый раз, когда цель заклинания совершает бросок атаки, проверку характеристики или проверку навыков, она бросает два <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a> и выбирает лучший результат. Если на каком-либо броске выпала натуральная 20, эффект заклинания немедленно заканчивается — ваш блестящий совет использован.",
+  "shortDescription": "Возьмите лучший из двух бросков <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a>.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ и особая (см. текст)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "язык",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

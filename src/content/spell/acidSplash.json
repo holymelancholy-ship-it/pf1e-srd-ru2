@@ -1,0 +1,103 @@
+{
+  "alias": "acidSplash",
+  "name": "Всплеск кислоты",
+  "engName": "Acid Splash",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы кидаете маленький шарик кислоты, совершая дистанционную атаку касанием. При попадании шарик наносит 1d3 урона кислотой. Эта кислота исчезает бесследно через 1 раунд.",
+  "shortDescription": "Создает шарик, наносящий 1d3 урона кислотой.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "один кислотный шарик",
+  "duration": "мгновенно",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "созидание,кислота",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 0
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 0
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 0
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 0
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 0
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 0
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 0
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "earth",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "wuXingEarth",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

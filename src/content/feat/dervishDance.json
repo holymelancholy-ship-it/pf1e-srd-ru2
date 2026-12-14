@@ -1,0 +1,32 @@
+{
+  "alias": "dervishDance",
+  "name": "Пляска дервиша",
+  "engName": "Dervish Dance",
+  "description": "Используйте модификатор <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> вместо <a href=\"/ability/strength\" class=\"link\">Сил</a> со скимитаром",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 2, <a href=\"/feat/weaponFinesse\" class=\"link\">Фехтование</a>, обращение со скимитаром.",
+  "fullDescription": "Вы научились превращать свою быстроту в силу, даже если у вас в руках тяжёлый клинок.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 2, <a href=\"/feat/weaponFinesse\" class=\"link\">Фехтование</a>, обращение со скимитаром.",
+  "benefit": "держа в одной руке скимитар, вы можете использовать модификатор <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> вместо модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> при проверках атаки и урона в ближнем бою. Скимитар считайте полуторным колющим оружием для всех черт и классовых способностей, требующих такого оружия (например, точный выпад у <a href=\"/class/prestige/duelist\" class=\"link\">дуэлянта</a>). Скимитар должен подходить вам по размеру. Если в другой руке вы держите оружие или щит, то эта черта не действует.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

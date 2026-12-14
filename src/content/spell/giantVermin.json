@@ -1,0 +1,82 @@
+{
+  "alias": "giantVermin",
+  "name": "Гигантские насекомые",
+  "engName": "Giant Vermin",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы превращаете обычных многоножек, скорпионов или пауков в их гигантские аналоги. За один раз можно превращать только один тип насекомых (т. е. нельзя увеличить одним заклинанием и паука, и многоножку). Количество насекомых зависит от вашего УЗ, как показано в таблице ниже.\nПолучившиеся гигантские насекомые не пытаются вам навредить, а вы можете управлять ими с помощью простых команд («нападай»‚ «защищай», «стой» и т. д.). Приказ атаковать только какое-то определенное существо, если оно появится, или только при определенных условиях уже слишком сложен для насекомых. Без дополнительных инструкций насекомые бросаются на любого, кто окажется рядом.\n<div class=\"tableBlock\">\n\t<table class=\"commonTable\">\n\t\t<thead>\n\t\t\t<tr>\n\t\t\t\t<td>УЗ</td>\n\t\t\t\t<td>Многоножки</td>\n\t\t\t\t<td>Скорпионы</td>\n\t\t\t\t<td>Пауки</td>\n\t\t\t</tr>\n\t\t</thead>\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td>9 или меньше</td>\n\t\t\t\t<td>3</td>\n\t\t\t\t<td>1</td>\n\t\t\t\t<td>2</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>10-13</td>\n\t\t\t\t<td>4</td>\n\t\t\t\t<td>2</td>\n\t\t\t\t<td>3</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>14-17</td>\n\t\t\t\t<td>6</td>\n\t\t\t\t<td>3</td>\n\t\t\t\t<td>4</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>18-19</td>\n\t\t\t\t<td>8</td>\n\t\t\t\t<td>4</td>\n\t\t\t\t<td>5</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>20 или выше</td>\n\t\t\t\t<td>12</td>\n\t\t\t\t<td>6</td>\n\t\t\t\t<td>8</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n</div>",
+  "shortDescription": "Делает гигантскими обычных многоножек, скорпионов или пауков.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно или больше насекомых; все в пределах 30 футов друг от друга",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,24 @@
+{
+  "id": 351,
+  "name": "Скоординированные Маневры",
+  "alias": "coordinatedManeuvers",
+  "requirements": "-",
+  "description": "+2 бонус к проверкам боевых маневров",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

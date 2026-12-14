@@ -1,0 +1,32 @@
+{
+  "alias": "taunt",
+  "name": "Шпилька",
+  "engName": "Taunt",
+  "description": "Деморализуйте противников <a href=\"/skill/bluff\" class=\"link\">Блефом</a> вместо <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, размер небольшой или меньше",
+  "fullDescription": "Вы можете быть маленьким, но ваши замечания уменьшают размер других.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, размер небольшой или меньше.",
+  "benefit": "Вы можете деморализовать противников, используя <a href=\"/skill/bluff\" class=\"link\">Блеф</a>, а не <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> (подробности см. В описании навыка <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a>) и не получая штраф за проверку навыков за то, что он меньше вашей цели.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Гнилая еда и вода",
+  "alias": "putrefyFoodAndDrink",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Делает еду и воду несъедобными.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 0
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

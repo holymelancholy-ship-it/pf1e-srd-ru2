@@ -1,0 +1,32 @@
+{
+  "id": 2766,
+  "alias": "akaruzug",
+  "name": "Акарузуг",
+  "engName": "Akaruzug",
+  "cr": 15,
+  "description": "Этот каменный страж вылеплен в форме мрачного рогатого ангела, а к его груди прикреплён распятый труп.",
+  "exp": 51200,
+  "fullCreatureType": "Принципиальная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Акарузуг",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

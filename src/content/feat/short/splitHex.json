@@ -1,0 +1,20 @@
+{
+  "id": 444,
+  "name": "Разделение Наговора",
+  "alias": "splitHex",
+  "requirements": "<a href=\"/class/witch\" class=\"link\">Ведьма</a> 10-го уровня",
+  "description": "Выбранный наговор может затронуть два существа",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

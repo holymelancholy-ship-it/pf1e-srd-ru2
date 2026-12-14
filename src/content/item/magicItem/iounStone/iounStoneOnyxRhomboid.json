@@ -1,0 +1,19 @@
+{
+  "alias": "iounStoneOnyxRhomboid",
+  "name": "Камень иуна, ониксовый ромбоид",
+  "engName": "Ioun stone, onyx rhomboid",
+  "slot": {
+    "name": "Камень Иуна",
+    "alias": "iounStone"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "seekersOfSecrets",
+    "name": "Seekers of Secrets",
+    "order": 1000,
+    "abbreviation": "SOS"
+  }
+}

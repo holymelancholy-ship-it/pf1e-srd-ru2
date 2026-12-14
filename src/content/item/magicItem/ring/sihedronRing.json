@@ -1,0 +1,19 @@
+{
+  "alias": "sihedronRing",
+  "name": "Кольцо с саэдром",
+  "engName": "Sihedron ring",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

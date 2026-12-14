@@ -1,0 +1,19 @@
+{
+  "alias": "beltOfGiantStrength6",
+  "name": "Пояс силы великана +6",
+  "engName": "Belt of giant strength +6",
+  "slot": {
+    "name": "Пояс",
+    "alias": "belts"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

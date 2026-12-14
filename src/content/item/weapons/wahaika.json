@@ -1,0 +1,37 @@
+{
+  "alias": "wahaika",
+  "name": "Вахайка",
+  "engName": "Wahaika",
+  "type": "Д",
+  "cost": 3,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": "разоружающее",
+  "description": "Короткая и широкая дубинка каменного века сделана из закаленной древесины или кости. С одной стороны у него есть выемка для захвата оружия. Если вы хорошо владеете оружием, вы можете использовать выемку в вахайке, чтобы разоружить своих врагов. В противном случае относитесь к этому оружию как к дубинке. Черты и способности, влияющие на дубинки, распространяются на вахайку.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "disjunctionPulse",
+  "name": "Импульс разъединения",
+  "engName": "Disjunction pulse",
+  "cr": 10,
+  "type": "магическая",
+  "dcPerception": 0,
+  "dcDisableDevice": 34,
+  "trigger": "время и касание",
+  "duration": "",
+  "reset": "автоматически",
+  "effect": "эффект заклинания (<a href=\"/spell/mageDisjunction\" class=\"link\">магическое разъединение</a>, УЗ 17, испытание Воли со СЛ 23 отменяет); несколько целей (все магические предметы или эффекты заклинаний).",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

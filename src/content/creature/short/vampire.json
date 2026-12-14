@@ -1,0 +1,37 @@
+{
+  "id": 332,
+  "alias": "vampire",
+  "name": "Вампир",
+  "engName": "Vampire",
+  "cr": 9,
+  "description": "Привлекательная черноволосая красотка привычным движением смахивает капельку крови с бледной щеки и улыбается, обнажая острые клыки.",
+  "exp": 6400,
+  "fullCreatureType": "Женщина, вампир-<a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/sorcerer\" class=\"link\">чародей</a> 8. Хаотичная злая средняя нежить (изменённый гуманоид).",
+  "names": "Вампир;Морой",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2683,
+    1839,
+    1706,
+    1041
+  ]
+}

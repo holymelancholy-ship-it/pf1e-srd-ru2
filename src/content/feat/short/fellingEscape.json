@@ -1,0 +1,20 @@
+{
+  "id": 751,
+  "name": "Валящий Выход",
+  "alias": "fellingEscape",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>.",
+  "description": "Сбейте с ног противника, когда выходите из захвата",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "evolvedFamiliar",
+  "name": "Развитый Фамильяр",
+  "engName": "Evolved Familiar",
+  "description": "<a href=\"/bestiary/familiar\" class=\"link\">Фамильяр</a> получает эволюцию <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a>",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, классовая черта <a href=\"/bestiary/familiar\" class=\"link\">Фамильяр</a>",
+  "fullDescription": "Ваш <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a> отличается от других в своем роде.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> 13, <a href=\"/ability/charisma\" class=\"link\">Харизма</a> 13, классовая черта <a href=\"/bestiary/familiar\" class=\"link\">Фамильяр</a>.",
+  "benefit": "Выберите эволюцию из списка эволюций стоимостью 1-очко, доступных для <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a> призывателя. Ваш <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a> имеет эту эволюцию. <a href=\"/bestiary/familiar\" class=\"link\">Фамильяр</a> должен соответствовать любым ограничениям эволюции. Например, никакой <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a> не может иметь преимущества от эволюции скакун, и только <a href=\"/bestiary/familiar\" class=\"link\">фамильяры</a> с крыльями могут принять дар эволюции с крыльями.\nЕсли вы получаете нового <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a>, ваш старый <a href=\"/bestiary/familiar\" class=\"link\">фамильяр</a> теряет все эволюции, и вы можете выбрать новую эволюцию стоимостью 1-очко для нового <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a>.",
+  "normal": "",
+  "special": "Вы можете получить эту черту несколько раз. Каждый раз, предоставляя новую эволюцию стоимостью 1-очко вашему <a href=\"/bestiary/familiar\" class=\"link\">фамильяру</a>, когда вы получаете эту черту.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

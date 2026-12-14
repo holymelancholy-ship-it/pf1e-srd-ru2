@@ -1,0 +1,59 @@
+{
+  "alias": "geckoRiding",
+  "name": "Гекон, Ездовой",
+  "engName": "Gecko, Riding",
+  "equipmentSubType": "Скакуны",
+  "cost": 300,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1200,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Более крупный, чем даже <a href=\"/bestiary/beast/giantGecko\" class=\"link\">гигантские гекконы</a>, эти ящерицы-мамонты были специально выведены для использования в качестве скакунов. Ценятся за способность бегать по потолку пещер и отвесным стенам, им требуется экзотическое седло для верховой езды. Ездовой геккон имеет те же характеристики, что и <a href=\"/bestiary/beast/giantGecko\" class=\"link\">гигантский геккон</a> с <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">великанским шаблоном</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "geckoRidingCombatTrained",
+      "name": "Гекон, Ездовой, Боевой",
+      "engName": "Gecko, Riding, Combat Trained",
+      "equipmentSubType": "Скакуны",
+      "cost": 400,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 1500,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": null,
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Гекон, Ездовой"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    }
+  ]
+}

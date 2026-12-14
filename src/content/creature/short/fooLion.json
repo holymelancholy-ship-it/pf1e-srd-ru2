@@ -1,0 +1,32 @@
+{
+  "id": 1771,
+  "alias": "fooLion",
+  "name": "Лев фу",
+  "engName": "Foo lion",
+  "cr": 4,
+  "description": null,
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное доброе крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=augmented\" class=\"link\">изменённое</a> <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=good\" class=\"link\">добрый</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>)",
+  "names": "Лев фу",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

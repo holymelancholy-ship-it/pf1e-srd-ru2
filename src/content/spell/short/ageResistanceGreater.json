@@ -1,0 +1,69 @@
+{
+  "name": "Сопротивляемость Возрасту, Высшая",
+  "alias": "ageResistanceGreater",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Проигнорируйте любые штрафы от старого возраста.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 5
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 7
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1088,
+  "alias": "aeteperax",
+  "name": "Этеперакс",
+  "engName": "Aeteperax",
+  "cr": 11,
+  "description": "",
+  "exp": 12800,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/greenDragon\" class=\"link\">зелёный дракон</a>, подросток. Принципиальный злой огромный дракон.",
+  "names": "Этеперакс",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

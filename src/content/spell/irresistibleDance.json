@@ -1,0 +1,92 @@
+{
+  "alias": "irresistibleDance",
+  "name": "Безудержная пляска",
+  "engName": "Irresistible Dance",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Существо испытывает неудержимое желание танцевать. Оно пляшет, притопывая и перебирая ногами, и не предпринимает никаких действий, кроме этого. Существо получает штраф -4 к КБ и -10 к испытаниям Реакции; оно также теряет модификаторы к КБ за щит. Каждый раунд в свой ход пляшущее существо провоцирует внеочередные атаки. Успешное испытание Воли уменьшает длительность эффекта до 1 раунда.",
+  "shortDescription": "Заставляет танцевать.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно живое существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1d4+1 раунд",
+  "savingThrow": "Воли ослабляет",
+  "spellResistance": 0,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 8
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

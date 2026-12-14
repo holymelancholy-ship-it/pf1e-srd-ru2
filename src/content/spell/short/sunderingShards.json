@@ -1,0 +1,64 @@
+{
+  "name": "Расколотые осколки",
+  "alias": "sunderingShards",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Расколотый предмет взрывается, нанося <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> повреждений соседним существам.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  }
+}

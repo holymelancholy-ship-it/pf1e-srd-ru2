@@ -1,0 +1,16 @@
+{
+  "alias": "knuckleboneOfFickleFortune",
+  "name": "Кость Непостоянного Состояния",
+  "engName": "Knucklebone of Fickle Fortune",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

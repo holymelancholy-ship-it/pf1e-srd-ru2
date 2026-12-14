@@ -1,0 +1,74 @@
+{
+  "name": "Кнут многоножек",
+  "alias": "whipOfCentipedes",
+  "shortDescriptionComponents": null,
+  "shortDescription": "Создайте кнут из ядовитых многоножек.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 5
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 5
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 5
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    }
+  ],
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  }
+}

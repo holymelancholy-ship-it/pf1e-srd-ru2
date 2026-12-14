@@ -1,0 +1,20 @@
+{
+  "id": 314,
+  "name": "Шаг Паука",
+  "alias": "spiderStep",
+  "requirements": "6 пунктов в навыке <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a>, 6 пунктов в навыке <a href=\"/skill/climb\" class=\"link\">Лазание</a>, 6 уровень <a href=\"/class/monk\" class=\"link\">монаха</a>",
+  "description": "Ходите по стенам или потолку на половину расстояния замедленного падения",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

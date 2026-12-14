@@ -1,0 +1,32 @@
+{
+  "id": 833,
+  "alias": "warriorOfWrath",
+  "name": "Воин гнева",
+  "engName": "Warrior of wrath",
+  "cr": 7,
+  "description": "",
+  "exp": 3200,
+  "fullCreatureType": "Ацланти, <a href=\"/class/fighter\" class=\"link\">воин</a> 1/<a href=\"/class/wizard\" class=\"link\">волшебник</a> (<a href=\"/spell/school/evocation\" class=\"link\">школа разрушения</a>) 5/<a href=\"/class/prestige/eldritchKnight\" class=\"link\">рыцарь-колдун</a> 2. Принципиальный злой средний гуманоид (человек).",
+  "names": "Воин гнева",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "cooperativeCrafting",
+  "name": "Совместное Ремесло",
+  "engName": "Cooperative crafting",
+  "description": "+2 бонус к проверкам <a href=\"/skill/craft\" class=\"link\">Ремесла</a> или <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> при совместной работе",
+  "requirements": "1 пункт навыка в любом <a href=\"/skill/craft\" class=\"link\">Ремесле</a> или Созидательная черта",
+  "fullDescription": "Ваша помощь делает создание предметов гораздо более эффективной.",
+  "prerequisites": "1 пункт навыка в любом <a href=\"/skill/craft\" class=\"link\">Ремесле</a> или Созидательная черта.",
+  "benefit": "Вы можете помочь другому персонажу в создании мирских и магических предметов. Вы оба должны обладать соответствующим навыком <a href=\"/skill/craft\" class=\"link\">Ремесла</a> или чертой создания предмета, но любой из вас может выполнить любые другие предпосылки для изготовления предмета. Вы предоставляете бонус +2 к обстоятельствам на любые проверки <a href=\"/skill/craft\" class=\"link\">Ремесла</a> или <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a>, связанные с изготовлением предмета, и ваша помощь удваивает ценность в зм. предметов, которые можно создавать каждый день.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

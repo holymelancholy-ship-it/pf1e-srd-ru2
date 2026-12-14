@@ -1,0 +1,16 @@
+{
+  "alias": "sihedronTome",
+  "name": "Книга с саэдром",
+  "engName": "Sihedron tome",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

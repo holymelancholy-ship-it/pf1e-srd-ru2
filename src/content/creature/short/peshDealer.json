@@ -1,0 +1,32 @@
+{
+  "id": 1141,
+  "alias": "peshDealer",
+  "name": "Торговец пешем",
+  "engName": "Dealer",
+  "cr": 3,
+  "description": null,
+  "exp": 800,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/npc/expert\" class=\"link\">умелец</a> 1/<a href=\"/class/rogue\" class=\"link\">плут</a> 3. Нейтральный средний гуманоид (человек).",
+  "names": "Торговец пешем",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

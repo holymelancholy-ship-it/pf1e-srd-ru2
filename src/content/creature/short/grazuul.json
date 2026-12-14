@@ -1,0 +1,37 @@
+{
+  "id": 995,
+  "alias": "grazuul",
+  "name": "Гразуул",
+  "engName": "Grazuul",
+  "cr": 10,
+  "description": "",
+  "exp": 9600,
+  "fullCreatureType": "<a href=\"/bestiary/beast/scrag\" class=\"link\">Скраг, тролль</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 5. Хаотичный злой крупный гуманоид (великан, подводный).",
+  "names": "Гразуул",
+  "isUnique": true,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

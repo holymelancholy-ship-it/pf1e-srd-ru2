@@ -1,0 +1,73 @@
+{
+  "alias": "unwittingAlly",
+  "name": "Невольный Союзник",
+  "engName": "Unwitting Ally",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы озадачиваете разум цели. Цель с трудом отличает друга от врага в течение короткого периода времени. Субъект считается вашим союзником, а не союзником врагов при определении фланкирования. Субъект не предпринимает никаких других враждебных действий против ваших врагов из-за эффекта этого заклинания.",
+  "shortDescription": "Субъект считается союзником на 1 раунд.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "обольщение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 0
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 0
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 0
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

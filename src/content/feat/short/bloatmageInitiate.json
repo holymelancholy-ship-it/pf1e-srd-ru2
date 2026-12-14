@@ -1,0 +1,20 @@
+{
+  "id": 847,
+  "name": "Начинающий пиявочник",
+  "alias": "bloatmageInitiate",
+  "requirements": "<a href=\"https://pathfinder.family/feat/spellFocus\" class=\"link\">Любимая школа магии</a> (любая)",
+  "description": "Изучите основы древнего искусства гемотеургии.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "cityOfStrangers",
+    "name": "City of Strangers",
+    "order": 1000,
+    "abbreviation": "COS"
+  }
+}

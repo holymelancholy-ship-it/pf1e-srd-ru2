@@ -1,0 +1,17 @@
+{
+  "alias": "vorpal",
+  "name": "Стрижающее",
+  "engName": "Vorpal",
+  "aura": "Сильная некромантия и превращение",
+  "cl": 18,
+  "bonusPrice": 5,
+  "moneyPrice": null,
+  "description": "Это грозное оружие способно отрубать головы тем, по кому попадает. При выпадении 20 на <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a> (и подтвержденном критическом ударе) это оружие отрубает противнику голову. У некоторых существ - например, жиж и многих аберраций - головы нет; для других - конструкций или большинства видов нежити, кроме <a href=\"/bestiary/beast/vampire\" class=\"link\">вампиров</a>, - потеря головы несущественна. Прочие существа от потери головы обычно умирают. <dfn>Стрижающим</dfn> бывает только режущее оружие ближнего боя. Если это свойство случайным образом выпало для неподходящего оружия, перебросьте <a href=\"/dice?notation=d100&roll\" class=\"link\">d100</a>.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/circleOfDeath\" class=\"link\">круг смерти</a>, <a href=\"/spell/keenEdge\" class=\"link\">острое лезвие</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

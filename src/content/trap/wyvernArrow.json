@@ -1,0 +1,19 @@
+{
+  "alias": "wyvernArrow",
+  "name": "Стрела виверны",
+  "engName": "Wyvern arrow",
+  "cr": 6,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "нет",
+  "effect": "дистанционная атака +15 (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> и яд виверны/хЗ).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

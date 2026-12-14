@@ -1,0 +1,88 @@
+{
+  "alias": "gorumArmor",
+  "name": "Броня Горума",
+  "engName": "Gorum's Armor",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (1 железный шип)",
+  "description": "Выбранный доспех или щит обрастает тысячами мелких железных шипов, как дикобраз. Они не вредят носителю брони (хотя чтобы надеть или снять броню с таким эффектом, нужно в два раза больше времени), но действуют как шипы на доспехе или щите (в зависимости от предмета). Любое существо, атакующее естественным оружием носителя такого доспеха/щита, получает 1 колющий урон за каждое попадание. На 5 уровне шипы получают бонус +1 (усиление) к проверкам атаки и урона; на 10 уровне этот бонус повышается до +2. На 15 уровне шипы также получают свойство бунтарское.",
+  "shortDescription": "Доспех или щит обрастает шипами",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "1 металлический доспех или 1 металлический щит",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/УЗ",
+  "savingThrow": "Стойкости отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

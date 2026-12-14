@@ -1,0 +1,69 @@
+{
+  "name": "Огненные руны",
+  "alias": "fieryRunes",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Зарядите оружие ближнего боя огненной руной, наносящей дополнительный урон.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "meleeTacticsToolbox",
+    "name": "Melee Tactics Toolbox",
+    "order": 1000,
+    "abbreviation": "MeTT"
+  }
+}

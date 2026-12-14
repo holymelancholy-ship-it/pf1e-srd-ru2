@@ -1,0 +1,16 @@
+{
+  "alias": "gemOfBrightness",
+  "name": "Сверкающий камень",
+  "engName": "Gem of brightness",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

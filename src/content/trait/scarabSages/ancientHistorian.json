@@ -1,0 +1,24 @@
+{
+  "alias": "ancientHistorian",
+  "name": "Древний историк",
+  "engName": "Ancient Historian",
+  "benefit": "Вы хорошо знакомы с историей павших империй. Выберите <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (история) или <a href=\"/skill/linguistics\" class=\"link\">Языкознание</a>. Это умение становится для вас классовым, и вы начинаете читать и говорить на одном из языков: древний осирианский, ацланти, язык циклопов, джистканский, текританский, тассилонский.",
+  "prerequisites": "",
+  "type": {
+    "name": "Мудрецы скарабея",
+    "alias": "scarabSages",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

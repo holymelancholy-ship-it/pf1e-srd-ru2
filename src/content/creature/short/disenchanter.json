@@ -1,0 +1,32 @@
+{
+  "id": 2293,
+  "alias": "disenchanter",
+  "name": "Расколдователь",
+  "engName": "Disenchanter",
+  "cr": null,
+  "description": "У этого существа с голубой шерстью короткое туловище и тело, как у верблюда. Воздух вокруг него, кажется, излучает магическую энергию.",
+  "exp": null,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Расколдователь",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

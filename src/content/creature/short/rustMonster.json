@@ -1,0 +1,32 @@
+{
+  "id": 681,
+  "alias": "rustMonster",
+  "name": "Ржавильщик",
+  "engName": "Rust monster",
+  "cr": 3,
+  "description": "У этого насекомоподобного чудища четыре ноги, странные наросты на хвосте, напоминающие лопасти, и два длинных пушистых усика на голове.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральная средняя аберрация.",
+  "names": "Ржавильщик",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "deathlessInitiate",
+  "name": "Бессмертный Посвященный",
+  "engName": "Deathless Initiate",
+  "description": "Не ошеломлены при использовании черты <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>; получает +2 к броскам урона в ближнем бою",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/race/orc\" class=\"link\">орк</a> или <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>, <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, БМА +6.",
+  "fullDescription": "Для вас грядущая смерть - это зов гнева.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/race/orc\" class=\"link\">орк</a> или <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>, <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, БМА +6.",
+  "benefit": "Вы не считаетесь ошеломленным, когда используете черту <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, но если вы делаете какие-либо действия во время вашего хода, когда у вас 0 или меньше пунктов здоровья, вы получаете 1 пункт урона. Кроме того, используя черту <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, вы получаете бонус +2 к атакам ближнего боя и броскам урона.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

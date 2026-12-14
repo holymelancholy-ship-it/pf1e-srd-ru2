@@ -1,0 +1,32 @@
+{
+  "id": 675,
+  "alias": "roc",
+  "name": "Птица рух",
+  "engName": "Roc",
+  "cr": 9,
+  "description": "Этот огромный пернатый хищник пронзительно кричит, выставляя когтистые лапы, каждая из которых способна с лёгкостью схватить лошадь.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральное гигантское животное.",
+  "names": "Птица рух",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

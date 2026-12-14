@@ -1,0 +1,37 @@
+{
+  "id": 2310,
+  "alias": "executionersHood",
+  "name": "Колпак палача",
+  "engName": "Executioner's Hood",
+  "cr": 2,
+  "description": null,
+  "exp": 600,
+  "fullCreatureType": "Нейтральная маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Колпак палача",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

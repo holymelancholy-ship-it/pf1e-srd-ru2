@@ -1,0 +1,20 @@
+{
+  "id": 418,
+  "name": "Мощная Форма",
+  "alias": "powerfulShape",
+  "requirements": "Классовая черта Природный Облик, <a href=\"/class/druid\" class=\"link\">друид</a> 8-го уровня",
+  "description": "Находясь в дикой форме, вас рассматривают как на одну категорию больше",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

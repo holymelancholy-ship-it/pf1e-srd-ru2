@@ -1,0 +1,113 @@
+{
+  "alias": "animalAspectGreater",
+  "name": "Аспект Животного, Высший",
+  "engName": "Animal Aspect, Greater",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (часть животного)",
+  "description": "Это заклинание функционирует подобно <a href=\"/spell/animalAspect\" class=\"link\">аспекту животного</a>, за исключением того, что вы можете получить два аспекта одновременно или один аспект, который получает дополнительные эффекты, как описано ниже.\n<dfn>Лягушка:</dfn> Вы получаете скорость плавания, равную половине вашей обычной скорости, и все преимущества скорости плавания.\n<dfn>Горилла:</dfn> Вы получаете +2 (мастерство) на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a> и +1 (мастерство) к испытаниям Стойкости.\n<dfn>Обезьяна:</dfn> Вы получаете +4 (мастерство) на проверки <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>.\n<dfn>Выдра:</dfn> ваша скорость плавания увеличивается до вашей полной скорости, и вам не нужно делать проверки концентрации, чтобы творить заклинания под водой.\n<dfn>Енот:</dfn> Ваш (мастерство) на проверки <a href=\"/skill/disableDevice\" class=\"link\">Механики</a>, <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкости рук</a> и <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> увеличивается до +4.\n<dfn>Раптор:</dfn> Ваш бонус скорости увеличивается до +30 футов, и вы получаете выгоду от черты <a href=\"/feat/run\" class=\"link\">Бегун</a>.\n<dfn>Ящерица:</dfn> Вы получаете +4 (мастерство) на проверки <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>.",
+  "shortDescription": "Вы приобретаете некоторые полезные качества двух животных.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 2,
+  "subSchool": "полиморф",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

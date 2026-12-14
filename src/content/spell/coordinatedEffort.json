@@ -1,0 +1,83 @@
+{
+  "alias": "coordinatedEffort",
+  "name": "Совместные Усилия",
+  "engName": "Coordinated Effort",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Выберите одну командную черту, которой вы обладаете. Вы создаете связь со своими союзниками, позволяя им получить преимущества выбранной черты, даже если они сами ее не имеют. Вы должны быть частью группы, имеющей право на получение данного бонуса для ваших союзников, чтобы получить преимущества. Например, два ваших союзника по бокам от орка не получат никакой выгоды от вашей черты <a href=\"/feat/outflank\" class=\"link\">Обход с фланга</a>, но союзник, фланкирующий с вами орка, получит. Положение и действия ваших союзников должны по-прежнему соответствовать предварительным условиям, перечисленным в командной черте, чтобы любой из вас получил указанный бонус.",
+  "shortDescription": "Предоставляет умение работать в команде.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "вы плюс одно готовое существо на 3 уровня, ни одно из которых не может быть дальше 30 футов",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

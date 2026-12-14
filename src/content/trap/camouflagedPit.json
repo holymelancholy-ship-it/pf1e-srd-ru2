@@ -1,0 +1,19 @@
+{
+  "alias": "camouflagedPit",
+  "name": "Замаскированная яма, v1",
+  "engName": "Camouflaged pit",
+  "cr": 3,
+  "type": "механическая",
+  "dcPerception": 25,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "открывается яма глубиной 30 футов (<a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> урона от падения); испытание Реакции со СЛ 20 для избегания урона; несколько целей (все существа в квадрате 10х10 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

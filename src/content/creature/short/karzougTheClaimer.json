@@ -1,0 +1,32 @@
+{
+  "id": 1047,
+  "alias": "karzougTheClaimer",
+  "name": "Карзуг Изыматель",
+  "engName": "Karzoug the claimer",
+  "cr": 21,
+  "description": null,
+  "exp": 409600,
+  "fullCreatureType": "Мужчина, ацланти, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/wizard\" class=\"link\">волшебник</a> (школа <a href=\"/spell/school/transmutation\" class=\"link\">превращения</a>) 20. Нейтральный злой средний гуманоид (человек).",
+  "names": "Карзуг Изыматель;Рунный властитель алчности;Тиран Зин-Шаласта;Сюзерен великого Шаласта;Защитник Тассилона;Чемпион Закона рун",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

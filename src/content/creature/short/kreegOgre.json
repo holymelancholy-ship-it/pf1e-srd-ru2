@@ -1,0 +1,37 @@
+{
+  "id": 933,
+  "alias": "kreegOgre",
+  "name": "Огр клана Кригов",
+  "engName": "Kreeg ogre",
+  "cr": 8,
+  "description": "",
+  "exp": 4800,
+  "fullCreatureType": "<a href=\"/bestiary/beast/ogre\" class=\"link\">Огр</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 5. Хаотичный злой крупный гуманоид (великан).",
+  "names": "Огр клана Кригов",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

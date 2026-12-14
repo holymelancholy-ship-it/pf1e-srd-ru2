@@ -1,0 +1,37 @@
+{
+  "id": 1806,
+  "alias": "peri",
+  "name": "Пери",
+  "engName": "Peri",
+  "cr": 14,
+  "description": "Эта красивая женщина-альбинос окутана крыльями яркого пламени.",
+  "exp": 38400,
+  "fullCreatureType": "Нейтральное доброе среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=good\" class=\"link\">добрый</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>)",
+  "names": "Пери",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

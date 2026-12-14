@@ -1,0 +1,39 @@
+{
+  "id": 803,
+  "alias": "goblinCommando",
+  "name": "Гоблин-диверсант",
+  "engName": "Goblin Commando",
+  "cr": 0.5,
+  "description": "Это существо ростом всего три фута, а его щуплое тельце выглядит совсем маленьким по сравнению с несуразно массивной головой.",
+  "exp": 200,
+  "fullCreatureType": "<a href=\"/race/goblin\" class=\"link\">Гоблин</a>, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 1. Нейтральный злой небольшой гуманоид (гоблиноид).",
+  "names": "Гоблин-диверсант",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": [
+    910
+  ]
+}

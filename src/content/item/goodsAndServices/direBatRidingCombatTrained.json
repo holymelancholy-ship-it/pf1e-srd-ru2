@@ -1,0 +1,30 @@
+{
+  "alias": "direBatRidingCombatTrained",
+  "name": "Свирепая Летучая Мышь, Ездовая, Боевая",
+  "engName": "Dire Bat, Riding, Combat Trained",
+  "equipmentSubType": "Скакуны",
+  "cost": 450,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 450,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти животные используются разведчиками и военными для ведения войны.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": [
+    "Свирепая Летучая Мышь, Ездовая"
+  ],
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

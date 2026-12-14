@@ -1,0 +1,132 @@
+{
+  "alias": "antHaul",
+  "name": "Муравьиная добыча",
+  "engName": "Ant Haul",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (небольшой шкив)",
+  "description": "Грузоподъемность цели увеличивается в три раза. Это никак не влияет на фактическую силу существа, а только на количество вещей, которое оно может нести, извлекая выгоду из этого заклинания. Это также не влияет на штрафы из-за брони. Если существо носит доспехи, оно все равно получает обычные штрафы за нее независимо от того, какой вес заклинание позволяет ему нести.",
+  "shortDescription": "Трехкратное увеличение грузоподъемности существа.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "2 часа/уровень",
+  "savingThrow": "Стойкости отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

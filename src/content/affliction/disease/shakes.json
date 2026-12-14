@@ -1,0 +1,31 @@
+{
+  "alias": "shakes",
+  "name": "Трясучка",
+  "engName": "Shakes",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 13",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "1d8 урона Ловкости",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Контакт",
+      "alias": "contact"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

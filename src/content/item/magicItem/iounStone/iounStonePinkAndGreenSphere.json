@@ -1,0 +1,19 @@
+{
+  "alias": "iounStonePinkAndGreenSphere",
+  "name": "Камень иуна, розово-зеленый шарик",
+  "engName": "Ioun stone, pink and green sphere",
+  "slot": {
+    "name": "Камень Иуна",
+    "alias": "iounStone"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

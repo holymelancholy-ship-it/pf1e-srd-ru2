@@ -1,0 +1,39 @@
+{
+  "id": 1213,
+  "alias": "tendriculos",
+  "name": "Тендрикулос",
+  "engName": "Tendriculos",
+  "cr": 6,
+  "description": "Толстый ствол этого растения увенчан кроной из широких листьев, увенчанной лозами, грибами и хищной пурпурной пастью.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное огромное растение.",
+  "names": "Тендрикулос",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    990
+  ]
+}

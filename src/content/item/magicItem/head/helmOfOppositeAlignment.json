@@ -1,0 +1,19 @@
+{
+  "alias": "helmOfOppositeAlignment",
+  "name": "Шлем перемены мировоззрения",
+  "engName": "Helm of opposite alignment",
+  "slot": {
+    "name": "Голова",
+    "alias": "head"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

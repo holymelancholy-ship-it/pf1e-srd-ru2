@@ -1,0 +1,81 @@
+{
+  "alias": "controlConstruct",
+  "name": "Контроль Конструкции",
+  "engName": "Control Construct",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы вырываете контроль над конструкциями у его хозяина. Пока вы концентрируетесь, вы можете контролировать конструкции, как будто вы были их хозяином. Вы должны делать проверку <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> каждый раунд, чтобы сохранить контроль. СЛ проверки <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> равно (10 + КЗ конструкции). Если создатель или мастер конструкций присутствует и пытается контролировать конструкции, вы оба должны делать противоположные проверки <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> в каждом раунде, чтобы контролировать конструкции.",
+  "shortDescription": "Взять под контроль конструкции.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одна конструкция",
+  "area": null,
+  "effect": null,
+  "duration": "концентрация",
+  "savingThrow": "нет (см. текст)",
+  "spellResistance": 0,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

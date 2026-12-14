@@ -1,0 +1,275 @@
+{
+  "alias": "shortbow",
+  "name": "Короткий лук",
+  "engName": "Shortbow",
+  "type": "К",
+  "cost": 30,
+  "damageS": "1d4",
+  "damageM": "1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": "60",
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": null,
+  "description": "Этот лук высотой около 3 футов выполнен из цельного куска тщательно обработанного дерева. Для стрельбы из любого лука вам понадобятся обе руки. Из короткого лука можно стрелять верхом. Если ваш модификатор Силы ниже 0, он учитывается при подсчете урона от попадания из короткого лука. Если ваш модификатор Силы выше 0, он учитывается, только если вы используете композитный короткий лук.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "arrows20",
+      "name": "Стрелы (20)",
+      "engName": "Arrows (20)",
+      "type": null,
+      "cost": 1,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 3,
+      "special": null,
+      "description": "Стрела, которую используют в ближнем бою, считается одноручным импровизированным оружием (-4 к атакам), наносящим урон, как кинжал соответствующего размера (критический множитель x2). Обычно стрелы продают по 20 штук в колчанах.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Длинный лук",
+        "Композитный длинный лук",
+        "Короткий лук",
+        "Композитный короткий лук",
+        "Стреляющая Трубка"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "arrowSmoke",
+      "name": "Стрела, дымовая",
+      "engName": "Arrow, smoke",
+      "type": "К",
+      "cost": 10,
+      "damageS": "",
+      "damageM": "",
+      "criticalRoll": "",
+      "criticalDamage": "",
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": null,
+      "special": "см. текст",
+      "description": "Эта стрела на самом деле является дымчатой палочкой особой формы, которую можно стрелять из лука. Она создает 5-футовый кубик дыма, где вонзается. В остальном она функционирует как обычная стрела с точки зрения урона, дальности и так далее.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Длинный лук",
+        "Композитный длинный лук",
+        "Короткий лук",
+        "Композитный короткий лук",
+        "Стреляющая Трубка"
+      ],
+      "book": {
+        "alias": "advancedPlayerGuide",
+        "name": "Advanced Player's Guide",
+        "order": 2,
+        "abbreviation": "APG"
+      },
+      "childs": null
+    },
+    {
+      "alias": "arrowBlunt20",
+      "name": "Стрела, тупая (20)",
+      "engName": "Arrow, blunt (20)",
+      "type": "Д",
+      "cost": 2,
+      "damageS": "",
+      "damageM": "",
+      "criticalRoll": "",
+      "criticalDamage": "",
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 3,
+      "special": "см. текст",
+      "description": "У этих стрел есть закругленные деревянные кончики. Они наносят удары, а не проникающие повреждения. Лучник может использовать тупую стрелу для нанесения несмертельного урона (при обычном штрафе -4 за использование смертоносного оружия для нанесения несмертельного урона).",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Длинный лук",
+        "Композитный длинный лук",
+        "Короткий лук",
+        "Композитный короткий лук",
+        "Стреляющая Трубка"
+      ],
+      "book": {
+        "alias": "advancedPlayerGuide",
+        "name": "Advanced Player's Guide",
+        "order": 2,
+        "abbreviation": "APG"
+      },
+      "childs": null
+    },
+    {
+      "alias": "arrowFlight20",
+      "name": "Стрела, дальнобойная (20)",
+      "engName": "Arrow, flight (20)",
+      "type": "К",
+      "cost": 2,
+      "damageS": "",
+      "damageM": "",
+      "criticalRoll": "",
+      "criticalDamage": "",
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 3,
+      "special": "см. текст",
+      "description": "У этих стрел легкие наконечники и специальные отверстия, чтобы дать им больший радиус действия. Увеличение дальности стрелы на 20 футов больше с длинными луками, на 10 футов больше с короткими. Они наносят урон, как на одну размерную категорию меньше.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Длинный лук",
+        "Композитный длинный лук",
+        "Короткий лук",
+        "Композитный короткий лук",
+        "Стреляющая Трубка"
+      ],
+      "book": {
+        "alias": "advancedPlayerGuide",
+        "name": "Advanced Player's Guide",
+        "order": 2,
+        "abbreviation": "APG"
+      },
+      "childs": null
+    },
+    {
+      "alias": "bambooShaftArrow10",
+      "name": "Стрела, Бамбуковая (10)",
+      "engName": "Bamboo Shaft Arrow",
+      "type": null,
+      "cost": 1,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 0.5,
+      "special": null,
+      "description": "Эти футовые стрелы используются как боеприпасы для стрелковых орудий. Как импровизированное оружие ближнего боя, они наносят урон, эквивалентный шипам латной рукавицы. Они продаются в бамбуковой трубке, на которой держится 10 стрел.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Длинный лук",
+        "Композитный длинный лук",
+        "Короткий лук",
+        "Композитный короткий лук",
+        "Стреляющая Трубка"
+      ],
+      "book": {
+        "alias": "ultimateCombat",
+        "name": "Ultimate Combat",
+        "order": 4,
+        "abbreviation": "UC"
+      },
+      "childs": null
+    },
+    {
+      "alias": "whistlingArrow20",
+      "name": "Стрела, Свистящая (20)",
+      "engName": "Whistling Arrow",
+      "type": null,
+      "cost": 2,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 3,
+      "special": null,
+      "description": "Звук слышен в пределах 500 футов от траектории полета. Они продаются в количестве 20 штук.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Длинный лук",
+        "Композитный длинный лук",
+        "Короткий лук",
+        "Композитный короткий лук",
+        "Стреляющая Трубка"
+      ],
+      "book": {
+        "alias": "ultimateCombat",
+        "name": "Ultimate Combat",
+        "order": 4,
+        "abbreviation": "UC"
+      },
+      "childs": null
+    }
+  ]
+}

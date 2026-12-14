@@ -1,0 +1,20 @@
+{
+  "id": 305,
+  "name": "Резкие Чувства",
+  "alias": "sharpSenses",
+  "requirements": "Расовый штрих Острые Чувства",
+  "description": "+4 расовый бонус на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

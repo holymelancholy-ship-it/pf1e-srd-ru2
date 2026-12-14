@@ -1,0 +1,107 @@
+{
+  "alias": "silentTable",
+  "name": "Тихий стол",
+  "engName": "Silent Table",
+  "castingTime": "1 раунд",
+  "components": "С",
+  "description": "Вы защищаете территорию от случайного подслушивания. Звуки и звуковые эффекты, возникающие внутри области, приглушены для всех, кто находится за ее пределами; СЛ <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы услышать или понимать звуки, покидающие область, увеличиваются на 20, а любые СЛ испытаний против этих эффектов уменьшается на 2. Заклинание не влияет на звуки, которые входят в область, или проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a> существ внутри нее.",
+  "shortDescription": "Обеспечьте себе уединение, приглушив звук.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": "эманация диаметром 5 футов с центром на объекте или точке в пространстве",
+  "effect": null,
+  "duration": "1 минута/УЗ (П)",
+  "savingThrow": "нет (объект)",
+  "spellResistance": 0,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

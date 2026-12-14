@@ -1,0 +1,63 @@
+{
+  "alias": "lifeConduitImproved",
+  "name": "Жизненный Канал, Улучшенный",
+  "engName": "Life Conduit, Improved",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы используете жизненный канал, чтобы делиться пунктами здоровья со своим <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a>. Пока это заклинание активно, вы можете потратить быстрое действие на передачу <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов здоровья между вами и вашим <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a>, либо получая урон себе и исцеляя своего эйдолона, либо вылечивая себя и повреждая своего эйдолона. Если ваш эйдолон отойдет от вас на 50 футов, заклинание заканчивается.",
+  "shortDescription": "Вы привязаны к своему <a href=\"/bestiary/eidolon\" class=\"link\">эйдолону</a> еще крепче, чем обычно, и можете поделиться с ним <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктами здоровья, используя свои жизненные связи.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "исцеление",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 3
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 255,
+  "name": "Героическое Восстановление",
+  "alias": "heroicRecovery",
+  "requirements": "<a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, базовый спасбросок Стойкости +4",
+  "description": "Раз в день совершайте новый бросок от вредных состояний, требующих спасброска Стойкости.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

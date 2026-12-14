@@ -1,0 +1,156 @@
+{
+  "id": 422,
+  "isUnique": false,
+  "alias": "goldDragon",
+  "name": "Золотой дракон",
+  "engName": "Gold dragon",
+  "description": "Золотая чешуя покрывает тело этого величественного дракона. Рога на его голове загибаются назад, напоминая корону, а в проницательном взгляде читается мудрость.",
+  "names": "Золотой дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Принципиальный добрый дракон (огненный).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 7; <b>Размер:</b> небольшой; <b>КЗ</b> <a href=\"/dice?notation=8d12&roll\" class=\"link\">8d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 60 футов, плавание 60 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +7;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> конус, <a href=\"/dice?notation=2d10&roll\" class=\"link\">2d10</a> урона огнём.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 17, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 14, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 15, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 14, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 15, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 14.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Равнины.</p>\n<p class=\"indent\"><b>Климат:</b> Тропический.</p>\n<p class=\"indent\"><b>Среда обитания:</b> тёплые равнины.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Божественная помощь (Пс):</b> по достижении возраста великого змея золотой дракон раз в неделю может призвать на помощь божественные силы. Действие этой способности аналогично заклинанию <a href=\"/spell/miracle\" class=\"link\">чудо</a>.</p>\n<p class=\"indent\"><b>Быстрый полёт (Экс):</b> по достижении молодого возраста при определении скорости полёта считается, что размер золотого дракона на одну категорию больше, чем на самом деле.</p>\n<p class=\"indent\"><b>Обнаружение самоцветов (Пс):</b> по достижении молодого возраста золотой дракон три раза в день может обнаруживать сокровища. Действие способности аналогично заклинанию <a href=\"/spell/locateObject\" class=\"link\">поиск предмета</a>, но применяется только для поиска драгоценных камней.</p>\n<p class=\"indent\"><b>Огненная аура (Св):</b> пожилого золотого дракона окружает сильный жар. Существа в пределах 5 футов получают <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона огнём в начале хода дракона. Аура древнего дракона увеличивается в радиусе до 10 футов, а аура великого змея наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона. Золотой дракон может приостановить или возобновить действие ауры в любой момент в качестве свободного действия.</p>\n<p class=\"indent\"><b>Ослабляющее дыхание (Св):</b> вместо конуса огня золотой дракон может выдохнуть конус ослабляющего газа. Существа, оказавшиеся в конусе, должны пройти испытание Стойкости и при провале получают 1 урон <a href=\"/ability/strength\" class=\"link\">Силе</a> за возрастную категорию.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Пс):</b> золотой дракон получает следующие псевдозаклинания, которые может неограниченно использовать по достижении указанного возраста. УЗ для них равен КЗ дракона, а СЛ испытаний зависит от <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> дракона. Очень молодой - <a href=\"/spell/detectEvil\" class=\"link\">определение мировоззрения (зло)</a>; юный - <a href=\"/spell/bless\" class=\"link\">благословение</a>; взрослый - <a href=\"/spell/daylight\" class=\"link\">дневной свет</a>; пожилой - <a href=\"/spell/geasQuest\" class=\"link\">гейс/миссия</a>; древний - <a href=\"/spell/sunburst\" class=\"link\">солнечная вспышка</a>; великий змей - <a href=\"/spell/foresight\" class=\"link\">видение будущего</a>.</p>\n<p class=\"indent\"><b>Смена формы (Св):</b> по достижении очень молодого возраста золотой дракон 3 раза в день может менять свою форму аналогично заклинанию <a href=\"/spell/polymorph\" class=\"link\">полиморф</a>, принимая облик любого животного или гуманоида.</p>\n<p class=\"indent\"><b>Удача (Пс):</b> по достижении взрослого возраста золотой дракон может один раз в день прикоснуться к драгоценному камню (обычно к одному из тех, что покрывают его шкуру) и зачаровать его на удачу. Пока камень находится у дракона, он и все добрые существа в определённом радиусе от него (10 футов за возрастную категорию) получают бонус +1 (удача) ко всем испытаниям. Если дракон отдаёт зачарованный самоцвет другому существу, то бонус получает только носитель камня. Длительность эффекта - <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> часа плюс 3 часа за возрастную категорию дракона. Эта способность эквивалентна заклинанию 2 круга.</p>\n<div class=\"tableBlock\"><table class=\"commonTable\"><thead><tr><td>Возрастная категория</td><td>Особые способности</td><td>УЗ*</td></tr></thead><tbody><tr><td>Змеёныш</td><td>Огненный подтип, ослабляющее дыхание</td><td>-</td></tr><tr><td>Очень молодой</td><td><a href=\"/spell/detectEvil\" class=\"link\">Определение мировоззрения (зло)</a>, смена формы</td><td>-</td></tr><tr><td>Молодой</td><td>Быстрый полёт, обнаружение самоцветов</td><td>1</td></tr><tr><td>Юный</td><td>Благословение</td><td>3</td></tr><tr><td>Подросток</td><td>СУ 5/магия, устойчивость к магии</td><td>5</td></tr><tr><td>Взрослый</td><td><a href=\"/spell/daylight\" class=\"link\">Дневной свет</a>, пугающее присутствие, удача</td><td>7</td></tr><tr><td>Зрелый</td><td>СУ 10/магия</td><td>9</td></tr><tr><td>Пожилой</td><td><a href=\"/spell/geasQuest\" class=\"link\">Гейс/миссия</a>, огненная аура</td><td>11</td></tr><tr><td>Старый</td><td>СУ 15/магия</td><td>13</td></tr><tr><td>Древний</td><td><a href=\"/spell/sunburst\" class=\"link\">Солнечная вспышка</a></td><td>15</td></tr><tr><td>Змей</td><td>СУ 20/магия</td><td>17</td></tr><tr><td>Великий змей</td><td>Божественная помощь, <a href=\"/spell/foresight\" class=\"link\">видение будущего</a></td><td>19</td></tr></tbody><tbody><tr><td colspan=\"3\">* Золотой дракон может творить заклинания <a href=\"/class/cleric\" class=\"link\">жреца</a> как мистические.</td></tr></tbody></table></div>",
+  "cr": 7,
+  "exp": 3200,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Металлический Дракон",
+    "alias": "metallicDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой золотой дракон",
+      "alias": "goldDragonYoung"
+    },
+    {
+      "name": "Взрослый золотой дракон",
+      "alias": "goldDragonAdult"
+    },
+    {
+      "name": "Древний золотой дракон",
+      "alias": "goldDragonAncient"
+    }
+  ]
+}

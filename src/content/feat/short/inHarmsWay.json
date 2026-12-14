@@ -1,0 +1,20 @@
+{
+  "id": 193,
+  "name": "На пути зла",
+  "alias": "inHarmsWay",
+  "requirements": "Телохранитель",
+  "description": "Получите урон от успешной атаки направленной на соседнего союзника",
+  "parentFeatId": 192,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

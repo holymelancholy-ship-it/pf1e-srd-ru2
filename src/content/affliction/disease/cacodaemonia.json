@@ -1,0 +1,31 @@
+{
+  "alias": "cacodaemonia",
+  "name": "Какодаймония",
+  "engName": "Cacodaemonia",
+  "typeDescription": null,
+  "save": "Стойкости СЛ 12",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>. В дополнение к обычным эффектам болезни, пока жертва инфицирована, какодаймон может телепатически общаться с существом на любом расстоянии (пока они остаются на одном плане).",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  }
+}

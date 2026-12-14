@@ -1,0 +1,19 @@
+{
+  "alias": "energyDrain",
+  "name": "Вытягивание жизни",
+  "engName": "Energy drain",
+  "cr": 10,
+  "type": "магическая",
+  "dcPerception": 34,
+  "dcDisableDevice": 34,
+  "trigger": "видимость (<a href=\"/spell/trueSeeing\" class=\"link\">истинное зрение</a>)",
+  "duration": "",
+  "reset": "нет",
+  "effect": "аналогично заклинанию <a href=\"/spell/energyDrain\" class=\"link\">вытягивание жизни</a>: дистанционная атака касанием +10, <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> временных отрицательных уровня, испытание Стойкости (СЛ 23) отменяет через 24 часа.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

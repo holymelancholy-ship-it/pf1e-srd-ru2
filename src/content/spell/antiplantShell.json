@@ -1,0 +1,57 @@
+{
+  "alias": "antiplantShell",
+  "name": "Барьер для растений",
+  "engName": "Antiplant Shell",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Это заклинание создает невидимый, двигающийся вместе с вами барьер, полностью защищающий всех внутри от атак растений-чудовищ или оживших растений. Как и многие другие заклинания-преграды, барьер для растений можно использовать для защиты, но не для нападения: если попытаться давить этим барьером существ, от которых он защищает, заклинание рассеивается.",
+  "shortDescription": "Не подпускает растения.",
+  "shortDescriptionComponents": "",
+  "range": "10 футов",
+  "target": null,
+  "area": "эманация радиусом 10 футов, с центром на вас",
+  "effect": null,
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

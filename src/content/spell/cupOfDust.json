@@ -1,0 +1,77 @@
+{
+  "alias": "cupOfDust",
+  "name": "Чаша пыли",
+  "engName": "Cup of Dust",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (щепотка пыли)",
+  "description": "Вы проклинаете цель жаждой, которую нельзя утолить любой жидкостью. При провале испытания цель обезвожена. Эффекты этого заклинания не могут нанести больше нелетального урона, чем ПЗ у цели. Никакое количество питья не может противостоять эффекту, хотя цель все еще получает другие обычные эффекты от любой выпитой жидкости (такие как яды или зелья). Чаша пыли может быть снята заклинаниями разрушение чар, ограниченное желание, чудо, снятие проклятия или желание, но эффекты, полученные в результате обезвоживания, должны быть исцелены обычными средствами.",
+  "shortDescription": "Вызывает у существа обезвоживание.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 день/уровень (П)",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

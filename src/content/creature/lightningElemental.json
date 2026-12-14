@@ -1,0 +1,164 @@
+{
+  "id": 1056,
+  "isUnique": false,
+  "alias": "lightningElemental",
+  "name": "Элементаль молнии",
+  "engName": "Lightning elemental",
+  "description": "Это существо похоже на тёмное грозовое облако с искрами, напоминающими глаза, и длинными размашистыми руками, заряженными молниями.",
+  "names": "Элементаль молнии",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель</p>\n<p class=\"indent\">Нейтральное потустороннее существо (воздушный‚ экстрапланарный, элементаль).</p>\n<p class=\"indent\"><b>Языки:</b> ауран.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Небо.</p>\n<p class=\"indent\"><b>Климат:</b> Экстрапланарный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любая (План Воздуха).</p>\n<p class=\"indent\"><b>Численность:</b> одиночка, пара или группа (3-8).</p>\n<p class=\"indent\"><b>Сокровища:</b> нет.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Повелитель метала (Экс):</b> элементаль молнии получает бонус +3 к проверке атаки, если его противник носит металлическую броню, держит в руках металлическое оружие или сам сделан из металла (как, например, <a href=\"/bestiary/beast/ironGolem\" class=\"link\">железный голем</a>).</p>\n<p class=\"indent\"><b>Скачок искры (Экс):</b> элементаль молнии получает бонус +10 к проверкам вторжения, разоружения, сбивания с ног и тарана, когда он атакует с разбега существо, к которому применима способность повелитель металла.</p>\n<br />\n<p class=\"indent\">Хотя большинство думает о Плане Воздуха как о бескрайнем просторе ясного неба, этот план также обладает силой шторма, включая чудовищные ураганы, превышающие целые миры, и грозы, раскаты и звон которых могут разбить камень. Независимо от того, являются ли элементали молнии побочным продуктом обычных <a href=\"/bestiary/beast/airElemental\" class=\"link\">элементалей воздуха</a>, проводящими слишком много времени возле этих электрически заряженных штормов, или они просто отщепились от них, как забытые грозы, они агрессивны и почти самоубийственны в своей готовности броситься в битву. Им особенно нравится атаковать созданий, сделанных из металла, и существ, которые носят металлическую броню или владеют металлическим оружием.</p>\n<p class=\"indent\">Многие элементали молнии имеют примерно гуманоидную форму, но некоторые предпочитают животные формы (особенно птиц и драконов), а некоторые кажутся не чем иным, как большими развоплощенными головами из тёмных облаков с мерцающими языками молний. Независимо от формы, которую принимает элементаль молнии, воздух вокруг существа гудит и пульсирует с обещанием поражения электричеством и острым запахом озона.</p>",
+  "cr": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Элементаль",
+    "alias": "elemental"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Небольшой элементаль молнии",
+      "alias": "lightningElementalSmall"
+    },
+    {
+      "name": "Средний элементаль молнии",
+      "alias": "lightningElementalMedium"
+    },
+    {
+      "name": "Крупный элементаль молнии",
+      "alias": "lightningElementalLarge"
+    },
+    {
+      "name": "Огромный элементаль молнии",
+      "alias": "lightningElementalHuge"
+    },
+    {
+      "name": "Высший элементаль молнии",
+      "alias": "lightningElementalGreater"
+    },
+    {
+      "name": "Древний элементаль молнии",
+      "alias": "lightningElementalElder"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2588,
+  "alias": "sacristan",
+  "name": "Ризничий",
+  "engName": "Sacristan",
+  "cr": 10,
+  "description": "Цепи и проколы истязают бескровную плоть этого существа. Самые жестокие надругательства совершены над его лицом и ртом.",
+  "exp": 9600,
+  "fullCreatureType": "Принципиальное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=kyton\" class=\"link\">кайтон</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=lawful\" class=\"link\">принципиальный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Ризничий",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

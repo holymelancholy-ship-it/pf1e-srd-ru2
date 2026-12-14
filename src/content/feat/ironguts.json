@@ -1,0 +1,32 @@
+{
+  "alias": "ironguts",
+  "name": "Железная Утроба",
+  "engName": "Ironguts",
+  "description": "+2 к спасброскам против тошноты, дезориентации и проглатываемых ядов",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13; <a href=\"/race/dwarf\" class=\"link\">дварф</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/orc\" class=\"link\">орк</a>",
+  "fullDescription": "У тебя особенно сильный желудок.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13; <a href=\"/race/dwarf\" class=\"link\">дварф</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/orc\" class=\"link\">орк</a>.",
+  "benefit": "Вы получаете +2 бонус народа на испытания против любого эффекта, вызывающего Тошноту или Дезориентацию, и против всех проглоченных ядов (но не других ядов). Кроме того, вы получаете +2 бонус на проверку навыков <a href=\"/skill/survival\" class=\"link\">Выживания</a>, чтобы найти еду для себя (и только для себя).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

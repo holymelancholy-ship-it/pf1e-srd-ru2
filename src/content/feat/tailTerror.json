@@ -1,0 +1,32 @@
+{
+  "alias": "tailTerror",
+  "name": "Хвостатый ужас",
+  "engName": "Tail Terror",
+  "description": "Используйте свой хвост как оружие, научитесь использовать хвостовые насадки.",
+  "requirements": "Базовый модификатор атаки +1, <a href=\"/race/kobold\" class=\"link\">кобольд</a>.",
+  "fullDescription": "Вы укрепили свой хвост достаточно, чтобы делать им удары.",
+  "prerequisites": "Базовый модификатор атаки +1, <a href=\"/race/kobold\" class=\"link\">кобольд</a>.",
+  "benefit": "Вы можете сделать удар хвостом. Это вспомогательная естественная атака, которая наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> дробящего урона. Кроме того, вы можете увеличить силу атаку с помощью хвостовой насадки кобольдов. Для проверки соответствия требованиям боевых черт вы считаетесь обученным обращению со всеми видами хвостовых насадок кобольдов.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 0,
+    "abbreviation": "ARG"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "manualOfQuicknessInAction2",
+  "name": "Сборник упражнений на координацию +2",
+  "engName": "Manual of quickness in action +2",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

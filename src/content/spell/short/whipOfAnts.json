@@ -1,0 +1,74 @@
+{
+  "name": "Кнут муравьев",
+  "alias": "whipOfAnts",
+  "shortDescriptionComponents": null,
+  "shortDescription": "Создайте кнут из муравьев-солдат.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 6
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 6
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 6
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    }
+  ],
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  }
+}

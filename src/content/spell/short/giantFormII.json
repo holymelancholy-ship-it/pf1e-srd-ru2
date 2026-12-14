@@ -1,0 +1,39 @@
+{
+  "name": "Облик великана II",
+  "alias": "giantFormII",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Превращает вас в великана огромного размера.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

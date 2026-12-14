@@ -1,0 +1,32 @@
+{
+  "id": 369,
+  "alias": "direHyena",
+  "name": "Свирепая гиена",
+  "engName": "Dire hyena",
+  "cr": 3,
+  "description": "У этой гиены широкая голова и слезящиеся красные глаза, а её пасть полна острых и крепких зубов.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Свирепая гиена;Гиенодон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

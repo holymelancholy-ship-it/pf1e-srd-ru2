@@ -1,0 +1,92 @@
+{
+  "alias": "conjurationFoil",
+  "name": "Срыв воплощения",
+  "engName": "Conjuration foil",
+  "castingTime": "1 прерывающее действие",
+  "components": "Ж",
+  "description": "Все существа в области получают бонус +4 к испытаниям против эффектов телепортации. Если какое-либо существо должно войти или покинуть область с помощью эффекта призыва или телепортации, это существо получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов повреждения за уровень заклинания вызывающего эффекта (или половину КЗ исходного существа, если эффект не имеет уровня заклинания) и прибывает в случайное подобное место в пределах диапазона запускающего эффекта, а не предполагаемое место назначения. Успешное испытание Воли уменьшает урон вдвое и сводит на нет измененное место назначения.",
+  "shortDescription": "Мешайте ближайшим эффектам телепортации.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": null,
+  "area": "облако радиусом 20 футов",
+  "effect": null,
+  "duration": "1 раунд",
+  "savingThrow": "Воли частично; см. текст",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

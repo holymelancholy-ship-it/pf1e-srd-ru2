@@ -1,0 +1,20 @@
+{
+  "id": 138,
+  "name": "Убийственная меткость",
+  "alias": "deadlyAim",
+  "requirements": "Лвк 13, БМА +1",
+  "description": "Обмен точности атаки на более высокий урон",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

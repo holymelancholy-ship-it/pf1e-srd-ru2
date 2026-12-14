@@ -1,0 +1,26 @@
+{
+  "alias": "craftWondrousItem",
+  "name": "Создание волшебных вещиц",
+  "engName": null,
+  "description": "Позволяет создавать волшебные вещицы",
+  "requirements": "УЗ 3",
+  "fullDescription": "Вы умеете создавать <a href=\"/magicItems/wondrousItems\" class=\"link\">волшебные вещицы</a>.",
+  "prerequisites": "УЗ 3.",
+  "benefit": "Вы можете создавать самые разные <a href=\"/magicItems/wondrousItems\" class=\"link\">волшебные вещицы</a>. Работа занимает 1 день за каждые 1 000 зм ее цены, для нее требуются материалы, стоящие подовину от конечной цены предмета. Подробности смотрите в <a href=\"/magicItems/magicItemCreation\" class=\"link\">правилах создания волшебных предметов</a>.\nВы можете также починить сломанную вещицу, если способны создать аналогичную. Починка требует вдвое меньше материалов и вдвое меньше времени, чем создание.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

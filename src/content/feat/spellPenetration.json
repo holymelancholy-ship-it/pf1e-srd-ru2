@@ -1,0 +1,26 @@
+{
+  "alias": "spellPenetration",
+  "name": "Преодолевающая магия",
+  "engName": null,
+  "description": "+2 к проверкам УЗ для преодоления УкМ",
+  "requirements": null,
+  "fullDescription": "Ваши заклинания хорошо преодолевают устойчивость к магии.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +2 к проверкам УЗ для преодоления УкМ.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

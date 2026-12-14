@@ -1,0 +1,19 @@
+{
+  "alias": "deadlySpear",
+  "name": "Смертоносное копье",
+  "engName": "Deadly spear",
+  "cr": 18,
+  "type": "механическая",
+  "dcPerception": 30,
+  "dcDisableDevice": 30,
+  "trigger": "видимость (<a href=\"/spell/trueSeeing\" class=\"link\">истинное зрение</a>)",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "дистанционная атака +20 (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>+6 и экстракт черного лотоса).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

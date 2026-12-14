@@ -1,0 +1,37 @@
+{
+  "id": 1453,
+  "alias": "soulboundDoll",
+  "name": "Одушевлённая кукла",
+  "engName": "Soulbound doll",
+  "cr": 2,
+  "description": "Стеклянные глаза этой куклы блестят безошибочным любопытством, когда она оживает с плавной грацией.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральная (но см. ниже) маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Одушевлённая кукла",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

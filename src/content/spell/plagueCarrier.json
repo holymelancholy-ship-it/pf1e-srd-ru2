@@ -1,0 +1,103 @@
+{
+  "alias": "plagueCarrier",
+  "name": "Носитель Чумы",
+  "engName": "Plague Carrier",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Естественные атаки цели несут заражение крови (СЛ 10 + 1/2 от Кости Здоровья существа + модификатор <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> существа)",
+  "shortDescription": "Атаки цели несут грязную лихорадку.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/1 УЗ",
+  "savingThrow": "Стойкость отменяет (безвредно)",
+  "spellResistance": 1,
+  "subSchool": "болезнь,зло",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

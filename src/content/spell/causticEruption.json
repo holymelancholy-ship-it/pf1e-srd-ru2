@@ -1,0 +1,68 @@
+{
+  "alias": "causticEruption",
+  "name": "Кислотное Извержение",
+  "engName": "Caustic Eruption",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Кислота извергается из вашего пространства во всех направлениях, нанося <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона за уровень заклинателя (максимум <a href=\"/dice?notation=20d6&roll\" class=\"link\">20d6</a>) существам и оставленным без присмотра объектам в этой области. В ваш ход в каждом из следующих 2 раундов существа и объекты, которые не прошли свои испытания против первоначального взрыва, получают дополнительно <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов кислотного урона на 2 уровня заклинателя (максимум <a href=\"/dice?notation=10d6&roll\" class=\"link\">10d6</a>), если кислота не нейтрализована, не рассеянна или не смыта.",
+  "shortDescription": "Взрыв наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> кислоты/1 УЗ и задерживает.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов",
+  "target": null,
+  "area": "взрыв радиусом 30 футов",
+  "effect": null,
+  "duration": "мгновенное и 2 раунда; см. текст",
+  "savingThrow": "Реакции 1/2 урона (см. текст)",
+  "spellResistance": 0,
+  "subSchool": "созидание,кислота",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

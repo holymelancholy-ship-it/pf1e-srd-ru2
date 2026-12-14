@@ -1,0 +1,77 @@
+{
+  "alias": "possessionGreater",
+  "name": "Одержимость, высшая",
+  "engName": "Possession, Greater",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание действует как <a href=\"/spell/possession\" class=\"link\">одержимость</a>, но когда вы овладаете хозяином, вы входите в его тело, и ваше физическое тело исчезает. По истечении срока действия заклинания или смерти хозяина вас выбрасывают в ближайшую пустую клетку.",
+  "shortDescription": "Спроецируйте свою душу в тело существа, а ваше тело исчезает.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/УЗ (П)",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

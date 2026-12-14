@@ -1,0 +1,19 @@
+{
+  "alias": "bootsWinged",
+  "name": "Крылатые сапоги",
+  "engName": "Boots, winged",
+  "slot": {
+    "name": "Ноги",
+    "alias": "feet"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

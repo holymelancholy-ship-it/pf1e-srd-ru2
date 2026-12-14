@@ -1,0 +1,82 @@
+{
+  "alias": "alterMusicalInstrument",
+  "name": "Изменить музыкальный инструмент",
+  "engName": "Alter Musical Instrument",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (инструмент)",
+  "description": "Вы изменяете инструмент так, чтобы он звучал как другой инструмент, с которым вы знакомы. Изменение может быть незначительным (например, звучание лютни как гитара) или серьезным (звучание клавишных как барабана). Все остальные аспекты инструмента, такие как громкость, высота тона и способ игры, не изменяются. Например, пикколо, звучащий как орган, не громче обычного пикколо, может воспроизводить только высокие ноты в диапазоне пикколо и является духовым инструментом.",
+  "shortDescription": "Сделайте так, чтобы один инструмент звучал как другой.",
+  "shortDescriptionComponents": "Ф",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один музыкальный инструмент",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/УЗ (П)",
+  "savingThrow": "Стойкости отменяет (объект)",
+  "spellResistance": 1,
+  "subSchool": "фикция",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,90 @@
+{
+  "alias": "mirageArcana",
+  "name": "Мистический мираж",
+  "engName": "Mirage Arcana",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание работает так же, как иллюзорная местность, меняя вид, звуки, запахи и тактильные параметры окружающей среды. В отличие от иллюзорной местности, это заклинание может менять вид построек (или добавлять их), но по-прежнему неспособно прятать, маскировать или добавлять существ. Существа, однако, могут прятаться за иллюзорными предметами, как за настоящими.",
+  "shortDescription": "Меняет вид местности (поле кажется лесом и т. п.), включая постройки.",
+  "shortDescriptionComponents": "",
+  "range": "дальняя (400 футов + 40 футов/1 УЗ)",
+  "target": "",
+  "area": "(один куб 20х20х20 футов)/1 УЗ (Ф)",
+  "effect": "",
+  "duration": "концентрация +1 час/1 УЗ (П)",
+  "savingThrow": "Воли разоблачает (при взаимодействии)",
+  "spellResistance": 0,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 5
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа дерева",
+      "alias": "wuXingWood",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

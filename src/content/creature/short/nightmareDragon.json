@@ -1,0 +1,41 @@
+{
+  "id": 1390,
+  "alias": "nightmareDragon",
+  "name": "Кошмарный Дракон",
+  "engName": "Nightmare dragon",
+  "cr": 2,
+  "description": "Этот чёрный дракон с красными оборками выглядит ужасно искаженным и оставляет тени.",
+  "exp": 600,
+  "fullCreatureType": null,
+  "names": "Кошмарный Дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": [
+    1391,
+    1392,
+    1393
+  ]
+}

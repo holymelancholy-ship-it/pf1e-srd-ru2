@@ -1,0 +1,20 @@
+{
+  "id": 125,
+  "name": "Таран+",
+  "alias": "improvedBullRush",
+  "requirements": "Сокрушительный удар",
+  "description": "+2 к попыткам тарана, не провоцируете внеочередных атак",
+  "parentFeatId": 118,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

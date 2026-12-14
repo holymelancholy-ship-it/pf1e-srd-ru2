@@ -1,0 +1,32 @@
+{
+  "alias": "andorenFalconry",
+  "name": "Андоранская соколиная охота",
+  "engName": "Andoren Falconry",
+  "description": "Бонусы при управлении хищными птицами",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, Друг животных, верный зверь (особенность класса).",
+  "fullDescription": "Вы изучили секретное андоранское искусство соколиной охоты, изобретённое семьёй Новотных из долины Темнолунья.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, Друг животных, верный зверь (особенность класса).",
+  "benefit": "вы прекрасно умеете обращаться с хищными птицами, такими как орлы, соколы, ястребы и совы. Вы получаете бонус +2 к проверкам <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировки</a> при обучении или управлении хищными птицами. Кроме того, если вы держите такую птицу в качестве <a href=\"/bestiary/animalCompanion\" class=\"link\">верного зверя</a>, она получает один из следующих бонусов (выбирается при получении <a href=\"/bestiary/animalCompanion\" class=\"link\">верного зверя</a>): +1 (уклонение) к КБ, +1 (боевой дух) ко всем проверкам атаки или +2 (боевой дух) ко всем испытаниям Воли.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

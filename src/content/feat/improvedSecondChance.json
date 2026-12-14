@@ -1,0 +1,35 @@
+{
+  "alias": "improvedSecondChance",
+  "name": "Второй Шанс+",
+  "engName": "Improved second chance",
+  "description": "Получите штраф -5 на последующие атаки, чтобы перебросить атаку, которой промахнулись",
+  "requirements": "<a href=\"/feat/secondChance\" class=\"link\">Второй Шанс</a>, БМА +11",
+  "fullDescription": "Вы можете превратить пропущенный удар во второй шанс, не жертвуя последующими атаками.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>, <a href=\"/feat/secondChance\" class=\"link\">Второй Шанс</a>, БМА +11.",
+  "benefit": "Когда вы перебрасываете неудачную атаку с помощью черты <a href=\"/feat/secondChance\" class=\"link\">Второй Шанс</a>, вы все равно можете сделать остальные атаки, хотя и со штрафом -5 к каждой атаке.",
+  "normal": "",
+  "special": "При использовании <a href=\"/feat/secondChance\" class=\"link\">Второго Шанса</a>, вы должны отказаться от остальных ваших атак в этот ход.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Второй Шанс",
+    "alias": "secondChance"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

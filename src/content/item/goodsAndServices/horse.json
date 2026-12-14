@@ -1,0 +1,209 @@
+{
+  "alias": "horse",
+  "name": "Лошадь",
+  "engName": "Horse",
+  "equipmentSubType": "Скакуны",
+  "cost": null,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Лошадь - отличное верховое животное для людей, дварфов, эльфов, полуэльфов и полуорков. Пони меньше лошади и больше подходят гномам и полуросликам. На боевой лошади можно смело скакать прямо в гущу сражения.\nВ описании навыка <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировка</a> приведен полный перечень команд, известных обученным боевым лошадям и пони.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "horseHeavy",
+      "name": "Лошадь, тяжелая",
+      "engName": "Horse, heavy",
+      "equipmentSubType": "Скакуны",
+      "cost": 200,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 2000,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Эти <a href=\"/bestiary/beast/heavyHorse\" class=\"link\">лошади</a> часто используются в качестве волочильных животных, тянут значительные грузы на дальние расстояния.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Лошадь"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "horseHeavyCombatTrained",
+      "name": "Лошадь, тяжелая, боевая",
+      "engName": "Horse, heavy, combat trained",
+      "equipmentSubType": "Скакуны",
+      "cost": 300,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 3000,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "<a href=\"/bestiary/beast/heavyHorse\" class=\"link\">Тяжелых боевых лошадей</a> выращивают и готовят для войны. Часто они снабжены тяжелыми доспехами для животных, но также яростно сражаются и без брони.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Лошадь"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "horseLight",
+      "name": "Лошадь, легкая",
+      "engName": "Horse, light",
+      "equipmentSubType": "Скакуны",
+      "cost": 75,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 900,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "На этих <a href=\"/bestiary/beast/horse\" class=\"link\">лошадях</a> можно ездить верхом, но они часто служат носильщиками или запряженными в кареты.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Лошадь"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "horseLightCombatTrained",
+      "name": "Лошадь, легкая, боевая",
+      "engName": "Horse, light, combat trained",
+      "equipmentSubType": "Скакуны",
+      "cost": 110,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 1200,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Эти <a href=\"/bestiary/beast/horse\" class=\"link\">лёгкие лошади</a> выведены для войны и нравятся быстрой и легкой кавалерии, разведчикам и рыцарям-смельчакам.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Лошадь"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "pony",
+      "name": "Пони",
+      "engName": "Pony",
+      "equipmentSubType": "Скакуны",
+      "cost": 30,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 800,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Эти существа обычно используются для перемещения товаров по узким горным тропам или в качестве скакунов для детей или небольших народов.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Лошадь"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "ponyCombatTrained",
+      "name": "Пони, боевая",
+      "engName": "Pony, combat trained",
+      "equipmentSubType": "Скакуны",
+      "cost": 45,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 900,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "<a href=\"/bestiary/beast/pony\" class=\"link\">Пони</a> можно обучить войне так же эффективно, как и их более зрелых собратьев. Такие кони часто служат небольшим всадникам, ожидающим битвы.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Лошадь"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

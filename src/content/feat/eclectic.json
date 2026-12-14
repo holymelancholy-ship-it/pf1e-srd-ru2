@@ -1,0 +1,32 @@
+{
+  "alias": "eclectic",
+  "name": "Электик",
+  "engName": "Eclectic",
+  "description": "Получите дополнительный предпочитаемый класс",
+  "requirements": "<a href=\"/race/human\" class=\"link\">Человек</a>",
+  "fullDescription": "У вас есть талант выбирать разные профессии. ",
+  "prerequisites": "<a href=\"/race/human\" class=\"link\">Человек</a>.",
+  "benefit": "Выберите дополнительный предпочитаемый класс и получайте +1 к хитпоинту или +1 к навыку каждый раз, когда вы получаете уровень в этом классе. Если вы выбираете класс, в котором у вас уже есть уровни, преимущества этой черты применяются к этим уровням.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 564,
+  "alias": "horse",
+  "name": "Лошадь",
+  "engName": "Horse",
+  "cr": 1,
+  "description": "Эта гордая лошадь легко и грациозно несётся через луга с такой быстротой, что её свободные доспехи наполняются ветром.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Лошадь",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2429,
+    565,
+    566,
+    567,
+    915
+  ]
+}

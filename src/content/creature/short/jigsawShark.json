@@ -1,0 +1,32 @@
+{
+  "id": 1681,
+  "alias": "jigsawShark",
+  "name": "Мозаичная акула",
+  "engName": "Jigsaw Shark",
+  "cr": 1,
+  "description": "Зубчатые отметины украшают тело этой акулы размером с человека. Множество пятен на больших зубах говорят о частоте и свирепости, с которой она их использует.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Мозаичная акула",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "skullAndShackles",
+    "name": "Skull & Shackles",
+    "order": 1000,
+    "abbreviation": "SAS"
+  },
+  "childs": null
+}

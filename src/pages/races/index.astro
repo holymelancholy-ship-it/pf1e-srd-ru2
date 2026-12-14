@@ -1,43 +1,248 @@
 ---
-import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
 
-// Получаем все расы из Markdown-файлов и сортируем по алфавиту
-const allRaces = await getCollection('races');
-const sortedRaces = allRaces.sort((a, b) => a.data.name_ru.localeCompare(b.data.name_ru));
+// 1. Загружаем данные о книгах для аббревиатур (как на странице Школ)
+const bookModules = import.meta.glob('../books/*.md', { eager: true });
+const booksMap = new Map();
+
+Object.entries(bookModules).forEach(([path, module]) => {
+  const bfm = module.frontmatter || {};
+  if (bfm.abbr) {
+    const abbr = String(bfm.abbr).trim();
+    // Добавляем в словарь и само сокращение, и полное название для надежности
+    booksMap.set(abbr.toLowerCase(), abbr);
+    if (bfm.title) {
+      booksMap.set(String(bfm.title).trim().toLowerCase(), abbr);
+    }
+  }
+});
+
+// Функция для поиска аббревиатуры по источнику из MD файла расы
+function getBookAbbr(source) {
+  if (!source) return '';
+  const key = String(source).trim().toLowerCase();
+  // Если точное совпадение (например, source: "CR" или source: "Core Rulebook")
+  if (booksMap.has(key)) return booksMap.get(key);
+  
+  // Если точного совпадения нет, ищем частичное (вдруг там "Pathfinder Core Rulebook")
+  for (const [mapKey, abbr] of booksMap) {
+    if (key.includes(mapKey) || mapKey.includes(key)) return abbr;
+  }
+  
+  // Если ничего не нашли, возвращаем то, что было написано
+  return source;
+}
+
+// 2. Загружаем сами расы
+const raceModules = import.meta.glob('./*.md', { eager: true });
+
+const races = Object.keys(raceModules).map((path) => {
+  const slug = path.replace('./', '').replace('.md', '');
+  const data = raceModules[path].frontmatter || {};
+  return { slug, data };
+});
+
+// Сортируем по алфавиту
+const sortedRaces = races.sort((a, b) => 
+  (a.data.name_ru || '').localeCompare(b.data.name_ru || '')
+);
 ---
 
-<html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Народы — Pathfinder 1e</title>
-  </head>
-  <body style="font-family: sans-serif; max-width: 900px; margin: 0 auto; padding: 20px;">
+<BaseLayout title="Народы">
+  <header class="page-header">
     <h1>Народы</h1>
+    <p>Выбор народа для вашего персонажа в Pathfinder 1e</p>
+  </header>
 
-    <div style="line-height: 1.6; text-align: justify;">
-      <p>Народы в ролевой игре Pathfinder - от крепких дварфов до благородных эльфов - это пестрая смесь культур, нравов, обличий и размеров. Следующий шаг в создании вашего персонажа после определения значения базовых характеристик - выбор народа, к которому он относится.</p>
-      
-      <h3>Народы:</h3>
-      
-      <!-- Список народов -->
-      <ul style="list-style-type: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px;">
-        {sortedRaces.map((race) => (
-          <li>
-            <a href={`/races/${race.slug}`} style="text-decoration: none; background: #f4f6f8; padding: 6px 12px; border-radius: 4px; border: 1px solid #ddd; display: inline-block; color: #333;">
-              {race.data.name_ru}
-              <span style="font-size: 0.75em; background: #2c3e50; color: white; padding: 2px 5px; border-radius: 3px; margin-left: 5px;">
-                {race.data.source}
-              </span>
-            </a>
-          </li>
-        ))}
-      </ul>
+  <section class="intro-section">
+    <p class="intro-text">
+      Народы в ролевой игре Pathfinder — от крепких дварфов до благородных эльфов — это пестрая смесь культур, нравов, обличий и размеров. Следующий шаг в создании вашего персонажа после определения значения базовых характеристик — выбор народа, к которому он относится.
+    </p>
+  </section>
 
-      <p>Выбор народа, к которому относится ваш персонаж, - одно из важнейших решений, принимаемых вами при его создании. По мере роста могущества персонажа вы можете разнообразить его способности, добавляя уровни новых классов, дополнительные черты и умения. Но изменить народ, к которому относится герой, вы не сможете (если только в ход не пойдет какая-нибудь необычная магия вроде реинкарнации).</p>
-      
-      <p>У каждого народа есть одна или несколько ролей, которые им наиболее подходят. Из дварфов, например, получаются куда лучшие бойцы, чем колдуны, а полурослики намного хуже полуорков смотрятся в качестве варваров. При выборе происхождения своего героя учитывайте достоинства и недостатки каждого из вариантов. Хотя игра за персонажа с неожиданным сочетанием народа и класса может показаться интересной, будет совсем не весело набрать пару-тройку уровней и лишь потом сообразить, что герою стоило бы иметь совсем другое происхождение.</p>
-      
-      <p>Все народы представлены одним и тем же образом. Рассказ начинается с общей характеристики народа и его роли в игровом мире. Далее следует описание внешности и физических данных его типичного представителя, краткий обзор общественного уклада и несколько слов о взаимоотношениях этого народа с остальными.</p>
+  <section class="group-section">
+    <h2 class="group-title">
+      Список народов
+      <span class="group-count">({sortedRaces.length})</span>
+    </h2>
+
+    <div class="races-grid">
+      {sortedRaces.map((race) => {
+        // Получаем аббревиатуру для текущей расы
+        const abbr = getBookAbbr(race.data.source);
+        
+        return (
+          <a href={`${import.meta.env.BASE_URL}races/${race.slug}/`} class="race-card">
+            <div class="race-card-header">
+              <h3 class="race-card-name">
+                {race.data.name_ru}
+                {race.data.name_en && (
+                  <span class="race-card-en"> ({race.data.name_en})</span>
+                )}
+              </h3>
+              {/* Выводим аббревиатуру, если она есть */}
+              {abbr && (
+                <span class="race-source" title={`Источник: ${race.data.source || abbr}`}>
+                  {abbr}
+                </span>
+              )}
+            </div>
+          </a>
+        );
+      })}
     </div>
-  </body>
-</html>
+  </section>
+
+  <section class="lore-section">
+    <p>
+      Выбор народа, к которому относится ваш персонаж, — одно из важнейших решений, принимаемых вами при его создании. По мере роста могущества персонажа вы можете разнообразить его способности, добавляя уровни новых классов, дополнительные черты и умения. Но изменить народ, к которому относится герой, вы не сможете (если только в ход не пойдет какая-нибудь необычная магия вроде реинкарнации).
+    </p>
+    <p>
+      У каждого народа есть одна или несколько ролей, которые им наиболее подходят. Из дварфов, например, получаются куда лучшие бойцы, чем колдуны, а полурослики намного хуже полуорков смотрятся в качестве варваров. При выборе происхождения своего героя учитывайте достоинства и недостатки каждого из вариантов.
+    </p>
+    <p>
+      Все народы представлены одним и тем же образом. Рассказ начинается с общей характеристики народа и его роли в игровом мире. Далее следует описание внешности и физических данных его типичного представителя, краткий обзор общественного уклада и несколько слов о взаимоотношениях этого народа с остальными.
+    </p>
+  </section>
+</BaseLayout>
+
+<style>
+  /* Стили остались прежними, они отлично работают */
+  .page-header {
+    margin-bottom: 30px;
+    border-bottom: 3px double var(--accent-brown, #8b4513);
+    padding-bottom: 20px;
+  }
+  .page-header h1 {
+    color: var(--accent-dark, #5c2e0e);
+    font-size: 2.2em;
+    margin: 0 0 10px 0;
+  }
+  .page-header p {
+    font-size: 1.1em;
+    color: var(--accent-brown, #8b4513);
+    margin: 0;
+  }
+
+  .intro-section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: var(--bg-card, #fff);
+    border: 2px solid var(--accent-brown, #8b4513);
+    border-radius: 8px;
+    box-shadow: 2px 2px 0px rgba(139, 69, 19, 0.15);
+  }
+  .intro-text {
+    margin: 0;
+    line-height: 1.7;
+    color: #333;
+    font-size: 1.05em;
+    text-align: justify;
+  }
+
+  .group-section {
+    margin-bottom: 30px;
+  }
+  .group-title {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    color: var(--accent-dark, #5c2e0e);
+    font-size: 1.5em;
+    margin: 0 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent-brown, #8b4513);
+  }
+  .group-count {
+    font-size: 0.65em;
+    color: var(--accent-brown, #8b4513);
+    font-weight: normal;
+    margin-left: auto;
+  }
+
+  .races-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 15px;
+  }
+
+  .race-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-card, #fff);
+    border: 2px solid var(--accent-brown, #8b4513);
+    border-radius: 8px;
+    padding: 15px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    box-shadow: 2px 2px 0px rgba(139, 69, 19, 0.15);
+  }
+  .race-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 4px 4px 0px rgba(139, 69, 19, 0.3);
+    background: #fff8dc;
+  }
+
+  .race-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap; 
+  }
+
+  .race-card-name {
+    color: var(--accent-dark, #5c2e0e);
+    margin: 0;
+    font-size: 1.15em;
+    line-height: 1.3;
+    flex: 1; 
+    word-break: break-word; 
+  }
+
+  .race-card-en {
+    color: #666;
+    font-size: 0.8em;
+    font-style: italic;
+    font-weight: normal;
+    white-space: nowrap; 
+  }
+
+  .race-source {
+    display: inline-block;
+    background: var(--accent-brown, #8b4513);
+    color: #fff;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 0.7em;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    flex-shrink: 0; 
+  }
+
+  .lore-section {
+    margin-top: 40px;
+    line-height: 1.7;
+    color: #333;
+    text-align: justify;
+    border-top: 2px dashed var(--accent-brown, #8b4513);
+    padding-top: 20px;
+  }
+  .lore-section p {
+    margin-bottom: 15px;
+  }
+
+  @media (max-width: 768px) {
+    .races-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .race-card-header {
+      flex-direction: column; 
+      align-items: flex-start;
+    }
+    .race-card-en {
+      white-space: normal;
+    }
+  }
+</style>

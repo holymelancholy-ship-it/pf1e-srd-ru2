@@ -1,0 +1,31 @@
+{
+  "alias": "tetanus",
+  "name": "Столбняк",
+  "engName": "Tetanus",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 12",
+  "onset": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> дней",
+  "frequency": "1 день",
+  "effect": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>. Каждый раз, когда кто-то получает урон <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> от столбняка, с вероятностью 50% его челюстные мышцы напрягаются, не позволяя говорить и использовать заклинания со словесными компонентами в течение 24 часов",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": "",
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  }
+}

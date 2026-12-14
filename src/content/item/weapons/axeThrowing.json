@@ -1,0 +1,37 @@
+{
+  "alias": "axeThrowing",
+  "name": "Метательный топорик",
+  "engName": "Axe, throwing",
+  "type": "Р",
+  "cost": 8,
+  "damageS": "1d4",
+  "damageM": "1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": null,
+  "description": "Этот одноручный топор мал и идеально сбалансирован для метания и может использоваться как оружие ближнего боя. Такие топоры имеют множество альтернативных имен, томагавки, хёрбат и многое другое. Топор, как правило, захватывается за рукоятку и перебрасывается вверх, делая одно полное вращение в воздухе, прежде чем пускать его в цель.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": 771,
+  "alias": "airElementalMedium",
+  "name": "Средний элементаль воздуха",
+  "engName": "Air elemental, medium",
+  "cr": 3,
+  "description": "В теле этого облакоподобного существа видны провалы, напоминающие глаза и рот, а порывы ревущего ветра придают этому созданию зловещие очертания.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное среднее потустороннее существо (воздушный, экстрапланарный, элементаль)",
+  "names": "Средний элементаль воздуха",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

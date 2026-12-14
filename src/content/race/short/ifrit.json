@@ -1,0 +1,10 @@
+{
+  "alias": "ifrit",
+  "name": "Африт",
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 0,
+    "abbreviation": "ARG"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1790,
+  "alias": "norn",
+  "name": "Норна",
+  "engName": "Norn",
+  "cr": 18,
+  "description": "Эта высокая, суровая женщина заплетает свои длинные светлые волосы в косы. Она носит катушку с золотыми нитками и пару ножниц.",
+  "exp": 153600,
+  "fullCreatureType": "Принципиальная нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>",
+  "names": "Норна",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

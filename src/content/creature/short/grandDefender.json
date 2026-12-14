@@ -1,0 +1,32 @@
+{
+  "id": 2241,
+  "alias": "grandDefender",
+  "name": "Великий защитник",
+  "engName": "Grand Defender",
+  "cr": 15,
+  "description": "Этот могучий голем из полированного железа похож на дварфа с колючим взглядом. Он держит в руках боевой молот и большой щит, на котором изображён символ Торага.",
+  "exp": 51200,
+  "fullCreatureType": "Принципиальная добрая огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a> (вестник, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Великий защитник",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarCurseOfTheLadyLight",
+    "name": "Shattered Star - Curse of the Lady's Light",
+    "order": 1000,
+    "abbreviation": "SSCLL"
+  },
+  "childs": null
+}

@@ -1,0 +1,57 @@
+{
+  "alias": "goodHope",
+  "name": "Надежда",
+  "engName": "Good Hope",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание дарит надежду. Все, на кого оно подействовало, получают бонус +2 (боевой дух) к испытаниям, атакам, проверкам характеристик и навыков, а также урону, наносимому оружием. Надежда нейтрализует и рассеивает сокрушительное отчаяние.",
+  "shortDescription": "Дает существам бонус +2 к атакам, урону, испытаниям и проверкам.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно живое существо/1 УЗ; все в пределах 30 футов друг от друга",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "принуждение,разум,эмоция",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

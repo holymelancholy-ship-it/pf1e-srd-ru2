@@ -1,0 +1,39 @@
+{
+  "name": "Изгой природы",
+  "alias": "natureExile",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Субъект получает -10 к проверкам Выживания.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

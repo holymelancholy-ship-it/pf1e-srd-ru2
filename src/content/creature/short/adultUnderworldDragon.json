@@ -1,0 +1,37 @@
+{
+  "id": 1633,
+  "alias": "adultUnderworldDragon",
+  "name": "Взрослый дракон подземного мира",
+  "engName": "Adult Underworld Dragon",
+  "cr": 11,
+  "description": "У этого змеевидного дракона кожа цвета глубокого вулканического камня, огромные когти и зазубренные каменные рога и чешуя.",
+  "exp": 12800,
+  "fullCreatureType": "Принципиальный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>)",
+  "names": "Взрослый дракон подземного мира",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,35 @@
+{
+  "id": 1149,
+  "alias": "botfly",
+  "name": "Овод",
+  "engName": "Botfly",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Овод",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  },
+  "childs": [
+    1150,
+    1151
+  ]
+}

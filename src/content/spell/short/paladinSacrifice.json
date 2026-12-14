@@ -1,0 +1,29 @@
+{
+  "name": "Жертва Паладина",
+  "alias": "paladinSacrifice",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Возьмите урон и эффекты другого существа на себя.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

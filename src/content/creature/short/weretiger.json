@@ -1,0 +1,32 @@
+{
+  "id": 1425,
+  "alias": "weretiger",
+  "name": "Тигр-оборотень",
+  "engName": "Weretiger",
+  "cr": 4,
+  "description": "У этого гуманоидного тигра полосатый мех и мускулистый долговязый корпус. На его кошачьей морде виднеются острые клыки и узкие прорези глаз.",
+  "exp": 1200,
+  "fullCreatureType": null,
+  "names": "Тигр-оборотень",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

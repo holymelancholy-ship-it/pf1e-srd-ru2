@@ -1,0 +1,39 @@
+{
+  "id": 324,
+  "alias": "greaterBarghest",
+  "name": "Высший баргест",
+  "engName": "Greater barghest",
+  "cr": 7,
+  "description": "Передние конечности этой рычащей волкоподобной твари напоминают скорее руки, нежели лапы.",
+  "exp": 3200,
+  "fullCreatureType": "Принципиальное злое крупное потустороннее существо (злой, перевёртыш, принципиальный, экстрапланарный).",
+  "names": "Высший баргест",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    917
+  ]
+}

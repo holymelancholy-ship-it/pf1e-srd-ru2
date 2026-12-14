@@ -1,0 +1,184 @@
+{
+  "id": 1266,
+  "isUnique": null,
+  "alias": "megafauna",
+  "name": "Мегафауна",
+  "engName": "Megafauna",
+  "description": "",
+  "names": "Мегафауна",
+  "rootPageDescription": null,
+  "cr": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": null,
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": null,
+  "childs": [
+    {
+      "name": "Уинтатерий",
+      "alias": "uintatherium"
+    },
+    {
+      "name": "Халикотерий",
+      "alias": "chalicotherium"
+    },
+    {
+      "name": "Капрозух",
+      "alias": "kaprosuchus"
+    },
+    {
+      "name": "Бронтотерий",
+      "alias": "brontotherium"
+    },
+    {
+      "name": "Эласмотерий",
+      "alias": "elasmotherium"
+    },
+    {
+      "name": "Титанобоа",
+      "alias": "titanoboa"
+    },
+    {
+      "name": "Моа",
+      "alias": "moa"
+    },
+    {
+      "name": "Дейнотерий",
+      "alias": "deinotherium"
+    },
+    {
+      "name": "Мегалоцерос",
+      "alias": "megaloceros"
+    },
+    {
+      "name": "Арсиноитерий",
+      "alias": "arsinoitherium"
+    },
+    {
+      "name": "Глиптодон",
+      "alias": "glyptodon"
+    },
+    {
+      "name": "Мегатерий",
+      "alias": "megatherium"
+    },
+    {
+      "name": "Балухитерий",
+      "alias": "baluchitherium"
+    },
+    {
+      "name": "Базилозавр",
+      "alias": "basilosaurus"
+    },
+    {
+      "name": "Архелон",
+      "alias": "archelon"
+    },
+    {
+      "name": "Мегалания",
+      "alias": "megalania"
+    }
+  ]
+}

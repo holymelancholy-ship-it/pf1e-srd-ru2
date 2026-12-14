@@ -1,0 +1,52 @@
+{
+  "alias": "thoughtShieldI",
+  "name": "Мысленный щит I",
+  "engName": "Thought Shield I",
+  "castingTime": "1 прерывающее действие",
+  "components": "С",
+  "description": "Почувствовав вторжение, вы поднимаете оборону, чтобы защитить свой разум от атаки или анализа. Это дает вам бонус обстоятельств +4 к испытаниям Воли против воздействующих на разум эффектов. Пока действует это заклинание, заклинания и эффекты, позволяющие существу читать ваши мысли, не получают от вас никакой информации.",
+  "shortDescription": "В качестве прерывающего действия получите бонус +4 к испытаниям Воли против воздействующих на разум эффектов.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 863,
+  "alias": "coloxus",
+  "name": "Колокс",
+  "engName": "Coloxus",
+  "cr": 12,
+  "description": "Это существо было бы воплощением элегантности и утончённости, если бы у него не было гротескной мушиной головы и пары подрагивающих насекомьих крыльев.",
+  "exp": 19200,
+  "fullCreatureType": "Хаотичное злое среднее потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Колокс;Демон-муха",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,103 @@
+{
+  "alias": "verminShapeI",
+  "name": "Облик вредителя I",
+  "engName": "Vermin Shape I",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (кусок существа, чью форму вы планируете принять)",
+  "description": "Сотворив это заклинание, вы принимаете облик любого небольшого или среднего существа с типом «вредитель». Если такое существо обычно имеет какую-либо из перечисленных ниже способностей, вы её тоже получаете: лазание 30 футов, полёт 30 футов (средняя маневренность), плавание 30 футов, ночное зрение 60 футов, сумеречное зрение, нюх и выпад. Облик вредителя I не даёт полной невосприимчивости к эффектам, воздействующим на разум, но вы получаете бонус +2 (сопротивляемость) ко всем испытаниям против этих эффектов.\n<dfn>Небольшой вредитель:</dfn> приняв облик небольшого вредителя, вы получаете бонус +2 (размер) к <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и бонус +2 (естественная броня) к КБ.\n<dfn>Средний вредитель:</dfn> приняв облик среднего вредителя, вы получаете бонус +2 (размер) к <a href=\"/ability/strength\" class=\"link\">Силе</a> и бонус +3 (естественная броня) к КБ.",
+  "shortDescription": "Примите форму и некоторые из способностей небольшого или среднего паразита.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": "вы",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": "полиморф",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1765,
+  "alias": "sahkil",
+  "name": "Сакил",
+  "engName": "Sahkil",
+  "cr": null,
+  "description": "Неестественные слияния, насекомоподобные конечности и кровавые фантасмагории изобилуют среди форм сакилов, каждая из которых создана и предназначена наводить ужас.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Сакил",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": [
+    1766,
+    1767
+  ]
+}

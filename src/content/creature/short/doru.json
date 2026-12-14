@@ -1,0 +1,32 @@
+{
+  "id": 1216,
+  "alias": "doru",
+  "name": "Дору",
+  "engName": "Doru",
+  "cr": 2,
+  "description": "Эта лишённая тела, звероподобная голова, покрытая спутанными волосами и изогнутыми рогами, летает по воздуху.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное злое маленькое потустороннее существо (див, злой, экстрапланарный).",
+  "names": "Дору",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 853,
+  "name": "Хвостатый ужас",
+  "alias": "tailTerror",
+  "requirements": "Базовый модификатор атаки +1, <a href=\"/race/kobold\" class=\"link\">кобольд</a>.",
+  "description": "Используйте свой хвост как оружие, научитесь использовать хвостовые насадки.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  }
+}

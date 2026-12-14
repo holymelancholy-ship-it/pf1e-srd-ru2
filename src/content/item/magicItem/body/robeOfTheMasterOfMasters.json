@@ -1,0 +1,19 @@
+{
+  "alias": "robeOfTheMasterOfMasters",
+  "name": "Одеяние Владыки Владык",
+  "engName": "Robe Of The Master Of Masters",
+  "slot": {
+    "name": "Одежда",
+    "alias": "body"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "innerSeaGods",
+    "name": "Inner Sea Gods",
+    "order": 30,
+    "abbreviation": "ISG"
+  }
+}

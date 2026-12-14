@@ -1,0 +1,32 @@
+{
+  "id": 2740,
+  "alias": "koriantu",
+  "name": "Корианту",
+  "engName": "Koriantu",
+  "cr": 12,
+  "description": "Женщина, <a href=\"/race/aasimar\" class=\"link\">аасимар</a> крови азаты (осенённая музой), <a href=\"/class/cleric\" class=\"link\">жрица</a> <a href=\"/god?menu=type_other&scroll=achaekek\" class=\"link\">Ачакека</a> 13.",
+  "exp": 19200,
+  "fullCreatureType": "Принципиальное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>).",
+  "names": "Корианту",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

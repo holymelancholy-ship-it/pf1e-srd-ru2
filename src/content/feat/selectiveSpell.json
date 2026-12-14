@@ -1,0 +1,32 @@
+{
+  "alias": "selectiveSpell",
+  "name": "Избирательное Заклинание",
+  "engName": "Selective spell",
+  "description": "Исключение целей из заклинания с эффектом на область",
+  "requirements": "10 пунктов в навыке <a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a>",
+  "fullDescription": "Вашим союзникам не нужно бояться дружеского огня.",
+  "prerequisites": "10 пунктов в навыке <a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a>.",
+  "benefit": "Когда вы разыгрываете избирательное заклинание с эффектом области и мгновенной продолжительностью, вы можете выбрать количество целей в области, равное модификатору характеристики, используемой для определения бонусных заклинаний того же типа (<a href=\"/ability/charisma\" class=\"link\">Харизма</a> для <a href=\"/class/bard\" class=\"link\">бардов</a>, <a href=\"/class/oracle\" class=\"link\">оракулов</a>, <a href=\"/class/paladin\" class=\"link\">паладинов</a>, <a href=\"/class/sorcerer\" class=\"link\">чародеев</a> и <a href=\"/class/summoner\" class=\"link\">призывателей</a>; <a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> для <a href=\"/class/witch\" class=\"link\">ведьм</a> и <a href=\"/class/wizard\" class=\"link\">волшебников</a>; <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> для <a href=\"/class/cleric\" class=\"link\">жрецов</a>, <a href=\"/class/druid\" class=\"link\">друидов</a>, <a href=\"/class/inquisitor\" class=\"link\">инквизиторов</a> и <a href=\"/class/ranger\" class=\"link\">следопытов</a>). \nЭти цели будут исключены из эффектов вашего заклинания. \nИзбирательное заклинание использует ячейку заклинания на один уровень выше, чем фактический уровень заклинания. Заклинания, у которых нет области действия или мгновенной длительности, не получают выгоды от этого черта.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

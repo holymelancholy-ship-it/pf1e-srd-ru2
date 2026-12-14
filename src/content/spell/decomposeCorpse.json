@@ -1,0 +1,123 @@
+{
+  "alias": "decomposeCorpse",
+  "name": "Разлогающийся Труп",
+  "engName": "Decompose Corpse",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (щепотка сушеной поганки)",
+  "description": "Используя это заклинание, заклинатель быстро разлагает плоть на одном трупе размером с огромный или меньший, оставляя после себя идеально очищенный скелет. Если оно наложено на не скелетную нежить, существо получает -2 штраф за все броски и его класс брони и ЗБМ в течение 1 минуты.",
+  "shortDescription": "Превратите труп в чистый скелет.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один труп или нежить",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное или 1 минута; см. текст",
+  "savingThrow": "Стойкость отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

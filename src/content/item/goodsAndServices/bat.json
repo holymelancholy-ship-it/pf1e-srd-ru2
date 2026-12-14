@@ -1,0 +1,28 @@
+{
+  "alias": "bat",
+  "name": "Летучая Мышь",
+  "engName": "Bat",
+  "equipmentSubType": "Животные И Фамильяры",
+  "cost": 5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти миниатюрные грызуны ведут ночной образ жизни и питаются насекомыми и фруктами. Для навигации они полагаются в первую очередь на звук, а не на зрение. Они отсутствуют только в пустынных и арктических регионах. Некоторые культуры держат дома <a href=\"/bestiary/beast/bat\" class=\"link\">летучих мышей</a> возле городов и деревень, чтобы бороться с насекомыми. Более подробную информацию о <a href=\"/bestiary/beast/bat\" class=\"link\">летучих мышах</a> можно найти на <a href=\"/bestiary/beast/bat\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,36 @@
+{
+  "alias": "snappingTurtleStyle",
+  "name": "Стиль Черепахи",
+  "engName": "Snapping Turtle Style",
+  "description": "Получите +1 бонус щита к КБ, когда хотя бы одна рука свободна",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +1 или <a href=\"/class/monk\" class=\"link\">монах</a> 1-го уровня.",
+  "fullDescription": "Ваш ловкий безоружный стиль позволяет вам защитить свое тело от повреждений.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +1 или <a href=\"/class/monk\" class=\"link\">монах</a> 1-го уровня.",
+  "benefit": "При использовании черты Стиль Черепахи по крайней мере с одной свободной рукой вы получаете бонус +1 щита к КБ.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

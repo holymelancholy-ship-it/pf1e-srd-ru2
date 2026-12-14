@@ -1,0 +1,37 @@
+{
+  "id": 1580,
+  "alias": "nightwave",
+  "name": "Ночная волна",
+  "engName": "Nightwave",
+  "cr": 20,
+  "description": "Огромная, почти до невозможности, эта гладкая, полуночно-чёрная акула поднимается из глубин моря, как нечестивый остров, поднятый с глубин.",
+  "exp": 307200,
+  "fullCreatureType": "Хаотичная злая колоссальная <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=nightshade\" class=\"link\">ночная тень</a>).",
+  "names": "Ночная волна",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

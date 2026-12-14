@@ -1,0 +1,82 @@
+{
+  "alias": "animalTrance",
+  "name": "Звериный транс",
+  "engName": "Animal Trance",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Плавными движениями и музыкой (или пением) вы очаровываете животных и волшебных зверей, которые начинают завороженно смотреть на вас и больше ничего не предпринимают. Это заклинание применимо только к существам с Интеллектом 1 или 2. Бросьте 2d6, чтобы определить, сколько именно КЗ существ вы завораживаете. При наличии множества возможных целей заклинание действует сначала на те, что находятся ближе к вам.",
+  "shortDescription": "Завораживает 2d6 КЗ животных.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "животные или волшебные звери с Интеллектом 1 или 2",
+  "area": "",
+  "effect": "",
+  "duration": "концентрация",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум,звук",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Адепт",
+      "alias": "adept",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

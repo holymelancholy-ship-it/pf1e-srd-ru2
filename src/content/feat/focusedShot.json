@@ -1,0 +1,32 @@
+{
+  "alias": "focusedShot",
+  "name": "Сфокусированный Выстрел",
+  "engName": "Focused shot",
+  "description": "Добавьте модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> на броски урона луками или арбалетами",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a>",
+  "fullDescription": "Ваша проницательность и знание анатомии добавляет смертоносность вашим выстрелам.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>, <a href=\"/feat/preciseShot\" class=\"link\">Прицельная стрельба</a>.",
+  "benefit": "В качестве основного действия вы можете атаковать луком или арбалетом и добавить свой модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> к броску урона. Вы должны находиться в пределах 30 футов от цели, чтобы нанести этот дополнительный урон. Существа, невосприимчивые к критическим ударам и скрытным атакам, невосприимчивы к дополнительному урону.",
+  "normal": "",
+  "special": "Начиная со 2-го уровня, <a href=\"/class/ranger\" class=\"link\">следопыт</a> со стилем ведения стрельбы из лука может выбрать <a href=\"/feat/focusedShot\" class=\"link\">Сфокусированный Выстрел</a> в качестве черты боевого стиля. ",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

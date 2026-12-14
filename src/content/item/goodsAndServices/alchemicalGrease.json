@@ -1,0 +1,28 @@
+{
+  "alias": "alchemicalGrease",
+  "name": "Алхимическая Смазка",
+  "engName": "Alchemical Grease",
+  "equipmentSubType": null,
+  "cost": 5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": 15,
+  "description": "В каждом горшке этой гладкой черной слизи достаточно содержимого, чтобы покрыть одного Среднего или двух Маленьких существ. Если вы покроете себя алхимической смазкой, вы получите +5 алхимического бонуса на проверки <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a>, на проверки боевого маневра, выполненные, чтобы избежать захвата, и на вашу ЗБМ, чтобы избежать захвата; это длится 4 часа или пока не смоете.",
+  "type": {
+    "name": "Алхимические Средства",
+    "alias": "alchemicalRemedies",
+    "description": "Алхимические средства - это вещества, используемые для преодоления негативного состояния или защиты от определенного вида атак. Вы используете большинство лекарств, выпивая их или нанося их на кожу или одежду. Все эти вещества могут быть изготовлены персонажем с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

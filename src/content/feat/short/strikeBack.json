@@ -1,0 +1,20 @@
+{
+  "id": 96,
+  "name": "Ответный удар",
+  "alias": "strikeBack",
+  "requirements": "БМА +11",
+  "description": "Вы можете атаковать врагов, бьющих из-за пределов вашейзоны досягаемости",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

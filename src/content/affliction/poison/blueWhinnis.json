@@ -1,0 +1,31 @@
+{
+  "alias": "blueWhinnis",
+  "name": "Синие уинни",
+  "engName": "Blue whinnis",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 14",
+  "onset": null,
+  "frequency": "1/раунд до 2 раундов",
+  "effect": null,
+  "initialEffect": "1 пункт урона <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>",
+  "secondaryEffect": "потеря сознания на 1d3 часа",
+  "cure": "1 испытание",
+  "cost": 120,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

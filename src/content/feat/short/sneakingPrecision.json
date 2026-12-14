@@ -1,0 +1,20 @@
+{
+  "id": 687,
+  "name": "Подлая Точность",
+  "alias": "sneakingPrecision",
+  "requirements": "Атака исподтишка +<a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a>, <a href=\"/feat/criticalFocus\" class=\"link\">Критическая Точность</a>, любая критическая черта, БМА +9.",
+  "description": "При второй скрытой атаке в раунде вы можете применить критическую черту",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

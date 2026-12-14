@@ -1,0 +1,37 @@
+{
+  "id": 2268,
+  "alias": "fungusQueen",
+  "name": "Грибная королева",
+  "engName": "Fungus Queen",
+  "cr": 9,
+  "description": "У этого жуткого существа верхняя часть тела красивой бледно-зелёной женщины, а нижняя часть её тела представляет собой пульсирующий гриб.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Грибная королева",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

@@ -1,0 +1,37 @@
+{
+  "alias": "battleaxe",
+  "name": "Боевой топор",
+  "engName": "Battleaxe",
+  "type": "Р",
+  "cost": 10,
+  "damageS": "1d6",
+  "damageM": "1d8",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 6,
+  "special": null,
+  "description": "Вы можете сражаться им, как будто оружием в обеих руках, но в этом случае вы несете все обычные штрафы атаки, связанные с боем оружием в обеих руках, как будто вы деретесь одноручным оружием и легким оружием.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

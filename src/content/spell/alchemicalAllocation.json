@@ -1,0 +1,63 @@
+{
+  "alias": "alchemicalAllocation",
+  "name": "Алхимическое распределение",
+  "engName": "Alchemical Allocation",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Этот экстракт наделяет ваш рот слабой магической аурой. После использования этого экстракта, если в следующем раунде вы выпиваете зелье или эликсир, вы можете выплюнуть его обратно в сосуд в качестве свободного действия. Вы получаете все преимущества данного зелья или эликсира, но при этом оно не тратится. При использовании этого экстракта, вы можете получить преимущества только одного зелья или эликсира.",
+  "shortDescription": "Вы получаете пользу от зелья, не употребляя его.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Радужная стена",
+  "alias": "prismaticWall",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Создает цветную стену с целым спектром эффектов.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

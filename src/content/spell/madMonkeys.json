@@ -1,0 +1,98 @@
+{
+  "alias": "madMonkeys",
+  "name": "Сумасшедшие Обезьяны",
+  "engName": "Mad Monkeys",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, СФ",
+  "description": "Вы вызываете стаю визгливых озорных обезьян. Стая понимает и подчиняется вашим приказам и имеет статистику обезьяньей стаи. Существа, не прошедшие испытания против атаки безумных обезьян, являются глухими на 1 минуту, а также получают тошноту. Обезьяны предпринимают попытку боевых маневров разоружения или кражи каждый ход как свободное действие против любого существа, которое начинает свой ход в стае, используя ваш уровень заклинателя плюс ваш бонус чтения заклинаний (<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> для <a href=\"/class/wizard\" class=\"link\">волшебников</a>; <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> для <a href=\"/class/druid\" class=\"link\">друидов</a>; <a href=\"/ability/charisma\" class=\"link\">Харизма</a> для <a href=\"/class/bard\" class=\"link\">бардов</a>, <a href=\"/class/sorcerer\" class=\"link\">чародеев</a>, и <a href=\"/class/summoner\" class=\"link\">призывателей</a>) для своего МБМ. Для извлечения предмета у обезьян требуется успешная попытка разоружения или кражи МБМ + 10. Предмет, украденный обезьянами, получает урон стаи каждый раунд, которым обладает предмет.",
+  "shortDescription": "Призвать стаю озорных мартышек",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "стая обезьян",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "призывание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

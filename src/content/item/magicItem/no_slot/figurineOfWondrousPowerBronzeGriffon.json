@@ -1,0 +1,16 @@
+{
+  "alias": "figurineOfWondrousPowerBronzeGriffon",
+  "name": "Чудесная статуэтка, бронзовый грифон",
+  "engName": "Figurine of wondrous power, bronze griffon",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

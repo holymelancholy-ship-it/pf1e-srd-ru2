@@ -1,0 +1,32 @@
+{
+  "id": 1646,
+  "alias": "cerberi",
+  "name": "Цербер",
+  "engName": "Cerberi",
+  "cr": 6,
+  "description": "Каждая полоска шкуры этой трёхголовой гончей была содрана, оставив открытыми влажные жилы и выпирающие сухожилия.",
+  "exp": 2400,
+  "fullCreatureType": "Принципиальное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=lawful\" class=\"link\">принципиальный</a>)",
+  "names": "Цербер",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

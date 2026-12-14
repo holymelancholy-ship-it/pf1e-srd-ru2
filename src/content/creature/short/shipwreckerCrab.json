@@ -1,0 +1,32 @@
+{
+  "id": 536,
+  "alias": "shipwreckerCrab",
+  "name": "Краб-кораблекрушитель",
+  "engName": "Shipwrecker crab",
+  "cr": 13,
+  "description": "Клешни размером с гребную лодку преобладают над фигурой этого массивного краба. Ракушки и морская трава цепляются за толстый панцирь существа.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральный колоссольный вредитель (подводный).",
+  "names": "Краб-кораблекрушитель",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

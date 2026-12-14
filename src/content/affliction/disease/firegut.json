@@ -1,0 +1,35 @@
+{
+  "alias": "firegut",
+  "name": "Горящие кишки",
+  "engName": "Firegut",
+  "typeDescription": "",
+  "save": "Стойкости СЛ 17",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "Цель ошеломлена",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "3 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Дыхание",
+      "alias": "inhaled"
+    },
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  }
+}

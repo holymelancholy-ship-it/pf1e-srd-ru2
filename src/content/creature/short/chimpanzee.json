@@ -1,0 +1,32 @@
+{
+  "id": 671,
+  "alias": "chimpanzee",
+  "name": "Шимпанзе",
+  "engName": "Chimpanzee",
+  "cr": 1,
+  "description": "Крупный примат приближается, опираясь на руки, а его глаза, скрытые под надбровными дугами, высматривают опасность.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Шимпанзе",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

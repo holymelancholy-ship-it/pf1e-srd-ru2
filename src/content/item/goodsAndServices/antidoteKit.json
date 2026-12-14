@@ -1,0 +1,28 @@
+{
+  "alias": "antidoteKit",
+  "name": "Набор Противоядия",
+  "engName": "Antidote Kit",
+  "equipmentSubType": null,
+  "cost": 100,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 3,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эта небольшая коробка содержит широкий спектр средств и методов лечения не только от конкретных ядовитых веществ, но и от самых обычных способов их доставки, включая такие вещи, как слабительные средства для устранения проглоченных токсинов. Предоставляет +3 ситуативный бонус на проверки <a href=\"/skill/heal\" class=\"link\">Лечение</a> яда. Набора противоядия хватает на 10 применений.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

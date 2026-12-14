@@ -1,0 +1,32 @@
+{
+  "id": 1409,
+  "alias": "camel",
+  "name": "Верблюд",
+  "engName": "Camel",
+  "cr": 1,
+  "description": "На этом одногорбом верблюде с несколько раздраженным видом надета уздечка и седло.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Верблюд",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

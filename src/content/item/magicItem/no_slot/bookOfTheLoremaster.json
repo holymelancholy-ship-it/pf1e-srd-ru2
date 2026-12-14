@@ -1,0 +1,16 @@
+{
+  "alias": "bookOfTheLoremaster",
+  "name": "Книга Хранителя Знаний",
+  "engName": "Book of the loremaster",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

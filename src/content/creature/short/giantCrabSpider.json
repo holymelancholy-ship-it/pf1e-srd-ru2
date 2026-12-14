@@ -1,0 +1,32 @@
+{
+  "id": 644,
+  "alias": "giantCrabSpider",
+  "name": "Гигантский крабовый паук",
+  "engName": "Giant crab spider",
+  "cr": 0.5,
+  "description": "Ноги этого бледно-жёлтого паука выступают с обеих сторон, что придает ему очень характерную стойку. Эта тварь размером с большую собаку.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральный небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>.",
+  "names": "Гигантский крабовый паук",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

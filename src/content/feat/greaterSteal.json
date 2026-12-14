@@ -1,0 +1,40 @@
+{
+  "alias": "greaterSteal",
+  "name": "Кража++",
+  "engName": "Greater Steal",
+  "description": "Вы хорошо приноровились снимать предметы с противников в разгаре битвы.",
+  "requirements": "Инт 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>, <a href=\"/feat/improvedSteal\" class=\"link\">Кража+</a>, БМА +6.",
+  "fullDescription": "Вы хорошо приноровились снимать предметы с противников в разгаре битвы.",
+  "prerequisites": "Инт 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>, <a href=\"/feat/improvedSteal\" class=\"link\">Кража+</a>, БМА +6.",
+  "benefit": "Вы получаете бонус +2 на проверки кражи предмета у противника. Этот бонус складывается с бонусом от черты <a href=\"/feat/improvedSteal\" class=\"link\">Кража+</a>. Если вы успешно украли в бою предмет у противника, то он не заметит пропажи, пока не закончится бой или пока он не попытается воспользоваться пропавшим предметом.",
+  "normal": "Существа автоматически замечают, что у них забрали предмет маневром кража.",
+  "special": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Кража+",
+    "alias": "improvedSteal"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "veryfnnice",
+      "alias": "https://vk.com/veryfnnice",
+      "isMain": true
+    },
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

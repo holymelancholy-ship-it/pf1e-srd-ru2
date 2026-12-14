@@ -1,0 +1,87 @@
+{
+  "alias": "thunderstomp",
+  "name": "Громовой топот",
+  "engName": "Thunderstomp",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы топаете ногой или ударяете своим оружием о землю или пол, создавая волну силы, которую вы можете использовать, чтобы сбить с ног существо. Совершите проверку боевого маневра, чтобы сбить цель с ног, но вместо базового бонуса атаки вы можете использовать свой уровень заклинателя, а вместо модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> вы можете использовать модификатор колдовской характеристики (<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> для <a href=\"/class/magus\" class=\"link\">колдунов</a> и <a href=\"/class/wizard\" class=\"link\">волшебников</a>; <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> для <a href=\"/class/druid\" class=\"link\">друидов</a> и <a href=\"/class/ranger\" class=\"link\">следопытов</a>; <a href=\"/ability/charisma\" class=\"link\">Харизма</a> для <a href=\"/class/bloodrager\" class=\"link\">кровавой ярости</a> и <a href=\"/class/sorcerer\" class=\"link\">чародеев</a>). Эта попытка сбить с ног не вызывает внеочередной атаки. Это заклинание не действует, если вы не можете достичь земли или пола, или если ваша цель не касается земли или пола.",
+  "shortDescription": "Сбейте с ног одно существо в пределах досягаемости.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "земля",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

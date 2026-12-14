@@ -1,0 +1,20 @@
+{
+  "id": 652,
+  "name": "Метательный Заряд+",
+  "alias": "improvedChargingHurler",
+  "requirements": "<a href=\"/feat/chargingHurler\" class=\"link\">Метательный Заряд</a>, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>.",
+  "description": "Ваша цель может быть на любом расстоянии",
+  "parentFeatId": 651,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

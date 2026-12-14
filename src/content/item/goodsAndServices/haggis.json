@@ -1,0 +1,28 @@
+{
+  "alias": "haggis",
+  "name": "Хаггис",
+  "engName": "Haggis",
+  "equipmentSubType": null,
+  "cost": 0.1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1.5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Это блюдо представляет собой мясной пудинг из овечьих органов (в основном сердца, печени и легких), измельченных с луком, овсом, жиром, специями и солью, завернутых в овечий желудок и приготовленных на медленном огне. Хотя его ингредиенты обескураживают осторожных едоков, любители хаггиса считают его сытным блюдом с прекрасной текстурой. Обычно его подают с репой, картофелем и виски.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

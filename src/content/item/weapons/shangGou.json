@@ -1,0 +1,37 @@
+{
+  "alias": "shangGou",
+  "name": "Шанг Гоу",
+  "engName": "Shang Gou",
+  "type": "Р",
+  "cost": 6,
+  "damageS": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "damageM": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "разоружающее или сбивающее, монашеское",
+  "description": "Выкованные попарно, эти твердые металлические лезвия заканчиваются изогнутыми крючками, а защитные ограждения вбиты в обращенные наружу заостренные полумесяцы. И полумесяц, и кончик рукояти заточены для боя. Их можно использовать как одиночное оружие или как парное оружие.\nОсобенность разоружения это оружие приобретает при индивидуальном использовании. Пара шангоу также может быть превращена в одно полуторное оружие, чтобы получить особую особенность сбивание с ног.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

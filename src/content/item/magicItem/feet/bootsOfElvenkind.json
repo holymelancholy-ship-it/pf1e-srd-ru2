@@ -1,0 +1,19 @@
+{
+  "alias": "bootsOfElvenkind",
+  "name": "Эльфийские сапоги",
+  "engName": "Boots of elvenkind",
+  "slot": {
+    "name": "Ноги",
+    "alias": "feet"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

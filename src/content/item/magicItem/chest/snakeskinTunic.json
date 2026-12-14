@@ -1,0 +1,19 @@
+{
+  "alias": "snakeskinTunic",
+  "name": "Туника из змеиной кожи",
+  "engName": "Snakeskin tunic",
+  "slot": {
+    "name": "Торс",
+    "alias": "chest"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

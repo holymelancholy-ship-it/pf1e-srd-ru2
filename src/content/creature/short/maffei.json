@@ -1,0 +1,32 @@
+{
+  "id": 1072,
+  "alias": "maffei",
+  "name": "Маффей",
+  "engName": "Maffei",
+  "cr": 5,
+  "description": "",
+  "exp": 1600,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/beast/shae\" class=\"link\">шей</a>, <a href=\"/class/rogue\" class=\"link\">плут</a> 2. Нейтральное среднее потустороннее существо (экстрапланарный).",
+  "names": "Маффей",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

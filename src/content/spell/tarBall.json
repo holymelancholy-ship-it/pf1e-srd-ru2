@@ -1,0 +1,63 @@
+{
+  "alias": "tarBall",
+  "name": "Смоляной Шар",
+  "engName": "Tar Ball",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (крошечный шарик битума)",
+  "description": "Вы создаете липкий шар из горящей смолы, который вы можете швырнуть в своих врагов в качестве атаки дальнего боя. Если Смоляной Шар наносит удар, он наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов урона от огня + ваш модификатор <a href=\"/ability/strength\" class=\"link\">Силы</a> и брызгает на цель горячей липкой смолой. Шар наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов урона от огня каждый раунд на ходу существа в течение следующих <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов и дает цели штраф -2 к <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> в течение этой продолжительности. При желании, цель может использовать действие полного хода, чтобы попытаться погасить или охладить смолу до получения этого дополнительного урона. Для тушения или охлаждения смолы требуется СЛ 15 Реакции или не менее 1 галлона негорючей жидкости. Катание по земле дает цели +2 бонус на испытание. Прыжок в озеро или волшебное охлаждение цели автоматически прекращает эффект.",
+  "shortDescription": "Сжигание смолы наносит урон цели и штрафует ее <a href=\"/ability/dexterity\" class=\"link\">Лвк</a>.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "дальняя атака",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

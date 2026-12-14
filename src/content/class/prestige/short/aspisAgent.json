@@ -1,0 +1,11 @@
+{
+  "alias": "aspisAgent",
+  "name": "Агент Аспидов",
+  "description": "Агенты Аспидов - главные инструменты в достижении целей Консорциума Аспидов по контролю над всем Внутренним Морем.",
+  "book": {
+    "alias": "adventurersGuide",
+    "name": "Adventurer's Guide",
+    "order": 0,
+    "abbreviation": "AG"
+  }
+}

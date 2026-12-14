@@ -1,0 +1,77 @@
+{
+  "alias": "searingLight",
+  "name": "Палящий свет",
+  "engName": "Searing Light",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы выпускаете из своей ладони луч, подобный солнечному. Если вы попали в кого-то дистанционной атакой касанием, ваша цель получает 1d8 урона за 2 УЗ (максимум 5d8). Нежить получает 1d6 урона за единицу УЗ (максимум 10d6), а если она особенно уязвима к яркому свету - то 1d8 урона за единицу УЗ (максимум 10d8). Конструкция или неодушевленный предмет получают всего 1d6 урона за 2 УЗ (максимум 5d6).",
+  "shortDescription": "Луч, наносящий 1d8/2 УЗ урона (нежить получает больше урона).",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "",
+  "area": "",
+  "effect": "луч",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

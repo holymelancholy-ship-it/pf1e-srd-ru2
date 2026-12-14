@@ -1,0 +1,37 @@
+{
+  "id": 1237,
+  "alias": "chaosBeast",
+  "name": "Зверь хаоса",
+  "engName": "Chaos Beast",
+  "cr": 7,
+  "description": "Это создание представляет собой ужасную массу шипастых щупалец, горящих глаз и скрежащих зубов; всё это постоянно скручивается и принимает новые формы.",
+  "exp": 3200,
+  "fullCreatureType": "Хаотичное нейтральное среднее потустороннее существо (хаотичное, экстрапланарное).",
+  "names": "Зверь хаоса",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "knightPennonHonor",
+  "name": "Рыцарский Стяг (честь)",
+  "engName": "Knight's pennon (honor)",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

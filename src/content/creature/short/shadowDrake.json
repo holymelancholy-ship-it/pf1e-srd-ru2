@@ -1,0 +1,37 @@
+{
+  "id": 2636,
+  "alias": "shadowDrake",
+  "name": "Теневой дрейк",
+  "engName": "Shadow Drake",
+  "cr": 2,
+  "description": "У этого маленького чёрного драконоподобного существа угольно-чёрная чешуя и тёмные крылья.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичный злой маленький <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=cold\" class=\"link\">холодный</a>).",
+  "names": "Теневой дрейк",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

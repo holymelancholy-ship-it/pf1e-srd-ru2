@@ -1,0 +1,16 @@
+{
+  "alias": "tangleBolt",
+  "name": "Связывающий Болт",
+  "engName": "Tangle bolt",
+  "slot": null,
+  "type": {
+    "name": "Оружие дальнего боя",
+    "alias": "rangeWeapon"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

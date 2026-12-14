@@ -1,0 +1,168 @@
+{
+  "name": "Адепт",
+  "alignment": "Любое",
+  "hitDie": 6,
+  "skillRanksPerLevel": 2,
+  "tableFeatures": "<div class=\"tableBlock\">\n    <div class=\"tableHeader\">Адепт<a href=\"#\" class=\"changeFraction\">показать дробные бонусы</a></div>\n    <table class=\"fullPageTable commonTable\">\n        <thead>\n            <tr>\n                <td rowspan=\"2\">Уровень</td>\n                <td rowspan=\"2\">БМА</td>\n                <td rowspan=\"2\">Стойкость</td>\n                <td rowspan=\"2\">Реакция</td>\n                <td rowspan=\"2\">Воля</td>\n                <td rowspan=\"2\">Прочее</td>\n                <td colspan=\"6\">Заклинания в день (по кругам)</td>\n            </tr>\n            <tr>\n                <td>0</td>\n                <td>1</td>\n                <td>2</td>\n                <td>3</td>\n                <td>4</td>\n                <td>5</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>1</td>\n                <td>+0<span class=\"fraction hidden\">,5</span></td>\n                <td>+0<span class=\"fraction hidden\">,33</span></td>\n                <td>+0<span class=\"fraction hidden\">,33</span></td>\n                <td>+2<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>3</td>\n                <td>1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>2</td>\n                <td>+1</td>\n                <td>+0<span class=\"fraction hidden\">,66</span></td>\n                <td>+0<span class=\"fraction hidden\">,66</span></td>\n                <td>+3</td>\n                <td>Призыв фамильяра</td>\n                <td>3</td>\n                <td>1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>3</td>\n                <td>+1<span class=\"fraction hidden\">,5</span></td>\n                <td>+1</td>\n                <td>+1</td>\n                <td>+3<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>3</td>\n                <td>2</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>4</td>\n                <td>+2</td>\n                <td>+1<span class=\"fraction hidden\">,33</span></td>\n                <td>+1<span class=\"fraction hidden\">,33</span></td>\n                <td>+4</td>\n                <td></td>\n                <td>3</td>\n                <td>2</td>\n                <td>0</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>5</td>\n                <td>+2<span class=\"fraction hidden\">,5</span></td>\n                <td>+1<span class=\"fraction hidden\">,66</span></td>\n                <td>+1<span class=\"fraction hidden\">,66</span></td>\n                <td>+4<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>3</td>\n                <td>2</td>\n                <td>1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>6</td>\n                <td>+3</td>\n                <td>+2</td>\n                <td>+2</td>\n                <td>+5</td>\n                <td></td>\n                <td>3</td>\n                <td>2</td>\n                <td>1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>7</td>\n                <td>+3<span class=\"fraction hidden\">,5</span></td>\n                <td>+2<span class=\"fraction hidden\">,33</span></td>\n                <td>+2<span class=\"fraction hidden\">,33</span></td>\n                <td>+5<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>8</td>\n                <td>+4</td>\n                <td>+2<span class=\"fraction hidden\">,66</span></td>\n                <td>+2<span class=\"fraction hidden\">,66</span></td>\n                <td>+6</td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>0</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>9</td>\n                <td>+4<span class=\"fraction hidden\">,5</span></td>\n                <td>+3</td>\n                <td>+3</td>\n                <td>+6<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>1</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>10</td>\n                <td>+5</td>\n                <td>+3<span class=\"fraction hidden\">,33</span></td>\n                <td>+3<span class=\"fraction hidden\">,33</span></td>\n                <td>+7</td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>1</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>11</td>\n                <td>+5<span class=\"fraction hidden\">,5</span></td>\n                <td>+3<span class=\"fraction hidden\">,66</span></td>\n\n                <td>+3<span class=\"fraction hidden\">,66</span></td>\n                <td>+7<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>12</td>\n                <td>+6/+1</td>\n                <td>+4</td>\n                <td>+4</td>\n                <td>+8</td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>0</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>13</td>\n                <td>+6<span class=\"fraction hidden\">,5</span>/+1<span class=\"fraction hidden\">,5</span></td>\n                <td>+4<span class=\"fraction hidden\">,33</span></td>\n                <td>+4<span class=\"fraction hidden\">,33</span></td>\n                <td>+8<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>1</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>14</td>\n                <td>+7/+2</td>\n                <td>+4<span class=\"fraction hidden\">,66</span></td>\n                <td>+4<span class=\"fraction hidden\">,66</span></td>\n                <td>+9</td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>1</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>15</td>\n                <td>+7<span class=\"fraction hidden\">,5</span>/+2<span class=\"fraction hidden\">,5</span></td>\n                <td>+5</td>\n                <td>+5</td>\n                <td>+9<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>16</td>\n                <td>+8/+3</td>\n                <td>+5<span class=\"fraction hidden\">,33</span></td>\n                <td>+5<span class=\"fraction hidden\">,33</span></td>\n                <td>+10</td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>0</td>\n            </tr>\n            <tr>\n                <td>17</td>\n                <td>+8<span class=\"fraction hidden\">,5</span>/+3<span class=\"fraction hidden\">,5</span></td>\n                <td>+5<span class=\"fraction hidden\">,66</span></td>\n                <td>+5<span class=\"fraction hidden\">,66</span></td>\n                <td>+10<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>1</td>\n            </tr>\n            <tr>\n                <td>18</td>\n                <td>+9/+4</td>\n                <td>+6</td>\n                <td>+6</td>\n                <td>+11</td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n                <td>1</td>\n            </tr>\n            <tr>\n                <td>19</td>\n                <td>+9<span class=\"fraction hidden\">,5</span>/+4<span class=\"fraction hidden\">,5</span></td>\n                <td>+6<span class=\"fraction hidden\">,33</span></td>\n                <td>+6<span class=\"fraction hidden\">,33</span></td>\n                <td>+11<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n            </tr>\n            <tr>\n                <td>20</td>\n                <td>+10/+5</td>\n                <td>+6<span class=\"fraction hidden\">,66</span></td>\n                <td>+6<span class=\"fraction hidden\">,66</span></td>\n                <td>+12</td>\n                <td></td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>3</td>\n                <td>2</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "tableSpellCount": "",
+  "features": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Адепты умеют обращаться с любым простым оружием, но не умеют пользоваться доспехами и щитами.</p>\n<p class=\"indent\"><b>Заклинания:</b> Адепт может творить сакральные заклинания, входящие в <a href=\"/spell/list/adept\">список</a>. Как и жрец, адепт должен предварительно подготовить выбранные заклинания, однако, в отличие от жреца, он не может спонтанно заменять их заклинаниями исцеления и нанесения ранений.</p>\n<p class=\"indent\">Чтобы подготовить или сотворить заклинание, адепт должен обладать Мудростью не ниже (10 + круг заклинания). СЛ испытаний против заклинаний адепта равна (10 + круг заклинания + модификатор Мудрости адепта).</p>\n<p class=\"indent\">Адепты, в отличие от волшебников, не черпают свои заклинания из книг и свитков - они вообще не изучают заклинаний как таковых. Для адепта каждое заклинание, которое он творит, есть знак божественного благоволения, ответ на искреннюю молитву и прямое следствие твердости его религиозных убеждений.</p>\n<p class=\"indent\">Каждый адепт раз в день должен найти место, где на протяжении часа он сможет спокойно предаваться молитвам и медитациям - только так он пополняет свой запас подготовленных заклинаний (простого отдыха и крепкого сна здесь недостаточно).</p>\n<p class=\"indent\">Как и другие заклинатели, адепт может творить лишь ограниченное количество заклинаний в день, определяемое согласно таблице «Адепт».</p>\n<p class=\"indent\">Кроме того, адепт получает возможность подготавливать и творить дополнительные заклинания, если его Мудрость достаточно высока.</p>\n<p class=\"indent\">Если в таблице указано 0 заклинаний того или иного круга, он получает только те заклинания, которые обеспечивает ему его высокая Мудрость.</p>\n<p class=\"indent\">У каждого адепта должен быть при себе тот или иной символ религии - в зависимости от магической традиции, приверженцем которой он является.</p>\n<p class=\"indent\"><b>Призыв фамильяра:</b> На 2 уровне адепт может завести себе фамильяра.</p>\n<p class=\"indent\">Эта способность работает так же, как классовая особенность волшебника мистическая связь.</p>",
+  "skills": [
+    {
+      "name": "Выживание",
+      "alias": "survival",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Дрессировка",
+      "alias": "handleAnimal",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (высший свет)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (география)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (инженерное дело)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (история)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (краеведение)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (магия)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (планы)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (подземелья)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (природа)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (религия)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Колдовство",
+      "alias": "spellcraft",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Лечение",
+      "alias": "heal",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Профессия",
+      "alias": "profession",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

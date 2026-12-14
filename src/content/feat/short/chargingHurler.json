@@ -1,0 +1,20 @@
+{
+  "id": 651,
+  "name": "Метательный Заряд",
+  "alias": "chargingHurler",
+  "requirements": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>.",
+  "description": "Можете использовать правила атаки с разбега для атаки метательным оружием",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

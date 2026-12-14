@@ -1,0 +1,32 @@
+{
+  "id": 330,
+  "alias": "bulette",
+  "name": "Булей",
+  "engName": "Bulette",
+  "cr": 7,
+  "description": "Это бронированное чудовище широко раскрывает зубастую пасть и поднимает спинную пластину, напоминающую акулий плавник.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральный огромный волшебный зверь.",
+  "names": "Булей",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

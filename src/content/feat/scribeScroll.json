@@ -1,0 +1,26 @@
+{
+  "alias": "scribeScroll",
+  "name": "Написание свитков",
+  "engName": null,
+  "description": "Позволяет создавать волшебные свитки",
+  "requirements": "УЗ 1",
+  "fullDescription": "Вы можете создавать <a href=\"/magicItems/scrolls\" class=\"link\">волшебные свитки</a>.",
+  "prerequisites": "УЗ 1.",
+  "benefit": "Вы можете создавать <a href=\"/magicItems/scrolls\" class=\"link\">свитки</a>, вкладывая в них известные вам заклинания. Написание свитка занимает 2 часа, если его цена 250 зм или меньше; в прочих случаях оно занимает 1 день за каждые 1 ООО зм цены. При написании свитка вы применяете материалы, стоящие половину его цены. Подробности смотрите в <a href=\"/magicItems/magicItemCreation\" class=\"link\">правилах создания волшебных предметов</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

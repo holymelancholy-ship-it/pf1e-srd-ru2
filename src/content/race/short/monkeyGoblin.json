@@ -1,0 +1,10 @@
+{
+  "alias": "monkeyGoblin",
+  "name": "Обезьяна-гоблин",
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 0,
+    "abbreviation": "B6"
+  }
+}

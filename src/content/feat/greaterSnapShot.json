@@ -1,0 +1,35 @@
+{
+  "alias": "greaterSnapShot",
+  "name": "Выстрел Навскидку++",
+  "engName": "Greater Snap Shot",
+  "description": "Получите бонус к урону и критическому подтверждению при использовании оружия дальнего боя",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 17, <a href=\"/feat/improvedSnapShot\" class=\"link\">Выстрел Навскидку+</a>, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый Выстрел</a>, <a href=\"/feat/snapShot\" class=\"link\">Выстрел Навскидку</a>, БМА +12.",
+  "fullDescription": "Вы можете целится в любую брешь в защите вашего врага и с еще большей дистанции.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 17, <a href=\"/feat/improvedSnapShot\" class=\"link\">Выстрел Навскидку+</a>, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый Выстрел</a>, <a href=\"/feat/snapShot\" class=\"link\">Выстрел Навскидку</a>, БМА +12.",
+  "benefit": "Всякий раз, когда вы совершаете внеочередную атаку с использованием оружия дальнего боя и наносите удар, вы получаете бонус +2 к броску урона и бонус +2 к броскам, чтобы подтвердить критический удар этой атакой. Эти бонусы увеличиваются до +4, когда у вас есть БМА +16, и до +6, когда у вас БМА +20.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Выстрел Навскидку+",
+    "alias": "improvedSnapShot"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

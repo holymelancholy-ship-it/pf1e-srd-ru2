@@ -1,0 +1,26 @@
+{
+  "alias": "stripedToadstoolPoison",
+  "name": "Яд полосатой поганки",
+  "engName": "Striped Toadstool Poison",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 11",
+  "onset": "10 минут",
+  "frequency": "1/минута до 4 минут",
+  "effect": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> урона <a href=\"/ability/wisdom\" class=\"link\">Мдр</a>, 1 урон <a href=\"/ability/intelligence\" class=\"link\">Инт</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": 180,
+  "description": null,
+  "mainType": {
+    "name": "Пища",
+    "alias": "ingested"
+  },
+  "secondaryTypes": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  }
+}

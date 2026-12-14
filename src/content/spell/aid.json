@@ -1,0 +1,107 @@
+{
+  "alias": "aid",
+  "name": "Помощь",
+  "engName": "Aid",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Помощь дает существу, которого вы коснулись, +1 к атакам и испытаниям против ужаса. Оно также получает d8 + ваш УЗ временных П3 (до максимума в 1d8+10 временных ПЗ на 10 уровне заклинателя).",
+  "shortDescription": "+1 к атакам и испытаниям ужасом, 1d8 временных ПЗ +1/У3 (макс. +10).",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно живое существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 2,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Адепт",
+      "alias": "adept",
+      "level": 2
+    },
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

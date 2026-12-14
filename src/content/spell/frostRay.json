@@ -1,0 +1,83 @@
+{
+  "alias": "frostRay",
+  "name": "Ледяной луч",
+  "engName": "Ray of Frost",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "С вашего пальца срывается ледяной луч; вам надо попасть им в цель, совершив дистанционную атаку касанием. При попадании луч наносит 1d3 урона холодом.",
+  "shortDescription": "Испускает луч, наносящий 1d3 урона холодом.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "",
+  "area": "",
+  "effect": "луч",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "холод",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 0
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 0
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 0
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "water",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "wuXingWater",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

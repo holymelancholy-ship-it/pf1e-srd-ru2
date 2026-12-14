@@ -1,0 +1,20 @@
+{
+  "id": 224,
+  "name": "Дотошный Прорицатель",
+  "alias": "divinerDelving",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/divination\" class=\"link\">прорицание</a>)",
+  "description": "+2 к проверкам уровеня заклинателя с заклинаниями прорицания",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

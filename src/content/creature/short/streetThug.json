@@ -1,0 +1,32 @@
+{
+  "id": 1314,
+  "alias": "streetThug",
+  "name": "Уличный Головорез",
+  "engName": "Street Thug",
+  "cr": 1,
+  "description": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 1/<a href=\"/class/rogue\" class=\"link\">плут</a> 1. Нейтральный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "exp": 400,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 1/<a href=\"/class/rogue\" class=\"link\">плут</a> 1. Нейтральный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Уличный Головорез",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

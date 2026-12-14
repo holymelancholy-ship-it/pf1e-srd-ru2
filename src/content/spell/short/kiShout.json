@@ -1,0 +1,54 @@
+{
+  "name": "Ци Вопль",
+  "alias": "kiShout",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Цель получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона звуком/УЗ и шокирована.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

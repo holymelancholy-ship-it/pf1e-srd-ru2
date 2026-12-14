@@ -1,0 +1,92 @@
+{
+  "alias": "hypercognition",
+  "name": "Сверхпознание",
+  "engName": "Hypercognition",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы быстро каталогизируете и сопоставляете все доступные данные о человеке, месте, предмете или событии, вызывая в памяти обрывки воспоминаний и собирая подсказки в логическом и систематическом порядке. Сразу после произнесения заклинания вы можете начать тратить необходимое время на проверку <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>, <a href=\"/skill/linguistics\" class=\"link\">Языкознания</a> для обнаружения подделки или расшифровки скрытого сообщения или проверку <a href=\"/skill/knowledge\" class=\"link\">Знания</a>. Если проверка требует как минимум 3 раунда, вы можете выполнить ее в пять раз быстрее (минимум 1 раунд). Если для проверки потребовалось менее 3 раундов, вы можете выполнить ее мгновенно. В любом случае вы получаете бонус к проницательности при проверке, равный вашему уровню заклинателя (максимальный бонус +10), но этот бонус не может поднять ваш результат выше того, что вы могли бы достичь при естественной 20.",
+  "shortDescription": "Быстро вспомнить все, что вы знаете о предмете.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "см. текст",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

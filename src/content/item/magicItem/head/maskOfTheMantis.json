@@ -1,0 +1,19 @@
+{
+  "alias": "maskOfTheMantis",
+  "name": "Маска Богомола",
+  "engName": "Mask of the Mantis",
+  "slot": {
+    "name": "Голова",
+    "alias": "head"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

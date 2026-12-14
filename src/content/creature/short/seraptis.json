@@ -1,0 +1,34 @@
+{
+  "id": 2724,
+  "alias": "seraptis",
+  "name": "Сераптис",
+  "engName": "Seraptis",
+  "cr": 15,
+  "description": "Плоть этой женщины бледная и липкая, как будто вся кровь из её тела вытекла через клыкастые порезы на четырёх руках.",
+  "exp": 51200,
+  "fullCreatureType": "Хаотичное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (хаотичный, демон, злой, экстрапланарный).",
+  "names": "Сераптис",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

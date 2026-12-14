@@ -1,0 +1,32 @@
+{
+  "id": 2373,
+  "alias": "polarKamadan",
+  "name": "Полярный камадан",
+  "engName": "Polar Kamadan",
+  "cr": 6,
+  "description": "У этого большого леопарда белый мех с чёрными пятнами, как у снежного барса, из плеч растут шесть покрытых мехом змей, шипящих и готовых нанести удар, а на спине видны крылья как у летучей мыши.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Полярный камадан",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

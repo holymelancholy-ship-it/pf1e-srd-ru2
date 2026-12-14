@@ -1,0 +1,20 @@
+{
+  "id": 745,
+  "name": "Удушающий Захват",
+  "alias": "chokehold",
+  "requirements": "<a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +6 или <a href=\"/class/monk\" class=\"link\">монах</a> 5 уровня.",
+  "description": "Можете удерживать схваченного противника на одну категорию больше, чем вы",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

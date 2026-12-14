@@ -1,0 +1,26 @@
+{
+  "alias": "throwAnything",
+  "name": "Универсальный метатель",
+  "engName": null,
+  "description": "Нет штрафов к атаке импровизированным метательным оружием",
+  "requirements": null,
+  "fullDescription": "Вы умеете кидаться чем угодно.",
+  "prerequisites": "",
+  "benefit": "Вы не получаете штрафов на попадание импровизированным дистанционным оружием. Вы получаете бонус +1 (ситуативный) к атакам жидкостным метательным оружием.",
+  "normal": "Атаки импровизированным оружием совершаются со штрафом -4.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

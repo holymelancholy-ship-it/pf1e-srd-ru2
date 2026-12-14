@@ -1,0 +1,20 @@
+{
+  "id": 759,
+  "name": "Прицельный Удар++",
+  "alias": "greaterCalledShot",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedCalledShot\" class=\"link\">Прицельный Удар+</a>, БМА +6",
+  "description": "Вы можете сделать несколько ударов, когда другие могут только один",
+  "parentFeatId": 758,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

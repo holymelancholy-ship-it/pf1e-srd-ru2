@@ -1,0 +1,19 @@
+{
+  "alias": "breastplateOfCommand",
+  "name": "Нагрудник командира",
+  "engName": "Breastplate of command",
+  "slot": {
+    "name": "Броня",
+    "alias": "armor"
+  },
+  "type": {
+    "name": "Доспех",
+    "alias": "armor"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

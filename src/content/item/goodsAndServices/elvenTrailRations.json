@@ -1,0 +1,28 @@
+{
+  "alias": "elvenTrailRations",
+  "name": "Эльфийский Сухой Паек",
+  "engName": "Elven Trail Rations",
+  "equipmentSubType": null,
+  "cost": 2,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": "*",
+  "craftDc": null,
+  "description": "Эльфы предпочитают мягкий хлеб из овса, смешанный с другими злаками, ягодами и орехами и подслащенный медом. Дополняют этот хлеб сухофруктами и орехами. Если вы <a href=\"/race/elf\" class=\"link\">эльф</a>, который не питается ничем, кроме этих сухих пайков, по крайней мере, 1 неделю, вы получаете бонус +2 к проверкам навыков и испытаний, которые получают бонус от черты <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>. Это преимущество длится до тех пор, пока вы не съедите что-нибудь, кроме сухого пайка, или не проведете целый день, не съев дневную норму.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

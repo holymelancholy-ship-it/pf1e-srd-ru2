@@ -1,0 +1,29 @@
+{
+  "name": "Излечение скакуна",
+  "alias": "healMount",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Восстанавливает у скакуна паладина 10 ПЗ/УЗ, лечит от недугов.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

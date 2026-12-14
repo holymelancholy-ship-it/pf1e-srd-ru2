@@ -1,0 +1,72 @@
+{
+  "alias": "powerWordKill",
+  "name": "Слово силы: смерть",
+  "engName": "Power Word Kill",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы произносите слово силы, которое мгновенно убивает одно существо по вашему выбору, даже если оно не может вас слышать. Если у существа в данный момент 101 ПЗ или больше, то заклинание на него не действует.",
+  "shortDescription": "Убивает существо со 100 или менее ПЗ.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо со 100 ПЗ или меньше",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,смерть,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 9
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 9
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 9
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 9
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 9
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

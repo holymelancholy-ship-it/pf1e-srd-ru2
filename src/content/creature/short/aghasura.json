@@ -1,0 +1,37 @@
+{
+  "id": 1612,
+  "alias": "aghasura",
+  "name": "Агасура",
+  "engName": "Aghasura",
+  "cr": 11,
+  "description": "Это огромное существо выглядит как рогатая гремучая змея, за исключением двух мускулистых рук, в каждой из которых по скимитару.",
+  "exp": 12800,
+  "fullCreatureType": "Принципиальное злое огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=asura\" class=\"link\">асура</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=lawful\" class=\"link\">принципиальный</a>)",
+  "names": "Агасура;Ядовитый",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 430,
+  "name": "Награда Благодать",
+  "alias": "rewardOfGrace",
+  "requirements": "Классовая черта Возложение Рук",
+  "description": "С каждым использование возложения рук получите +1 священный бонус к броскам атаки",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

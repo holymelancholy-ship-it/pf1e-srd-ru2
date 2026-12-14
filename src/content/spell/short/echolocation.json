@@ -1,0 +1,79 @@
+{
+  "name": "Эхолокация",
+  "alias": "echolocation",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Дает вам слепое зрение 40 футов.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "ironhide",
+  "name": "Железношкурый",
+  "engName": "Ironhide",
+  "description": "+1 бонус естественной брони к КБ",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13; <a href=\"/race/dwarf\" class=\"link\">дварф</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/orc\" class=\"link\">орк</a>",
+  "fullDescription": "Ваша кожа толще и эластичнее, чем у большинства ваших людей.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13; <a href=\"/race/dwarf\" class=\"link\">дварф</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/orc\" class=\"link\">орк</a>.",
+  "benefit": "Вы получаете +1 бонус естественной брони из-за вашей необычайной жесткой кожи.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

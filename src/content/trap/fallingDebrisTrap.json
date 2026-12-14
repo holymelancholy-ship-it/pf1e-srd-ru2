@@ -1,0 +1,19 @@
+{
+  "alias": "fallingDebrisTrap",
+  "name": "Падающие камни",
+  "engName": "Falling debris trap",
+  "cr": 1,
+  "type": "механическая",
+  "dcPerception": 10,
+  "dcDisableDevice": 15,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "нет",
+  "effect": "атака в ближнем бою +5 (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>, камень); несколько целей (по <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> камня на каждую цель в комнате).",
+  "book": {
+    "alias": "hollowLastHope",
+    "name": "Hollow's Last Hope",
+    "order": 30,
+    "abbreviation": "HLH"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "butAScratch",
+  "name": "Всего лишь царапина",
+  "engName": "But a Scratch",
+  "description": "Деморализуйте врагов, преуменьшая силу удара.",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 13, <a href=\"/skill/bluff\" class=\"link\">Блеф</a> 4 пункта",
+  "fullDescription": "Ваша бравада убеждает врагов, что их самые смертоносные атаки — сущие пустяки, а вы кажетесь почти неуязвимым.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 13, <a href=\"/skill/bluff\" class=\"link\">Блеф</a> 4 пункта.",
+  "benefit": "Когда противник подтверждает критический удар по вам оружием в ближнем бою, вы можете в качестве прерывающего действия пройти особую проверку <a href=\"/skill/bluff\" class=\"link\">Блефа</a> против этого противника. СЛ этой проверки равна СЛ деморализации противника с помощью <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>. В случае успеха атакующий противник <a href=\"/conditions?scroll=shaken\" class=\"link\">потрясён</a> на 1 раунд, как если бы вы успешно деморализовали его с помощью <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>. Превышение СЛ на 5 или более не увеличивает продолжительность <a href=\"/conditions?scroll=shaken\" class=\"link\">потрясения</a>. Если проваливаете особую проверку <a href=\"/skill/bluff\" class=\"link\">Блефа</a> от этой черты, вы можете сделать новую против противников, которые видели, как вы пытались выполнить предыдущую и потерпели неудачу, но получаете суммирующийся штраф -2 на эту и любые последующие проверки <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, предпринятые в сочетании с этой чертой против этих противников в течение 24 часов.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 0,
+    "abbreviation": "UI"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

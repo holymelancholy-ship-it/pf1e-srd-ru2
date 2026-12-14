@@ -1,0 +1,88 @@
+{
+  "alias": "temporaryResurrection",
+  "name": "Временное Воскрешение",
+  "engName": "Temporary Resurrection",
+  "castingTime": "10 минут",
+  "components": "С, Ж, Р (алмазная пыль стоимостью 500 зм)",
+  "description": "Вы возвращаете временную жизнь телу, которое было мертвым менее 48 часов. Заклинание длится 24 часа, после чего цель снова умирает. Цель получает 1 постоянный отрицательный уровень, находясь под воздействием этого заклинания; этот отрицательный уровень исчезает, когда цель умирает или навсегда воскрешается из мертвых (например, с помощью <a href=\"/spell/raiseDead\" class=\"link\">возвращение к жизни</a>). Цель по-прежнему считается мертвым трупом (но не нежитью) для заклинаний, которые оживляют мертвых существ, поэтому <a href=\"/class/cleric\" class=\"link\">жрец</a> может сотворить <a href=\"/spell/raiseDead\" class=\"link\">возвращение к жизни</a> или подобное заклинание на цель, даже когда это заклинание активно. Как только существо было воскрешено с помощью временного воскрешения, это заклинание не может быть использовано на нем снова, пока оно не будет окончательно воскрешено из мертвых.",
+  "shortDescription": "Оживите существо на 24 часа, после чего оно снова умрет.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "мертвое существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "24 часа",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": null,
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

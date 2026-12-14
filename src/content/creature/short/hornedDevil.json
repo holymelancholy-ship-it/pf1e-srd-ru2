@@ -1,0 +1,37 @@
+{
+  "id": 476,
+  "alias": "hornedDevil",
+  "name": "Рогатый дьявол",
+  "engName": "Horned devil",
+  "cr": 16,
+  "description": "Этот крылатый дьявол зловеще ухмыляется, покачивая увенчанной смертоносными рогами головой. Его кожа покрыта шипами, а в руках он держит жуткого вида шипастую цепь.",
+  "exp": 76800,
+  "fullCreatureType": "Принципиальное злое крупное потустороннее существо (дьявол, злой, принципиальный, экстрапланарный).",
+  "names": "Рогатый дьявол;Корнугон;Мальбранш",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

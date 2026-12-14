@@ -1,0 +1,19 @@
+{
+  "alias": "summoningTrap",
+  "name": "Призывающая Ловушка",
+  "engName": "Summoning Trap",
+  "cr": 5,
+  "type": "магическая",
+  "dcPerception": 29,
+  "dcDisableDevice": 29,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "нет",
+  "effect": "если коснуться двери, появятся <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1 <a href=\"/bestiary/beast/earthElementalSmall\" class=\"link\">небольших элементаля земли</a>, как при использовании заклинания <a href=\"/spell/summonMonsterIV\" class=\"link\">призыв чудовища IV</a>. Эти элементали атакуют до тех пор, пока не будут уничтожены или пока не пройдёт 7 раундов, по завершении которых они тут же исчезнут.",
+  "book": {
+    "alias": "masksOfTheLivingGod",
+    "name": "Masks of the Living God",
+    "order": 30,
+    "abbreviation": "MLG"
+  }
+}

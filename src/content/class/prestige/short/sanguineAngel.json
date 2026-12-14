@@ -1,0 +1,11 @@
+{
+  "alias": "sanguineAngel",
+  "name": "Кроваво-Красный Ангел",
+  "description": "Элитные воины Компании Эриний являются безжалостными кроваво-красными ангелами.",
+  "book": {
+    "alias": "adventurersGuide",
+    "name": "Adventurer's Guide",
+    "order": 0,
+    "abbreviation": "AG"
+  }
+}

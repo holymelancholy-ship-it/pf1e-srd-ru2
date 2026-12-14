@@ -1,0 +1,20 @@
+{
+  "id": 366,
+  "name": "Мастер Критического Увядания",
+  "alias": "blightedCriticalMastery",
+  "requirements": "<a href=\"/feat/blightedCritical\" class=\"link\">Критическое Увядание</a>, УЗ 9",
+  "description": "Выберите порчу, наложенную при критическом ударе",
+  "parentFeatId": 364,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

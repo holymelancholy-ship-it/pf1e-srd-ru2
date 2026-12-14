@@ -1,0 +1,32 @@
+{
+  "id": 406,
+  "alias": "deinonychus",
+  "name": "Дейноних",
+  "engName": "Deinonychus",
+  "cr": 3,
+  "description": "Этот динозавр яркого окраса излучает животную ярость. На задних его конечностях красуются большие серповидные когти.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Дейноних",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "superiorSummoning",
+  "name": "Превосходное Призывание",
+  "engName": "Superior Summoning",
+  "description": "При вызове более одного существа призовите еще одно",
+  "requirements": "<a href=\"/feat/augmentSummoning\" class=\"link\">Усиленный Призыв</a>, УЗ 3",
+  "fullDescription": "Вы можете призвать больше существ.",
+  "prerequisites": "<a href=\"/feat/augmentSummoning\" class=\"link\">Усиленный Призыв</a>, УЗ 3.",
+  "benefit": "Каждый раз, когда вы разыгрываете заклинание призывания, которое вызывает более одного существа, добавляйте еще одно к общему количеству вызванных существ.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

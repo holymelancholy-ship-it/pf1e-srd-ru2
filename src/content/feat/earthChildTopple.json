@@ -1,0 +1,35 @@
+{
+  "alias": "earthChildTopple",
+  "name": "Повержение Детей Земли",
+  "engName": "Earth Child Topple",
+  "description": "Вы можете сбить с ног гиганта до огромного размера",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/race/dwarf\" class=\"link\">дварф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>, умение народа Умение Защищаться, <a href=\"/feat/earthChildStyle\" class=\"link\">Стиль Детей Земли</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 6 рангов.",
+  "fullDescription": "Ваше мастерство баланса и импульса позволяет вам побеждать гигантов голыми руками.",
+  "prerequisites": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/race/dwarf\" class=\"link\">дварф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>, умение народа Умение Защищаться, <a href=\"/feat/earthChildStyle\" class=\"link\">Стиль Детей Земли</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 6 рангов.",
+  "benefit": "Вы можете сбить с ног существо гигантского подтипа и размером до огромного. При использовании Стиля Детей Земли, вы добавляете свой Бонус <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> к проверкам боевого маневра, сделанным для того, чтобы сбить с ног существо гигантского подтипа, а также к броскам атаки, чтобы подтвердить критический удар по такому существу.",
+  "normal": "Вы можете сбить противника с ног при условии, что он крупнее вас не более чем на одну категорию размера.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стиль Детей Земли",
+    "alias": "earthChildStyle"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

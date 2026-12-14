@@ -1,0 +1,28 @@
+{
+  "alias": "dwarvenStout",
+  "name": "Дварфийский Стаут (кружка)",
+  "engName": "Dwarven Stout",
+  "equipmentSubType": null,
+  "cost": 0.04,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 0.5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Скорее семья пива, чем один напиток, дварфийский стаут известен под разными именами в человеческих странах. Дварфийские стауты - это темное пиво, характеризующееся слегка подгоревшим вкусом и обильной, крепкой пеной; они, как говорят, сытны, как еда. Большинство кланов дварфов используют рецепт, уникальный для своего клана, и семейное соперничество за лучшее пиво может насчитывать сотни лет.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

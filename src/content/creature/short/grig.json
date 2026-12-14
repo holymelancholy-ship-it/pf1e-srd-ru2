@@ -1,0 +1,37 @@
+{
+  "id": 1407,
+  "alias": "grig",
+  "name": "Григ",
+  "engName": "Grig",
+  "cr": 1,
+  "description": "У этого маленького существа, сидящего на колючих лапках сверчка, тонкие крылья и верхняя часть тела эльфийской женщины.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральная добрая маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>.",
+  "names": "Григ",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

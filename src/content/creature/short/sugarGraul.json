@@ -1,0 +1,32 @@
+{
+  "id": 987,
+  "alias": "sugarGraul",
+  "name": "Шугар Грол",
+  "engName": "Sugar Graul",
+  "cr": 2,
+  "description": "",
+  "exp": 600,
+  "fullCreatureType": "Мужчина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/bestiary/beast/ogrekin\" class=\"link\">полуогр</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 2. Хаотичный злой средний гуманоид (великан).",
+  "names": "Шугар Грол",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

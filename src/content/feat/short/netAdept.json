@@ -1,0 +1,20 @@
+{
+  "id": 504,
+  "name": "Адепт Сети",
+  "alias": "netAdept",
+  "requirements": "<a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение С Экзотическим Оружием</a> (сеть), БМА +1.",
+  "description": "Можете относиться к сети как к полуторному оружию",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

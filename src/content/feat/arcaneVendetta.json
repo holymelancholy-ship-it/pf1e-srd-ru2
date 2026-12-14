@@ -1,0 +1,32 @@
+{
+  "alias": "arcaneVendetta",
+  "name": "Мистическая вендетта",
+  "engName": "Arcane Vendetta",
+  "description": "+2 бонус к урону против мистических заклинателей",
+  "requirements": "<a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a> 1.",
+  "fullDescription": "Одно таинственное сообщество (вроде нумерийской Технической лиги или Белых ведьм Иррисена) весьма дурно обращалось с вашим народом, что взрастило в вас неистовое желание причинять вред тем, кто использует мистическую магию. ",
+  "prerequisites": "<a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a> 1.",
+  "benefit": "любому противнику, который на ваших глазах в последние 5 раундов сотворил мистическое заклинание (не псевдозаклинание), вы наносите +2 урона при атаке оружием. Вы должны успешно определить заклинание при помощи проверки <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a>, чтобы точно знать, что оно мистическое.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

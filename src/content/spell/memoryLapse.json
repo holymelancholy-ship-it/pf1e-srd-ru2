@@ -1,0 +1,82 @@
+{
+  "alias": "memoryLapse",
+  "name": "Провал памяти",
+  "engName": "Memory Lapse",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы заставляете цель забыть о том, что произошло с его последнего хода до наложения заклинания. Это может позволить повторить проверку <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> или противоположного умения, но только в отношении цели, но не других существ, которые могут присутствовать.",
+  "shortDescription": "Субъект забывает события с последнего хода.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

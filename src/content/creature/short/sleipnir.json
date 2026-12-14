@@ -1,0 +1,37 @@
+{
+  "id": 1499,
+  "alias": "sleipnir",
+  "name": "Слейпнир",
+  "engName": "Sleipnir",
+  "cr": 11,
+  "description": "У этого могучего коня восемь мощных ног. Его копыта оставляют мерцающие следы, которые быстро исчезают в тумане.",
+  "exp": 12800,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Слейпнир",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

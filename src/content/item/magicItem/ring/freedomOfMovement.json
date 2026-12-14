@@ -1,0 +1,19 @@
+{
+  "alias": "freedomOfMovement",
+  "name": "Кольцо свободы движения",
+  "engName": "Freedom of movement",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "alias": "underwaterHeavyCrossbow",
+  "name": "Подводный Тяжелый Арбалет",
+  "engName": "Underwater Heavy Crossbow",
+  "type": "К",
+  "cost": 100,
+  "damageS": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "damageM": "<a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a>",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": "120",
+  "misfire": null,
+  "capacity": null,
+  "weight": 8,
+  "special": null,
+  "description": "Это оружие похоже на тяжелый арбалет. Вы можете использовать его под водой, где он имеет диапазон 20 футов. Он считается тяжелым арбалетом с точки зрения умений и особых способностей.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "boltsCrossbow10",
+      "name": "Болты (10)",
+      "engName": "Bolts, crossbow (10)",
+      "type": null,
+      "cost": 1,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 1,
+      "special": null,
+      "description": "Арбалетный болт, который используют в ближнем бою, считается одноручным импровизированным оружием (штраф -4 к атакам), которое наносит урон, как кинжал соответствующего размера (критический множитель x2). Обычно болты продают в колчанах или коробочках по 10 штук.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Тяжелый арбалет",
+        "Легкий арбалет",
+        "Ручной арбалет",
+        "Двойной Арбалет",
+        "Подводный Тяжелый Арбалет",
+        "Подводный Легкий Арбалет",
+        "Многозарядный Ручной Арбалет"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 2304,
+  "alias": "lurkerAbove",
+  "name": "Соглядатай",
+  "engName": "Lurker Above",
+  "cr": 7,
+  "description": null,
+  "exp": 3200,
+  "fullCreatureType": "Нейтральная огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Соглядатай",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": [
+    2303
+  ]
+}

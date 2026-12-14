@@ -1,0 +1,20 @@
+{
+  "id": 374,
+  "name": "Провести Экспертизу",
+  "alias": "detectExpertise",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13; Способность применять заклинания определение мировоззрения (<a href=\"/spell/detectChaos\" class=\"link\">хаос</a>, <a href=\"/spell/detectEvil\" class=\"link\">зло</a>, <a href=\"/spell/detectGood\" class=\"link\">добро</a>, <a href=\"/spell/detectLaw\" class=\"link\">принципиальность</a>), или <a href=\"/spell/detectMagic\" class=\"link\">обнаружение магии</a>",
+  "description": "Обнаружение магических способностей существа",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1049,
+  "alias": "redEye",
+  "name": "Красноглазка",
+  "engName": "Red eye",
+  "cr": 6,
+  "description": "",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное огромное животное (подводный).",
+  "names": "Красноглазка",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

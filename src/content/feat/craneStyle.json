@@ -1,0 +1,36 @@
+{
+  "alias": "craneStyle",
+  "name": "Стиль Журавля",
+  "engName": "Crane Style",
+  "description": "Получите -2 штрафа при атаке в защите",
+  "requirements": "<a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +2 или <a href=\"/class/monk\" class=\"link\">монах</a> 1-го уровня.",
+  "fullDescription": "Ваши безоружные боевые приемы уравновешивают атаку с обороной.",
+  "prerequisites": "<a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +2 или <a href=\"/class/monk\" class=\"link\">монах</a> 1-го уровня.",
+  "benefit": "Вы получаете только -2 штраф за броски атаки при уходе в защиту. Используя этот стиль и уход в защиту или используя глухую оборону, вы получаете дополнительно +1 Бонус уклонения к вашему КБ.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

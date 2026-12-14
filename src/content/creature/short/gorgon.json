@@ -1,0 +1,32 @@
+{
+  "id": 384,
+  "alias": "gorgon",
+  "name": "Горгона",
+  "engName": "Gorgon",
+  "cr": 8,
+  "description": "Это существо напоминает быка, покрытого бронёй из металлических пластин. При дыхании из его рта идёт полупрозрачный зелёный дым.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный крупный волшебный зверь.",
+  "names": "Горгона",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

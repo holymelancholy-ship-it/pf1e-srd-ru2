@@ -1,0 +1,32 @@
+{
+  "id": 2553,
+  "alias": "sinspawnGuard",
+  "name": "Исчадие-страж",
+  "engName": "Sinspawn Guard",
+  "cr": 7,
+  "description": "<a href=\"/bestiary/beast/sinspawn\" class=\"link\">Исчадие греха</a>, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 5.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Исчадие-страж",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  },
+  "childs": null
+}

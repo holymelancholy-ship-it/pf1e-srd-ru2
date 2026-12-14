@@ -1,0 +1,167 @@
+{
+  "id": 338,
+  "isUnique": false,
+  "alias": "stoneGiant",
+  "name": "Каменный великан",
+  "engName": "Stone giant",
+  "description": "Точёная фигура этого великана и плоская скошенная голова создают впечатление, что он действительно высечен из камня.",
+  "names": "Каменный великан",
+  "rootPageDescription": null,
+  "cr": 8,
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный крупный гуманоид (великан).",
+  "initiative": 2,
+  "senses": "ночное зрение 60 футов, сумеречное зрение",
+  "perception": 12,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 27,
+  "dexterity": 15,
+  "constitution": 19,
+  "intelligence": 10,
+  "wisdom": 12,
+  "charisma": 10,
+  "maxAcDexterity": null,
+  "acNatural": 11,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 102,
+  "hitPointsDescription": "<a href=\"/dice?notation=12d8&roll\" class=\"link\">12d8</a>+48",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 12,
+  "reflex": 6,
+  "will": 7,
+  "willComment": null,
+  "defensiveAbilities": "камнелов+",
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": "40 футов",
+  "meleeAttacks": "дубина +16/+11 (<a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a>+12) или 2 крушащих удара +16 (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>+8)",
+  "rangedAttacks": "камень +11/+6 (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>+12)",
+  "space": "10 футов",
+  "reach": "10 футов",
+  "specialAttacks": "камнемёт (180 футов)",
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 9,
+  "combatManeuverBonus": 18,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 30,
+  "combatManeuverDefenseComment": null,
+  "feats": "Быстрое выхватывание, <a href=\"/feat/martialWeaponProficiency\" class=\"link\">Обращение с особым оружием</a> (дубина), <a href=\"/feat/preciseShot\" class=\"link\">Прицельная стрельба</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный удар</a>, <a href=\"/feat/ironWill\" class=\"link\">Стальная воля</a>, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>",
+  "skills": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> +12, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> +12, <a href=\"/skill/climb\" class=\"link\">Лазание</a> +12, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> +4 (+12 в каменистой местности)",
+  "skillsRacialModifiers": "+8 к <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> в каменистой местности",
+  "languages": "великаний, всеобщий",
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": "горы с умеренным климатом",
+  "organization": "одиночка, банда (2-5), группа (4-8), охотничий отряд (9-12 и 1 старейшина) или племя (13-30 плюс 35% не участвующих в бою, 1-3 старейшины и 4-6 <a href=\"/bestiary/beast/direBear\" class=\"link\">свирепых медведей</a>)",
+  "treasure": "обычные (дубина, другие сокровища)",
+  "specialAbilities": "<p class=\"indent\"><b>Камнелов+ (Экс):</b> каменный великан получает +4 (народ) к испытаниям Реакции при использовании способности камнелов при ловле брошенных камней. В остальном эта способность аналогична способности камнелов.</p>",
+  "fullDescription": "<p class=\"indent\">Каменные великаны носят одежду из толстой кожи, выкрашенной в оттенки серого и коричневого цветов, в тон камням вокруг. Рост взрослых великанов - 12 футов, вес - около 1 500 футов, а продолжительность жизни достигает 800 лет.</p>\n<p class=\"indent\">Каменные великаны предпочитают сражаться на расстоянии, но будучи вовлечёнными в ближний бой, атакуют при помощи выточенных из камня дубин. Излюбленная тактика этих великанов - замереть в неподвижности, сливаясь со скалами, а затем выдвинуться вперёд, чтобы забросать камнями застигнутых врасплох врагов.</p>\n<p class=\"indent\">Каменные великаны живут в огромных пещерах на каменистых вершинах гор. Племена этих существ селятся в нескольких днях пути друг от друга, и иногда несколько племён вместе пасут коз и выращивают скот. На склоне лет каменные великаны обычно на долгое время покидают племя и либо живут в уединении, либо пытаются перенять образ жизни других гуманоидов. После десятилетий добровольного изгнания возвратившиеся каменные великаны становятся старейшинами.</p>\n<h2 class=\"bestiaryPage\">Каменный великан-старейшина</h2>\n<p class=\"indent\">У некоторых каменных великанов под влиянием окружающей местности развиваются особые способности. Такие великаны называются старейшинами: их Харизма 15 или выше, и они владеют тремя псевдозаклинаниями (УЗ 10): раз в день они могут использовать <a href=\"/spell/stoneShape\" class=\"link\">преображение камня</a>, <a href=\"/spell/stoneTell\" class=\"link\">разговор с камнями</a> и либо <a href=\"/spell/transmuteRockToMud\" class=\"link\">превращение камня в грязь</a>, либо <a href=\"/spell/transmuteMudToRock\" class=\"link\">превращение грязи в камень</a> (СЛ 17). СЛ испытания зависит от <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> старейшины. Один из десятка старейшин - <a href=\"/class/sorcerer\" class=\"link\">чародей</a> от 3 до 6 уровня. Старейшины добавляют +1 к своему КО.</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Крупный (высокий)",
+    "alias": "largeTall"
+  },
+  "parent": {
+    "name": "Великан",
+    "alias": "giant"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Грумельда",
+      "alias": "grumelda"
+    },
+    {
+      "name": "Барл Костолом",
+      "alias": "barlBreakbones"
+    },
+    {
+      "name": "Терактинус",
+      "alias": "teraktinus"
+    },
+    {
+      "name": "Мудрая Конна",
+      "alias": "connaTheWise"
+    },
+    {
+      "name": "Галенмир",
+      "alias": "galenmir"
+    },
+    {
+      "name": "Мокмуриан",
+      "alias": "mokmurian"
+    }
+  ]
+}

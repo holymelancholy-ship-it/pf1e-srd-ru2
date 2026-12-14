@@ -1,0 +1,41 @@
+{
+  "id": 1008,
+  "alias": "longtooth",
+  "name": "Длиннозуб",
+  "engName": "Longtooth",
+  "cr": 11,
+  "description": "",
+  "exp": 12800,
+  "fullCreatureType": "Мужчина, юный, <a href=\"/bestiary/beast/redDragonBase\" class=\"link\">красный дракон</a>. Хаотичный злой крупный дракон (огненный).",
+  "names": "Длиннозуб",
+  "isUnique": true,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

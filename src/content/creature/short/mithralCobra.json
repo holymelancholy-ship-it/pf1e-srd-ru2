@@ -1,0 +1,32 @@
+{
+  "id": 488,
+  "alias": "mithralCobra",
+  "name": "Мифральная кобра",
+  "engName": "Mithral cobra",
+  "cr": 3,
+  "description": "Это существо представляет собой небольшую мифральную кобру. Её тело создано из мифральных пластин, наслаивающихся друг на друга, а на месте глаз горят два красных огонька.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральная небольшая конструкция.",
+  "names": "Мифральная кобра",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

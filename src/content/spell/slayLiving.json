@@ -1,0 +1,87 @@
+{
+  "alias": "slayLiving",
+  "name": "Сразить живого",
+  "engName": "Slay Living",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Под действием этого заклинания ваша рука загорается зловещим темным пламенем, способным убить живое существо. Вам надо предпринять успешную атаку касанием в ближнем бою. Цель получает 12d6 урона + 1 за единицу УЗ. Если она успешно проходит испытание Стойкости, то получает 3d6 урона + 1 пункт за единицу УЗ (этого урона тоже может оказаться достаточно, чтобы умереть).",
+  "shortDescription": "Касание наносит урон 12d6 + 1 за уровень.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно живое существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости ослабляет",
+  "spellResistance": 1,
+  "subSchool": "смерть",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 5
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 5
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 5
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 5
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 5
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,28 @@
+{
+  "alias": "healerKit",
+  "name": "Набор Лекаря",
+  "engName": "Healer's Kit",
+  "equipmentSubType": null,
+  "cost": 50,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эта аптечка дает +2 (ситуативный) к проверкам <a href=\"/skill/heal\" class=\"link\">Лечения</a>. В каждом наборе содержится 10 порций Лечебных снадобий.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

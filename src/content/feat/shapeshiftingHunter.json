@@ -1,0 +1,32 @@
+{
+  "alias": "shapeshiftingHunter",
+  "name": "Меняющий Облик Охотник",
+  "engName": "Shapeshifting Hunter",
+  "description": "Добавьте уровни <a href=\"/class/druid\" class=\"link\">друида</a> и <a href=\"/class/ranger\" class=\"link\">следопыта</a> для заклятого врага",
+  "requirements": "Классовая черта Заклятый Враг, классовая черта Природный Облик.",
+  "fullDescription": "Вы смешиваете свое знание врагов и свои способности менять форму.",
+  "prerequisites": "Классовая черта Заклятый Враг, классовая черта Природный Облик.",
+  "benefit": "Ваши уровни <a href=\"/class/druid\" class=\"link\">друида</a> складываются с вашими уровнями <a href=\"/class/ranger\" class=\"link\">следопыта</a> для определения, когда вы выбираете своего следующего Заклятого врага. Кроме того, ваши уровни <a href=\"/class/ranger\" class=\"link\">следопыта</a> складываются с вашими уровнями <a href=\"/class/druid\" class=\"link\">друида</a> в определении количества раз в день, когда вы можете использовать свой Природный Облик, максимум до восьми раз в день.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

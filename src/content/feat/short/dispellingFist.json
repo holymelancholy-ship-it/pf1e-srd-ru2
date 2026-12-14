@@ -1,0 +1,20 @@
+{
+  "id": 710,
+  "name": "Рассеивающий Кулак",
+  "alias": "dispellingFist",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +11, умение использовать заклинание <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>, УЗ 7-й.",
+  "description": "Может использовать <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a> быстрым действием после атаки",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

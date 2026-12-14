@@ -1,0 +1,98 @@
+{
+  "alias": "kiLeech",
+  "name": "Ци Пиявка",
+  "engName": "Ki Leech",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы переводите свой дух в восприимчивое состояние, чтобы при подтверждении критического удара по живому врагу или уменьшении живого врага до 0 или менее пунктов здоровья вы могли украсть часть ци этого существа. Это пополняет 1 очко ци, если у вас есть хотя бы 1 очко ци в вашем запасе энергии ци. Это не позволяет вам превысить максимум вашего запаса энергии ци. Эта способность не складывается с подобными способностями (такими как способность кража ци <a href=\"/class/archetype/monk/hungryGhostMonk\" class=\"link\">голодного призрака</a>).\nЭто заклинание не имеет Эффекта, если у вас нет запаса энергии ци.",
+  "shortDescription": "Добавляйте в свой запас энергии ци, когда вы наносите критический удар.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": "вы",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": "зло",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

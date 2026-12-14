@@ -1,0 +1,16 @@
+{
+  "alias": "javelinOfLightning",
+  "name": "Пилум молний",
+  "engName": "Javelin of lightning",
+  "slot": null,
+  "type": {
+    "name": "Оружие дальнего боя",
+    "alias": "rangeWeapon"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

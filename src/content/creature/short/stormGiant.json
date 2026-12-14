@@ -1,0 +1,39 @@
+{
+  "id": 343,
+  "alias": "stormGiant",
+  "name": "Штормовой великан",
+  "engName": "Storm giant",
+  "cr": 13,
+  "description": "Этот великан похож на мускулистого человека исполинских размеров. У него загорелая кожа, тёмные волосы и блестящие зелёные глаза.",
+  "exp": 25600,
+  "fullCreatureType": "Хаотичный добрый огромный гуманоид (великан).",
+  "names": "Штормовой великан",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    956
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "alias": "inflictSeriousWoundsMass",
+  "name": "Нанесение тяжелых ранений, массовое",
+  "engName": "Inflict Serious Wounds, Mass",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы мгновенно наполняете область действия негативной энергией, нанося 3d8 урона + 1 за единицу УЗ (максимум +35) всем живым существам. Как и другие заклинания нанесения ранений, это заклинание исцеляет нежить вместо причинения ей урона. Жрец, умеющий спонтанно применять заклинания нанесения ранений, может также спонтанно применять все массовые нанесения ранений.",
+  "shortDescription": "Наносит 3d8 + 1/УЗ урона одному существу/УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо/1 УЗ, все в пределах 30 футов друг от друга (облако)",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли 1/2 урона",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 8
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 7
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 7
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

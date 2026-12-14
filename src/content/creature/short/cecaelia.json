@@ -1,0 +1,37 @@
+{
+  "id": 1491,
+  "alias": "cecaelia",
+  "name": "Секилиа",
+  "engName": "Cecaelia",
+  "cr": 5,
+  "description": "Вместо ног у этого красивого гуманоида восемь извивающихся щупалец осьминога.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичное нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Секилиа",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

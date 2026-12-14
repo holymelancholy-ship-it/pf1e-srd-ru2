@@ -1,0 +1,46 @@
+{
+  "id": 450,
+  "alias": "blueDragon",
+  "name": "Синий дракон",
+  "engName": "Blue dragon",
+  "cr": 5,
+  "description": "Этот большой змееподобный дракон неестественно грациозен, а его чешуя имеет цвет неба в ясный день.",
+  "exp": 1600,
+  "fullCreatureType": null,
+  "names": "Синий дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    452,
+    451,
+    453,
+    1043
+  ]
+}

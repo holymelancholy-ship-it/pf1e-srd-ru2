@@ -1,0 +1,32 @@
+{
+  "id": 632,
+  "alias": "giantEagle",
+  "name": "Гигантский орёл",
+  "engName": "Giant eagle",
+  "cr": 3,
+  "description": "Золотисто-коричневое оперение этого огромного орла переливается на свету, а острый клюв и когти имеют тёмно-жёлтую окраску.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный добрый крупный волшебный зверь.",
+  "names": "Гигантский орёл",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

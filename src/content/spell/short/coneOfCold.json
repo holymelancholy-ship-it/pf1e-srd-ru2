@@ -1,0 +1,75 @@
+{
+  "name": "Конус холода",
+  "alias": "coneOfCold",
+  "shortDescriptionComponents": "",
+  "shortDescription": "1d6/УЗ урона холодом.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "water",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "wuXingWater",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 5
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 6
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": 1647,
+  "alias": "clockwork",
+  "name": "Механический",
+  "engName": "Clockwork",
+  "cr": null,
+  "description": "Механические конструкции - технологические родственники <a href=\"/bestiary/beast/golem\" class=\"link\">големов</a>, созданные с помощью комбинации магии и точных технологий, зависящих от внутреннего перемешивания и вращения тысяч замысловатых пружин, винтов и шестерен.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Механический",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1058,
+    1853,
+    2441,
+    2544,
+    1852,
+    1854,
+    1855
+  ]
+}

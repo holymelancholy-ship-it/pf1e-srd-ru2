@@ -1,0 +1,16 @@
+{
+  "alias": "bagOfTricksGray",
+  "name": "Сумка сюрпризов, серая",
+  "engName": "Bag of tricks, gray",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

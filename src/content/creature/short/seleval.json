@@ -1,0 +1,37 @@
+{
+  "id": 1015,
+  "alias": "seleval",
+  "name": "Селеваль",
+  "engName": "Seleval",
+  "cr": 11,
+  "description": "",
+  "exp": 12800,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/beast/lamia\" class=\"link\">ламия</a>, <a href=\"/class/cleric\" class=\"link\">жрица</a> Ламашту 8. Хаотичное злое крупное гуманоидное чудовище.",
+  "names": "Селеваль",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

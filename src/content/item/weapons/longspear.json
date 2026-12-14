@@ -1,0 +1,37 @@
+{
+  "alias": "longspear",
+  "name": "Длинное копье",
+  "engName": "Longspear",
+  "type": "К",
+  "cost": 5,
+  "damageS": "1d6",
+  "damageM": "1d8",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 9,
+  "special": "упираемое, длинное",
+  "description": "Длина древка этого копья может достигать 8 футов.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

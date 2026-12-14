@@ -1,0 +1,32 @@
+{
+  "id": 1134,
+  "alias": "sczarniThug",
+  "name": "Головорез Скарни",
+  "engName": "Sczarni Thug",
+  "cr": 1,
+  "description": "",
+  "exp": 400,
+  "fullCreatureType": "Мужчина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/rogue\" class=\"link\">плут</a> 2. Принципиальный злой средний гуманоид (человек).",
+  "names": null,
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "magnimarCityOfMonuments",
+    "name": "Magnimar, City of Monuments",
+    "order": 100,
+    "abbreviation": "MCM"
+  },
+  "childs": null
+}

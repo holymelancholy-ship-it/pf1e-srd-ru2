@@ -1,0 +1,32 @@
+{
+  "id": 329,
+  "alias": "giantMantis",
+  "name": "Гигантский богомол",
+  "engName": "Giant mantis",
+  "cr": 3,
+  "description": "Это огромное насекомое передвигается на четырёх задних ногах. У него треугольная голова, а передняя пара ног напоминает скорее покрытые острыми шипами бритвы.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный крупный вредитель.",
+  "names": "Гигантский богомол",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

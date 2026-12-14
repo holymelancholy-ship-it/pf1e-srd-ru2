@@ -1,0 +1,39 @@
+{
+  "id": 652,
+  "alias": "pixie",
+  "name": "Пикси",
+  "engName": "Pixie",
+  "cr": 4,
+  "description": "Этот крохотный причудливо выглядящий гуманоид юрко порхает туда-сюда на ярких лёгких крыльях.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная добрая небольшая фея.",
+  "names": "Пикси",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    937
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "alias": "protectivePenumbra",
+  "name": "Охранная Полутень",
+  "engName": "Protective Penumbra",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание удерживает цель немного в тени. Цель при легкой слепоте, светочувствительности или уязвимости к солнечному свету (например, <a href=\"/bestiary/beast/vampire\" class=\"link\">вампиры</a> и <a href=\"/bestiary/beast/spectre\" class=\"link\">призраки</a>) могут игнорировать штрафы за эти качества. Заклинание дает цели +2 бонус к испытаниям против немагических опасностей, связанных с ярким светом, таких как блики или солнечные ожоги.",
+  "shortDescription": "Тень защищает цель от Света.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 1,
+  "subSchool": "тьма",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

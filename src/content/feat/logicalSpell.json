@@ -1,0 +1,26 @@
+{
+  "alias": "logicalSpell",
+  "name": "Логическое заклинание",
+  "engName": "Logical Spell",
+  "description": "Сотворение заклинания без эмоционального компонента.",
+  "requirements": null,
+  "fullDescription": "Вы можете воздержаться от эмоциональных компонентов, упражняясь в логике.",
+  "prerequisites": null,
+  "benefit": "Логическое заклинание может быть сотворено без эмоциональных компонентов. К заклинаниям, не требующим таковых, эта черта неприменима. Логическое заклинание занимает ячейку на круг выше, чем круг самого заклинания.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 0,
+    "abbreviation": "OA"
+  },
+  "helpers": null
+}

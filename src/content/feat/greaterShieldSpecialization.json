@@ -1,0 +1,35 @@
+{
+  "alias": "greaterShieldSpecialization",
+  "name": "Специализация На Щите+",
+  "engName": "Greater shield specialization",
+  "description": "+2 бонус к КБ против критических ударов и отменяете критический удар один раз в день",
+  "requirements": "<a href=\"/feat/greaterShieldFocus\" class=\"link\">Уверенное Владение Щитом+</a>, <a href=\"/feat/shieldSpecialization\" class=\"link\">Специализация На Щите</a>, 12 уровень <a href=\"/class/fighter\" class=\"link\">воина</a>",
+  "fullDescription": "Ваше мастерство со щитом обеспечивает еще большую защиту ваших жизненно важных частей.",
+  "prerequisites": "<a href=\"/feat/shieldProficiency\" class=\"link\">Обращение со щитом</a> (с выбранным щитом), <a href=\"/feat/greaterShieldFocus\" class=\"link\">Уверенное владение щитом+</a>, <a href=\"/feat/shieldFocus\" class=\"link\">Уверенное владение щитом</a>, <a href=\"/feat/shieldSpecialization\" class=\"link\">Специализация на Щите</a> (с выбранным щитом), уровень <a href=\"/class/fighter\" class=\"link\">воина</a> 12-й.",
+  "benefit": "Выберите один тип щита (баклер, легкий, тяжелый или башенный щит), для которого у вас есть черта <a href=\"/feat/shieldSpecialization\" class=\"link\">Специализация на Щите</a>. С выбранным щитом вы получаете бонус +2 к классу брони против бросков подтверждения критического удара (этот бонус суммируется с бонусом <a href=\"/feat/shieldSpecialization\" class=\"link\">Специализации на щите</a>). Кроме того, один раз в день вы можете отменить критический удар, и вместо этого наносится обычный урон.",
+  "normal": "",
+  "special": "Вы можете получить эту черту несколько раз. Его эффекты не складываются. Каждый раз, когда вы берете черту, она применяется к новому типу щита.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Специализация На Щите",
+    "alias": "shieldSpecialization"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1760,
+  "alias": "vencarloOrisini",
+  "name": "Венкарло Орисини",
+  "engName": "Vencarlo Orisini",
+  "cr": 10,
+  "description": "Венкарло Орисини хорошо известен среди знати Корвосы как яростный критик правительства и талантливый учитель фехтования. Тем не менее, его личность под маской «Блэкджека» ещё более известна во всём городе.",
+  "exp": 9600,
+  "fullCreatureType": "Мужчина средних лет, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/vigilante\" class=\"link\">линчеватель</a> 10. Хаотичный добрый/хаотичный добрый средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>)",
+  "names": "Венкарло Орисини;Блэкджек",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

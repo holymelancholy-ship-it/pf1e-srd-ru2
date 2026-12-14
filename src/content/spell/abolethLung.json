@@ -1,0 +1,102 @@
+{
+  "alias": "abolethLung",
+  "name": "Легкие аболета",
+  "engName": "Aboleth Lung",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (кусок морской водоросли)",
+  "description": "Цели могут свободно дышать водой. Однако они больше не могут дышать воздухом. Разделите продолжительность поровну между всеми существами, которых вы касаетесь. Это заклинание не действует на существ, которые уже могут дышать водой.",
+  "shortDescription": "Туман закрывает обзор другим и расширяет дальность действия ваших заклинаний.",
+  "shortDescriptionComponents": null,
+  "range": "касание",
+  "target": "живое существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/УЗ; см. текст",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": [
+    {
+      "name": "Рыболюд",
+      "alias": "gillman"
+    }
+  ],
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

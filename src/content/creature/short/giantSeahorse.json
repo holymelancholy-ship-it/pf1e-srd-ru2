@@ -1,0 +1,29 @@
+{
+  "id": 2848,
+  "alias": "giantSeahorse",
+  "name": "Гигантский морской конёк",
+  "engName": "Giant Seahorse",
+  "cr": 3,
+  "description": "Это морское существо напоминает нечто среднее между рыбой и лошадью; у него маленькие плавники на боках и изящно изогнутый хвост.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a> (водное).",
+  "names": "Гигантский морской конёк",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

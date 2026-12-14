@@ -1,0 +1,32 @@
+{
+  "id": 1474,
+  "alias": "ghostScorpion",
+  "name": "Призрачный скорпион",
+  "engName": "Ghost scorpion",
+  "cr": 0.5,
+  "description": "У этого огромного скорпиона полупрозрачный панцирь, через который можно видеть внутренние органы существа.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральный небольшой вредитель.",
+  "names": "Призрачный скорпион",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

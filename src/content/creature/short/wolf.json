@@ -1,0 +1,35 @@
+{
+  "id": 346,
+  "alias": "wolf",
+  "name": "Волк",
+  "engName": "Wolf",
+  "cr": 1,
+  "description": "Этот сильный хищник облизывает острые зубы, не спуская с добычи взгляда жёлтых глаз.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Волк",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    347,
+    1113
+  ]
+}

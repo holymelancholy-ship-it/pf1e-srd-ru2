@@ -1,0 +1,26 @@
+{
+  "id": 2712,
+  "alias": "giantWeasel",
+  "name": "Гигантская ласка",
+  "engName": "Giant Weasel",
+  "cr": 1,
+  "description": "Хищный характер этого существа размером с волка проявляется в длинных зубах, гладком мускулистом теле и воинственном шипении.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Гигантская ласка",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

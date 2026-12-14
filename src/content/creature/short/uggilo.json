@@ -1,0 +1,32 @@
+{
+  "id": 2170,
+  "alias": "uggilo",
+  "name": "Уггило",
+  "engName": "Uggilo",
+  "cr": 3,
+  "description": "Мужчина, <a href=\"/bestiary/beast/troglodyte\" class=\"link\">троглодит</a>, <a href=\"/class/cleric\" class=\"link\">жрец</a> Зевгавизеба 3.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=reptilian\" class=\"link\">рептилоид</a>).",
+  "names": "Уггило",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarCurseOfTheLadyLight",
+    "name": "Shattered Star - Curse of the Lady's Light",
+    "order": 1000,
+    "abbreviation": "SSCLL"
+  },
+  "childs": null
+}

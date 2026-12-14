@@ -1,0 +1,102 @@
+{
+  "alias": "strickenHeart",
+  "name": "Разбитое сердце",
+  "engName": "Stricken Heart",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание покрывает вашу руку извивающейся черной аурой. В рамках произнесения заклинания вы можете совершить ближнюю касательную атаку, которая наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов негативного энергетического урона и ошеломляет цель на 1 раунд. Если атака является критическим попаданием, вместо этого цель ошеломлена на 1 минуту. Существа, невосприимчивые к урону за точность, невосприимчивы к эффекту ошеломления.",
+  "shortDescription": "Касательная атака наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона и ошеломляет цель.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "смерть",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

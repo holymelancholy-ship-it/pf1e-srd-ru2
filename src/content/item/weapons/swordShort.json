@@ -1,0 +1,37 @@
+{
+  "alias": "swordShort",
+  "name": "Короткий меч",
+  "engName": "Sword, short",
+  "type": "К",
+  "cost": 10,
+  "damageS": "1d4",
+  "damageM": "1d6",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": null,
+  "description": "Меч около 2 футов в длину.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

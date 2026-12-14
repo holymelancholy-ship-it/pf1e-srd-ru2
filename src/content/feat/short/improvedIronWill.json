@@ -1,0 +1,20 @@
+{
+  "id": 128,
+  "name": "Стальная воля+",
+  "alias": "improvedIronWill",
+  "requirements": "Стальная воля",
+  "description": "Переброс испытания Воли один раз в день",
+  "parentFeatId": 127,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

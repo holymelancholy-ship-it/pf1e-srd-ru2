@@ -1,0 +1,29 @@
+{
+  "name": "Героическая Бравада",
+  "alias": "heroDefiance",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Позволяет использовать Возложение Рук без сознания.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Собственный образ",
+  "alias": "projectImage",
+  "shortDescriptionComponents": "Р",
+  "shortDescription": "Создает иллюзорного двойника, который движется и колдует.",
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 6
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

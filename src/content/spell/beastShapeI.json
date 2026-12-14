@@ -1,0 +1,82 @@
+{
+  "alias": "beastShapeI",
+  "name": "Облик зверя I",
+  "engName": "Beast Shape I",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (частичка существа, облик которого вы принимаете)",
+  "description": "Используя это заклинание, вы принимаете облик небольшого или среднего животного. Если такое животное обычно имеет любые из перечисленных ниже способностей, вы их тоже получаете: лазание 30 футов, плавание 30 футов, полет 30 футов (средняя маневренность), ночное зрение 60 футов, нюх и сумеречное зрение.\n<span class=\"textSubheader\">Небольшое животное</span>: Если вы выбираете облик небольшого животного, то получаете +2 (размер) к Ловкости и +1 (естественная броня) к КБ.\n<span class=\"textSubheader\">Среднее животное</span>: Если вы выбираете облик среднего животного, то получаете +2 (размер) к Силе и +2 (естественная броня) к КБ.",
+  "shortDescription": "Превращает вас в животное небольшого или среднего размера.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "полиморфизм",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

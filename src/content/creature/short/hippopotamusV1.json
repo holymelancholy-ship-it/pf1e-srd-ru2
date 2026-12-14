@@ -1,0 +1,35 @@
+{
+  "id": 1413,
+  "alias": "hippopotamusV1",
+  "name": "Гиппопотам, v1",
+  "engName": "Hippopotamus, v1",
+  "cr": 5,
+  "description": "Этот неуклюжий самец бегемота выпрыгивает из воды и широко раззевает пасть, демонстрируя впечатляющий набор похожих на бивни клыков.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Гиппопотам, v1",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1152,
+    1414
+  ]
+}

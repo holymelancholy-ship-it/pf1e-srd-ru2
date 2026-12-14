@@ -1,0 +1,32 @@
+{
+  "id": 1161,
+  "alias": "amoebaSwarm",
+  "name": "Стая амёб",
+  "engName": "Amoeba Swarm",
+  "cr": 1,
+  "description": "Тысячи крошечных желатиновых сгустков живой слизи роятся во влажной насыпи, окруженной приторным запахом прогорклого уксуса.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральная крошечная <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=swarm\" class=\"link\">стая</a>).",
+  "names": "Стая амёб",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

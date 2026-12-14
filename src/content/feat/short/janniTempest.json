@@ -1,0 +1,20 @@
+{
+  "id": 529,
+  "name": "Буря Джанна",
+  "alias": "janniTempest",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/janniStyle\" class=\"link\">Стиль Джанна</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 5 рангов, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 5 рангов.",
+  "description": "После успешной безоружной атаки получите +4 к проверкам боевого маневра, чтобы таранить или сбить с ног",
+  "parentFeatId": 528,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

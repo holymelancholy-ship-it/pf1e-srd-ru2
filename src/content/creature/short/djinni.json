@@ -1,0 +1,39 @@
+{
+  "id": 357,
+  "alias": "djinni",
+  "name": "Джинн",
+  "engName": "Djinni",
+  "cr": 5,
+  "description": "Это существо в два раза выше человека, а нижняя часть его тела представляет собой туманный вихрь.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичное доброе крупное потустороннее существо (воздушный, экстрапланарный).",
+  "names": "Джинн",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    358
+  ]
+}

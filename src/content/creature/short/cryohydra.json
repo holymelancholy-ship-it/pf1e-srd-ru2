@@ -1,0 +1,32 @@
+{
+  "id": 366,
+  "alias": "cryohydra",
+  "name": "Криогидра",
+  "engName": "Cryohydra",
+  "cr": 6,
+  "description": "Из гладкого чешуйчатого тела этого ужасного чудища растёт множество свирепых змееподобных голов.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный огромный волшебный зверь.",
+  "names": "Криогидра",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

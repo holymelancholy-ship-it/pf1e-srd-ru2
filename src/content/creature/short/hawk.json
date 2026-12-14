@@ -1,0 +1,32 @@
+{
+  "id": 746,
+  "alias": "hawk",
+  "name": "Ястреб",
+  "engName": "Hawk",
+  "cr": 0.333,
+  "description": "Птенцы этих величественных птиц при должном обучении вырастают в прекрасных хищников, используемых сокольниками при охоте на дичь. ",
+  "exp": 135,
+  "fullCreatureType": "Нейтральное маленькое животное.",
+  "names": "Ястреб",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

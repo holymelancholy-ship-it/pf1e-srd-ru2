@@ -1,0 +1,19 @@
+{
+  "alias": "slippersOfSpiderClimbing",
+  "name": "Паучьи туфли",
+  "engName": "Slippers of spider climbing",
+  "slot": {
+    "name": "Ноги",
+    "alias": "feet"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

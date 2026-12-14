@@ -1,0 +1,41 @@
+{
+  "id": 1384,
+  "alias": "ancientMagmaDragon",
+  "name": "Древний Магматический дракон",
+  "engName": "Ancient Magma Dragon",
+  "cr": 17,
+  "description": "Между угольно-чёрной чешуей этого дракона протекают светящиеся струйки лавы, а в перепонках крыльев видны пылающие жаром вены.",
+  "exp": 102400,
+  "fullCreatureType": "Хаотичный нейтральный огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>).",
+  "names": "Древний Магматический дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,103 @@
+{
+  "alias": "shieldOfTheDawnflower",
+  "name": "Щит цветка зари",
+  "engName": "Shield Of The Dawnflower",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы создаёте вокруг одной руки диск солнечного света. Любое существо, атакующее вас в ближнем бою, наносит вам обычный урон, но само получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона огнём + 1 урон за УЗ (максимум +15). Существа с длинным оружием не подвержены этому урону. Щит создаёт освещение, аналогичное заклинанию <a href=\"/spell/continualFlame\" class=\"link\">вечный свет</a>. Вы можете поддерживать только одно такое заклинание единовременно. Эффект от него не суммируется с подобными наносящими урон заклинаниями с аурой, такими как <a href=\"/spell/fireShield\" class=\"link\">огненный щит</a>.",
+  "shortDescription": "Создаете щит из солнечного света",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/УЗ",
+  "savingThrow": "см. описание",
+  "spellResistance": 0,
+  "subSchool": "добро,огонь,свет",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

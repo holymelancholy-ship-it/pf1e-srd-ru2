@@ -1,0 +1,112 @@
+{
+  "alias": "earsOfTheCity",
+  "name": "Уши города",
+  "engName": "Ears Of The City",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (небольшой кусок кирпича)",
+  "description": "Цель этого заклинания видит и слышит поток прошлых сцен и фрагментов разговоров, связанных с местными жителями и событиями. Вспышки настолько кратки, что невозможно идентифицировать отдельных людей или места, но когда цель концентрируется на определенной теме или человеке, она может собрать воедино связное повествование, рассказанное множеством меняющихся голосов в ее голове.\nКаждый раунд на протяжении всего заклинания цель может делать попытку проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>, чтобы собрать информацию, как если бы она провела <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> часа, разговаривая с местными жителями. Поскольку сбор информации не предполагает фактического взаимодействия с людьми, а только наблюдение, цель может использовать свой навык <a href=\"/skill/perception\" class=\"link\">Внимания</a> вместо навыка <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>. Во время такой концентрации цель фактически становится <a href=\"/conditions?scroll=blinded\" class=\"link\">слепой</a> и <a href=\"/conditions?scroll=deafened\" class=\"link\">глухой</a>.",
+  "shortDescription": "Создайте кнут из муравьев-солдат.",
+  "shortDescriptionComponents": null,
+  "range": "касание",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": null,
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "heroesOfTheStreets",
+    "name": "Heroes of the Streets",
+    "order": 100,
+    "abbreviation": "HS"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

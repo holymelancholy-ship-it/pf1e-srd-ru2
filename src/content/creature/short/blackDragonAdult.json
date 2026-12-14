@@ -1,0 +1,41 @@
+{
+  "id": 456,
+  "alias": "blackDragonAdult",
+  "name": "Взрослый чёрный дракон",
+  "engName": "Adult black dragon",
+  "cr": 11,
+  "description": "Из усеянной клыками пасти этого рогатого чёрного дракона сочится пузырящаяся зелёная кислота.",
+  "exp": 12800,
+  "fullCreatureType": "Хаотичный злой крупный дракон (водяной).",
+  "names": "Взрослый чёрный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

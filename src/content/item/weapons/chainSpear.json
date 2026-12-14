@@ -1,0 +1,37 @@
+{
+  "alias": "chainSpear",
+  "name": "Цепное Копье",
+  "engName": "Chain spear",
+  "type": "К и Р",
+  "cost": 15,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>/<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>/<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 13,
+  "special": "сбивающее",
+  "description": "Это грозное оружие часто попадает в гладиаторские события благодаря своей универсальности. Тело оружия - стандартное короткое копье, в основном используемое для удара. Окуляр копья снабжен длинной цепью, часто с шипами, с крючком на конце. Крюк и цепь могут быть использованы для совершения Сбивания с ног. Если ваша атака не удалась на 10 или больше, вы можете уронить цепное копье, чтобы избежать падения.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

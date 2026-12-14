@@ -1,0 +1,26 @@
+{
+  "alias": "crowCurse",
+  "name": "Воронье проклятие",
+  "engName": "Crow's curse",
+  "typeDescription": null,
+  "save": "Воля со СЛ 13 отменяет",
+  "onset": null,
+  "frequency": null,
+  "effect": null,
+  "initialEffect": "эффект паника 5 раундов",
+  "secondaryEffect": "постоянное потрясение",
+  "cure": null,
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Проклятие",
+    "alias": "curse"
+  },
+  "secondaryTypes": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  }
+}

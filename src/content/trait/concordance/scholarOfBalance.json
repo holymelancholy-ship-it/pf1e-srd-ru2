@@ -1,0 +1,24 @@
+{
+  "alias": "scholarOfBalance",
+  "name": "Ученик баланса",
+  "engName": "Scholar of Balance",
+  "benefit": "Вы изучали баланс стихий и его воздействие на природные и планарные силы. Вы получаете бонус (штрих) +1 на проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (природа) и <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (планы), и один из этих навыков (на ваш выбор) становится классовым.",
+  "prerequisites": "",
+  "type": {
+    "name": "Гармония",
+    "alias": "concordance",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

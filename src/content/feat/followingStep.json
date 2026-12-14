@@ -1,0 +1,32 @@
+{
+  "alias": "followingStep",
+  "name": "Следующий Шаг",
+  "engName": "Following step",
+  "description": "Переместитесь на 10 футов прерывающим действием",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/stepUp\" class=\"link\">Преграда</a>",
+  "fullDescription": "Вы можете многократно сокращать дистанцию, когда противники пытаются уйти, не мешая вашему обычному движению.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/stepUp\" class=\"link\">Преграда</a>.",
+  "benefit": "При использовании черты <a href=\"/feat/stepUp\" class=\"link\">Преграда</a>, чтобы следовать за соседним противником, вы можете ускорится на 10 футов. Вы по-прежнему можете сделать шаг в 5 футов во время вашего следующего хода, и любое движение, которое вы делаете с помощью этой черты, не вычитает расстояние от вашего движения во время вашего следующего хода.",
+  "normal": "Вы можете сделать шаг в 5 футов, чтобы следовать за противником с помощью <a href=\"/feat/stepUp\" class=\"link\">Преграды</a>.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

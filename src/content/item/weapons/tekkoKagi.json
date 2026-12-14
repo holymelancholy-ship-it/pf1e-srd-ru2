@@ -1,0 +1,37 @@
+{
+  "alias": "tekkoKagi",
+  "name": "Тэко-Каги",
+  "engName": "Tekko-Kagi",
+  "type": "К",
+  "cost": 2,
+  "damageS": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a>",
+  "damageM": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": "разоружающее, см. текст",
+  "description": "Это устройство, также известное как железный коготь, состоит из веерообразной конструкции из трех или более 10-дюймовых лезвий, прикрепленных к прочной рукоятке, прикрепленной к предплечью руки. Его можно использовать как атакующее оружие или как защитное оружие, как баклер, или использовать для разоружения противника, не вызывая внеочередных атак. Предоставляет своему владельцу +2 ситуативный бонус на попытки разоружения или разрушения любого тонкоклинкового оружия.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

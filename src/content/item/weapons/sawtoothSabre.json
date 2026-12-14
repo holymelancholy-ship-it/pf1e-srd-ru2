@@ -1,0 +1,37 @@
+{
+  "alias": "sawtoothSabre",
+  "name": "Зазубренная сабля",
+  "engName": "Sawtooth sabre",
+  "type": "Р",
+  "cost": 35,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": "",
+  "description": "Традиционное оружие зловещих <a href=\"/class/prestige/redMantisAssassin\" class=\"link\">ассасинов Красного Богомола</a>. Кривой зазубренный клинок может наносить глубокие раны. Зазубренную саблю можно использовать как особое оружие (тогда она считается длинным мечом). Но если у вас есть черта <a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение с экзотическим оружием</a> (зазубренная сабля), то это оружие считается для вас одноручным при использовании парного оружия; для всех прочих целей зазубренная сабля классифицируется как полуторное оружие ближнего боя.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

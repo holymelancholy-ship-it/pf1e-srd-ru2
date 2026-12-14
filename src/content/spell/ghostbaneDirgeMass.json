@@ -1,0 +1,97 @@
+{
+  "alias": "ghostbaneDirgeMass",
+  "name": "Панихида призраку, массовая",
+  "engName": "Ghostbane dirge, mass",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (старая дудка от духового инструмента)",
+  "description": "Каждая цель срастается в полуфизическую форму на короткое время. Находясь под воздействием заклинания, бестелесное существо получает половину урона (50%) от немагических форм атаки и полный урон от магического оружия, заклинаний, псевдозаклинаний и сверхъестественных способностей.",
+  "shortDescription": "Несколько бестелесных существ получают половину урона от немагического оружия.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно бестелесное существо/уровень, все в пределах 30 футов друг от друга",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/уровень",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 5
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 5
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 5
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 5
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 5
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

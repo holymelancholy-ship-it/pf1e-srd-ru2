@@ -1,0 +1,29 @@
+{
+  "alias": "improvedTrip",
+  "name": "Сбивание с ног+",
+  "engName": null,
+  "description": "+2 к сбиванию с ног, не провоцируете внеочередных атак",
+  "requirements": "Защитная стойка",
+  "fullDescription": "Вы умеете сбивать противников с ног.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>.",
+  "benefit": "Пытаясь сбить противника с ног, вы не провоцируете внеочередных атак. Вы также получаете +2 к проверкам этого маневра и +2 к ЗБМ, когда противник пытается сбить с ног вас.",
+  "normal": "Совершая маневр сбивания с ног, вы провоцируете внеочередные атаки.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Защитная стойка",
+    "alias": "combatExpertise"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

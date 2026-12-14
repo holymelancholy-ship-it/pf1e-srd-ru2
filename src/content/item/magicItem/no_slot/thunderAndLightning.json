@@ -1,0 +1,16 @@
+{
+  "alias": "thunderAndLightning",
+  "name": "Скипетр грома и молнии",
+  "engName": "Thunder and lightning",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

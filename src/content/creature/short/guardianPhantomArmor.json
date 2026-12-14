@@ -1,0 +1,31 @@
+{
+  "id": 2670,
+  "alias": "guardianPhantomArmor",
+  "name": "Фантомный доспех-страж",
+  "engName": "Guardian Phantom Armor",
+  "cr": 2,
+  "description": "Этот доспех движется со смертоносной грацией умелого воина, несмотря на то, что явно пуст.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>.",
+  "names": "Фантомный доспех-страж",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

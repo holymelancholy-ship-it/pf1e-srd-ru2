@@ -1,0 +1,29 @@
+{
+  "id": 2705,
+  "alias": "ghonhatine",
+  "name": "Искажённый, Гонхатин",
+  "engName": "Ghonhatine",
+  "cr": 10,
+  "description": "Даже сгорбившись и ползая на четвереньках, это рептилоидное чудовище возвышается над своей добычей, дико щёлкая выступающими зубами.",
+  "exp": 9600,
+  "fullCreatureType": "Хаотичная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Искажённый, Гонхатин",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1204,
+  "alias": "mamiwa",
+  "name": "Мамива",
+  "engName": "Mamiwa",
+  "cr": 2,
+  "description": "Хвост этого мерцающего, похожего на саламандру существа полностью состоит из воды.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное маленькое потустороннее существо (воздушный, элементаль, местный, водяной).",
+  "names": "Мамива",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "ireOfTheStorm",
+    "name": "Ire of the Storm",
+    "order": 100,
+    "abbreviation": "IS"
+  },
+  "childs": null
+}

@@ -1,0 +1,26 @@
+{
+  "alias": "forgeRing",
+  "name": "Создание колец",
+  "engName": null,
+  "description": "Позволяет создавать волшебные кольца",
+  "requirements": "УЗ 7",
+  "fullDescription": "Вы можете создавать <a href=\"/magicItems/rings\" class=\"link\">волшебные кольца</a>.",
+  "prerequisites": "УЗ 7.",
+  "benefit": "Вы можете создавать <a href=\"/magicItems/rings\" class=\"link\">волшебные кольца</a>. Работа занимает 1 день за каждые 1 ООО зм цены предмета, и для нее требуются материалы, стоящие половину от конечной цены кольца. Подробности см. в <a href=\"/magicItems/magicItemCreation\" class=\"link\">правилах по созданию вобшебньх предметов</a>.\nВы можете также починить сломанное кольцо, если способны создать аналогичное. Починка требует вдвое меньше материалов и вдвое меньше времени, чем создание.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1271,
+  "alias": "beheaded",
+  "name": "Обезглавленный",
+  "engName": "Beheaded",
+  "cr": 0.333,
+  "description": "Разлагающаяся голова гуманоида парит бесшумно и зловеще, её редкие зубы устрашающе стучат.",
+  "exp": 135,
+  "fullCreatureType": "Нейтральная злая маленькая нежить.",
+  "names": "Обезглавленный",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

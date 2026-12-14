@@ -1,0 +1,32 @@
+{
+  "id": 1163,
+  "alias": "amphisbaena",
+  "name": "Амфисбена",
+  "engName": "Amphisbaena",
+  "cr": 4,
+  "description": "Эта большая змея имеет две головы, по одной на каждом конце своего длинного спирального тела. Пасти этих голов наполненны клыками.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный крупный волшебный зверь.",
+  "names": "Амфисбена",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

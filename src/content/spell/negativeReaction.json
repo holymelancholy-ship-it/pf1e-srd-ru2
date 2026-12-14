@@ -1,0 +1,98 @@
+{
+  "alias": "negativeReaction",
+  "name": "Отрицательная Реакция",
+  "engName": "Negative Reaction",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Действия и слова цели не впечатляют. Цель этого заклинания получает штраф -10 к любым проверкам <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, а также к любым проверкам постановочного боя, которые она предпринимает.",
+  "shortDescription": "Целевое существо не может положительно влиять на кого-либо.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воля отменяет",
+  "spellResistance": 1,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

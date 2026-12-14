@@ -1,0 +1,78 @@
+{
+  "alias": "blessingOfCourageAndLife",
+  "name": "Благословение отваги и жизни",
+  "engName": "Blessing of Courage and Life",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "С этой молитвой вы оказываете длительную помощь раненому существу. Пока эффект длится, цель получает бонус +2 (боевой дух) к проверкам против эффектов страха и смерти. В любой момент, пока заклинание действует, цель может закончить заклинание быстрым действием для выброса исцеляющей энергии. Цель теряет бонус к проверкам, но излечивается от <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> + 1 ПЗ за уровень заклинателя (максимум +10).",
+  "shortDescription": "+2 к проверкам против страха и смерти.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./уровень; см. текст",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "исцеление",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

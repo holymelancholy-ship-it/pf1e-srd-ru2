@@ -1,0 +1,37 @@
+{
+  "id": 1857,
+  "alias": "kech",
+  "name": "Кеч",
+  "engName": "Kech",
+  "cr": 3,
+  "description": "Кожистая шкура этой безволосой обезьяны имеет камуфляжный рисунок, который смещается и меняется по мере движения существа.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>",
+  "names": "Кеч",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

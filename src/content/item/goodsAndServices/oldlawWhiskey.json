@@ -1,0 +1,28 @@
+{
+  "alias": "oldlawWhiskey",
+  "name": "Выдержанный Виски (бутылка)",
+  "engName": "Oldlaw Whiskey",
+  "equipmentSubType": null,
+  "cost": 20,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Этот односолодовый виски сделан по рецепту, которому почти 200 лет, и является любимым алкогольным напитком старых солдат во всем мире.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

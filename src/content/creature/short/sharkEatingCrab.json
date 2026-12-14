@@ -1,0 +1,32 @@
+{
+  "id": 534,
+  "alias": "sharkEatingCrab",
+  "name": "Краб-акулоед",
+  "engName": "Shark-eating crab",
+  "cr": 7,
+  "description": "Этот утыканный колючками длинноногий краб возвышается над окрестностями. Его быстрые и мощные клешни бешено мечутся в поисках добычи.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральный огромный вредитель (подводный).",
+  "names": "Краб-акулоед",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,68 @@
+{
+  "alias": "revivingFinale",
+  "name": "Возрождающий Финал",
+  "engName": "Reviving Finale",
+  "castingTime": "1 быстрое действие",
+  "components": "С, Ж",
+  "description": "Для использования этого заклинания у вас должна быть классовая способность Выступление Барда.\nВы внезапно прерываете свое выступление и все союзники в области заклинания восстанавливают <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> ПЗ. Это заклинание не влияет на нежить.",
+  "shortDescription": "Союзники вылечивают <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона.",
+  "shortDescriptionComponents": "",
+  "range": "20 футов",
+  "target": "",
+  "area": "взрыв радиусом 20 футов с центром на вас",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли 1/2 (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "исцеление",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "alias": "paranoia",
+  "name": "Паранойя",
+  "engName": "Paranoia",
+  "typeDescription": null,
+  "save": "Воли со СЛ 17",
+  "onset": "<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> дней",
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "Штраф -4 к испытаниям Воли и проверкам навыков, связанных с <a href=\"/ability/charisma\" class=\"link\">Харизмой</a>; не может получить выгоду от помощи товарищу или совершать это действие; не может добровольно принять помощь (включая исцеление) другого существа, если не пройдёт испытание Воли против СЛ безумия",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": null,
+  "cost": null,
+  "description": "Параноидальный персонаж убеждён, что мир и все его обитатели пытаются ему навредить. Как правило, параноики ведут себя конфликтно или замкнуто.",
+  "mainType": {
+    "name": "Безумие",
+    "alias": "madness"
+  },
+  "secondaryTypes": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  }
+}

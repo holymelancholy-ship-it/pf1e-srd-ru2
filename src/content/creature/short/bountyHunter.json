@@ -1,0 +1,32 @@
+{
+  "id": 1305,
+  "alias": "bountyHunter",
+  "name": "Охотник за головами",
+  "engName": "Bounty Hunter",
+  "cr": 11,
+  "description": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 12. Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "exp": 12800,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 12. Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Охотник за головами",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

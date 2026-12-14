@@ -1,0 +1,20 @@
+{
+  "id": 453,
+  "name": "Траурное Заклинание",
+  "alias": "threnodicSpell",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (религия) 6 рангов, <a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/necromancy\" class=\"link\">Некромантия</a>)",
+  "description": "Измените воздействующее на разум заклинание, чтобы оно могло воздействовать на нежить, но не на живые существа",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

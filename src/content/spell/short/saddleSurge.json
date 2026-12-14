@@ -1,0 +1,29 @@
+{
+  "name": "Седловая Связь",
+  "alias": "saddleSurge",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Бонус к урону за перемещение на скакуне.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

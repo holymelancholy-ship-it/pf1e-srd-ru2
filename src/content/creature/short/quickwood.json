@@ -1,0 +1,37 @@
+{
+  "id": 1440,
+  "alias": "quickwood",
+  "name": "Скородрев",
+  "engName": "Quickwood",
+  "cr": 8,
+  "description": "Если бы не образ зловещего лица, выглядывающего из тёмно-серой коры, это было бы похоже на любой другой оборванный дуб.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a>.",
+  "names": "Скородрев",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 975,
+  "alias": "justiceIronbriar",
+  "name": "Юстиций Айронбрайр",
+  "engName": "Justice Ironbriar",
+  "cr": 7,
+  "description": "",
+  "exp": 3200,
+  "fullCreatureType": "Мужчина, <a href=\"/race/elf\" class=\"link\">эльф</a>, <a href=\"/class/cleric\" class=\"link\">жрец</a> Норгорбера 6/<a href=\"/class/rogue\" class=\"link\">плут</a> 2. Нейтральный злой средний гуманоид (эльф).",
+  "names": "Юстиций Айронбрайр",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,152 @@
+{
+  "id": 1631,
+  "isUnique": null,
+  "alias": "underworldDragon",
+  "name": "Дракон подземного мира",
+  "engName": "Underworld Dragon",
+  "description": "У этого змеевидного дракона кожа цвета глубокого вулканического камня, огромные когти и зазубренные каменные рога и чешуя.",
+  "names": "Дракон подземного мира;Футсанглунг",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель</p>\n<p class=\"indent\">Принципиальный злой <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 3; <b>Размер:</b> маленький; <b>КЗ</b> <a href=\"/dice?notation=4d12&roll\" class=\"link\">4d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 40 футов, рытьё 30 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +4;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> линия, <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона огнем.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 13, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 14, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 10, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 11, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 10.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Подземелье.</p>\n<p class=\"indent\"><b>Климат:</b> Умеренный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любые подземелья.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Адамантиновые когти (Adamantine Claws) (Экс):</b> когти дракона подземного мира сделаны из адамантина и обладают свойствами оружия, сделанного из этого материала.</p>\n<p class=\"indent\"><b>Дымное зрение (Smoke Vision) (Экс):</b> по достижении очень молодого возраста дракон подземного мира может прекрасно видеть в задымлёных условиях (например, созданных <a href=\"/spell/pyrotechnics\" class=\"link\">пиротехникой</a>).</p>\n<p class=\"indent\"><b>Извержение лавы (Lava Eruption) (Св):</b> по достижении возраста великого змея дракон подземного мира может в качестве действия полного хода прорываться сквозь землю со скоростью, в два раза превышающей скорость рытья. В конце этого движения, если дракон подземного мира использует губительное дыхание, он может появиться из-под земли, извергая лаву в радиусе 30 футов, нанося урон от губительного дыхания.</p>\n<p class=\"indent\"><b>Копатель подземного мира (Underworld Burrower) (Экс):</b> взрослый дракон подземного мира получает 10-футовый бонус к скорости рытья. Когда дракон подземного мира достигает пожилого возраста и каждые две категории возраста после этого, его скорость рытья увеличивается ещё на 10 футов.</p>\n<p class=\"indent\"><b>Смена формы (Change Shape) (Св):</b> по достижении молодого возраста дракон подземного мира может принимать любую гуманоидную форму три раза в день, как если бы использовал <a href=\"/spell/polymorph\" class=\"link\">полиморф</a>.</p>\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Возрастная категория</td>\n                <td>Особые способности</td>\n                <td>УЗ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Змеёныш</td>\n                <td>Адамантиновые когти, невосприимчивость к огню</td>\n                <td-</td>\n            </tr>\n            <tr>\n                <td>Очень молодой</td>\n                <td>Дымное зрение</td>\n                <td-</td>\n            </tr>\n            <tr>\n                <td>Молодой</td>\n                <td>Смена формы, <a href=\"/spell/softenEarthAndStone\" class=\"link\">размягчение земли и камня</a></td>\n                <td>1</td>\n            </tr>\n            <tr>\n                <td>Юный</td>\n                <td>Пугающее присутствие, <a href=\"/spell/stoneShape\" class=\"link\">преображение камня</a></td>\n                <td>3</td>\n            </tr>\n            <tr>\n                <td>Подросток</td>\n                <td>СУ 5/магия, устойчивость к магии</td>\n                <td>5</td>\n            </tr>\n            <tr>\n                <td>Взрослый</td>\n                <td><a href=\"/spell/spikeStones\" class=\"link\">Шипастые камни</a>, копатель подземного мира</td>\n                <td>7</td>\n            </tr>\n            <tr>\n                <td>Зрелый</td>\n                <td>СУ 10/магия</td>\n                <td>9</td>\n            </tr>\n            <tr>\n                <td>Пожилой</td>\n                <td><a href=\"/spell/wallOfStone\" class=\"link\">Каменная стена</a></td>\n                <td>11</td>\n            </tr>\n            <tr>\n                <td>Старый</td>\n                <td>СУ 15/магия</td>\n                <td>13</td>\n            </tr>\n            <tr>\n                <td>Древний</td>\n                <td><a href=\"/spell/repelMetalOrStone\" class=\"link\">Отталкивание камня и металла</a></td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Змей</td>\n                <td>СУ 20/магия</td>\n                <td>17</td>\n            </tr>\n            <tr>\n                <td>Великий змей</td>\n                <td><a href=\"/spell/clashingRocks\" class=\"link\">Сталкивающиеся глыбы</a>, извержение лавы</td>\n                <td>19</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "cr": 3,
+  "exp": 800,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Имперский дракон",
+    "alias": "imperialDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Взрослый дракон подземного мира",
+      "alias": "adultUnderworldDragon"
+    },
+    {
+      "name": "Молодой дракон подземного мира",
+      "alias": "youngUnderworldDragon"
+    },
+    {
+      "name": "Древний дракон подземного мира",
+      "alias": "ancientUnderworldDragon"
+    }
+  ]
+}

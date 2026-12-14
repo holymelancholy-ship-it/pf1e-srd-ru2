@@ -1,0 +1,19 @@
+{
+  "alias": "shootingStars",
+  "name": "Кольцо падающих звезд",
+  "engName": "Shooting stars",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

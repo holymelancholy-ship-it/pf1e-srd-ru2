@@ -1,0 +1,37 @@
+{
+  "id": 1648,
+  "alias": "crucidaemon",
+  "name": "Крусидаймон",
+  "engName": "Crucidaemon",
+  "cr": 15,
+  "description": "У этой стройной женской фигуры, чьё тело, казалось бы, сделано из железа, на концах пронизывающих запястья цепей висят изогнутые лезвия.",
+  "exp": 51200,
+  "fullCreatureType": "Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=daemon\" class=\"link\">даймон</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>)",
+  "names": "Крусидаймон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

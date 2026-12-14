@@ -1,0 +1,29 @@
+{
+  "alias": "rapidShot",
+  "name": "Быстрый выстрел",
+  "engName": null,
+  "description": "Дополнительная дистанционная атака",
+  "requirements": "Стрельба вблизи, Лвк 13",
+  "fullDescription": "Вы получаете возможность совершить дополнительную дистанционную атаку.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>.",
+  "benefit": "Совершая полную атаку дистанционным оружием, вы можете сделать один дополнительный выстрел с полным БМА в раунд, но получая при этом штраф -2 ко всем атакам.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стрельба вблизи",
+    "alias": "pointBlankShot"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

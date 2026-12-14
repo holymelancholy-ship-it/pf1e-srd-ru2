@@ -1,0 +1,74 @@
+{
+  "name": "Ночное Зрение, Общее",
+  "alias": "darkvisionCommunal",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Позволяет видеть в темноте на 60 футов существам, которых коснулись.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

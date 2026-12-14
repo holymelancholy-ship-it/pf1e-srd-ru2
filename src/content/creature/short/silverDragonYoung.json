@@ -1,0 +1,41 @@
+{
+  "id": 435,
+  "alias": "silverDragonYoung",
+  "name": "Молодой серебряный дракон",
+  "engName": "Young silver dragon",
+  "cr": 10,
+  "description": "Чешуя этого высокого изящного дракона сияет, как начищенное серебро, а на хвосте она напоминает перья.",
+  "exp": 9600,
+  "fullCreatureType": "Принципиальный добрый крупный дракон (холодный).",
+  "names": "Молодой серебряный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

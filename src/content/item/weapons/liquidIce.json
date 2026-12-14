@@ -1,0 +1,34 @@
+{
+  "alias": "liquidIce",
+  "name": "Жидкий Лед",
+  "engName": "Liquid Ice",
+  "type": "Холод",
+  "cost": 40,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": "Урон брызгами",
+  "description": "Также известный как «лед алхимика», эта запечатанная банка с прозрачной синей жидкостью сразу же начинает испаряться после открытия. В течение следующих <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов вы можете использовать его, чтобы заморозить жидкость или покрыть объект тонким слоем льда. Вы также можете бросать жидкий лед в качестве жидкостного оружия. Прямой удар наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов холодного урона; существа в пределах 5 футов от места попадания получают 1 очко холодного урона от всплеска. Создание этого предмета - проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) со СЛ 25.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

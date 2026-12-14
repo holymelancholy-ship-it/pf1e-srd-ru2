@@ -1,0 +1,19 @@
+{
+  "alias": "crystalOfHealingHands",
+  "name": "Кристал Исцеляющих Рук",
+  "engName": "Crystal of healing hands",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

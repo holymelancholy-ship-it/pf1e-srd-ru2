@@ -1,0 +1,32 @@
+{
+  "id": 2007,
+  "alias": "shenzuzhou",
+  "name": "Шэньцзучжоу",
+  "engName": "Shenzuzhou",
+  "cr": 12,
+  "description": "Этот громадный безголовый труп сжимает в каждом кулаке по огромному топору. Гротескно ободранное лицо раскинулось по всей груди существа.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>",
+  "names": "Шэньцзучжоу",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "rubyPhoenixTournament",
+    "name": "The Ruby Phoenix Tournament",
+    "order": 1000,
+    "abbreviation": "RPT"
+  },
+  "childs": null
+}

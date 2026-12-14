@@ -1,0 +1,32 @@
+{
+  "alias": "dispellingCritical",
+  "name": "Критическое Рассеивание",
+  "engName": "Dispelling Critical",
+  "description": "После критического удара вы можете использовать <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>",
+  "requirements": "<a href=\"/feat/arcaneStrike\" class=\"link\">Волшебный Удар</a>, БМА +11, способность использовать заклинание <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>.",
+  "fullDescription": "Ваши удары атакуют физические и магические формы ваших врагов одновременно.",
+  "prerequisites": "<a href=\"/feat/arcaneStrike\" class=\"link\">Волшебный Удар</a>, БМА +11, способность использовать заклинание <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>.",
+  "benefit": "Если у вас подготовлено <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a> или вы можете разыграть его спонтанно, когда вы наносите критический удар по противнику, вы можете использовать быстрое действие, чтобы разыграть <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>, чтобы произвести целевое рассеивание против этого противника.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

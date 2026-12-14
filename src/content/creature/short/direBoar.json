@@ -1,0 +1,32 @@
+{
+  "id": 514,
+  "alias": "direBoar",
+  "name": "Свирепый кабан",
+  "engName": "Dire boar",
+  "cr": 4,
+  "description": "На спине и шее этого кабана топорщится щетина, образуя крутой гребень, из-за которого это чудовище размером с лошадь кажется ещё больше. Его крохотные красные глазки покрыты струпьями, а на щетинистых боках кишат мухи.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Свирепый кабан;Деодон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "instantJudgment",
+  "name": "Мгновенный Приговор",
+  "engName": "Instant Judgment",
+  "description": "Произнесите или измените Приговор как прерывающее действие",
+  "requirements": "Классовая черта Двойной Приговор.",
+  "fullDescription": "Ваш Приговор немедленно вступает в силу.",
+  "prerequisites": "Классовая черта Двойной Приговор.",
+  "benefit": "Вы можете потратить прерывающее действие, чтобы вынести Приговор или изменить активный Приговор.",
+  "normal": "Для произнесения или изменения Приговора требуется быстрое действие.",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

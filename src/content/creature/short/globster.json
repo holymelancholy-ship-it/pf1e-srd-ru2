@@ -1,0 +1,32 @@
+{
+  "id": 1847,
+  "alias": "globster",
+  "name": "Глобстер",
+  "engName": "Globster",
+  "cr": 5,
+  "description": "Эта гротескная масса жира и прогорклой плоти отвратительно поднимается сама собой, открывая огромную пасть, полную зубов.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Глобстер",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

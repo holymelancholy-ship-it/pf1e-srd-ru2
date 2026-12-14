@@ -1,0 +1,37 @@
+{
+  "id": 1017,
+  "alias": "mostHighCeoptra",
+  "name": "Наивысшая Кеоптра",
+  "engName": "Most high Ceoptra",
+  "cr": 18,
+  "description": null,
+  "exp": 153600,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/appendix/acquiredTemplates?menu=lamiaHarridan\" class=\"link\">ламия-ведьма</a>, <a href=\"/class/oracle\" class=\"link\">оракул</a> 14. Хаотичное злое огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>.",
+  "names": "Наивысшая Кеоптра",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

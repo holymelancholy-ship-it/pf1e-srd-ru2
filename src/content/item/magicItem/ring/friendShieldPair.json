@@ -1,0 +1,19 @@
+{
+  "alias": "friendShieldPair",
+  "name": "Кольцо щита для другого",
+  "engName": "Friend shield (pair)",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

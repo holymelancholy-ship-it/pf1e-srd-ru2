@@ -1,0 +1,32 @@
+{
+  "id": 827,
+  "alias": "houndOfLamashtu",
+  "name": "Гончая Ламашту",
+  "engName": "Hound of Lamashtu",
+  "cr": 6,
+  "description": "",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное злое среднее потустороннее существо (злой, экстрапланарный)",
+  "names": "Гончая Ламашту",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

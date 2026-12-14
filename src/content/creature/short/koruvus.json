@@ -1,0 +1,37 @@
+{
+  "id": 961,
+  "alias": "koruvus",
+  "name": "Корувус",
+  "engName": "Koruvus",
+  "cr": 3,
+  "description": "",
+  "exp": 800,
+  "fullCreatureType": "Мужчина, особый <a href=\"/race/goblin\" class=\"link\">гоблин</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 2. Хаотичный злой средний гуманоид (гоблиноид).",
+  "names": "Корувус",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,68 @@
+{
+  "alias": "innocence",
+  "name": "Невинность",
+  "engName": "Innocence",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы окружаете себя аурой невинности и достоверности. Вы получаете +10 бонус мастерства на проверку умений <a href=\"https://pathfinder.family/skill/bluff\" class=\"link\">Блефа</a>, чтобы убедить других в своей невиновности. Им трудно поверить, что ты способен на какое-либо правонарушение. Этот бонус не применяется к другим видам использования навыка <a href=\"https://pathfinder.family/skill/bluff\" class=\"link\">Блеф</a>, таким как фальсификация в бою, создание отвлекающего маневра для скрытия или передачи секретных сообщений через недосказанность, а также к любому использованию этого навыка для убеждения кого-либо в чем-либо, кроме вашей полной невинности и безупречности.",
+  "shortDescription": "Получите +10 на проверках <a href=\"https://pathfinder.family/skill/bluff\" class=\"link\">Блефа</a>, чтобы казаться невинными.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

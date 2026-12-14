@@ -1,0 +1,37 @@
+{
+  "id": 1654,
+  "alias": "boilborn",
+  "name": "Гнойнорожденный",
+  "engName": "Boilborn",
+  "cr": 1,
+  "description": "Словно натянутый прыщ, готовый лопнуть, эта подвижная рана скользит на щетине гладких волосков.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральная маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a>",
+  "names": "Гнойнорожденный",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": [
+    1655,
+    1656,
+    1657,
+    1658
+  ]
+}

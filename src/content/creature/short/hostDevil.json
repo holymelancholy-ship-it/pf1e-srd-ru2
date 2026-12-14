@@ -1,0 +1,34 @@
+{
+  "id": 2844,
+  "alias": "hostDevil",
+  "name": "Ратный дьявол (Магаав)",
+  "engName": "Host Devil (Magaav)",
+  "cr": 6,
+  "description": "Из голой головы этого крылатого существа вырастают скрученные рога, а из-под его пожелтевших клыков вырываются ядовитые испарения.",
+  "exp": 2400,
+  "fullCreatureType": "Принципиальное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=devil\" class=\"link\">дьявол</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=lawful\" class=\"link\">принципиальный</a>).",
+  "names": "Ратный дьявол (Магаав);Ратный дьявол;Магаав",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

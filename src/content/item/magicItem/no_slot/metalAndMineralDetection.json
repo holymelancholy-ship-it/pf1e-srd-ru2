@@ -1,0 +1,16 @@
+{
+  "alias": "metalAndMineralDetection",
+  "name": "Скипетр-металлоискатель",
+  "engName": "Metal and mineral detection",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

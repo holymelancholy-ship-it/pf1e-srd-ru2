@@ -1,0 +1,131 @@
+{
+  "alias": "fireLance",
+  "name": "Огненное копье",
+  "engName": "Fire Lance",
+  "type": "Р",
+  "cost": 25,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x4",
+  "range": "10",
+  "misfire": "1-4 (5 футов)",
+  "capacity": 1,
+  "weight": 4,
+  "special": null,
+  "description": "Это примитивное огнестрельное оружие представляет собой всего лишь длинную трубку, которая при воспламенении выпускает короткую струю пламени и пилум. В отличие от другого огнестрельного оружия, огонь из огненного копья крайне неточен и нацелен на КБ, а не на КБ касания. Огненное копье всегда рассматривается как имеющее состояние сломан с целью определения последствий осечки. Огненное копье использует пилум и 2 порции черного пороха в качестве боеприпаса.",
+  "proficientCategory": {
+    "name": "Раннее Огнестрельное",
+    "alias": "earlyFirearm"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": [
+    {
+      "alias": "javelin",
+      "name": "Пилум",
+      "engName": "Javelin",
+      "type": "К",
+      "cost": 1,
+      "damageS": "1d4",
+      "damageM": "1d6",
+      "criticalRoll": null,
+      "criticalDamage": "x2",
+      "range": "",
+      "misfire": null,
+      "capacity": null,
+      "weight": 2,
+      "special": null,
+      "description": "Тонкое метательное копье. Оно не предназначено для рукопашной схватки, а потому в ближнем бою вы получаете штраф -4 за неумение с ним обращаться.",
+      "proficientCategory": {
+        "name": "Простое",
+        "alias": "simple"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Огненное копье"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "blackPowder",
+      "name": "Черный порох",
+      "engName": "Black powder",
+      "type": null,
+      "cost": 10,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": null,
+      "special": null,
+      "description": "Черный порох главное взрывчатое вещество для огнестрельного оружия, но в больших количествах он может быть еще более разрушительным. Одной порции черного пороха достаточно для одного выстрела из большинства видов одноручного и двуручного огнестрельного оружия, а для выстрела из пушки нужно 10 порций. Черный порох часто хранят и перевозят в бочонках вмещающих 100 порций, но в таких объёмах порох становится опасным. От огня, электричества или искры от осечки черный порох может взорваться - один взорвавшийся бочонок наносит 5d6 урона огнём любому в радиусе 20 футов (испытание Реакции со СЛ 15 снижает урон вдвое).",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Пистолет-Перечница",
+        "Пистолет",
+        "Мушкет",
+        "Пушка",
+        "Баклер-Пушка",
+        "Пистолет, скрытый",
+        "Пистолет-Кинжал",
+        "Пистолет, двуствольный",
+        "Пистолет-Дракон",
+        "Пистолет-Меч трость",
+        "Мушкет-топор",
+        "Мушкетон",
+        "Калверин",
+        "Двойная Аркебуза",
+        "Мушкет, двуствольный",
+        "Огненное копье",
+        "Мушкет-боевой молот",
+        "Револьвер",
+        "Дробовик, двуствольный",
+        "Винтовка-Перечница",
+        "Винтовка",
+        "Дробовик"
+      ],
+      "book": {
+        "alias": "ultimateCombat",
+        "name": "Ultimate Combat",
+        "order": 4,
+        "abbreviation": "UC"
+      },
+      "childs": null
+    }
+  ]
+}

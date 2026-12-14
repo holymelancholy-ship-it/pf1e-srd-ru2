@@ -1,0 +1,32 @@
+{
+  "id": 1343,
+  "alias": "sage",
+  "name": "Мудрец",
+  "engName": "Sage",
+  "cr": 11,
+  "description": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/wizard\" class=\"link\">волшебник</a> (<a href=\"/spell/school/abjuration\" class=\"link\">школа преграждения</a>) 5/<a href=\"/npc/expert\" class=\"link\">умелец</a> 7. Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a>.",
+  "exp": 12800,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/wizard\" class=\"link\">волшебник</a> (<a href=\"/spell/school/abjuration\" class=\"link\">школа преграждения</a>) 5/<a href=\"/npc/expert\" class=\"link\">умелец</a> 7. Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a>.",
+  "names": "Мудрец",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

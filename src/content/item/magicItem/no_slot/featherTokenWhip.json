@@ -1,0 +1,16 @@
+{
+  "alias": "featherTokenWhip",
+  "name": "Чудесное перо, кнут",
+  "engName": "Feather token, whip",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

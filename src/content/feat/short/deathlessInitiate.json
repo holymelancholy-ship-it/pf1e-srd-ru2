@@ -1,0 +1,20 @@
+{
+  "id": 511,
+  "name": "Бессмертный Посвященный",
+  "alias": "deathlessInitiate",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/race/orc\" class=\"link\">орк</a> или <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>, <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, БМА +6.",
+  "description": "Не ошеломлены при использовании черты <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>; получает +2 к броскам урона в ближнем бою",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

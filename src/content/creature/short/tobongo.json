@@ -1,0 +1,32 @@
+{
+  "id": 1147,
+  "alias": "tobongo",
+  "name": "Тобонго",
+  "engName": "Tobongo",
+  "cr": 12,
+  "description": "Вырывая из земли свои слоновьи корни, огромное дерево разворачивает длинные спутанные ветви в руки, заканчивающиеся массивными когтями.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральное гигантское растение.",
+  "names": "Тобонго;Древень Мванги",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  },
+  "childs": null
+}

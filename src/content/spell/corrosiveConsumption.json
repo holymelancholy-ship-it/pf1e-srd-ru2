@@ -1,0 +1,73 @@
+{
+  "alias": "corrosiveConsumption",
+  "name": "Кислотное Пятно",
+  "engName": "Corrosive Consumption",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "При касании это заклинание вызывает появление на цели небольшого, быстро растущего пятна коррозийной кислоты. В первом раунде кислота наносит 1 пункт урона кислотой за уровень заклинателя (максимум 15). Во втором раунде кислотное пятно растет и наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов кислотного урона за уровень заклинателя (максимум <a href=\"/dice?notation=15d4&roll\" class=\"link\">15d4</a>). В третьем и последнем раунде пятно с кислотой покрывает все существо и наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона кислотой за уровень заклинателя (максимум <a href=\"/dice?notation=15d6&roll\" class=\"link\">15d6</a>). Цель может потратить действие полного хода, чтобы соскрести кислоту, или может смыть ее, по крайней мере, 1 галлоном жидкости, чтобы вдвое уменьшить урон в этом раунде и отменить оставшиеся раунды заклинания.",
+  "shortDescription": "Кислотный участок повреждает противника.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "3 раунда",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "созидание,кислота",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

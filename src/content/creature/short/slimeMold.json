@@ -1,0 +1,32 @@
+{
+  "id": 1595,
+  "alias": "slimeMold",
+  "name": "Слизевик",
+  "engName": "Slime mold",
+  "cr": 2,
+  "description": "То, что поначалу казалось ковром из грибов и грибков, вдруг оживает, распространяя запах гниения.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a>",
+  "names": "Слизевик",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

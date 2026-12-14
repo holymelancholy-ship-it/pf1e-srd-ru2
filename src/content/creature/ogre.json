@@ -1,0 +1,152 @@
+{
+  "id": 628,
+  "isUnique": false,
+  "alias": "ogre",
+  "name": "Огр",
+  "engName": "Ogre",
+  "description": "На одутловатом лице этого великана выделяются крохотные глазки, в которых нет ни доброты, ни проблеска разума, и огромный рот, полный кривых зубов.",
+  "names": "Огр",
+  "rootPageDescription": null,
+  "cr": 3,
+  "exp": 800,
+  "fullCreatureType": "Хаотичный злой крупный гуманоид (великан).",
+  "initiative": -1,
+  "senses": "ночное зрение 60 футов, сумеречное зрение",
+  "perception": 5,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 21,
+  "dexterity": 8,
+  "constitution": 15,
+  "intelligence": 6,
+  "wisdom": 10,
+  "charisma": 7,
+  "maxAcDexterity": null,
+  "acNatural": 5,
+  "acArmor": 4,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 30,
+  "hitPointsDescription": "<a href=\"/dice?notation=4d8&roll\" class=\"link\">4d8</a>+12",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 6,
+  "reflex": 0,
+  "will": 3,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": "40 футов (30 футов в доспехах)",
+  "meleeAttacks": "дубина +7 (<a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a>+7)",
+  "rangedAttacks": "пилум +1 (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>+5)",
+  "space": "10 футов",
+  "reach": "10 футов",
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 3,
+  "combatManeuverBonus": 9,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 18,
+  "combatManeuverDefenseComment": null,
+  "feats": "<a href=\"/feat/toughness\" class=\"link\">Живучесть</a>, <a href=\"/feat/ironWill\" class=\"link\">Стальная воля</a>",
+  "skills": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> +5, <a href=\"/skill/climb\" class=\"link\">Лазание</a> +7",
+  "skillsRacialModifiers": null,
+  "languages": "великаний",
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": "холмы с умеренным или холодным климатом",
+  "organization": "одиночка, пара, банда (3-4) или семья (5-16)",
+  "treasure": "обычные (сыромятный доспех, дубина, 4 пилума, другие сокровища)",
+  "specialAbilities": null,
+  "fullDescription": "<p class=\"indent\">Про огров ходит множество историй. Говорят, что они дикие, неимоверно жестокие и любят пытать своих жертв, а сородича запросто могут сожрать. Говорят, что они любят расчленять, насиловать и калечить, что они кровосмесители и труположцы. Тот, кому огр не встречался, воспримет эти рассказы как предостережение. Тот, кто после встречи с огром остался в живых, знает, что по сравнению с истинным положением дел эти рассказы - детский лепет.</p>\n<p class=\"indent\">Огр наслаждается горем других. Когда поблизости нет представителя меньших народов, которому можно было бы открутить голову или избить в кровавый фарш, огры развлекаются с себе подобными, ведь для них нет ничего запретного. Можно подумать, что при таком положении дел в племени огров останется лишь один сильнейший, но единственное, что огры ценят, - семья.</p>\n<p class=\"indent\">Племена огров называются семьями, и во многом уродство огров обусловлено распространённым среди них кровосмешением. Предводитель племени - в большинстве случаев отец всего племени, но в некоторых случаях во главе может стоять особо жестокая и доминантная женщина - мать племени. Племена огров враждуют друг с другом и благодаря этому редко обращают внимание на соседние народы. Тем не менее иногда появляется особо сильный патриарх, способный объединить под своим началом несколько семей.</p>\n<p class=\"indent\">Регионы, населённые ограми, - безрадостные и опасные места, поскольку эти великаны обитают в грязи и не видят смысла в гармонии с окружающим миром. Пограничная территория между землями огров и цивилизацией - своеобразная полоса отчуждения, где обитают полуогры - безобразные отродья, появившиеся вследствие набегов огров на земли меньших народов.</p>\n<p class=\"indent\">Забавы огров кровопролитны и жестоки, так что выбранным для развлечения жертвам сильно повезёт, если они умрут в первый же день. Незатейливый и грубый юмор - единственное творческое проявление огров, а пыточные инструменты и методы всегда невообразимо кошмарны.</p>\n<p class=\"indent\">Огромная сила и отсутствие всяческого воображения делают огров идеальными чернорабочими, чем и пользуются более сильные великаны (особенно холмовые и каменные), которые подчиняют целые семьи и заставляют их работать в шахтах, кузницах или на полях.</p>\n<p class=\"indent\">Рост обычного взрослого огра - 10 футов, а вес примерно 650 фунтов.</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Крупный (высокий)",
+    "alias": "largeTall"
+  },
+  "parent": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Огр-воин",
+      "alias": "ogreFighter"
+    },
+    {
+      "name": "Огр-варвар",
+      "alias": "ogreBarbarian"
+    },
+    {
+      "name": "Огр-чародей",
+      "alias": "ogreSorcerer"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 633,
+  "name": "Кувырок С Уклонением",
+  "alias": "cartwheelDodge",
+  "requirements": "классовая черта Уклонение, классовая черта Уклонение+, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 12 рангов.",
+  "description": "При успешном уклонении вы можете двигаться вдвое быстрее",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

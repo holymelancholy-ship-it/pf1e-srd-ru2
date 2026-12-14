@@ -1,0 +1,28 @@
+{
+  "alias": "roundersGear",
+  "name": "Лапта",
+  "engName": "Rounders Gear",
+  "equipmentSubType": null,
+  "cost": 0.1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 0.5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Игроки в этой игре делятся на команды и поочередно бьют деревянной битой по небольшому мячу в кожаном футляре. Они бегун вокруг поля к различным безопасным базам, набирая очки, когда игрок завершает обход через все четыре базы. В набор входят два мяча, две биты и четыре холстины с тканевой набивкой как базы.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

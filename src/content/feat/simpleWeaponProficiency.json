@@ -1,0 +1,26 @@
+{
+  "alias": "simpleWeaponProficiency",
+  "name": "Обращение с простым оружием",
+  "engName": null,
+  "description": "Нет штрафов к атакам любым простым оружием",
+  "requirements": null,
+  "fullDescription": "Вы умеете использовать простое оружие.",
+  "prerequisites": "",
+  "benefit": "Вы атакуете простым оружием без штрафов за неумение с ним обращаться.",
+  "normal": "Пользуясь оружием, с которым вы не умеете обращаться, вы получаете штраф -4 к атакам.",
+  "special": "Все персонажи, кроме друидов, монахов и волшебников, изначально умеют обращаться с простым оружием. Им не нужно брать эту черту.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

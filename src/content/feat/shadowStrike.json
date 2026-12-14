@@ -1,0 +1,32 @@
+{
+  "alias": "shadowStrike",
+  "name": "Теневой Удар",
+  "engName": "Shadow strike",
+  "description": "Наносите точный урон целям с маскировкой",
+  "requirements": "БМА +1",
+  "fullDescription": "Вы точно поражаете даже тех, кого не можете ясно увидеть. ",
+  "prerequisites": "БМА +1.",
+  "benefit": "Вы можете нанести точный урон, например, скрытую атаку, против целей с сокрытием (но не с полным сокрытием).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

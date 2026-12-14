@@ -1,0 +1,20 @@
+{
+  "id": 336,
+  "name": "Ошеломляющее Заклинание",
+  "alias": "dazingSpell",
+  "requirements": "-",
+  "description": "Ошеломляет существо, получившее урон от заклинания",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

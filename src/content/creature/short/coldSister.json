@@ -1,0 +1,32 @@
+{
+  "id": 903,
+  "alias": "coldSister",
+  "name": "Холодная сестра",
+  "engName": "Cold sister",
+  "cr": 9,
+  "description": "Обжигающий холод, кажется, не затрагивает кожу этой женщины с черными волосами. Она держит копье с наконечником из заостренного льда.",
+  "exp": 6400,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a> <a href=\"/class/witch\" class=\"link\">ведьма</a> (зимняя ведьма) 5/<a href=\"/class/archetype/witch/winterWitch\" class=\"link\">зимняя ведьма</a> 5. Принципиальный злой средний гуманоид (человек).",
+  "names": "Холодная сестра",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": null
+}

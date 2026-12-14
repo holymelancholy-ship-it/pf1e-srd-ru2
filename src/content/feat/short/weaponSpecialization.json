@@ -1,0 +1,20 @@
+{
+  "id": 143,
+  "name": "Привычное оружие",
+  "alias": "weaponSpecialization",
+  "requirements": "Уверенное владение оружием, 4 уровень воина",
+  "description": "+2 к урону одним видом оружия",
+  "parentFeatId": 139,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

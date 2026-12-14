@@ -1,0 +1,73 @@
+{
+  "alias": "eagleAerie",
+  "name": "Орлиный Выводок",
+  "engName": "Eagle Aerie",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, СФ",
+  "description": "Вы вызываете <a href=\"/bestiary/beast/giantEagle\" class=\"link\">гигантских орлов</a> (один на три уровня заклинателя, максимум шесть), чтобы переправить вас и ваших союзников по небу. Орлы избегают боя, если это возможно, но защищаются, если на них нападают; если орлы атакуют, оставшаяся длительность заклинания изменяется с 1 часа на 1 УЗ до 1 раунд на 1 УЗ (поэтому, если заклинанию осталось 5 полных часов, орлы остаются в бою в течение 5 раундов до окончания заклинания).",
+  "shortDescription": "Призвать 1 <a href=\"/bestiary/beast/giantEagle\" class=\"link\">гигантского орла</a>/3 УЗ",
+  "shortDescriptionComponents": "",
+  "range": "дальняя (400 футов + 40 футов/1 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "вызванные орлы",
+  "duration": "1 час/1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "призывание,добро",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 6
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 6
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 6
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

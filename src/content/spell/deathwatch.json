@@ -1,0 +1,77 @@
+{
+  "alias": "deathwatch",
+  "name": "Зрение некроманта",
+  "engName": "Deathwatch",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Пользуясь искусством некромантии, вы определяете, насколько близки к смерти существа в пределах дистанции заклинания. Вы немедленно узнаете, в каком состоянии каждое существо; мертво, близко к смерти (живо‚ но ранено и имеет 3 или менее ПЗ), повреждено (живо‚ ранено, но имеет 4 и более ПЗ) или в полном здравии. Вы также отличаете нежить и существ, не являющихся ни живыми ни мертвыми (например, конструкции). Зрение некроманта позволяет распознавать тех, кто притворяется мертвым, используя для этого любые заклинания или особые способности.",
+  "shortDescription": "Показывает, насколько близки к смерти существа в пределах 30 футов.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов",
+  "target": "",
+  "area": "эманация в форме конуса",
+  "effect": "",
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

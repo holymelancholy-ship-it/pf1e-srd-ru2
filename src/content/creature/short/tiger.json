@@ -1,0 +1,34 @@
+{
+  "id": 722,
+  "alias": "tiger",
+  "name": "Тигр",
+  "engName": "Tiger",
+  "cr": 4,
+  "description": "Движения этого опасного мускулистого хищника грациозны, а его оранжевая шкура покрыта чёрными полосами.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Тигр",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    723
+  ]
+}

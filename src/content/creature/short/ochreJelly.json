@@ -1,0 +1,34 @@
+{
+  "id": 331,
+  "alias": "ochreJelly",
+  "name": "Бурое желе",
+  "engName": "Ochre jelly",
+  "cr": 5,
+  "description": "Жёлто-оранжевое бесформенное существо медленно ползёт по земле, ощупывая дорогу ложноножками.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральная крупная жижа.",
+  "names": "Бурое желе",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    950
+  ]
+}

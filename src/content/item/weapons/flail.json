@@ -1,0 +1,37 @@
+{
+  "alias": "flail",
+  "name": "Цеп",
+  "engName": "Flail",
+  "type": "Д",
+  "cost": 8,
+  "damageS": "1d6",
+  "damageM": "1d8",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 5,
+  "special": "разоружающее, сбивающее",
+  "description": "Цеп состоит из шипованного металлического шара, соединенного с рукоятью при помощи прочной цепи.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

@@ -1,0 +1,34 @@
+{
+  "id": 557,
+  "alias": "wererat",
+  "name": "Крыса-оборотень",
+  "engName": "Wererat",
+  "cr": 2,
+  "description": "Это сгорбившееся существо похоже на человека в кожаном доспехе, но у него длинный голый хвост, всё тело покрыто мехом, а лицо смахивает на крысиное.",
+  "exp": 600,
+  "fullCreatureType": null,
+  "names": "Крыса-оборотень",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1947
+  ]
+}

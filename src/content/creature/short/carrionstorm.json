@@ -1,0 +1,32 @@
+{
+  "id": 847,
+  "alias": "carrionstorm",
+  "name": "Могильная стая",
+  "engName": "Carrionstorm",
+  "cr": 1,
+  "description": "Клочья перьев и плоти вьются вокруг этого роя гниющих воронов, как мухи, и из этого хаоса смотрят бесчисленные мёртвые глаза.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральная злая маленькая нежить (стая).",
+  "names": "Могильная стая",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

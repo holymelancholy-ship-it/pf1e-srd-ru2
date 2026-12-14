@@ -1,0 +1,34 @@
+{
+  "id": 631,
+  "alias": "eagle",
+  "name": "Орёл",
+  "engName": "Eagle",
+  "cr": 0.5,
+  "description": "У этой величественной хищной птицы белоснежная голова, выделяющаяся на фоне тёмно-бурого прочего оперения.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное небольшое животное.",
+  "names": "Орёл",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    632
+  ]
+}

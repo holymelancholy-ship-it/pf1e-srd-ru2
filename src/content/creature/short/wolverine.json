@@ -1,0 +1,34 @@
+{
+  "id": 682,
+  "alias": "wolverine",
+  "name": "Росомаха",
+  "engName": "Wolverine",
+  "cr": 2,
+  "description": "Этот приземистый мускулистый зверь размером с барсука скалится, демонстрируя полную пожелтевших зубов пасть.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Росомаха",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    683
+  ]
+}

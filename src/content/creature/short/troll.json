@@ -1,0 +1,46 @@
+{
+  "id": 727,
+  "alias": "troll",
+  "name": "Тролль",
+  "engName": "Troll",
+  "cr": 5,
+  "description": "Тело этого великана покрыто грубой зелёной шкурой. У него страшные когтистые руки, а из выпирающей нижней челюсти торчат огромные клыки.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичный злой крупный гуманоид (великан).",
+  "names": "Тролль",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2418,
+    728,
+    1018,
+    1019,
+    1462,
+    1463,
+    1836,
+    1837
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 639,
+  "alias": "otyugh",
+  "name": "Отьюг",
+  "engName": "Otyugh",
+  "cr": 4,
+  "description": "Всё тело этого трёхногого чудовища практически полностью занимает пасть. Из его боков растут три щупальца: два шипастых и одно глазастое.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная крупная аберрация.",
+  "names": "Отьюг",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

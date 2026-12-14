@@ -1,0 +1,37 @@
+{
+  "id": 1863,
+  "alias": "ghawwas",
+  "name": "Гаввас",
+  "engName": "Ghawwas",
+  "cr": 10,
+  "description": "Этот грозный двуногий, ощетинившийся колючими гребнями, коралловыми рогами и острыми как иглы зубами, кажется, появился из какого-то отравленного моря.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральное злое крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=div\" class=\"link\">див</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>)",
+  "names": "Гаввас",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

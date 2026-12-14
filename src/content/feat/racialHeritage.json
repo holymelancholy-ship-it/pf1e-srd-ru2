@@ -1,0 +1,32 @@
+{
+  "alias": "racialHeritage",
+  "name": "Расовое Наследие",
+  "engName": "Racial heritage",
+  "description": "На вас воздействуют эффекты как на человека и другой народ",
+  "requirements": "<a href=\"/race/human\" class=\"link\">Человек</a>",
+  "fullDescription": "Кровь не человеческого предка течет по твоим венам.",
+  "prerequisites": "<a href=\"/race/human\" class=\"link\">Человек</a>.",
+  "benefit": "Выберите другую гуманоидную расу. Вы считаетесь как человеком, так и представителем выбранной расы для любых эффектов, связанных с расой. Например, если вы выберете <a href=\"/race/dwarf\" class=\"link\">дварфа</a>, вы будете считаться человеком и <a href=\"/race/dwarf\" class=\"link\">дварфом</a> с целью получения штрихов, черт, влияния заклинаний и магических предметов на вас и так далее.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

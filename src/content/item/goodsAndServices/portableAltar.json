@@ -1,0 +1,28 @@
+{
+  "alias": "portableAltar",
+  "name": "Портативный Алтарь",
+  "engName": "Portable Altar",
+  "equipmentSubType": null,
+  "cost": 250,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 40,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Переносные алтари, как правило, делаются из дерева, украшены резьбой и религиозной иконографией определенной религии. Верх алтаря поднимается, и в нем можно хранить такие предметы, как свечи, благовония и масло. Эти алтари скромны, позволяют странствующим священникам произносить свои ежедневные молебны, справлять малые ритуалы или выступать перед собравшейся толпой.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

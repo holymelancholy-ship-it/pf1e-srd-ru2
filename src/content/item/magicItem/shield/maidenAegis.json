@@ -1,0 +1,19 @@
+{
+  "alias": "maidenAegis",
+  "name": "Эгида Девы",
+  "engName": "Maiden's Aegis",
+  "slot": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "type": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "book": {
+    "alias": "adventurersGuide",
+    "name": "Adventurer's Guide",
+    "order": 4,
+    "abbreviation": "AG"
+  }
+}

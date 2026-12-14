@@ -1,0 +1,20 @@
+{
+  "id": 755,
+  "name": "Яростный Метатель",
+  "alias": "ragingHurler",
+  "requirements": "Классовая черта Ярость, <a href=\"/feat/throwAnything\" class=\"link\">Универсальный Метатель</a>.",
+  "description": "Бросайте двуручное оружие как стандартное действие",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

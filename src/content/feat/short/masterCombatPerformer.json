@@ -1,0 +1,20 @@
+{
+  "id": 641,
+  "name": "Мастер Боевого Выступления",
+  "alias": "masterCombatPerformer",
+  "requirements": "<a href=\"/feat/performingCombatant\" class=\"link\">Артистичный Боец</a> или как минимум три черты выступления, БМА +6.",
+  "description": "Сделайте проверку боевого выступления как свободное действие",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

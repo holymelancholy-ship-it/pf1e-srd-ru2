@@ -1,0 +1,63 @@
+{
+  "alias": "gallantInspiration",
+  "name": "Галантное Вдохновение",
+  "engName": "Gallant Inspiration",
+  "castingTime": "1 прерывающее действие",
+  "components": "С",
+  "description": "Это слово тайного вдохновения часто обеспечивает успех решающего усилия. Разыграйте это заклинание, когда существо проваливает бросок атаки или проверку умения. Существо получает бонус +<a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> компетенции к броску атаки или проверке умений задним числом.\nЕсли бонуса достаточно, чтобы превратить неудачу в успех, бросок успешен.",
+  "shortDescription": "Бонус +<a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> за неудачный бросок атаки или проверку умения.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

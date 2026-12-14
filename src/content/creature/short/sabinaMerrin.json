@@ -1,0 +1,32 @@
+{
+  "id": 2757,
+  "alias": "sabinaMerrin",
+  "name": "Сабина Меррин",
+  "engName": "Sabina Merrin",
+  "cr": 14,
+  "description": "Сабина Меррин одержима красотой королевы Илеосы и всегда ждёт доброго слова от женщины, которую боготворит. Однако в последнее время она медленно приходит к болезненному осознанию того, что женщина, которую, как она думала, любила, на самом деле чудовище.",
+  "exp": 38400,
+  "fullCreatureType": "Женщина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 14.</p>\n<p class=\"indent\">Принципиальный нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Сабина Меррин",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

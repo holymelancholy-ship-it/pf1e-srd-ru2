@@ -1,0 +1,29 @@
+{
+  "name": "Психическая давка V",
+  "alias": "psychicCrushV",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Дезориентируйте цель и заставьте ее начать умирать, или нанесите <a href=\"/dice?notation=11d6&roll\" class=\"link\">11d6</a>+1 единиц урона за уровень при успешном испытании, а также нет испытания Стойкости при 1/2 ПЗ и меньше.",
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 9
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

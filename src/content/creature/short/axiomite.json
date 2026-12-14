@@ -1,0 +1,37 @@
+{
+  "id": 1173,
+  "alias": "axiomite",
+  "name": "Аксиомит",
+  "engName": "Axiomite",
+  "cr": 8,
+  "description": "По мере того, как этот гибкий гуманоид движется, его плоть переливается и колеблется, временно распадаясь на части мерцающего света.",
+  "exp": 4800,
+  "fullCreatureType": "Принципиальное нейтральное среднее потустороннее существо (экстрапланарный, принципиальный).",
+  "names": "Аксиомит",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

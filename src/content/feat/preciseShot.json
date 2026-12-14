@@ -1,0 +1,29 @@
+{
+  "alias": "preciseShot",
+  "name": "Прицельная стрельба",
+  "engName": null,
+  "description": "Нет штрафов за стрельбу по противникам, вовлеченным в ближний бой",
+  "requirements": "Стрельба вблизи",
+  "fullDescription": "Вы хорошо умеете стрелять в гущу боя.",
+  "prerequisites": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>.",
+  "benefit": "Вы можете стрелять или метать оружие в противников, вовлеченных в ближний бой, не получая штраф -4 к атаке.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стрельба вблизи",
+    "alias": "pointBlankShot"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "survivor",
+  "name": "Живучий",
+  "engName": "Survivor",
+  "description": "Когды вы при смерти, вы стабилизируетесь легче",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, <a href=\"/feat/diehard\" class=\"link\">Крепкий орешек</a>. ",
+  "fullDescription": "На вашей родине нужно быть сильным, чтобы выжить, и вас никто не назовёт слабаком, даже на фоне сородичей. ",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, <a href=\"/feat/diehard\" class=\"link\">Крепкий орешек</a>. ",
+  "benefit": "вы получаете бонус +5 ко всем проверкам <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>, сделанным для стабилизации в состоянии при смерти. Раз в день, получив критический удар или атаку исподтишка, вы можете в качестве прерывающего действия отменить урон от критического удара или атаки исподтишка, превратив эту атаку в обычное попадание.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

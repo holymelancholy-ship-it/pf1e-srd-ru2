@@ -1,0 +1,37 @@
+{
+  "id": 854,
+  "alias": "lyrakien",
+  "name": "Лиракин",
+  "engName": "Lyrakien",
+  "cr": 2,
+  "description": "Крохотная изящная женщина витает в воздухе на хрупких бабочкиных крыльях. Вокруг неё парят крохотные огоньки и радужные переливы.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичное доброе маленькое потустороннее существо (азата, добрый, хаотичный, экстрапланарный).",
+  "names": "Лиракин",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

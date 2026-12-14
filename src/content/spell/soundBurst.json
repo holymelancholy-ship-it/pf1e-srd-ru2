@@ -1,0 +1,82 @@
+{
+  "alias": "soundBurst",
+  "name": "Раскат грома",
+  "engName": "Sound Burst",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф/СФ (музыкальный инструмент)",
+  "description": "Резкий звуковой удар поражает всех в области действия заклинания. Все находящиеся в зоне действия получают 1d8 урона звуком и должны пройти испытание Стойкости, при провале оказавшись в шоке на 1 раунд. Глухие существа не оказываются в шоке, но урон получают.",
+  "shortDescription": "Наносит 1d8 урона звуком, может повергнуть в шок.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "",
+  "area": "облако радиусом 10 футов",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости ослабляет",
+  "spellResistance": 1,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

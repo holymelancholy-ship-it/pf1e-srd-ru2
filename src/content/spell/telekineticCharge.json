@@ -1,0 +1,83 @@
+{
+  "alias": "telekineticCharge",
+  "name": "Телекинетический Рывок",
+  "engName": "Telekinetic Charge",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы телекинетически запускаете союзника через поле битвы в любом месте в пределах досягаемости этого заклинания. Во время движения ваш союзник летит прямо над землей, если вы не хотите иного. Движение от этого заклинания провоцирует внеочередные атаки как обычно, хотя вы можете поднять вашего союзника над объектами и вывести его из зоны досягаемости врага, пока ваш союзник остается в пределах досягаемости этого заклинания. Если ваш союзник приземляется рядом с противником, он может в качестве прерывающего действия провести рукопашную атаку против того противника с бонусом +2 к броску атаки.",
+  "shortDescription": "Запускает союзника по воздуху.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно желающее существо",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воля отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "сила",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

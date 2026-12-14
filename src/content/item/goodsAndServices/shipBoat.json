@@ -1,0 +1,28 @@
+{
+  "alias": "shipBoat",
+  "name": "Шлюпка",
+  "engName": "Ship's Boat",
+  "equipmentSubType": "Наземный",
+  "cost": 500,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": 0.02,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Судовые лодки обычно перевозятся на палубах крупных судов для переправы пассажиров и грузов.",
+  "type": {
+    "name": "Транспорт",
+    "alias": "transport",
+    "description": "Транспортные средства можно купить или нанять для проезда. Ниже приводится ряд транспортных средств, как обычных, так и экзотических, которые можно купить или взять напрокат. В таблице транспорт отсортирован по наземному и морскому транспорту и включают затраты на покупку этих транспортных средств или аренду."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

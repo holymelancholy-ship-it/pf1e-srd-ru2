@@ -1,0 +1,16 @@
+{
+  "alias": "crystallineStarknife",
+  "name": "Кристаллический нож-звезда",
+  "engName": "Crystalline Starknife",
+  "slot": null,
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  }
+}

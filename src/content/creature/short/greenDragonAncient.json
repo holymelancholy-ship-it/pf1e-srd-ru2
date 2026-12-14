@@ -1,0 +1,41 @@
+{
+  "id": 445,
+  "alias": "greenDragonAncient",
+  "name": "Древний зелёный дракон",
+  "engName": "Ancient green dragon",
+  "cr": 17,
+  "description": "Этот свирепый дракон покрыт чешуёй изумрудного цвета, а на носу у него растёт одинокий острый рог.",
+  "exp": 102400,
+  "fullCreatureType": "Принципиальный злой гигантский дракон (воздушный).",
+  "names": "Древний зелёный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

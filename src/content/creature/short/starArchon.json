@@ -1,0 +1,41 @@
+{
+  "id": 1170,
+  "alias": "starArchon",
+  "name": "Архон-Звезда",
+  "engName": "Star Archon",
+  "cr": 19,
+  "description": "Этот мощный гуманоид плавает в воздухе в лучах жемчужного света. Он держит золотой нож-звезду в одной руке.",
+  "exp": 204800,
+  "fullCreatureType": "Принципиальное доброе крупное потустороннее существо (архон, экстрапланарный, добрый, принципиальный).",
+  "names": "Архон-Звезда",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

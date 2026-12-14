@@ -1,0 +1,87 @@
+{
+  "alias": "adhesiveBlood",
+  "name": "Клейкая кровь",
+  "engName": "Adhesive Blood",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "При контакте с воздухом ваша кровь сгущается и превращается в клейкое вещество. Колющее или рубящее оружие, которое наносит вам урон ПЗ, быстро застревает, если владелец не преуспеет в испытании Реакции. Существо может оторвать застрявшее оружие в свой ход основным действием при успешной проверке <a href=\"/ability/strength\" class=\"link\">Силы</a> со СЛ заклинания. Клей растворяется крепким спиртом или универсальным растворителем. Клей разрушается через 5 раундов после вашей смерти или по истечении срока действия. Этот клей не действует под водой или в условиях недостатка воздуха.",
+  "shortDescription": "Оружие атакующего прилипает к твоей липкой крови.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 У3",
+  "savingThrow": "Реакции отменяет; см. текст",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

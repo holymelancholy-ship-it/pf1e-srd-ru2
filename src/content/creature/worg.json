@@ -1,0 +1,151 @@
+{
+  "id": 333,
+  "isUnique": false,
+  "alias": "worg",
+  "name": "Варг",
+  "engName": "Worg",
+  "description": "В зловещем взгляде красных глаз этого необычайно крупного волка читается интеллект.",
+  "names": "Варг",
+  "rootPageDescription": null,
+  "cr": 2,
+  "exp": 600,
+  "fullCreatureType": "Нейтральный злой средний волшебный зверь.",
+  "initiative": 2,
+  "senses": "ночное зрение 60 футов, нюх, сумеречное зрение",
+  "perception": 11,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 17,
+  "dexterity": 15,
+  "constitution": 13,
+  "intelligence": 6,
+  "wisdom": 14,
+  "charisma": 10,
+  "maxAcDexterity": null,
+  "acNatural": 2,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 26,
+  "hitPointsDescription": "<a href=\"/dice?notation=4d10&roll\" class=\"link\">4d10</a>+4",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 5,
+  "reflex": 6,
+  "will": 3,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": "50 футов",
+  "meleeAttacks": "укус +7 (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>+4 и сбивание с ног)",
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 4,
+  "combatManeuverBonus": 7,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 19,
+  "combatManeuverDefenseComment": "23 против сбивания с ног",
+  "feats": "<a href=\"/feat/run\" class=\"link\">Бегун</a>, <a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/perception\" class=\"link\">Внимание</a>)",
+  "skills": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> +11, <a href=\"/skill/survival\" class=\"link\">Выживание</a> +5, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> +9; <b>Модификаторы народа:</b> +2 к <a href=\"/skill/perception\" class=\"link\">Вниманию</a>, +2 к <a href=\"/skill/survival\" class=\"link\">Выживанию</a>, +2 к <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>",
+  "skillsRacialModifiers": null,
+  "languages": "всеобщий, гоблинский",
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": "умеренные леса и равнины",
+  "organization": "одиночка, пара или стая (3-11)",
+  "treasure": "скудные",
+  "specialAbilities": null,
+  "fullDescription": "<p class=\"indent\">Варги - огромные, злые и смышлёные волки, живущие среди гоблинов и прочих диких народов. Обычный варг в холке достигает трёх футов, весит 300 фунтов и имеет чёрный или серый окрас.</p>\n<p class=\"indent\">Варги охотятся стаями, загоняя и окружая добычу совсем как обычные волки, но благодаря развитому интеллекту и способности говорить гораздо лучше согласуют атаки. Иногда один из членов стаи притворяется гуманоидом и зовёт на помощь, а остальные сидят в засаде, ожидая, когда на призыв откликнется разумная добыча. Путешествуя вместе с гоблинами, они позволяют им ездить на своей спине, но главным всё равно остаётся варг.</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "animalCompanion": [
+    {
+      "name": "Варг",
+      "alias": "worg",
+      "typeAlias": "monstrousMount",
+      "typeName": "Чудовищный скакун"
+    }
+  ],
+  "sizeType": {
+    "name": "Средний",
+    "alias": "medium"
+  },
+  "parent": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Зимний волк",
+      "alias": "winterWolf"
+    }
+  ]
+}

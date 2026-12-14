@@ -1,0 +1,20 @@
+{
+  "id": 196,
+  "name": "Метка Ламашту",
+  "alias": "lamashtuMark",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, Ламашту как божество-покровитель",
+  "description": "Вы отмечены как один из любимых приспешников Ламашту",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

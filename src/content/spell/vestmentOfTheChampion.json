@@ -1,0 +1,63 @@
+{
+  "alias": "vestmentOfTheChampion",
+  "name": "Облачение Чемпиона",
+  "engName": "Vestment Of The Champion",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Доспех или щит получает +1 (усиление) за 4 УЗ (максимум +5 на 20 уровне). Если доспехи или щит носят кто-либо, кроме вас, заклинание не имеет никакого эффекта, но возобновляет свой эффект, когда вы носите или одеваете их снова.",
+  "shortDescription": "Броня или щит получают +1 улучшение за четыре уровня.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "броня или щит (которых коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": null,
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 2
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

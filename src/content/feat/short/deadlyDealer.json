@@ -1,0 +1,20 @@
+{
+  "id": 840,
+  "name": "Смертоносный сдающий",
+  "alias": "deadlyDealer",
+  "requirements": "<a href=\"/feat/arcaneStrike\" class=\"link\">Волшебный удар</a>, <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкость рук</a> 5 рангов",
+  "description": "Бросайте карты как дротики.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "theHarrowHandbook",
+    "name": "The Harrow Handbook",
+    "order": 1000,
+    "abbreviation": "THH"
+  }
+}

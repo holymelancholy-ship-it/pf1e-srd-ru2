@@ -1,0 +1,37 @@
+{
+  "id": 1433,
+  "alias": "nehThalggu",
+  "name": "Не-тальггу",
+  "engName": "Neh-thalggu",
+  "cr": 8,
+  "description": "У этого крабоподобного кошмара рот миноги, подергивающиеся глаза на ногах и несколько волдырей на спине, в которых виднеются человеческие мозги.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Не-тальггу;Собиратель мозгов",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

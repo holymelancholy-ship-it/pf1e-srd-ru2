@@ -1,0 +1,37 @@
+{
+  "name": "Отталкивание камня и металла",
+  "alias": "repelMetalOrStone",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Отталкивает металл и камень.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 8
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

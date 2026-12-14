@@ -1,0 +1,20 @@
+{
+  "id": 268,
+  "name": "Знание Камня+",
+  "alias": "improvedStonecunning",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/race/dwarf\" class=\"link\">дварф</a>, расовый штрих Знание камня",
+  "description": "+4 бонус к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы заметить необычную каменную кладку",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

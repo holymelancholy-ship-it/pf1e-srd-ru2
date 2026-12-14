@@ -1,0 +1,44 @@
+{
+  "name": "Желание",
+  "alias": "wish",
+  "shortDescriptionComponents": "Р",
+  "shortDescription": "Меняет реальность (с небольшими ограничениями).",
+  "schools": [
+    {
+      "name": "Школа универсализма",
+      "alias": "universalist",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 9
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 9
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 9
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 9
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 527,
+  "name": "Связующее Детей Земли",
+  "alias": "earthChildBinder",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/race/dwarf\" class=\"link\">дварф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>, умение народа Умение Защищаться, <a href=\"/feat/earthChildStyle\" class=\"link\">Стиль Детей Земли</a>, <a href=\"/feat/earthChildTopple\" class=\"link\">Повержение Детей Земли</a>, <a href=\"/feat/greaterTrip\" class=\"link\">Сбивание С Ног++</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 9 рангов.",
+  "description": "Вы можете сбить с ног гиганте любого размера. Вы используете <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a> после внеочередной атаки встающего гиганта",
+  "parentFeatId": 526,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

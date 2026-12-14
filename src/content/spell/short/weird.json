@@ -1,0 +1,44 @@
+{
+  "name": "Жуть",
+  "alias": "weird",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Аналог убийственного фантазма, но действует на нескольких существ, все в пределах 30 футов друг от друга.",
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 9
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 9
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 9
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 9
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

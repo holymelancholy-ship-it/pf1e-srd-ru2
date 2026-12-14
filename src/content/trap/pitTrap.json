@@ -1,0 +1,19 @@
+{
+  "alias": "pitTrap",
+  "name": "Яма-ловушка",
+  "engName": "Pit trap",
+  "cr": 2,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 22,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "яма глубиной 20 футов (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона от падения); испытание Реакции со СЛ 20 для избежания урона; падающие камни (атака в ближнем бою +10, <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> дробящего урона); несколько целей (все в области).",
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

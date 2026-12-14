@@ -1,0 +1,20 @@
+{
+  "id": 242,
+  "name": "Одобренная Защита",
+  "alias": "favoredDefense",
+  "requirements": "Классовая способность Заклятый враг",
+  "description": "Бонус к ЗБМ и КБ, когда атакован заклятым врагом",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

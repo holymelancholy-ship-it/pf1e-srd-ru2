@@ -1,0 +1,37 @@
+{
+  "id": 1842,
+  "alias": "vodyanoi",
+  "name": "Водяной",
+  "engName": "Vodyanoi",
+  "cr": 5,
+  "description": "Эта гуманоидная саламандра держит в одной руке скрюченный посох. Усики драпируют его подбородок, напоминая бороду эксцентричного отшельника.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичное нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Водяной",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

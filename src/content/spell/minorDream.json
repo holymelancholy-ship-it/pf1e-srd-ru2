@@ -1,0 +1,107 @@
+{
+  "alias": "minorDream",
+  "name": "Незначительное сновидение",
+  "engName": "Minor Dream",
+  "castingTime": "1 минута",
+  "components": "С, Ж",
+  "description": "Это заклинание действует как заклинание <a href=\"/spell/dream\" class=\"link\">сновидение</a>, за исключением следующего. Посланник должен быть тронут вами или гномом. Сообщение не может быть длиннее 20 слов. Если получатель сообщения не спит во время произнесения заклинания, заклинание автоматически терпит неудачу.",
+  "shortDescription": "Посылает сообщение спящему, которого коснулись вы или гном.",
+  "shortDescriptionComponents": "",
+  "range": "без ограничений",
+  "target": "вы сами или один гном (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "см. текст",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "тень",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": [
+    {
+      "name": "Гном",
+      "alias": "gnome"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

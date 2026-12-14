@@ -1,0 +1,20 @@
+{
+  "id": 311,
+  "name": "Разгромить",
+  "alias": "smash",
+  "requirements": "<a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>",
+  "description": "Игнорировать 5 пунктов твердости при разбивании объекта",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

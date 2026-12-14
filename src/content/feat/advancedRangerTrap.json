@@ -1,0 +1,32 @@
+{
+  "alias": "advancedRangerTrap",
+  "name": "Продвинутые Ловушки Следопытов",
+  "engName": "Advanced Ranger Trap",
+  "description": "Добавьте +1 к КС на всех проверках <a href=\"/skill/perception\" class=\"link\">Внимания</a> и <a href=\"/skill/disableDevice\" class=\"link\">Механики</a> ваших ловушек следопыта",
+  "requirements": "Классовая черта Ловушка, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 5-го уровня",
+  "fullDescription": "Ваши <a href=\"/class/archetype/ranger/trapper\" class=\"link\">ловушки следопыта</a> особенно трудно заметить и избежать.",
+  "prerequisites": "Классовая черта Ловушка, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 5-го уровня.",
+  "benefit": "Добавьте +1 к классу сложности на всех проверках умений <a href=\"/skill/perception\" class=\"link\">Внимание</a> и <a href=\"/skill/disableDevice\" class=\"link\">Механика</a>, чтобы найти или отключить ловушки, которые вы делаете вашей классовой чертой, связанной с ловушками. Добавьте +1 к классу сложности на всех испытаниях против эффектов ловушек, которые вы создаете вашей классовой чертой, связанной с ловушками.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

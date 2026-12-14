@@ -1,0 +1,19 @@
+{
+  "alias": "capeOfTheMountebank",
+  "name": "Театральный плащ",
+  "engName": "Cape of the mountebank",
+  "slot": {
+    "name": "Плечи",
+    "alias": "shoulders"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

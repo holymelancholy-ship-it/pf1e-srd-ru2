@@ -1,0 +1,34 @@
+{
+  "name": "Призыв инструмента",
+  "alias": "summonInstrument",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Позволяет призвать один музыкальный инструмент.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 0
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 0
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

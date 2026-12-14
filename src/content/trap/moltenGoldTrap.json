@@ -1,0 +1,19 @@
+{
+  "alias": "moltenGoldTrap",
+  "name": "Расплавленное Золото",
+  "engName": "Molten Gold Trap",
+  "cr": 5,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 25,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "автоматически (немедленно)",
+  "effect": "взрыв расплавленного золота (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> дробящего урона и <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> урона огнём, испытание Реакции со СЛ 15 уменьшает урон вдвое); несколько целей (все цели в области взрыва радиусом 20 футов).",
+  "book": {
+    "alias": "cityOfGoldenDeath",
+    "name": "City of Golden Death",
+    "order": 30,
+    "abbreviation": "CGD"
+  }
+}

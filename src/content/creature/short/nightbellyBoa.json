@@ -1,0 +1,32 @@
+{
+  "id": 818,
+  "alias": "nightbellyBoa",
+  "name": "Прожорливый удав",
+  "engName": "Nightbelly boa",
+  "cr": 5,
+  "description": "",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Прожорливый удав",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

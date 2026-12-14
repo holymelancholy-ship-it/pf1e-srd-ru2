@@ -1,0 +1,20 @@
+{
+  "id": 378,
+  "name": "Повторяющееся Заклинание",
+  "alias": "echoingSpell",
+  "requirements": "-",
+  "description": "Разыграйте заклинание второй раз",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

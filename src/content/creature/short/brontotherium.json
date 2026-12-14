@@ -1,0 +1,32 @@
+{
+  "id": 2615,
+  "alias": "brontotherium",
+  "name": "Бронтотерий",
+  "engName": "Brontotherium",
+  "cr": 8,
+  "description": "Опущенная голова этого коренастого четвероногого выставляет напоказ его устрашающий Y-образный рог.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Бронтотерий",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

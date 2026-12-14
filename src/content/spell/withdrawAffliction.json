@@ -1,0 +1,62 @@
+{
+  "alias": "withdrawAffliction",
+  "name": "Снятие недуга",
+  "engName": "Withdraw Affliction",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы втыкаете руку в цель, затем извлекаете недуг из тела страдальца как осязаемый объект. Этот экстракт выглядит как слизистая масса плоти. Целевое существо излечивается, как если бы оно было затронуто <a href=\"/spell/removeDisease\" class=\"link\">исцелением от болезней</a>, <a href=\"/spell/removeCurse\" class=\"link\">снятием проклятия</a> или <a href=\"/spell/neutralizePoison\" class=\"link\">нейтрализацией яда</a>.\nКроме того, эта слизистая масса позволяет наносить недуг другому касательной атакой, как бы удерживая заряд касательного заклинания. Он имеет тот же эффект, что и исходный недуг, с тем же испытанием и СЛ.",
+  "shortDescription": "Снимите недуг и наложите его на другое существо.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно существо с недугом",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 7
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

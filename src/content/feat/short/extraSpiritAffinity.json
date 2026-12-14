@@ -1,0 +1,20 @@
+{
+  "id": 797,
+  "name": "Дополнительное сродство к духу",
+  "alias": "extraSpiritAffinity",
+  "requirements": "Классовая особенность Сродство к духу",
+  "description": "Вы получаете дополнительное свойство к духу.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "legendaryMediums",
+    "name": "Legendary mediums",
+    "order": 1000,
+    "abbreviation": "LM"
+  }
+}

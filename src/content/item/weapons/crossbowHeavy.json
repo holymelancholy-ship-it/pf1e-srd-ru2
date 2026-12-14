@@ -1,0 +1,77 @@
+{
+  "alias": "crossbowHeavy",
+  "name": "Тяжелый арбалет",
+  "engName": "Crossbow, heavy",
+  "type": "К",
+  "cost": 50,
+  "damageS": "1d8",
+  "damageM": "1d10",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": "120",
+  "misfire": null,
+  "capacity": null,
+  "weight": 8,
+  "special": null,
+  "description": "Тяжелый арбалет стрелок взводит, вращая специальный ворот. Процесс зарядки тяжелого арбалета - действие полного хода, провоцирующее внеочередные атаки.\nЧтобы зарядить тяжелый арбалет, вам понадобятся обе руки. Выстрелить можно и одной, но со штрафом -4 к атаке. Если вы возьмете в каждую руку по тяжелому арбалету, то при желании сможете выстрелить из них одновременно, но при этом вы получите все штрафы к атакам за бой с полуторным оружием в каждой руке. Эти штрафы складываются с тем, что полагаются за стрельбу из тяжелого арбалета одной рукой.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "boltsCrossbow10",
+      "name": "Болты (10)",
+      "engName": "Bolts, crossbow (10)",
+      "type": null,
+      "cost": 1,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 1,
+      "special": null,
+      "description": "Арбалетный болт, который используют в ближнем бою, считается одноручным импровизированным оружием (штраф -4 к атакам), которое наносит урон, как кинжал соответствующего размера (критический множитель x2). Обычно болты продают в колчанах или коробочках по 10 штук.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Тяжелый арбалет",
+        "Легкий арбалет",
+        "Ручной арбалет",
+        "Двойной Арбалет",
+        "Подводный Тяжелый Арбалет",
+        "Подводный Легкий Арбалет",
+        "Многозарядный Ручной Арбалет"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

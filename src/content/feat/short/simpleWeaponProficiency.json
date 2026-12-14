@@ -1,0 +1,20 @@
+{
+  "id": 87,
+  "name": "Обращение с простым оружием",
+  "alias": "simpleWeaponProficiency",
+  "requirements": null,
+  "description": "Нет штрафов к атакам любым простым оружием",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

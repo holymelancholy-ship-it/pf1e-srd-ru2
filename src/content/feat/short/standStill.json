@@ -1,0 +1,20 @@
+{
+  "id": 7,
+  "name": "Задержание",
+  "alias": "standStill",
+  "requirements": "Боевые рефлексы",
+  "description": "Вы не пропускаете врагов мимо себя",
+  "parentFeatId": 6,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

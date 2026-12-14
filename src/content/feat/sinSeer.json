@@ -1,0 +1,32 @@
+{
+  "alias": "sinSeer",
+  "name": "Грех Провидца",
+  "engName": "Sin Seer",
+  "description": "Получите способность обнаружения зла",
+  "requirements": "Классовая черта паладина Обнаружение нежити",
+  "fullDescription": "В отличие от других, которые дали <a href=\"/class/archetype/paladin/oathboundPaladin\" class=\"link\">клятву бороться против нежити</a>, ваше восприятие нежити не делится на добро и зло.",
+  "prerequisites": "Классовая черта паладина Обнаружение нежити.",
+  "benefit": "Вы получаете <a href=\"/spell/detectEvil\" class=\"link\">определение мировоззрения (зло)</a> как классовую черту. Вы можете использовать ее или классовую черту Обнаружение Нежити, но не одновременно.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

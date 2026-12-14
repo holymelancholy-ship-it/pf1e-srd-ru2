@@ -1,0 +1,37 @@
+{
+  "id": 1815,
+  "alias": "tataka",
+  "name": "Татака",
+  "engName": "Tataka",
+  "cr": 15,
+  "description": "У этой высокой синекожей женщины руки обращены назад, а лицо дикое, звериное, с преувеличенными чертами лица.",
+  "exp": 51200,
+  "fullCreatureType": "Принципиальное злое крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=rakshasa\" class=\"link\">ракшаса</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>)",
+  "names": "Татака",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

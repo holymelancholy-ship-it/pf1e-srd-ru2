@@ -1,0 +1,32 @@
+{
+  "id": 549,
+  "alias": "direLion",
+  "name": "Свирепый лев",
+  "engName": "Dire lion",
+  "cr": 5,
+  "description": "Этот огромный пятнистый лев в холке достигает человеческого роста, а его шкура заляпана запёкшейся кровью жертв.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное животное",
+  "names": "Свирепый лев;Пятнистый лев;Пещерный лев",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

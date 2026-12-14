@@ -1,0 +1,32 @@
+{
+  "id": 1229,
+  "alias": "snakeSwarm",
+  "name": "Клубок змей",
+  "engName": "Snake Swarm",
+  "cr": 2,
+  "description": "Грозно шипя, эта масса змей напоминает кучу из скользких щупалец.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное маленькое животное (стая).",
+  "names": "Клубок змей",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

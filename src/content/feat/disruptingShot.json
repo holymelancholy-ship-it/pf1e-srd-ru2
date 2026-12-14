@@ -1,0 +1,32 @@
+{
+  "alias": "disruptingShot",
+  "name": "Разрушающий Выстрел",
+  "engName": "Disrupting shot",
+  "description": "Дальние атаки увеличивают СЛ концентрации врага дл чтения заклинания",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 6 уровня",
+  "fullDescription": "При удачном выстреле ближнему противнику становится сложнее читать заклинания.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 6 уровня.",
+  "benefit": "Если вы были готовы выполнить действие, чтобы выстрелить в противника, разыгрывающего заклинание, в радиусе 30 футов и успешно поразили этого противника с помощью дистанционной атаки, СЛ концентрации для успешного чтения заклинания увеличивается на +4.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

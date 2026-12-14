@@ -1,0 +1,19 @@
+{
+  "alias": "dragonMosaic",
+  "name": "Драконья мозаика",
+  "engName": "Dragon mosaic",
+  "cr": 2,
+  "type": "магическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда",
+  "reset": "автоматическая (1 мин.)",
+  "effect": "по помещению разлетаются вихри огня (<a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> урона огнем, испытание Реакции со СЛ 15 уменьшает урон вдвое); несколько целей (все существа в центре помещения).",
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

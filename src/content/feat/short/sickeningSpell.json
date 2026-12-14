@@ -1,0 +1,20 @@
+{
+  "id": 347,
+  "name": "Дезориентирующее заклинание",
+  "alias": "sickeningSpell",
+  "requirements": null,
+  "description": "Существо, получившее урон от заклинания, становится дезориентированным",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

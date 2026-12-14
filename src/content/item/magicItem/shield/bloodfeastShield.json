@@ -1,0 +1,19 @@
+{
+  "alias": "bloodfeastShield",
+  "name": "Щит кровавого пира",
+  "engName": "Bloodfeast Shield",
+  "slot": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "type": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "book": {
+    "alias": "monsterCodex",
+    "name": "Monster Codex",
+    "order": 100,
+    "abbreviation": "MC"
+  }
+}

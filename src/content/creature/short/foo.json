@@ -1,0 +1,35 @@
+{
+  "id": 1769,
+  "alias": "foo",
+  "name": "Существо фу",
+  "engName": "Foo",
+  "cr": null,
+  "description": "Нельзя спутать это звероподобное существо с простым зверем, потому что его лицо имеет почти сверхъестественно человеческий вид.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Существо фу",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1770,
+    1771
+  ]
+}

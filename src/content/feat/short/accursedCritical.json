@@ -1,0 +1,20 @@
+{
+  "id": 360,
+  "name": "Критическое Проклятие",
+  "alias": "accursedCritical",
+  "requirements": "<a href=\"/feat/criticalFocus\" class=\"link\">Критическая Точность</a>, <a href=\"/feat/criticalFocus\" class=\"link\">Критическая Точность</a>, способность накладывать <a href=\"/spell/bestowCurse\" class=\"link\">проклятие</a> или <a href=\"/spell/majorCurse\" class=\"link\">сильное проклятие</a>, 9 УЗ",
+  "description": "Подтвердите критический удар и наложите проклятие как часть атаки",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

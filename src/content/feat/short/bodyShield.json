@@ -1,0 +1,20 @@
+{
+  "id": 737,
+  "name": "Щит Тела",
+  "alias": "bodyShield",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +6.",
+  "description": "Получите укрытие от атак во время борьбы",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 423,
+  "name": "Сбивающий Посох",
+  "alias": "trippingStaff",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> (боевой посох), БМА +6",
+  "description": "Рассматривайте боевой посох как оружие, имеющее свойство сбивающее",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

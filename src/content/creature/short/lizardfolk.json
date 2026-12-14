@@ -1,0 +1,40 @@
+{
+  "id": 568,
+  "alias": "lizardfolk",
+  "name": "Людоящер",
+  "engName": "Lizardfolk",
+  "cr": 1,
+  "description": "У этого ящероподобного гуманоида толстый крокодилий хвост, зелёная чешуйчатая кожа и короткая морда с зубастой пастью.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный средний гуманоид (рептилоид).",
+  "names": "Людоящер",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1115,
+    1114
+  ]
+}

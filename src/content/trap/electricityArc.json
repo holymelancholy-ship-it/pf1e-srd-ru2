@@ -1,0 +1,19 @@
+{
+  "alias": "electricityArc",
+  "name": "Электрическая дуга",
+  "engName": "Electricity arc",
+  "cr": 4,
+  "type": "механическая",
+  "dcPerception": 25,
+  "dcDisableDevice": 20,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "нет",
+  "effect": "электрическая дуга: <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> урона электричеством, испытание Реакции (СЛ 20) 1/2 урона; несколько целей (все существа на прямой линии длиной 30 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

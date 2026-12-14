@@ -1,0 +1,37 @@
+{
+  "id": 1784,
+  "alias": "taigaLinnorm",
+  "name": "Таёжный линнорм",
+  "engName": "Taiga linnorm",
+  "cr": 19,
+  "description": "Этот двуногий дракон с грозными чёрными рогами на затылке покрыт тёмно-зелёной чешуёй и злобными чёрными шипами.",
+  "exp": 204800,
+  "fullCreatureType": "Хаотичный злой колоссальный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a>",
+  "names": "Таёжный линнорм",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

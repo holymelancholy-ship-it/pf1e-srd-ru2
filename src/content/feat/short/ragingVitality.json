@@ -1,0 +1,20 @@
+{
+  "id": 297,
+  "name": "Яростная Жизненная Сила",
+  "alias": "ragingVitality",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, Классовая способность Ярость",
+  "description": "+2 бонус к <a href=\"/ability/constitution\" class=\"link\">Вын</a> во время ярости, ярость продолжается, если вы без сознания",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

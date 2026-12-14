@@ -1,0 +1,20 @@
+{
+  "id": 496,
+  "name": "Шифромагия",
+  "alias": "cypherMagic",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 15, <a href=\"/feat/scribeScroll\" class=\"link\">Написание свитков</a>.",
+  "description": "Получите бонусы к УЗ при использовании свитков",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

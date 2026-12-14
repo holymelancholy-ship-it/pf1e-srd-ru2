@@ -1,0 +1,20 @@
+{
+  "id": 583,
+  "name": "Мастер Кнута",
+  "alias": "whipMastery",
+  "requirements": "<a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> (кнут), БМА +2.",
+  "description": "Использование кнута не вызывает внеочередных атак",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

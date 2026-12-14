@@ -1,0 +1,32 @@
+{
+  "id": 495,
+  "alias": "miningBeetle",
+  "name": "Жук-бурильщик",
+  "engName": "Mining beetle",
+  "cr": 0.5,
+  "description": "Этот жук размером с кошку примечателен двумя светящимися жёлто-зелёными пятнами, которые выделяются на коричневом панцире.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральный небольшой вредитель.",
+  "names": "Жук-бурильщик",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

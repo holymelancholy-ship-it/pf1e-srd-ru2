@@ -1,0 +1,92 @@
+{
+  "alias": "objectPossession",
+  "name": "Одержимость предмета",
+  "engName": "Object Possession",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание действует как <a href=\"/spell/objectPossessionLesser\" class=\"link\">низшая одержимость предмета</a>, за исключением случаев, указанных выше. Одержимый оживленный объект имеет несколько элементов конструкции, соответствующих его размеру (до 3 ЭК для крупных объектов). Вы можете вернуть свое сознание в свое тело как основное действие. В ваш следующий ход вы можете попытаться овладеть другим объектом в качестве основного действия вместо завершения заклинания.",
+  "shortDescription": "Спроецируйте свою душу в больший объект, оживляя его.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "оставленный без присмотра крупный или более мелкий объект (минимум маленький)",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/уровень (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 5
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

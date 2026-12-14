@@ -1,0 +1,32 @@
+{
+  "id": 541,
+  "alias": "direCrocodile",
+  "name": "Свирепый крокодил",
+  "engName": "Dire crocodile",
+  "cr": 9,
+  "description": "Этот крокодил имеет воистину громадный размер: он настолько велик, что может одним махом проглотить лошадь.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральное гигантское <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Свирепый крокодил;Саркозух",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

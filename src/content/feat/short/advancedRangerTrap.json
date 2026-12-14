@@ -1,0 +1,20 @@
+{
+  "id": 362,
+  "name": "Продвинутые Ловушки Следопытов",
+  "alias": "advancedRangerTrap",
+  "requirements": "Классовая черта Ловушка, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 5-го уровня",
+  "description": "Добавьте +1 к КС на всех проверках <a href=\"/skill/perception\" class=\"link\">Внимания</a> и <a href=\"/skill/disableDevice\" class=\"link\">Механики</a> ваших ловушек следопыта",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

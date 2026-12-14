@@ -1,0 +1,19 @@
+{
+  "alias": "dawnflowerSash",
+  "name": "Кушак Цветка Рассвета",
+  "engName": "Dawnflower Sash",
+  "slot": {
+    "name": "Пояс",
+    "alias": "belts"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "innerSeaGods",
+    "name": "Inner Sea Gods",
+    "order": 30,
+    "abbreviation": "ISG"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 814,
+  "name": "Всего лишь царапина",
+  "alias": "butAScratch",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 13, <a href=\"/skill/bluff\" class=\"link\">Блеф</a> 4 пункта",
+  "description": "Деморализуйте врагов, преуменьшая силу удара.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1230,
+  "alias": "allosaurus",
+  "name": "Аллозавр",
+  "engName": "Allosaurus",
+  "cr": 7,
+  "description": "У этого двуногого динозавра пасть заполнена острыми зубами, а короткие мощные руки заканчиваются острыми когтями.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное огромное животное.",
+  "names": "Аллозавр",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1064
+  ]
+}

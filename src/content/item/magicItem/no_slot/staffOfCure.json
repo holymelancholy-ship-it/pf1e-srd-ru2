@@ -1,0 +1,16 @@
+{
+  "alias": "staffOfCure",
+  "name": "Посох лечения",
+  "engName": "Staff of cure",
+  "slot": null,
+  "type": {
+    "name": "Посох",
+    "alias": "stave"
+  },
+  "book": {
+    "alias": "starter",
+    "name": "Starter",
+    "order": 30,
+    "abbreviation": "S"
+  }
+}

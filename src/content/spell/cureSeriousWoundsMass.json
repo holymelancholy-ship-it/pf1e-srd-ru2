@@ -1,0 +1,72 @@
+{
+  "alias": "cureSeriousWoundsMass",
+  "name": "Исцеление тяжелых ранений, массовое",
+  "engName": "Cure Serious Wounds, Mass",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы направляете позитивную энергию, восстанавливая 3d8 ПЗ +1 за единицу вашего УЗ (максимум +35) всем выбранным существам. Подобно другим заклинаниям исцеления, массовое исцеление легких ранений наносит урон нежити в зоне действия вместо того, чтобы исцелять ее. Нежить может попытаться пройти испытание Воли, чтобы уменьшить урон вдвое.",
+  "shortDescription": "Восстанавливает 3d8 П3 + 1/УЗ одному существу/УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо/1 УЗ, все в пределах 30 футов друг от друга",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли 1/2 урона (безвредно); см. текст",
+  "spellResistance": 1,
+  "subSchool": "исцеление",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 8
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 8
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 7
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 7
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

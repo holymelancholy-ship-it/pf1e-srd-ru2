@@ -1,0 +1,39 @@
+{
+  "id": 574,
+  "alias": "nightmare",
+  "name": "Мара",
+  "engName": "Nightmare",
+  "cr": 5,
+  "description": "Это жутковатое создание походит на лошадь с чернильночёрной шкурой. Грива и хвост у неё огненные, копыта высекают снопы искр, а из ноздрей вырываются языки пламени.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное злое крупное потустороннее существо (злой, экстрапланарный).",
+  "names": "Мара",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    575
+  ]
+}

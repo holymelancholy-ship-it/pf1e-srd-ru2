@@ -1,0 +1,17 @@
+{
+  "alias": "flamingBurst",
+  "name": "Огненного взрыва",
+  "engName": "Flaming burst",
+  "aura": "Сильное разрушение",
+  "cl": 12,
+  "bonusPrice": 2,
+  "moneyPrice": null,
+  "description": "Оружие <dfn>огненного взрыва</dfn> работает так же, как <dfn>огненное</dfn>, но при критическом ударе вспыхивает особенно ярко. Эта вспышка не вредит владельцу оружия. В дополнение к урону огнем, как у огненного оружия, оружие <dfn>огненного взрыва</dfn> наносит дополнительно <a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a> урона огнем при успешном критическом ударе. Если у оружия множитель критического удара xЗ, то дополнительный урон вместо этого равен <a href=\"/dice?notation=2d10&roll\" class=\"link\">2d10</a>, а если x4 - то Зd10. Даже если свойство <dfn>огненное</dfn> неактивно, оружие <dfn>огненного взрыва</dfn> все равно наносит свой дополнительный урон огнем при успешном критическом ударе.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/flameBlade\" class=\"link\">огненный клинок</a>, <a href=\"/spell/flameStrike\" class=\"link\">огненный столп</a> или <a href=\"/spell/fireball\" class=\"link\">огненный шар</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

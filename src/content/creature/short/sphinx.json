@@ -1,0 +1,31 @@
+{
+  "id": 714,
+  "alias": "sphinx",
+  "name": "Сфинкс",
+  "engName": "Sphinx",
+  "cr": null,
+  "description": "Все сфинксы сочетают в себе тело льва, крылья сокола и голову какого-то другого вида.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    715,
+    1824,
+    1825,
+    1826
+  ]
+}

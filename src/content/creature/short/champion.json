@@ -1,0 +1,32 @@
+{
+  "id": 1326,
+  "alias": "champion",
+  "name": "Поборник",
+  "engName": "Champion",
+  "cr": 9,
+  "description": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/barbarian\" class=\"link\">варвар</a> 5/<a href=\"/class/fighter\" class=\"link\">воин</a> 5. Хаотичный нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a>.",
+  "exp": 6400,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/barbarian\" class=\"link\">варвар</a> 5/<a href=\"/class/fighter\" class=\"link\">воин</a> 5. Хаотичный нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a>.",
+  "names": "Поборник",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

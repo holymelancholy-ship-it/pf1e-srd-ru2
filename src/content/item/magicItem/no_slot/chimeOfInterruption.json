@@ -1,0 +1,16 @@
+{
+  "alias": "chimeOfInterruption",
+  "name": "Отвлекающий колокольчик",
+  "engName": "Chime of interruption",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

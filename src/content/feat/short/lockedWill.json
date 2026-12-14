@@ -1,0 +1,20 @@
+{
+  "id": 830,
+  "name": "Заблокированная воля",
+  "alias": "lockedWill",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> 14",
+  "description": "Получите бонус против воздействующих на разум эффектов.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Техника охотника на вампиров",
+      "alias": "vampireHunterTechnique"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

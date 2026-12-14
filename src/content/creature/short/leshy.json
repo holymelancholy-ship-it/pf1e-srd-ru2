@@ -1,0 +1,34 @@
+{
+  "id": 1605,
+  "alias": "leshy",
+  "name": "Леший",
+  "engName": "Leshy",
+  "cr": null,
+  "description": "Лешие - разумные растения, которые заботятся о своих неразумных собратьях и служат зелёными наблюдателями природы.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Леший",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1606,
+    1607,
+    1608,
+    1609
+  ]
+}

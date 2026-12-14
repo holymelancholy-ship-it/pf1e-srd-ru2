@@ -1,0 +1,155 @@
+{
+  "id": 459,
+  "isUnique": false,
+  "alias": "treant",
+  "name": "Древень",
+  "engName": "Treant",
+  "description": "Это ожившее дерево напоминает гуманоида с ветвями вместо рук и корнями вместо ног.",
+  "names": "Древень",
+  "rootPageDescription": null,
+  "cr": 8,
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное доброе огромное растение.",
+  "initiative": -1,
+  "senses": "сумеречное зрение",
+  "perception": 12,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 29,
+  "dexterity": 8,
+  "constitution": 21,
+  "intelligence": 12,
+  "wisdom": 16,
+  "charisma": 13,
+  "maxAcDexterity": null,
+  "acNatural": 14,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 114,
+  "hitPointsDescription": "<a href=\"/dice?notation=12d8&roll\" class=\"link\">12d8</a>+60",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 13,
+  "reflex": 3,
+  "will": 9,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": "10/режущее",
+  "immune": "особенности растений",
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": "уязвимость к огню",
+  "speed": "30 футов",
+  "meleeAttacks": "2 крушащих удара +17 (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>+9/19-20)",
+  "rangedAttacks": "камень +7 (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>+13)",
+  "space": "15 футов",
+  "reach": "15 футов",
+  "specialAttacks": "затаптывание (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>+13, СЛ 25), камнемёт (180 футов)",
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 9,
+  "combatManeuverBonus": 20,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 29,
+  "combatManeuverDefenseComment": null,
+  "feats": "<a href=\"/feat/alertness\" class=\"link\">Бдительность</a>, <a href=\"/feat/improvedSunder\" class=\"link\">Разрушение+</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный удар</a>, <a href=\"/feat/ironWill\" class=\"link\">Стальная воля</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a> (крушащий удар), <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный критический удар</a> (крушащий удар)",
+  "skills": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> +12, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> +9, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> +9, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (природа) +9, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> +9, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> -9 (+7 в лесах)",
+  "skillsRacialModifiers": "+16 к <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> в лесах",
+  "languages": "всеобщий, сильван, язык древней",
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": "двойной урон предметам, древесный язык, оживить деревья",
+  "environment": "любые леса",
+  "organization": "одиночка или роща (2-7)",
+  "treasure": "обычные",
+  "specialAbilities": "<p class=\"indent\"><b>Двойной урон предметам (Экс):</b> древень или ожившее дерево, совершающие полную атаку по предмету или строению, наносят ему двойной урон. </p>\n<p class=\"indent\"><b>Древесный язык (Экс):</b> древень может общаться с растениями, как если бы постоянно находился под действием заклинания <a href=\"/spell/speakWithPlants\" class=\"link\">разговор с растениями</a>, и большинство растений относится к нему дружелюбно или готово помочь.</p>\n<p class=\"indent\"><b>Оживить деревья (Пс):</b> древень может по желанию оживлять любые деревья в радиусе 180 футов. Одновременно под его контролем может находиться до 2 деревьев. Дереву требуется 1 полный раунд, чтобы выбраться из земли, после чего оно передвигается со скоростью 10 футов и сражается как древень (оно получает уязвимость к огню и только один крушащий удар вместо двух, а также не может оживлять деревья и метать камни). Если ожививший дерево древень отошёл слишком далеко, прервал действие способности или не способен её поддерживать, оно немедленно пускает корни там, где остановилось и возвращается в исходное состояние.</p>",
+  "fullDescription": "<p class=\"indent\">Древни - стражи лесов и защитники деревьев, но считают себя скорее их родителями и пастырями, нежели садовниками. Они медлительны и последовательны во всём, но ужасны в гневе, вставая на защиту своей паствы. Будучи ровесниками лесов, они не склонны к контактам с «торопливыми» народами и с недоверием относятся к переменам, но терпимы к тем, кто жаждет знаний и внимает их неспешным речам, особенно если ученики стремятся защищать природу. Те же, кто угрожает лесу, особенно дровосеки или строители, вырубающие леса, расчищая место для форта или города, лично убедятся, что гнев древня неотвратим и страшен. Эти существа способны разрушать постройки с удивительной лёгкостью, чем не преминут воспользоваться в минуты ярости. </p>\n<p class=\"indent\">Древни предпочитают уединение, и порой за целый лес отвечает лишь один из них, но временами древни собираются небольшими группами - рощами, чтобы обменяться новостями и продолжить род. Во времена великой опасности все рощи региона могут устроить собрание, длящееся несколько месяцев, но подобные явления крайне редки, и между собраниями может проходить до тысячи лет. Рост обычного древня - 30 футов, диаметр ствола - 2 фута, а вес - 4 500 фунтов. Древни напоминают деревья, наиболее распространённые в их лесу. </p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "animalCompanion": [
+    {
+      "name": "Саженец древня",
+      "alias": "saplingTreant",
+      "typeAlias": "plantCompanion",
+      "typeName": "Верное растение"
+    }
+  ],
+  "sizeType": {
+    "name": "Огромный (высокий)",
+    "alias": "hugeTall"
+  },
+  "parent": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Страх-дерево",
+      "alias": "theHorrorTree"
+    },
+    {
+      "name": "Тобонго",
+      "alias": "tobongo"
+    }
+  ]
+}

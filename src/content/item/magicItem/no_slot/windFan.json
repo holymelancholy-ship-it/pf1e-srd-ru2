@@ -1,0 +1,16 @@
+{
+  "alias": "windFan",
+  "name": "Веер ветра",
+  "engName": "Wind fan",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

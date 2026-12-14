@@ -1,0 +1,98 @@
+{
+  "alias": "vanish",
+  "name": "Исчезновение",
+  "engName": "Vanish",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание действует как <a href=\"https://pathfinder.family/spell/invisibility\" class=\"link\">невидимость</a>, за исключением того, что эффект длится только 1 раунд за уровень заклинателя (максимум 5 раундов). Как и <a href=\"https://pathfinder.family/spell/invisibility\" class=\"link\">невидимость</a>, заклинание немедленно заканчивается, если субъект атакует какое-либо существо.",
+  "shortDescription": "Как <a href=\"https://pathfinder.family/spell/invisibility\" class=\"link\">невидимость</a> на 1 раунд/1 УЗ (5 макс).",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ (до 5 раундов) (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

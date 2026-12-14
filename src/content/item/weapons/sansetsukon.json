@@ -1,0 +1,37 @@
+{
+  "alias": "sansetsukon",
+  "name": "Сансецукон",
+  "engName": "Sansetsukon",
+  "type": "Д",
+  "cost": 8,
+  "damageS": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "damageM": "<a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a>",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": "блокирующее, разоружающее, монашеское",
+  "description": "Это оружие, также называемое трехсекционным посохом, разделено на три сегмента длиной 2 фута, соединенных вместе, что дает владельцу большую гибкость, чем обычный посох, и позволяет быстро поворачивать оружие для создания защитного блока, и захвата оружия или использовать импульс за счет движения для мощных ударов.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

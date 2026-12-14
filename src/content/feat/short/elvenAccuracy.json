@@ -1,0 +1,20 @@
+{
+  "id": 231,
+  "name": "Эльфийская Точность",
+  "alias": "elvenAccuracy",
+  "requirements": "<a href=\"/race/elf\" class=\"link\">Эльф</a>",
+  "description": "Перебросте шанс промаха из-за плохой видимости при выстреле из лука",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

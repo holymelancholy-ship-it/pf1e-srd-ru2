@@ -1,0 +1,40 @@
+{
+  "id": 352,
+  "alias": "harpy",
+  "name": "Гарпия",
+  "engName": "Harpy",
+  "cr": 4,
+  "description": "За исключением потрёпанных крыльев и когтистых птичьих лап, это существо выглядит как жестокая одичалая женщина.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичное злое среднее гуманоидное чудовище.",
+  "names": "Гарпия",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2327,
+    820
+  ]
+}

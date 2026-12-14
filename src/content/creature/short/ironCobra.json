@@ -1,0 +1,37 @@
+{
+  "id": 484,
+  "alias": "ironCobra",
+  "name": "Железная кобра",
+  "engName": "Iron cobra",
+  "cr": 2,
+  "description": "Это существо представляет собой небольшую металлическую кобру. Её тело создано из железных пластин, наслаивающихся друг на друга, а на месте глаз горят два красных огонька.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральная небольшая конструкция.",
+  "names": "Железная кобра",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    485,
+    486,
+    487,
+    488
+  ]
+}

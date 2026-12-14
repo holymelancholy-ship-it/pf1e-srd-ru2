@@ -1,0 +1,32 @@
+{
+  "alias": "viciousStomp",
+  "name": "Злобный Топот",
+  "engName": "Vicious Stomp",
+  "description": "Когда противник падает в состояние распластан, это провоцирует внеочередную атаку от вас",
+  "requirements": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "fullDescription": "Вы используете момент, чтобы жестоко ударить врага, когда он падает.",
+  "prerequisites": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "benefit": "Всякий раз, когда противник падает и распластан рядом с вами, этот противник провоцирует внеочередную атаку от вас. Эта атака должна быть безоружным ударом.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

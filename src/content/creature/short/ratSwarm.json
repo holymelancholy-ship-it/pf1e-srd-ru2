@@ -1,0 +1,32 @@
+{
+  "id": 545,
+  "alias": "ratSwarm",
+  "name": "Крысиная стая",
+  "engName": "Rat swarm",
+  "cr": 2,
+  "description": "Бесчисленная стая пищащих крыс приближается, щёлкая зубами и царапая когтями всё, что попадается на пути.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное маленькое животное (стая).",
+  "names": "Крысиная стая",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

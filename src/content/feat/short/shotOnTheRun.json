@@ -1,0 +1,20 @@
+{
+  "id": 132,
+  "name": "Выстрел на бегу",
+  "alias": "shotOnTheRun",
+  "requirements": "Стрельба вблизи, Подвижность, Лвк 13, БМА +4",
+  "description": "Дистанционная атака в любой момент перемещения",
+  "parentFeatId": 129,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2765,
+  "alias": "vavanaDhatri",
+  "name": "Вавана Дхатри",
+  "engName": "Vavana Dhatri",
+  "cr": 9,
+  "description": "Женщина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/wizard\" class=\"link\">волшебник</a> <a href=\"/spell/school/enchantment\" class=\"link\">школы очарования</a> 9.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Вавана Дхатри",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

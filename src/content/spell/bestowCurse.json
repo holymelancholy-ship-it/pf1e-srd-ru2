@@ -1,0 +1,127 @@
+{
+  "alias": "bestowCurse",
+  "name": "Проклятие",
+  "engName": "Bestow Curse",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы проклинаете свою цель, накладывая на нее один из следующих эффектов.\n<ul>\n\t<li>снижение одной характеристики на 6 (до минимума в 1);</li>\n\t<li>-4 ко всем испытаниям, атакам, проверкам характеристик и навыков;</li>\n\t<li>каждый ход проклятое существо способно действовать с вероятностью 50%; при провале броска d100 оно не может ничего делать.</li>\n</ul>\nВы можете изобретать собственные проклятия, но они должны быть не могущественнее описанных выше.\nНаложенное таким образом проклятие нельзя рассеять, но его можно снять при помощи заклинаний желание, ограниченное желание, разрушение чар, снятие проклятия или чудо.\nПроклятие нейтрализует снятие проклятия.",
+  "shortDescription": "-6 к одной характеристике, или -4 к атакам, испытаниям и проверкам, или вероятность потери любого действия 50%.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "постоянное",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Адепт",
+      "alias": "adept",
+      "level": 3
+    },
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

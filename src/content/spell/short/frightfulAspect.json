@@ -1,0 +1,64 @@
+{
+  "name": "Аспект Ужаса",
+  "alias": "frightfulAspect",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Вы становитесь Крупного размера и приобретаете черты, которые ужасают ваших врагов.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 8
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 8
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 8
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

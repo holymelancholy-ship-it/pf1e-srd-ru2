@@ -1,0 +1,37 @@
+{
+  "id": 1100,
+  "alias": "acolyteOfRazmir",
+  "name": "Послушник Размира",
+  "engName": "Acolyte of Razmir",
+  "cr": 0.5,
+  "description": "",
+  "exp": 200,
+  "fullCreatureType": "Мужчина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/npc/warrior\" class=\"link\">боец</a> 2. Принципиальный злой средний гуманоид.",
+  "names": "Послушник Размира",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "masksOfTheLivingGod",
+    "name": "Masks of the Living God",
+    "order": 30,
+    "abbreviation": "MLG"
+  },
+  "childs": null
+}

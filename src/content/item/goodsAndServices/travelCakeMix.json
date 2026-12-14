@@ -1,0 +1,28 @@
+{
+  "alias": "travelCakeMix",
+  "name": "Дорожная Смесь",
+  "engName": "Travel Cake Mix",
+  "equipmentSubType": null,
+  "cost": 0.1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эта смесь муки, сухого молока, натрия, сахара и соли хранится в герметичной посуде в течение нескольких месяцев. При смешивании с водой (яйца не обязательны) получается жидкое тесто, которое можно использовать для приготовления печенья (или другого быстрого хлеба, такого как блинов, вафель, булочек или кексов, или торта. Из одного фунта дорожной смеси для торта получается дюжина печенья.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

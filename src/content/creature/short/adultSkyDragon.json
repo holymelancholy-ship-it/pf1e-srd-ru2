@@ -1,0 +1,37 @@
+{
+  "id": 1625,
+  "alias": "adultSkyDragon",
+  "name": "Взрослый небесный дракон",
+  "engName": "Adult Sky Dragon",
+  "cr": 13,
+  "description": "Несмотря на отсутствие крыльев, этот дракон грациозно кружит по небу, а его чешуя отражает изменчивые оттенки неба.",
+  "exp": 25600,
+  "fullCreatureType": "Принципиальный добрый огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=air\" class=\"link\">воздушный</a>)",
+  "names": "Взрослый небесный дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

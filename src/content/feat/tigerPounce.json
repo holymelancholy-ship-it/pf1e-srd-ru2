@@ -1,0 +1,35 @@
+{
+  "alias": "tigerPounce",
+  "name": "Выпад Тигра",
+  "engName": "Tiger Pounce",
+  "description": "Может применить штраф от <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительного Удара</a> КБ",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, <a href=\"/feat/tigerClaws\" class=\"link\">Когти Тигра</a>, <a href=\"/feat/tigerStyle\" class=\"link\">Стиль Тигра</a>, БМА +9 или <a href=\"/class/monk\" class=\"link\">монах</a> 8-го уровня.",
+  "fullDescription": "Ваши безоружные удары так же точны, как и мощны, но они оставляют вас открытыми.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, <a href=\"/feat/tigerClaws\" class=\"link\">Когти Тигра</a>, <a href=\"/feat/tigerStyle\" class=\"link\">Стиль Тигра</a>, БМА +9 или <a href=\"/class/monk\" class=\"link\">монах</a> 8-го уровня.",
+  "benefit": "При использовании черты <a href=\"/feat/tigerStyle\" class=\"link\">Стиль Тигра</a> вы можете применять штраф от <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительного Удара</a> к вашему КБ вместо бросков атаки. Кроме того, один раз за раунд в качестве быстрого действия вы можете перемещаться на половину вашей скорости ближе к цели, которую вы ударили невооруженным ударом или совершили успешный боевой маневр против нее в этом или в прошлом ходу.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Когти Тигра",
+    "alias": "tigerClaws"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

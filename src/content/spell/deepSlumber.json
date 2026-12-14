@@ -1,0 +1,97 @@
+{
+  "alias": "deepSlumber",
+  "name": "Глубокий сон",
+  "engName": "Deep Slumber",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р (мелкий песок, розовые лепестки или живой сверчок)",
+  "description": "Это заклинание работает так же, как сон, но действует на существ с 10 К3 и меньше.",
+  "shortDescription": "Погружает в сон 10 КЗ существ.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "",
+  "area": "одно или несколько живых существ в радиусе 10 футов (взрыв)",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

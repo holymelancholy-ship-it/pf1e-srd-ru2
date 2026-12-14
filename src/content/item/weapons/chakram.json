@@ -1,0 +1,34 @@
+{
+  "alias": "chakram",
+  "name": "Чакрам",
+  "engName": "Chakram",
+  "type": "Р",
+  "cost": 1,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "30",
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "",
+  "description": "Чакрам - простое, изящное и очень портативное метательное оружие. Это плоский металлический диск с открытым центром с заостренным краем. Вы можете владеть чакрой как оружием ближнего боя, но он не предназначен для такого использования; Вы получаете штраф -1 на бросок атаки с оружием и должны сделать проверку Реакции со СЛ 15 или порезаться о лезвие (половина урона, без модификатора Силы). Вам не нужно спасаться, если вы носите тяжелую броню.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

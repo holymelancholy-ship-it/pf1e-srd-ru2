@@ -1,0 +1,32 @@
+{
+  "id": 1124,
+  "alias": "aluum",
+  "name": "Алуум",
+  "engName": "Aluum",
+  "cr": 10,
+  "description": "Эти неуклюжие человекообразные конструкции сделаны из покрытого рунами металла и полированного камня. Вместо глаз у них - кристаллы, светящиеся синим светом.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральная крупная конструкция",
+  "names": null,
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "childs": null
+}

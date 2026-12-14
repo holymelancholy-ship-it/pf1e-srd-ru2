@@ -1,0 +1,107 @@
+{
+  "alias": "contagion",
+  "name": "Болезнь",
+  "engName": "Contagion",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Заклинание заражает существо одной из следующих болезней: слепящий недуг, бубонная чума, горячечный кашель, заражение крови, проказа, воспаление мозга, красная ломота, трясучка или склизкая погибель. Болезнь начинается немедленно без инкубационного периода. Далее используйте указанные в описании болезни эффекты, частоту и сложности испытаний Стойкости.",
+  "shortDescription": "Заражает существо определенной болезнью.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно живое существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "зло",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Адепт",
+      "alias": "adept",
+      "level": 3
+    },
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 548,
+  "name": "Путь Кирина",
+  "alias": "kirinPath",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/kirinStrike\" class=\"link\">Удар Кирина</a>, <a href=\"/feat/kirinStyle\" class=\"link\">Стиль Кирина</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) 12 рангов, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (подземелье, краеведение, природа, планы или религия) 5 рангов.",
+  "description": "Вы можете взять 10, чтобы идентифицировать существо с помощью <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (магия, подземелье, местное, природа, планы или религия)",
+  "parentFeatId": 547,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

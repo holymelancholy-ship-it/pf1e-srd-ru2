@@ -1,0 +1,19 @@
+{
+  "alias": "collapsingFloor",
+  "name": "Рушащийся пол",
+  "engName": "Collapsing floor",
+  "cr": 1,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 25,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "ремонт",
+  "effect": "падение с высоты в 10 футов (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>); несколько целей; испытание Реакции со СЛ 15 для избегания.",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

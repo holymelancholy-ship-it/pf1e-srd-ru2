@@ -1,0 +1,10 @@
+{
+  "alias": "tiefling",
+  "name": "Тифлинг",
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 0,
+    "abbreviation": "B1"
+  }
+}

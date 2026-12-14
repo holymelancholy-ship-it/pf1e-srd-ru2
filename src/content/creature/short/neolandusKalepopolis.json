@@ -1,0 +1,32 @@
+{
+  "id": 1715,
+  "alias": "neolandusKalepopolis",
+  "name": "Неоландус Калеополис",
+  "engName": "Neolandus Kalepopolis",
+  "cr": 5,
+  "description": null,
+  "exp": 1600,
+  "fullCreatureType": "Мужчина <a href=\"/race/human\" class=\"link\">человек</a> <a href=\"/class/aristocrat\" class=\"link\">аристократ</a> 3/<a href=\"/class/ranger\" class=\"link\">следопыт</a> 3. Принципиальный добрый средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>)",
+  "names": "Неоландус Калеополис",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

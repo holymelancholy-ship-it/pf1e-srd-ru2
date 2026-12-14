@@ -1,0 +1,19 @@
+{
+  "alias": "spikedPit",
+  "name": "Яма с кольями",
+  "engName": "Spiked pit",
+  "cr": 2,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "открывается яма глубиной 10 футов (<a href=\"/dice?notation=d6&roll\" class=\"link\">d6</a> урона при падении); колья (атака в ближнем бою +10, <a href=\"/dice?notation=d4&roll\" class=\"link\">d4</a> кола на цель по <a href=\"/dice?notation=d4&roll\" class=\"link\">d4</a>+2 урона от каждого); испытание Реакции (СЛ 20) для избегания урона; несколько целей (все существа в квадрате 10х10 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

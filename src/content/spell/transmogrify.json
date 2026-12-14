@@ -1,0 +1,63 @@
+{
+  "alias": "transmogrify",
+  "name": "Трансмогрификация",
+  "engName": "Transmogrify",
+  "castingTime": "1 час",
+  "components": "С, Ж, Р (фляга ртути стоимостью 1000 зм)",
+  "description": "Форма вашего эйдолона сдвигается и трансформируется. Это заклинание позволяет вам изменять любую эволюцию эйдолона, распределяя его запас эволюции по новым эволюциям. Если у вас есть способность аспект или высший аспект, это заклинание также позволяет вам изменять пункты эволюции, потраченные на то, чтобы изменить вас, включая удаление или добавление пунктов, разрешенных этими способностями.\nВаш эйдолон не может использовать это заклинание чаще, чем один раз в день. Это заклинание не позволяет вам изменить базовую форму вашего эйдолона.",
+  "shortDescription": "Измените эволюцию вашего эйдолона.",
+  "shortDescriptionComponents": "Р",
+  "range": "касание",
+  "target": "вы сами и эйдолон",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (безвредно);",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 4
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

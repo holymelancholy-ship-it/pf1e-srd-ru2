@@ -1,0 +1,16 @@
+{
+  "alias": "evocation",
+  "name": "Посох разрушения",
+  "engName": "Evocation",
+  "slot": null,
+  "type": {
+    "name": "Посох",
+    "alias": "stave"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1537,
+  "alias": "grayRender",
+  "name": "Серый раздиратель",
+  "engName": "Gray render",
+  "cr": 8,
+  "description": "У этого неповоротливого зверя гладкая серая безволосая кожа. Единственными чертами лица являются многочисленные жёлтые глаза и широкая зубастая пасть.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Серый раздиратель",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

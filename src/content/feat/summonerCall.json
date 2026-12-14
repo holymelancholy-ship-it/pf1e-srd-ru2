@@ -1,0 +1,32 @@
+{
+  "alias": "summonerCall",
+  "name": "Мощный Призыв",
+  "engName": "Summoner's call",
+  "description": "Ваш эйдолон получает бонус при вызове",
+  "requirements": "Классовая способность Эйдолон",
+  "fullDescription": "Всякий раз, когда вы вызываете своего эйдолона, он более мощный в течение короткого периода времени.",
+  "prerequisites": "Классовая способность Эйдолон",
+  "benefit": "Всякий раз, когда вы вызываете своего эйдолона, вы можете дать ему +2 бонус к его <a href=\"/ability/strength\" class=\"link\">Силе</a>, <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> или <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>. Этот бонус длится 10 минут после завершения ритуала призыва.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1167,
+  "alias": "animateDream",
+  "name": "Оживший Сон",
+  "engName": "Animate Dream",
+  "cr": 8,
+  "description": "Эта нечеткая фигура внезапно принимает кошмарную форму, не совсем человек, животное или монстр.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=incorporeal\" class=\"link\">бестелесный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Оживший Сон",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Стена света",
+  "alias": "wallOfLight",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Появляется неподвижная ослепляющая завеса белого света.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    }
+  ],
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

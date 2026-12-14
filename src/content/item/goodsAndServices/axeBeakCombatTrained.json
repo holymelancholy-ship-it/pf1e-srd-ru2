@@ -1,0 +1,59 @@
+{
+  "alias": "axeBeakCombatTrained",
+  "name": "Секироклюв, Боевой",
+  "engName": "Axe Beak, Combat Trained",
+  "equipmentSubType": "Животные-Защитники И Охотники;Скакуны",
+  "cost": 1500,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 500,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Это крупный птичий хищник, которых иногда используют как охотничьих животных, но ценят как скакунов.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "axeBeakEgg",
+      "name": "Яйцо Секироклюва",
+      "engName": "Axe Beak Egg",
+      "equipmentSubType": "Животные-Защитники И Охотники;Скакуны",
+      "cost": 1000,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 10,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Выведенных из яйца секироклювов легко дрессировать как скакунов или использовать как домашний скот.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Секироклюв, Боевой"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    }
+  ]
+}

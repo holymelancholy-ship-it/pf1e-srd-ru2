@@ -1,0 +1,37 @@
+{
+  "id": 1012,
+  "alias": "engaKeckvia",
+  "name": "Энга Кеквия",
+  "engName": "Enga Keckvia",
+  "cr": 11,
+  "description": "",
+  "exp": 12800,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/beast/kobold\" class=\"link\">кобольд</a>, <a href=\"/class/barbarian\" class=\"link\">варвар</a> 12. Хаотичный злой небольшой гуманоид (рептилоид).",
+  "names": "Энга Кеквия",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

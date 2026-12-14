@@ -1,0 +1,73 @@
+{
+  "alias": "unlockFlesh",
+  "name": "Разъединить плоть",
+  "engName": "Unlock Flesh",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (любое режущее оружие или режущий инструмент)",
+  "description": "Прикасаясь к существу острым инструментом, вы заставляете плоть существа отмирать и отпадать со скелетного костяка. Живое существо, к которому прикоснулись, становится <a href=\"/conditions?scroll=staggered\" class=\"link\">ошеломленным</a> из-за тревожных и неприятных ощущений на 1 раунд за уровень. Каждый раунд в свой ход цель может пройти новое испытание, чтобы снять эффект. Это основное действие, которое не провоцирует внеочередных атак. Телесная нежить, на которую нацелено это заклинание, вместо этого получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона за каждый уровень заклинателя (максимум <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> на 5 уровне), когда с его высохших костей слетают мокрые, сочащиеся куски плоти (успешное испытание Стойкости уменьшает этот урон вдвое). Бестелесные существа или существа, у которых нет плоти, невосприимчивы к эффектам этого заклинания.",
+  "shortDescription": "<a href=\"/conditions?scroll=staggered\" class=\"link\">Ошеломляет</a> живое существо или наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона/уровень телесной нежити.",
+  "shortDescriptionComponents": null,
+  "range": "касание",
+  "target": "существо, которого коснулись",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/уровень (живая цель) или мгновенное (нежить); см. ниже",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

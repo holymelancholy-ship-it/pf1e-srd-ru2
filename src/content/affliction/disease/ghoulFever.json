@@ -1,0 +1,31 @@
+{
+  "alias": "ghoulFever",
+  "name": "Упырья хворь",
+  "engName": "Ghoul fever",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 13",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "1d3 урона <a href=\"/ability/constitution\" class=\"link\">Вын</a> и 1d3 урона <a href=\"/ability/dexterity\" class=\"link\">Лвк</a>. Гуманоид, умерший от упырьей хвори, в следующую полночь поднимается из мёртвых в виде <a href=\"/bestiary/beast/ghoul\" class=\"link\">упыря</a>. Гуманоид, превратившийся в <a href=\"/bestiary/beast/ghoul\" class=\"link\">упыря</a>, не сохраняет способностей, которыми владел при жизни, и не находится под контролем других <a href=\"/bestiary/beast/ghoul\" class=\"link\">упырей</a>, но жаждет плоти живых существ и ведёт себя как обычный <a href=\"/bestiary/beast/ghoul\" class=\"link\">упырь</a>. Гуманоид с 4 и более КЗ оживает в виде <a href=\"/bestiary/beast/ghast\" class=\"link\">вурдалака</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

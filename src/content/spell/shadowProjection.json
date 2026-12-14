@@ -1,0 +1,68 @@
+{
+  "alias": "shadowProjection",
+  "name": "Теневая Проекция",
+  "engName": "Shadow Projection",
+  "castingTime": "1 минута",
+  "components": "Ж",
+  "description": "С помощью этого заклинания вы вливаете свою жизненную силу и психику в свою тень, придавая ей независимую жизнь и движение, как если бы она была <a href=\"https://pathfinder.family/bestiary/beast/shadow\" class=\"link\">тенью</a>. Ваше физическое тело находится в коме, когда вы проецируете свою тень, и ваше тело не имеет тени или отражения, пока заклинание действует.\nПроецируя свою тень, вы получаете темное зрение, защитные способности, скорость полета, расовый модификатор к <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> и урон от силы. Вы не получаете способность создания подобных существ, его ранги умений или ПЗ. У вашей тени есть КЗ и количество очков жизни, равное вашему. Ваша теневая проекция имеет тип нежити и может быть превращена в нежить.\nЕсли ваша теневая проекция убита, вы возвращаетесь к своему физическому телу и сразу же опускаетесь до -1 ПЗ. Вы считаетесь умирающим, и вы должны начать делать проверки, чтобы стабилизироваться.",
+  "shortDescription": "Временно стать тенью.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 час/1 УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "зло",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

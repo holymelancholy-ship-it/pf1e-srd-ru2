@@ -1,0 +1,37 @@
+{
+  "id": 941,
+  "alias": "yaansk",
+  "name": "Йаанск",
+  "engName": "Yaansk",
+  "cr": 9,
+  "description": "",
+  "exp": 6400,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/frostGiant\" class=\"link\">морозный великан</a>. Хаотичный злой крупный гуманоид (великан, холодный).",
+  "names": "Йаанск",
+  "isUnique": true,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

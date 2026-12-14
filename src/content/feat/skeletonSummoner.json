@@ -1,0 +1,32 @@
+{
+  "alias": "skeletonSummoner",
+  "name": "Призыватель Скелетов",
+  "engName": "Skeleton Summoner",
+  "description": "Призывайте скелетов вместо живых существ с помощью призыва чудовища",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/necromancy\" class=\"link\">Некромантия</a>), умение разыгрывать призыв чудовища",
+  "fullDescription": "Ходячие мертвецы отвечают на ваш вызов.",
+  "prerequisites": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/necromancy\" class=\"link\">Некромантия</a>), умение разыгрывать призыв чудовища.",
+  "benefit": "Добавьте <a href=\"/bestiary/beast/skeleton\" class=\"link\">«человеческий скелет»</a> в список существ, которых вы можете вызвать с помощью <a href=\"/spell/summonMonsterI\" class=\"link\">призыв чудовища I</a>, и <a href=\"/bestiary/beast/skeletalChampion\" class=\"link\">«человеческий скелет-воитель»</a> в список существ, которых вы можете вызвать с <a href=\"/spell/summonMonsterIII\" class=\"link\">призывом чудовища III</a>.\nРаз в день, когда вы разыгрываете призыв чудовища, вы можете вызывать скелетную версию одного из существ в списке призываний этого заклинания (примените <a href=\"/bestiary/appendix/acquiredTemplates\" class=\"link\">шаблон скелета</a> к этому существу, чтобы создать этого монстра).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

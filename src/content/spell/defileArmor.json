@@ -1,0 +1,67 @@
+{
+  "alias": "defileArmor",
+  "name": "Осквернение доспеха",
+  "engName": "Defile Armor",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы наполняете свой доспех святой аурой. Он получает +1 бонус (улучшение)/4 УЗ (максимум +5 на 20-м уровне). При использовании способности приговор или сокрушение вы получаете СУ 5/добро.\nОбычная одежда считается броней, которая не дает бонуса КБ для цели этого заклинания.",
+  "shortDescription": "+1 КБ/4 УЗ (максимум +5).",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "доспех (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": "зло",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

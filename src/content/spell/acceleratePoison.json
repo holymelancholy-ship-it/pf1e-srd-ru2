@@ -1,0 +1,98 @@
+{
+  "alias": "acceleratePoison",
+  "name": "Ускорение Яда",
+  "engName": "Accelerate Poison",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (шип)",
+  "description": "Вы ускоряете действие яда в цели. Если яд обычно имеет скрытый (инкубационный) период, его действие начинается немедленно. Если яд не имеет скрытого (инкубационного) периода, его частота удваивается, что требует двух проверок и двойного нанесения урона за раунд или минуту, хотя его продолжительность уменьшается вдвое. Ускоренный яд не меняет условия лечения от отравления. Если цель поражена более чем одним ядом, вы можете выбрать, какой из них будет затронут, если вы применили яд; в противном случае случайным образом определите, какой яд затронут.",
+  "shortDescription": "Ускоряет целенаправленное появление яда.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "water",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "wuXingWater",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

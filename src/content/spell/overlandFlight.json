@@ -1,0 +1,120 @@
+{
+  "alias": "overlandFlight",
+  "name": "Дальний перелет",
+  "engName": "Overland Flight",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание работает так же, как полет, но при этом вы летаете со скоростью 40 футов (30 футов в среднем или тяжелом доспехе либо со средней или тяжелой нагрузкой) и получаете бонус к проверкам Полета, равный половине вашего УЗ. Применяя это заклинание для перелетов на дальние дистанции, вы можете спешить (удваивая скорость передвижения) и не получать несмертельного урона, хотя марш-бросок все равно требует проверок Выносливости. Это означает, что вы можете за 8 часов полета проделать путь в 64 мили (или 48 миль при скорости 30 футов).",
+  "shortDescription": "Позоляет вам лететь со скоростью 40 футов и подолгу находиться в спешке.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 час/1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 5
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 5
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 5
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 5
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воздуха",
+      "alias": "air",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    }
+  ],
+  "helpers": null
+}

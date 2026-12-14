@@ -1,0 +1,31 @@
+{
+  "alias": "demonFever",
+  "name": "Демоническая лихорадка",
+  "engName": "Demon fever",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 18",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "1d6 урона Выносливости; заболевший должен пройти еще одно испытание Стойкости, в случае провала 1 пункт урона окажется постоянной потерей",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "crystalBall",
+  "name": "Хрустальный шар",
+  "engName": "Crystal ball",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

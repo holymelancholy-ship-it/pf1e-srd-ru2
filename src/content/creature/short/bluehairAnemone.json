@@ -1,0 +1,32 @@
+{
+  "id": 2450,
+  "alias": "bluehairAnemone",
+  "name": "Синеволосая актиния",
+  "engName": "Bluehair anemone",
+  "cr": 0.5,
+  "description": "Это гигантское трубчатое существо оканчивается массой толстых и ярко окрашенных усиков, расположенных вокруг огромной беззубой пасти.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральный небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Синеволосая актиния",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

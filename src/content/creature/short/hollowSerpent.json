@@ -1,0 +1,32 @@
+{
+  "id": 1752,
+  "alias": "hollowSerpent",
+  "name": "Полый змей",
+  "engName": "Hollow Serpent",
+  "cr": 16,
+  "description": "Это существо похоже на чрезмерно большую пустую змеиную кожу. Её тело покрыто колючками, а пасть усеяна зазубренными зубами.",
+  "exp": 76800,
+  "fullCreatureType": "Нейтральная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>",
+  "names": "Полый змей",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

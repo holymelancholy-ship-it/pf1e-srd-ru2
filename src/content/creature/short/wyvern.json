@@ -1,0 +1,39 @@
+{
+  "id": 345,
+  "alias": "wyvern",
+  "name": "Виверна",
+  "engName": "Wyvern",
+  "cr": 6,
+  "description": "Тёмно-синий дракон мягко касается земли парой когтистых лап, складывая огромные крылья. Он вызывающе рычит, покачивая хвостом, на кончике которого красуется изогнутое жало.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный крупный дракон.",
+  "names": "Виверна",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    939
+  ]
+}

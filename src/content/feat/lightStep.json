@@ -1,0 +1,32 @@
+{
+  "alias": "lightStep",
+  "name": "Легкий Шаг",
+  "engName": "Light step",
+  "description": "Двигайтесь с нормальной скоростью по сложной местности",
+  "requirements": "<a href=\"/feat/acrobaticSteps\" class=\"link\">Легкая Поступь+</a>, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая Поступь</a>, <a href=\"/race/elf\" class=\"link\">эльф</a>",
+  "fullDescription": "Вы проворно выбираете дорогу даже по самой опасной и неровной местности.",
+  "prerequisites": "<a href=\"/feat/acrobaticSteps\" class=\"link\">Легкая Поступь+</a>, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая Поступь</a>, <a href=\"/race/elf\" class=\"link\">эльф</a>.",
+  "benefit": "Вы можете игнорировать эффекты сложной местности в естественной среде, как если бы это была нормальная местность.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

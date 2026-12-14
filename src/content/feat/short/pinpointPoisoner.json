@@ -1,0 +1,20 @@
+{
+  "id": 655,
+  "name": "Точечный Отравитель",
+  "alias": "pinpointPoisoner",
+  "requirements": "Классовая черта Специалист По Ядам, <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) 6 рангов, <a href=\"/feat/adderStrike\" class=\"link\">Удар Гадюки</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a> или классовая черта Град Ударов.",
+  "description": "При использовании <a href=\"/feat/adderStrike\" class=\"link\">Удара Гадюки</a> вы можете отравить два дротика для духовой трубки, которые можно использовать в ближнем бою",
+  "parentFeatId": 654,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "theJewelOfEverlastingGold",
+  "name": "Камень вечного золота",
+  "engName": "The Jewel of Everlasting Gold",
+  "slot": null,
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "cityOfGoldenDeath",
+    "name": "City of Golden Death",
+    "order": 30,
+    "abbreviation": "CGD"
+  }
+}

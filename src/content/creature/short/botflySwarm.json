@@ -1,0 +1,32 @@
+{
+  "id": 1150,
+  "alias": "botflySwarm",
+  "name": "Стая оводов",
+  "engName": "Botfly Swarm",
+  "cr": 4,
+  "description": "Подобно облаку черной пыли, в воздухе витает кружащийся рой насекомых. Изнутри доносится низкое жужжание тысяч крошечных мух.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный крошечный вредитель (стая).",
+  "names": "Стая оводов",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  },
+  "childs": null
+}

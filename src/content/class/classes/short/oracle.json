@@ -1,0 +1,11 @@
+{
+  "alias": "oracle",
+  "name": "Оракул",
+  "description": "Опираясь на божественные тайны, оракул передает божественную силу через свое тело и душу, но по ужасной цене.",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  }
+}

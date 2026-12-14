@@ -1,0 +1,20 @@
+{
+  "id": 265,
+  "name": "Общие Заклинания+",
+  "alias": "improvedShareSpells",
+  "requirements": "10 пунктов в навыке <a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a>, см. описание черты",
+  "description": "Заклинания действуют как на вас, так и на ваше связанное существо",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

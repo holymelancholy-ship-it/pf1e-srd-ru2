@@ -1,0 +1,24 @@
+{
+  "id": 735,
+  "name": "Насмешливый Танец",
+  "alias": "mockingDance",
+  "requirements": "<a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 4 ранга или <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 4 ранга.",
+  "description": "Можете двигаться либо на 5 футов, не вызывая внеочередных атак, либо на вашу скорость с ними",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта выступления",
+      "alias": "performance"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

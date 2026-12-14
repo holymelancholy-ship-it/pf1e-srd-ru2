@@ -1,0 +1,28 @@
+{
+  "id": 1389,
+  "alias": "esotericDragon",
+  "name": "Эзотерический Дракон",
+  "engName": "Esoteric Dragon",
+  "cr": null,
+  "description": "Одна из многих семейств истинных драконов включает в себя далёких родственников, которые либо живут в отдалённых уголках Эзотерических Планов, либо занимаются тёмными делами на Материальном плане.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Эзотерический Дракон",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": [
+    1390
+  ]
+}

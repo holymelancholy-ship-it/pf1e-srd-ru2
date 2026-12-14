@@ -1,0 +1,57 @@
+{
+  "alias": "spellstaff",
+  "name": "Заклятие в посохе",
+  "engName": "Spellstaff",
+  "castingTime": "10 минут",
+  "components": "С, Ж, Ф (посох для заклинания)",
+  "description": "Вы помещаете в деревянный боевой посох одно из доступных вам заклинаний. У вас может быть только один такой посох одновременно и только с одним заклинанием. Когда вы держите посох в руках, то можете в любой момент применить содержащееся в нем заклинание, как если бы оно было у вас подготовлено, в дополнение к вашим заклинаниям в этот день. Все необходимые для заклинания реагенты вы используете, когда помещаете его в посох.",
+  "shortDescription": "Помещает в боевой посох одно заклинание.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "деревянный боевой посох (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "постоянное, пока не сработает (П)",
+  "savingThrow": "Воли отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 6
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

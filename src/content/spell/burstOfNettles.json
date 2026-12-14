@@ -1,0 +1,68 @@
+{
+  "alias": "burstOfNettles",
+  "name": "Взрыв Крапивы",
+  "engName": "Burst Of Nettles",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы выпускаете взрыв колючей и сочащейся кислотой крапивы. Существа в области взрыва получают <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> единиц урона плюс <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов кислотного урона в следующем раунде. Те, кто проходят испытание, получают половину урона от первоначального взрыва и не получают урона кислотой в следующем раунде.",
+  "shortDescription": "Взрыв наносит <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> урона и <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> кислоты.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": "взрыв радиусом 10 футов",
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Реакции 1/2 урона",
+  "spellResistance": 1,
+  "subSchool": "кислота",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

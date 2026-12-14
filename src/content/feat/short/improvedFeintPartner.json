@@ -1,0 +1,24 @@
+{
+  "id": 684,
+  "name": "Партнерский Финт+",
+  "alias": "improvedFeintPartner",
+  "requirements": "<a href=\"/skill/bluff\" class=\"link\">Блеф</a> 1 ранг, <a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/feintPartner\" class=\"link\">Партнерский Финт</a>, БМА +6.",
+  "description": "Когда союзник успешно совершает финт, вы получаете возможность атаковать противника",
+  "parentFeatId": 683,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

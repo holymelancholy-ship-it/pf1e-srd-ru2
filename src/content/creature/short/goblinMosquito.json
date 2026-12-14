@@ -1,0 +1,32 @@
+{
+  "id": 1210,
+  "alias": "goblinMosquito",
+  "name": "Комар-гоблин",
+  "engName": "Goblin mosquito",
+  "cr": 5,
+  "description": "Под яростно бьющимися крыльями этого массивного комара свисает раздутый красный живот.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральный небольшой вредитель.",
+  "names": "Комар-гоблин",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

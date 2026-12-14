@@ -1,0 +1,82 @@
+{
+  "alias": "unshakableChill",
+  "name": "Непоколебимый холод",
+  "engName": "Unshakable chill",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р",
+  "description": "Цель наполняется непоколебимым холодом на время действия заклинания и страдает от последствий сильного холода.\nЭффекты сильного холода: если первоначальное испытание провалено, цель получает 1d6 несмертельного урона от холода и должна проходить испытание каждые 10 минут (используя СЛ сильного холода вместо СЛ этого заклинания) или получать дополнительный урон.",
+  "shortDescription": "Цель поражена сильным холодом.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "10 минут/уровень",
+  "savingThrow": "Стойкости отменяет; см. текст",
+  "spellResistance": 1,
+  "subSchool": "холод",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

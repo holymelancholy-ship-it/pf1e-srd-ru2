@@ -1,0 +1,32 @@
+{
+  "id": 1737,
+  "alias": "redReaver",
+  "name": "Красный Опустошитель",
+  "engName": "Red Reaver",
+  "cr": 13,
+  "description": "Его сутулая поза напоминает гориллу. У этого массивного зверя шесть крошечных глаз и атрофированные крылья.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>",
+  "names": "Красный Опустошитель",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

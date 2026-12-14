@@ -1,0 +1,16 @@
+{
+  "alias": "luckBlade2Wishes",
+  "name": "Клинок удачи (2 желания)",
+  "engName": "Luck blade (2 wishes)",
+  "slot": null,
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

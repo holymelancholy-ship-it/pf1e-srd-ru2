@@ -1,0 +1,32 @@
+{
+  "id": 1284,
+  "alias": "hodag",
+  "name": "Ходаг",
+  "engName": "Hodag",
+  "cr": 6,
+  "description": "Шипы покрывают тело этого смутно напоминающего рептилию существа. У него устрашающее лицо с острыми, как кинжал, зубами и светящимися красными глазами.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Ходаг",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

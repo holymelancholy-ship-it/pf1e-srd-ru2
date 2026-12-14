@@ -1,0 +1,32 @@
+{
+  "id": 2616,
+  "alias": "deinotherium",
+  "name": "Дейнотерий",
+  "engName": "Deinotherium",
+  "cr": 7,
+  "description": "Это существо похоже на слона, но у него более короткий и толстый хобот и острые, загнутые вниз бивни.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Дейнотерий",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

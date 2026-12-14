@@ -1,0 +1,32 @@
+{
+  "id": 1698,
+  "alias": "ladyAndaisin",
+  "name": "Леди Андайсин",
+  "engName": "Lady Andaisin",
+  "cr": 9,
+  "description": null,
+  "exp": 6400,
+  "fullCreatureType": "Женщина <a href=\"/race/human\" class=\"link\">человек</a> <a href=\"/class/cleric\" class=\"link\">жрец</a> <a href=\"/god?menu=type_core&scroll=urgathoa\" class=\"link\">Ургатоа</a> 10. Нейтральный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>)",
+  "names": "Леди Андайсин",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

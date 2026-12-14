@@ -1,0 +1,16 @@
+{
+  "alias": "cauldronOfSeeingWithTelepathy",
+  "name": "Котел Всевидения (телепатия)",
+  "engName": "Cauldron of seeing With Telepathy",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

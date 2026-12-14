@@ -1,0 +1,20 @@
+{
+  "id": 177,
+  "name": "Колдовское пение",
+  "alias": "spellsong",
+  "requirements": "Хар 13, классовая способность Выступление барда, возможность применять заклинания 1-го круга.",
+  "description": "Объединение заклинаний и выступления барда",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

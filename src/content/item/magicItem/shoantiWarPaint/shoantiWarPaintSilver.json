@@ -1,0 +1,19 @@
+{
+  "alias": "shoantiWarPaintSilver",
+  "name": "Боевая Краска Шоанти, Серебристая",
+  "engName": "Shoanti War Paint, Silver",
+  "slot": {
+    "name": "Боевая Краска Шоанти",
+    "alias": "shoantiWarPaint"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  }
+}

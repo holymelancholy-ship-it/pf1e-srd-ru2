@@ -1,0 +1,37 @@
+{
+  "id": 2738,
+  "alias": "asyra",
+  "name": "Асира",
+  "engName": "Asyra",
+  "cr": 0,
+  "description": "Женщина, <a href=\"/bestiary/unchainedEidolon?menu=biped\" class=\"link\">двуногий</a> <a href=\"/bestiary/unchainedEidolon\" class=\"link\">эйдолон</a> (подтип <a href=\"/bestiary/unchainedEidolon?menu=kyton&scroll=kyton\" class=\"link\">кайтон</a>)",
+  "exp": null,
+  "fullCreatureType": "Принципиальное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=kyton\" class=\"link\">кайтон</a>).",
+  "names": "Асира",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

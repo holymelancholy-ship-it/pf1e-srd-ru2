@@ -1,0 +1,32 @@
+{
+  "id": 1969,
+  "alias": "magisterKhrysm",
+  "name": "Магистр Кризм",
+  "engName": "Magister Khrysm",
+  "cr": 6,
+  "description": "Женщина, <a href=\"/bestiary/beast/derro\" class=\"link\">дерро</a>, <a href=\"/class/alchemist\" class=\"link\">алхимик</a> 4",
+  "exp": 2400,
+  "fullCreatureType": "Хаотичный нейтральный небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=derro\" class=\"link\">дерро</a>)",
+  "names": "Магистр Кризм",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

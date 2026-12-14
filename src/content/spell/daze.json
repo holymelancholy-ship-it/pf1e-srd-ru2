@@ -1,0 +1,132 @@
+{
+  "alias": "daze",
+  "name": "Ступор",
+  "engName": "Daze",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (щепотка шерсти)",
+  "description": "Это заклинание затуманивает разум гуманоида, имеющего 4 или меньше КЗ, не позволяя ему предпринимать какие-либо действия. Это заклинание никак не действует на гуманоидов с 5 и более КЗ.\nПерсонаж в ступоре не считается находящимся в шоке, и атакующие его не получают особых преимуществ. После пребывания в ступоре существо становится невосприимчивым к этому заклинанию на одну минуту.",
+  "shortDescription": "Гуманоид с 4 или меньше КЗ теряет действие в свой ближайший ход.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один гуманоид с 4 КЗ или меньше",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 0
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 0
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 0
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 0
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 0
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 0
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 0
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 0
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 0
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 0
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 0
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 0
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 0
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 0
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 0
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 0
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

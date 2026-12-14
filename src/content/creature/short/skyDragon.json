@@ -1,0 +1,41 @@
+{
+  "id": 1623,
+  "alias": "skyDragon",
+  "name": "Небесный дракон",
+  "engName": "Sky Dragon",
+  "cr": 5,
+  "description": "Несмотря на отсутствие крыльев, этот дракон грациозно кружит по небу, а его чешуя отражает изменчивые оттенки неба.",
+  "exp": 1600,
+  "fullCreatureType": null,
+  "names": "Небесный дракон;Тяньлунг",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1624,
+    1625,
+    1626
+  ]
+}

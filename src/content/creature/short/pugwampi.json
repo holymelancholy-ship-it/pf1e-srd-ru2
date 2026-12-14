@@ -1,0 +1,37 @@
+{
+  "id": 1538,
+  "alias": "pugwampi",
+  "name": "Крысакал",
+  "engName": "Pugwampi",
+  "cr": 0.5,
+  "description": "Словно самая отвратительная болонка в мире каким-то образом научилась ходить на задних лапах, это болезненное существо осторожно крадётся вперед.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральная злая маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>.",
+  "names": "Крысакал;Пугвампи",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

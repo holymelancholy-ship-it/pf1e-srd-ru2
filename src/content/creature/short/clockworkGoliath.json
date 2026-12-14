@@ -1,0 +1,32 @@
+{
+  "id": 1855,
+  "alias": "clockworkGoliath",
+  "name": "Механический Голиаф",
+  "engName": "Clockwork goliath",
+  "cr": 19,
+  "description": "Шестерни этого огромного четырёхрукого механического гиганта визжат и скрежещут в оглушительной какофонии, пока он неуклюже движется вперёд.",
+  "exp": 204800,
+  "fullCreatureType": "Нейтральная гигантская <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=clockwork\" class=\"link\">механический</a>)",
+  "names": "Механический Голиаф",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

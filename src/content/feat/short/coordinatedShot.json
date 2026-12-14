@@ -1,0 +1,24 @@
+{
+  "id": 817,
+  "name": "Скоординированный выстрел",
+  "alias": "coordinatedShot",
+  "requirements": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>",
+  "description": "Когда союзник с этой чертой угрожает противнику, получите бонус +1 к проверкам дистанционной атаки или +2, если этот союзник берёт врага в тиски.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  }
+}

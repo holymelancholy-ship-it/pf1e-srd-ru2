@@ -1,0 +1,63 @@
+{
+  "alias": "joltingPortent",
+  "name": "Волнующее Предзнаменование",
+  "engName": "Jolting Portent",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Целевое существо окружено светящейся красной аурой мстительной судьбы. Один раз за раунд, когда цель совершает атаку или читает заклинание, она должна преуспеть в испытании Стойкости с СЛ = 10 + 1/2 уровня заклинателя + <a href=\"/ability/charisma\" class=\"link\">Харизма</a> (в случае <a href=\"/class/oracle\" class=\"link\">оракула</a>) или <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> (в случае <a href=\"/class/cleric\" class=\"link\">жреца</a>). Если цель провалила испытание, она получает <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> + ваш модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (в случае <a href=\"/class/oracle\" class=\"link\">оракула</a>) или модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> (в случае <a href=\"/class/cleric\" class=\"link\">жреца</a>) урона электричеством. При успешной проверке испытания цель не получает урон. Вы можете отменить это заклинание прерывающим действием, когда его цель подтверждает критический удар, чтобы отменить критический удар и ввести существо в ступор на 1 раунд. Атака все еще поражает цель и наносит нормальный урон. Эффект ступора возникает после атаки.",
+  "shortDescription": "Вы наносите урон электричеством каждый раз, когда существо атакует или накладывает заклинание.",
+  "shortDescriptionComponents": "",
+  "range": "Средний (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ (П) см. текст",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "электрический",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 7
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

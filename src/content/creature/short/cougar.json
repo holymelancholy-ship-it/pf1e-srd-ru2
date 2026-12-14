@@ -1,0 +1,36 @@
+{
+  "id": 914,
+  "alias": "cougar",
+  "name": "Кугуар",
+  "engName": "Cougar",
+  "cr": 2,
+  "description": "Кугуар грациозно движется, демонстрируя мощные мускулы.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Кугуар",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1749,
+    965,
+    978
+  ]
+}

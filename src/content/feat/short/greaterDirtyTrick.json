@@ -1,0 +1,20 @@
+{
+  "id": 259,
+  "name": "Грязный Трюк++",
+  "alias": "greaterDirtyTrick",
+  "requirements": "<a href=\"/feat/improvedDirtyTrick\" class=\"link\">Грязный Трюк+</a>, БМА +6",
+  "description": "Штраф за грязный трюк длится <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда",
+  "parentFeatId": 258,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": 623,
+  "alias": "invisibleStalker",
+  "name": "Невидимый охотник",
+  "engName": "Invisible stalker",
+  "cr": 7,
+  "description": "Понять, каков истинный облик этого существа, невозможно, но от него определённо веет силой и ощутимой угрозой.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное среднее потустороннее существо (воздушный, экстрапланарный, элементаль).",
+  "names": "Невидимый охотник",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

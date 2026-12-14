@@ -1,0 +1,37 @@
+{
+  "alias": "shieldLight",
+  "name": "Легкий щит",
+  "engName": "Shield, light",
+  "type": "Д",
+  "cost": -1,
+  "damageS": "1d2",
+  "damageM": "1d3",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": -1,
+  "special": null,
+  "description": "Вместо того чтобы использовать щит для обороны, им можно наносить удары.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

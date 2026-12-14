@@ -1,0 +1,39 @@
+{
+  "id": 826,
+  "alias": "houndOfTindalos",
+  "name": "Пес Тиндалоса",
+  "engName": "Hound of Tindalos",
+  "cr": 7,
+  "description": "Это чудовище выглядит как тощее, длиннолапое четвероногое животное с огромными бездушными глазами и зубастой пасть. Оно движется с грацией хищника.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное злое среднее потустороннее существо (злой, экстрапланарный)",
+  "names": "Пес Тиндалоса",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    845
+  ]
+}

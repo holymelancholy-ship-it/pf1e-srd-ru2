@@ -1,0 +1,63 @@
+{
+  "alias": "terrainBond",
+  "name": "Связь С Местностью",
+  "engName": "Terrain Bond",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (щепотка земли, взятая из вашей излюбленной местности)",
+  "description": "Вы призываете духов природы помочь вам адаптироваться к вашей среде. Вы рассматриваете местность, в которой вы находитесь, как наиболее благоприятную для вас местность, пока заклинание не закончится. Если у вас нет классовой черты Излюбленная Местность, вы не получаете выгоды от этого заклинания.",
+  "shortDescription": "Рассматривайте местность, в которой вы находитесь, как излюбленную местность на время действия заклинания.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/2 УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "принуждения,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "alias": "eyesOfTheVoid",
+  "name": "Глаза Пустоты",
+  "engName": "Eyes of the Void",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (щепотка сушеной моркови или агата)",
+  "description": "Вы получаете способность видеть на 60 футов в полной темноте, в том числе в <a href=\"/spell/deeperDarkness\" class=\"link\">кромешной тьме</a>. Это видение только черно-белое, но в остальном похоже на обычное зрение. Под воздействием ваши глаза становятся полностью черными (но кажутся белыми для любого, кто смотрит на вас с Ночным зрением).",
+  "shortDescription": "Видеть на 60 футов в темноте, включая магическую темноту.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

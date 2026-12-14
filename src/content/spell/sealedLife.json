@@ -1,0 +1,57 @@
+{
+  "alias": "sealedLife",
+  "name": "Запечатанная жизнь",
+  "engName": "Sealed Life",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Вы запечатываете жизненную силу внутри цели, не позволяя ей делиться своей жизненной силой с другими. Затронутые существа не могут передавать урон другому существу или себе от другого, например, через <a href=\"/spell/shieldOther\" class=\"link\">щит для другого</a>, узы жизни <a href=\"/class/spiritualist\" class=\"link\">спиритуалиста</a> или связь жизней <a href=\"/class/summoner\" class=\"link\">призывателя</a>. Такие эффекты, как <a href=\"/spell/vampiricTouch\" class=\"link\">касание вампира</a>, которое крадет жизненную силу у других, наносят урон как обычно, но не дают никаких преимуществ.",
+  "shortDescription": "Не позволяйте существу передавать жизненную силу от других себе или от себя другим существам.",
+  "shortDescriptionComponents": null,
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,83 @@
+{
+  "alias": "kiShout",
+  "name": "Ци Вопль",
+  "engName": "Ki Shout",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "С гортанным криком вы выпускаете внезапную вспышку звуковой энергии, которая поражает вашего противника. Цель получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона звука за уровень (максимум <a href=\"/dice?notation=20d6&roll\" class=\"link\">20d6</a>) и шок на 1 раунд; успешное испытание Стойкости уменьшает урон наполовину и отменяет оглушение.",
+  "shortDescription": "Цель получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона звуком/УЗ и шокирована.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкость частично (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

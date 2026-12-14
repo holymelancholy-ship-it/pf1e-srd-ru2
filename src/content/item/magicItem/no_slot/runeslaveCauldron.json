@@ -1,0 +1,16 @@
+{
+  "alias": "runeslaveCauldron",
+  "name": "Котёл рунного порабощения",
+  "engName": "Runeslave cauldron",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

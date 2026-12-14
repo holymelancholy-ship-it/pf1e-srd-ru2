@@ -1,0 +1,87 @@
+{
+  "alias": "bloodhound",
+  "name": "Ищейка",
+  "engName": "Bloodhound",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (капля крови и щепотка корицы)",
+  "description": "Вы получаете особую способность нюх, включающую способность выслеживать по запаху. Вы получаете бонус +8 компетенции для проверок Внимания, используя обоняние, и бонус +4 компетенции для проверок Выживания, чтобы выслеживать, используя нюх. Вы получаете штраф -4 к проверкам против эффектов, связанных с запахом, таких как способность зловония и заклинания смрадное облако. Существо под воздействием этого заклинания может обнаружить яд по запаху с помощью проверки Внимания со СЛ 20.",
+  "shortDescription": "Усиливает обоняние и наделяет заклинателя особыми способностями.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 час/уровень",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

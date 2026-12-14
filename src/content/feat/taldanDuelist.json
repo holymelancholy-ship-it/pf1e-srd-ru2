@@ -1,0 +1,32 @@
+{
+  "alias": "taldanDuelist",
+  "name": "Талдорский дуэлянт",
+  "engName": "Taldan Duelist",
+  "description": "Получите +1 бонус щита к КБ, +2 к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, Обращение со щитом (баклер), Обращение с экзотическим оружием (фальката), <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a> (фальката).",
+  "fullDescription": "В одной из элитных талдорских боевых школ вы обучились ронделеро - искусству боя с фалькатой и баклером.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, Обращение со щитом (баклер), Обращение с экзотическим оружием (фальката), <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a> (фальката).",
+  "benefit": "когда вы сражаетесь с фалькатой и баклером в руках, ваш бонус (щит) к КБ увеличивается на 1 и вы получаете бонус +2 к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

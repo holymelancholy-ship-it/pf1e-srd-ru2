@@ -1,0 +1,72 @@
+{
+  "alias": "resilientSphere",
+  "name": "Силовая сфера",
+  "engName": "Resilient Sphere",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (хрустальный шарик)",
+  "description": "Сияющий шар силы окружает существо, если оно в него помещается. Сфера удерживает его внутри до конца действия заклинания; она работает как силовая стена, но на нее действует рассеивание магии. Существо в сфере может дышать обычным образом. Существо, находящееся внутри сферы, как впрочем и те, кто снаружи, не может физически сдвинуть сферу с места.",
+  "shortDescription": "Создает сферу, которая защищает того, кто находится внутри, но не позволяет передвигаться.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "",
+  "area": "",
+  "effect": "сфера диаметром 1 фут/1 УЗ с существом в центре",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "Реакции отменяет",
+  "spellResistance": 1,
+  "subSchool": "сила",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

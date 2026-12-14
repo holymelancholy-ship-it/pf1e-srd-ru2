@@ -1,0 +1,17 @@
+{
+  "alias": "cruel",
+  "name": "Жестокое",
+  "engName": "Cruel",
+  "aura": "Слабая некромантия",
+  "cl": 5,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Когда жестоким оружием поражают напуганное, потрясённое или паникующее существо, пострадавший становится дезориентированным на 1 раунд. Тот, кто лишает жертву сознания или убивает этим оружием, получает 5 временных П3 на 10 минут.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/causeFear\" class=\"link\">устрашение</a>, <a href=\"/spell/deathKnell\" class=\"link\">погребальный звон</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

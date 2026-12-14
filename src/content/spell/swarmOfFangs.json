@@ -1,0 +1,87 @@
+{
+  "alias": "swarmOfFangs",
+  "name": "Рой клыков",
+  "engName": "Swarm Of Fangs",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р (зуб ящерицы)",
+  "description": "Вы призываете рой, состоящий из тысяч живых летающих клыков в кубе размером 10 на 10 футов. Эти клыки атакуют всех существ в зоне действия роя. Вы можете призвать рой, чтобы он делил область с другими существами, и вы можете перемещать рой на 40 футов каждый раунд в качестве сопутствующего действия. Если вы решите не перемещать рой, он автоматически переместится на 40 футов, чтобы окутать ближайшее существо (включая вас), если он еще этого не сделал.\nСущества, попавшие в зону действия роя, получают <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> единиц урона. Клыки наносят урон всем существам, находящимся на их территории, при первом появлении и в конце своего движения в каждом раунде.",
+  "shortDescription": "Вы призываете рой, состоящий из тысяч живых летающих клыков.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "один рой живых клыков",
+  "duration": "1 раунд/УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "призывание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "monsterCodex",
+    "name": "Monster Codex",
+    "order": 100,
+    "abbreviation": "MC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

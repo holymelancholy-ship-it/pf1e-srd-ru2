@@ -1,0 +1,128 @@
+{
+  "alias": "tearsToWine",
+  "name": "Слезы в вино",
+  "engName": "Tears To Wine",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (одна виноградина)",
+  "description": "Легенда гласит, что рунные властители использовали это заклинание, чтобы буквально извлечь выгоду из слез своих захваченных врагов. Это заклинание превращает немагические жидкости - включая отравленные, испорченные, гнилые, ядовитые или как-либо иначе зараженные - в медовуху или вино среднего качества. Это заклинание не предотвращает последующий естественный распад или порчу. Нечестивая вода и подобные значимые жидкости превращаются этим заклинанием, но заклинание не действует ни на существ любого типа, ни на магические зелья.\nСущества, выпившие медовухи или вина созданного с помощью этого заклинания, становятся остроумными и беспристрастными, получая бонус зачарования +2 на все проверки навыков, основанных на <a href=\"/ability/intelligence\" class=\"link\">Интеллекте</a> или <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>. Бонус увеличивается до +5 на 9 уровне заклинателя, и до +10 (максимум) на 15 уровне заклинателя.",
+  "shortDescription": "Превратите немагические жидкости в медовуху или вино среднего качества.",
+  "shortDescriptionComponents": "",
+  "range": "10 футов",
+  "target": "1 куб. фут/2 УЗ жидкости (см. текст)",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/УЗ",
+  "savingThrow": "Воли отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "arcaneAnthology",
+    "name": "Arcane Anthology",
+    "order": 1000,
+    "abbreviation": "AA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 379,
+  "name": "Сверхъестественное Наследие",
+  "alias": "eldritchHeritage",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> с выбранным для этой черты классовым навыком <a href=\"/class/sorcerer/bloodline\" class=\"link\">наследия</a>, уровень персонажа 3-й",
+  "description": "Получите способность <a href=\"/class/sorcerer/bloodline\" class=\"link\">наследия</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

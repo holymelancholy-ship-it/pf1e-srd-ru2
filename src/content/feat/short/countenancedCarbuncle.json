@@ -1,0 +1,24 @@
+{
+  "id": 819,
+  "name": "Поддерживаемый карбункул",
+  "alias": "countenancedCarbuncle",
+  "requirements": null,
+  "description": "Заключите мирную и долговременную сделку с паразитическим существом.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Карбункул",
+      "alias": "carbuncle"
+    },
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1224,
+  "alias": "grippli",
+  "name": "Гриппли",
+  "engName": "Grippli",
+  "cr": 0.5,
+  "description": "У этого проворного, похожего на лягушку гуманоида, гладкая кожа с пятнистым узором ярких цветов, он носит лук и кожаные доспехи.",
+  "exp": 200,
+  "fullCreatureType": "<a href=\"/race/grippli\" class=\"link\">Гриппли</a> <a href=\"следопыт\" class=\"link\">следопыт</a> 1. Нейтральный небольшой гуманоид (гриппли).",
+  "names": "Гриппли",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

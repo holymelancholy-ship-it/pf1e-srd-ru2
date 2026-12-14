@@ -1,0 +1,37 @@
+{
+  "id": 2526,
+  "alias": "soulboundShell",
+  "name": "Одушевлённая оболочка",
+  "engName": "Soulbound Shell",
+  "cr": 12,
+  "description": "Эта белая статуя лысого человека испещрена светящимися зелёными прожилками энергии.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральная средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Одушевлённая оболочка",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

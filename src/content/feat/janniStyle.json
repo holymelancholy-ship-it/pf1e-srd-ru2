@@ -1,0 +1,36 @@
+{
+  "alias": "janniStyle",
+  "name": "Стиль Джанна",
+  "engName": "Janni Style",
+  "description": "Получите только -1 штраф к КБ при атаке с разбега, фланкирующие противники получают только +1 бонус атаки против вас",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 3 ранга, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 3 ранга.",
+  "fullDescription": "Ваша крутящаяся боевая техника делает вас трудной мишенью.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 3 ранга, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 3 ранга.",
+  "benefit": "При использовании этого стиля вы получаете только штраф -1 к КБ за атаку с разбега. Кроме того, оппоненты, которые, взяли вас в тиски, получают только +1 бонус на броски атаки против вас.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

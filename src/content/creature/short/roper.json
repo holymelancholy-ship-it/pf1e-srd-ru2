@@ -1,0 +1,39 @@
+{
+  "id": 344,
+  "alias": "roper",
+  "name": "Верёвочник",
+  "engName": "Roper",
+  "cr": 12,
+  "description": "Огромный глаз внезапно распахивается прямо над зубастой пастью этого конусовидного существа, а длинные волокнистые жгуты, расположенные по бокам, приходят в движение.",
+  "exp": 19200,
+  "fullCreatureType": "Хаотичная злая крупная аберрация.",
+  "names": "Верёвочник",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    840
+  ]
+}

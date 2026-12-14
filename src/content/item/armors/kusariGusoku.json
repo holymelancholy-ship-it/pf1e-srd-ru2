@@ -1,0 +1,24 @@
+{
+  "alias": "kusariGusoku",
+  "name": "Кусари Гусоку",
+  "engName": "Kusari gusoku",
+  "armorBonus": 7,
+  "maxDexBonus": 1,
+  "armorCheckPenalty": -7,
+  "cost": 350,
+  "arcaneSpellFailureChance": 35,
+  "speed30": 20,
+  "speed20": 15,
+  "weight": 45,
+  "description": "Кусари гусоку похожа на броню татами-до; однако вместо нагрудной брони надевается катабира - тип цепной куртки.",
+  "type": {
+    "name": "Тяжелая броня",
+    "alias": "heavyArmor"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "alias": "curseOfMagicNegation",
+  "name": "Проклятие Магического Отрицания",
+  "engName": "Curse Of Magic Negation",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р (порошковый свинец и платина стоимостью 250 зм)",
+  "description": "Вы нарушаете способность существа использовать магические энергии. За время действия заклинания оно получает отрицательную порчу. Проверка рассеивания, чтобы удалить порчу, получает штраф -5 из-за вмешательства этого заклинания с магическими энергиями.",
+  "shortDescription": "Цель получает отрицательную порчу.",
+  "shortDescriptionComponents": "Р",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 0,
+  "subSchool": "проклятие",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 5
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 5
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 5
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

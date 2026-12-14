@@ -1,0 +1,17 @@
+{
+  "alias": "icyBurst",
+  "name": "Ледяного взрыва",
+  "engName": "Icy burst",
+  "aura": "Среднее разрушение",
+  "cl": 10,
+  "bonusPrice": 2,
+  "moneyPrice": null,
+  "description": "Оружие <dfn>ледяного взрыва</dfn> работает так же, как <dfn>ледяное</dfn>, но при критическом ударе замораживает особенно сильно. Этот эфект не вредит владельцу оружия. В дополнение к урону от холода, как у <dfn>ледяного</dfn> оружия, оружие <dfn>ледяного взрыва</dfn> наносит дополнительно <a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a> урона холодом при успешном критическом ударе. Если у оружия множитель критического удара xЗ, то дополнительный урон вместо этого равен <a href=\"/dice?notation=2d10&roll\" class=\"link\">2d10</a>, а если x4 - то <a href=\"/dice?notation=3d10&roll\" class=\"link\">3d10</a>. Даже если свойство <dfn>ледяное</dfn> неактивно, оружие <dfn>ледяного взрыва</dfn> все равно наносит свой дополнительный урон холодом при успешном критическом ударе.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/iceStorm\" class=\"link\">ледяная буря</a> или <a href=\"/spell/chillMetal\" class=\"link\">ледяной металл</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

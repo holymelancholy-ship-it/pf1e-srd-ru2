@@ -1,0 +1,63 @@
+{
+  "alias": "fungalInfestation",
+  "name": "Грибковое Заражение",
+  "engName": "Fungal Infestation",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы покрываете цель некротическим грибком, который делает ее кожу мягкой и хрупкой. Бородавки, стригущий лишай и другие отвратительные грибковые отростки прорастают из его кожи. Цель получает <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> пунктов урона <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>. Любая физическая атака против цели автоматически добавляет <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона с кровотечением.",
+  "shortDescription": "Цель получает кровотечение от атак.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> дней",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "болезнь",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

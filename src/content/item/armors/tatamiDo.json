@@ -1,0 +1,24 @@
+{
+  "alias": "tatamiDo",
+  "name": "Татами-До",
+  "engName": "Tatami-do",
+  "armorBonus": 7,
+  "maxDexBonus": 3,
+  "armorCheckPenalty": -6,
+  "cost": 1000,
+  "arcaneSpellFailureChance": 35,
+  "speed30": 20,
+  "speed20": 15,
+  "weight": 45,
+  "description": "Носимый самураями как легкая альтернатива о-йорой, татами-до - это полевая броня для всего тела, которая сочетает в себе как металлические пластинчатые компоненты, так и компоненты кикко в костюм кольчуги с тканевой подкладкой. Обычно он включает в себя складной шлем кабуто или бронированный капюшон, набор рукавиц, а также защиту для рук, плеч и бедер.",
+  "type": {
+    "name": "Тяжелая броня",
+    "alias": "heavyArmor"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

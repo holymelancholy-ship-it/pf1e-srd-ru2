@@ -1,0 +1,63 @@
+{
+  "alias": "discordantBlast",
+  "name": "Дискордантный Взрыв",
+  "engName": "Discordant Blast",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы создаете волну грома и силы, либо в 10-футовом взрыве с центром в вас, либо в 30-футовом взрыве в форме конуса.\nСущества в этой области получают <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> пунктов звукового урона и отталкиваются, как Тараном. Сделайте проверку боевого маневра и примените его результаты к каждому существу в области. Ваш МБМ для этого боевого маневра Тарана равен вашему уровню заклинателя плюс ваш модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>. Этот Таран не провоцирует внеочередных атак. Дискордантный взрыв не может проникнуть через заклинание <a href=\"/spell/silence\" class=\"link\">тишина</a> (или любой подобный магический эффект молчания).",
+  "shortDescription": "<a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> звуковой урон в 10-футовом взрыве или 30-футовом конусе также может привести к Тарану.",
+  "shortDescriptionComponents": "",
+  "range": "10 футов или 30 футов",
+  "target": "",
+  "area": "см. текст",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

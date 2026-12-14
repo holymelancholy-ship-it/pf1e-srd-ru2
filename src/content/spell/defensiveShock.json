@@ -1,0 +1,101 @@
+{
+  "alias": "defensiveShock",
+  "name": "Оборонительный Шок",
+  "engName": "Defensive Shock",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (полый металлический шар)",
+  "description": "Электрическая энергия наполняет ваше тело и грозит следующему существу, которое касается вас. Любое существо, поражающее вас своим телом или ручным оружием, получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона электричеством за два уровня заклинателя (максимум <a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a>). Если атакующий имеет устойчивость к магии, он получает урон. Каждый раз, когда заклинание срабатывает, количество костей урона, которые оно наносит, уменьшается вдвое (округляется в меньшую сторону); когда урон заклинания достигает 0, заклинание заканчивается.",
+  "shortDescription": "Электричество наносит урон вашим врагам.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": "вы",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ или пока не сработает",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": "электричество",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

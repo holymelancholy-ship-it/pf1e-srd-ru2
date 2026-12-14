@@ -1,0 +1,87 @@
+{
+  "alias": "purgeSpirit",
+  "name": "Очищение духа",
+  "engName": "Purge Spirit",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Очищение духа срывает духовную субстанцию цели, разбрасывая ее по обширной территории и ограничивая способность цели к восстановлению. Цель получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона на уровень заклинателя (максимум <a href=\"/dice?notation=10d6&roll\" class=\"link\">10d6</a>) и ошеломляется на 1 раунд. При успешном испытании цель получает половину урона и не ошеломлена. Это заклинание воздействует на астрально проецируемых существ, эфирных существ, призраков, бестелесных существ, медиумов, направляющих духа, и фантомов, и по усмотрению ведущего может воздействовать на других духов или существ, созданных из эктоплазмы. Бестелесные существа получают полный урон от очищения духа.",
+  "shortDescription": "Нанесите <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона за уровень одному одежимому или духовному существу и ошеломите его.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо или одержимый",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воли частично",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

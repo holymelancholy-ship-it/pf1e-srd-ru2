@@ -1,0 +1,92 @@
+{
+  "alias": "invisibilitySphere",
+  "name": "Сфера невидимости",
+  "engName": "Invisibility Sphere",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р",
+  "description": "Это заклинание работает так же, как невидимость, но делает невидимыми всех существ в радиусе 10 футов от существа, на которое наложено; эффект перемещается вместе с последним.\nНевидимки при этом нормально видят друг друга. Любое существо, покинувшее область действия, становится видимым, но входящие внутрь после сотворения заклинания невидимыми не становятся.\nЕсли любое из существ, кроме того, которое является центром эманации, на кого-то нападает, оно само перестает быть невидимым; если нападает тот, кто является центром эманации, заклинание прекращает действовать полностью.",
+  "shortDescription": "Делает всех в радиусе 10 футов от вас невидимыми.",
+  "shortDescriptionComponents": "",
+  "range": "на себя либо касание",
+  "target": "",
+  "area": "эманация вокруг существа радиусом 10 футов",
+  "effect": "",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

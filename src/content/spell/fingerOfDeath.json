@@ -1,0 +1,72 @@
+{
+  "alias": "fingerOfDeath",
+  "name": "Палец смерти",
+  "engName": "Finger of Death",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание мгновенно наносит 10 урона за единицу вашего УЗ. Если жертва успешно проходит испытание Стойкости, то вместо этого получает только 3d6 урона +1 за единицу УЗ. Это означает, что жертва может умереть от полученных ранений, даже если пройдет испытание.",
+  "shortDescription": "Наносит 10 урона/У3.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "существо",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости ослабляет",
+  "spellResistance": 1,
+  "subSchool": "смерть",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 8
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

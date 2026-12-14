@@ -1,0 +1,42 @@
+{
+  "id": 342,
+  "alias": "hillGiant",
+  "name": "Холмовой великан",
+  "engName": "Hill giant",
+  "cr": 7,
+  "description": "Этот сутулый великан источает силу и грубую, примитивную ярость. Грязные шкуры, используемые им в качестве одежды, говорят об отсталости и неотёсанности.",
+  "exp": 3200,
+  "fullCreatureType": "Хаотичный злой крупный гуманоид (великан).",
+  "names": "Холмовой великан",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2953,
+    938,
+    1013,
+    1014
+  ]
+}

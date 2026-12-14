@@ -1,0 +1,19 @@
+{
+  "alias": "burningHands",
+  "name": "Пылающие руки",
+  "engName": "Burning hands",
+  "cr": 2,
+  "type": "магическая",
+  "dcPerception": 26,
+  "dcDisableDevice": 26,
+  "trigger": "приближение (<a href=\"/spell/alarm\" class=\"link\">сигнал тревоги</a>)",
+  "duration": "",
+  "reset": "нет",
+  "effect": "аналогично заклинанию <a href=\"/spell/burningHands\" class=\"link\">пылающие руки</a>, <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> урона огнем; испытание Реакции (СЛ 11) 1/2 урона; несколько целей (все существа в конусе длиной 15 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

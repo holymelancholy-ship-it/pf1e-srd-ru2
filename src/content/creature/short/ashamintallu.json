@@ -1,0 +1,32 @@
+{
+  "id": 2226,
+  "alias": "ashamintallu",
+  "name": "Ашаминталлу",
+  "engName": "Ashamintallu",
+  "cr": 10,
+  "description": "Ашаминталлу — одна из демонических дочерей первой хранительницы Светоча Госпожи.",
+  "exp": 9600,
+  "fullCreatureType": "Женщина, алу-демон, <a href=\"/class/wizard\" class=\"link\">волшебник</a> (<a href=\"/spell/school/enchantment\" class=\"link\">школа очарования</a>) 7.</p>\n<p class=\"indent\">Хаотичное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=demon\" class=\"link\">демон</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=chaotic\" class=\"link\">хаотичный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Ашаминталлу",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarCurseOfTheLadyLight",
+    "name": "Shattered Star - Curse of the Lady's Light",
+    "order": 1000,
+    "abbreviation": "SSCLL"
+  },
+  "childs": null
+}

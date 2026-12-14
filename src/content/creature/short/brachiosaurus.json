@@ -1,0 +1,32 @@
+{
+  "id": 405,
+  "alias": "brachiosaurus",
+  "name": "Брахиозавр",
+  "engName": "Brachiosaurus",
+  "cr": 10,
+  "description": "Длинный хвост этой рептилии уравновешивает не  менее длинную шею, на которой виднеется маленькая голова, объедающая листья с верхушек деревьев.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральное гигантское животное.",
+  "names": "Брахиозавр",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

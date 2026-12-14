@@ -1,0 +1,32 @@
+{
+  "id": 2101,
+  "alias": "melfeshMonster",
+  "name": "Мельфешское чудище",
+  "engName": "Melfesh Monster",
+  "cr": 6,
+  "description": "Это громадное создание легко скользит по земле. Его тело покрыто мхом и лианами, а лица скрыто капюшоном  из влажного мха и твёрдо коры.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарное</a>)",
+  "names": "Мельфешское чудище",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

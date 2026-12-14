@@ -1,0 +1,31 @@
+{
+  "alias": "blackSmearPoison",
+  "name": "Яд чёрной кляксы",
+  "engName": "Black smear poison",
+  "typeDescription": null,
+  "save": "Стойкости СЛ 15",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/strength\" class=\"link\">Силе</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": null,
+  "description": "",
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  }
+}

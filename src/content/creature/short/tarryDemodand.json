@@ -1,0 +1,37 @@
+{
+  "id": 2291,
+  "alias": "tarryDemodand",
+  "name": "Смолистый демоданд",
+  "engName": "Tarry Demodand",
+  "cr": 13,
+  "description": "Угольно-чёрная кожа этого гибкого зубастого существа похожа на живую смолу, а с венчающих его длинные руки когтей капает жижа.",
+  "exp": 25600,
+  "fullCreatureType": "Хаотичное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=demodand\" class=\"link\">демоданд</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</i>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=chaotic\" class=\"link\">хаотичный</a>).",
+  "names": "Смолистый демоданд",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

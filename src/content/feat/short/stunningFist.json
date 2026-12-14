@@ -1,0 +1,20 @@
+{
+  "id": 76,
+  "name": "Шокирующий кулак",
+  "alias": "stunningFist",
+  "requirements": "Мастер кулачного боя, Лвк 13, Мдр 13, БМА +8",
+  "description": "Ваши атаки без оружия повергают врагов в шок",
+  "parentFeatId": 68,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

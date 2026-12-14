@@ -1,0 +1,32 @@
+{
+  "alias": "elementalFist",
+  "name": "Стихийный Кулак",
+  "engName": "Elemental fist",
+  "description": "Наносите <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> энергетического урона безоружным ударом",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +8",
+  "fullDescription": "Вы усиливаете свой удар стихийной энергией.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер кулачного боя</a>, БМА +8.",
+  "benefit": "При использовании Стихийного Кулака выберите один из следующих типов энергии: кислота, холод, электричество или огонь. При успешном попадании атака обычно наносит урон плюс <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона выбранного типа. Вы должны заявить, что используете эту черту, прежде чем делать бросок атаки (таким образом, неудачный бросок атаки тратит попытку). Вы можете пытаться использовать Стихийный Кулак один раз в день для каждых четырех уровней, которые вы достигли (см. Примечание), и не чаще, чем один раз за раунд.",
+  "normal": "",
+  "special": "<a href=\"/class/archetype/monk/monkOfTheFourWinds\" class=\"link\">Монах четырех ветров</a> получает Стихийный Кулак в качестве бонуса черты на 1-м уровне, даже если он не соответствует предварительным условиям. <a href=\"/class/monk\" class=\"link\">Монах</a> может пытаться атаковать Стихийным Кулаком столько раз в день, сколько уровней у монаха, плюс еще один раз в день за каждые четыре уровня, которые он имеет в классах, отличных от монаха.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

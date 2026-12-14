@@ -1,0 +1,31 @@
+{
+  "alias": "malariaJungleFever",
+  "name": "Малярия (лихорадка джунглей)",
+  "engName": "Malaria (Jungle Fever)",
+  "typeDescription": "",
+  "save": "Стойкость СЛ 18",
+  "onset": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> дня",
+  "frequency": "1/день",
+  "effect": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> урона <a href=\"/ability/strength\" class=\"link\">Силы</a> и <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> урона <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> и цель становится утомленной",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  }
+}

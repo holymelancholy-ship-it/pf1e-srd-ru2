@@ -1,0 +1,37 @@
+{
+  "id": 1599,
+  "alias": "viperVine",
+  "name": "Лиана-гадюка",
+  "engName": "Viper vine",
+  "cr": 13,
+  "description": "Крупные усики, заканчивающиеся крошечными когтями, отходят от центрального стебля этого растения, которое поднимается, как змея, готовая нанести удар.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a>",
+  "names": "Лиана-гадюка",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

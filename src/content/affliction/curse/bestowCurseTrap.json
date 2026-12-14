@@ -1,0 +1,35 @@
+{
+  "alias": "bestowCurseTrap",
+  "name": "Ловушка с проклятием",
+  "engName": "Bestow curse trap",
+  "typeDescription": null,
+  "save": "Воли со СЛ 14",
+  "onset": null,
+  "frequency": null,
+  "effect": "штраф -6 к <a href=\"/ability/strength\" class=\"link\">Силе</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": null,
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Проклятие",
+    "alias": "curse"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Заклинание",
+      "alias": "spell"
+    },
+    {
+      "name": "Ловушка",
+      "alias": "trap"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

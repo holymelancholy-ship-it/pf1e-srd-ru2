@@ -1,0 +1,119 @@
+{
+  "alias": "meal",
+  "name": "Пища",
+  "engName": "Meal",
+  "equipmentSubType": null,
+  "cost": null,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Цена указана за дневное питание.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "mealPoor",
+      "name": "Пища, дешевое (на день)",
+      "engName": "Meal, poor",
+      "equipmentSubType": null,
+      "cost": 0.1,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Дешевый обед может состоять из хлеба, печеной репы, лука и воды.",
+      "type": {
+        "name": "Еда и питье",
+        "alias": "foodAndDrink",
+        "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+      },
+      "parents": [
+        "Пища"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "mealCommon",
+      "name": "Пища, обычное (на день)",
+      "engName": "Meal, common",
+      "equipmentSubType": null,
+      "cost": 0.3,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Обычные блюда могут состоять из хлеба, тушеной курицы, моркови и разбавленного эля или вина.",
+      "type": {
+        "name": "Еда и питье",
+        "alias": "foodAndDrink",
+        "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+      },
+      "parents": [
+        "Пища"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "mealGood",
+      "name": "Пища, хорошее (на день)",
+      "engName": "Meal, good",
+      "equipmentSubType": null,
+      "cost": 0.5,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Хорошая еда может состоять из хлеба и выпечки, говядины, гороха, эля или вина.",
+      "type": {
+        "name": "Еда и питье",
+        "alias": "foodAndDrink",
+        "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+      },
+      "parents": [
+        "Пища"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 584,
+  "alias": "merfolk",
+  "name": "Мерфолк",
+  "engName": "Merfolk",
+  "cr": 0.333,
+  "description": "Эта красивая дева с изящным рыбьим хвостом резвится в волнах, выныривая то здесь, то там.",
+  "exp": 135,
+  "fullCreatureType": "<a href=\"/race/merfolk\" class=\"link\">Мерфолк</a>, <a href=\"/npc/warrior\" class=\"link\">боец</a> 1. Нейтральный средний гуманоид (подводный).",
+  "names": "Мерфолк",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

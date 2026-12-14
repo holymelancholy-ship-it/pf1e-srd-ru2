@@ -1,0 +1,202 @@
+{
+  "id": 337,
+  "isUnique": null,
+  "alias": "giant",
+  "name": "Великан",
+  "engName": "Giant",
+  "description": "",
+  "names": null,
+  "rootPageDescription": null,
+  "cr": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "initiative": 0,
+  "senses": null,
+  "perception": 0,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 0,
+  "dexterity": 0,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": 0,
+  "charisma": 0,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 0,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 0,
+  "reflex": 0,
+  "will": 0,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 0,
+  "combatManeuverBonus": 0,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 0,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": null,
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Океанический великан",
+      "alias": "oceanGiant"
+    },
+    {
+      "name": "Скальный великан",
+      "alias": "cliffGiant"
+    },
+    {
+      "name": "Речной великан",
+      "alias": "riverGiant"
+    },
+    {
+      "name": "Шлаковый великан",
+      "alias": "slagGiant"
+    },
+    {
+      "name": "Каменный великан",
+      "alias": "stoneGiant"
+    },
+    {
+      "name": "Морозный великан",
+      "alias": "frostGiant"
+    },
+    {
+      "name": "Облачный великан",
+      "alias": "cloudGiant"
+    },
+    {
+      "name": "Огненный великан",
+      "alias": "fireGiant"
+    },
+    {
+      "name": "Холмовой великан",
+      "alias": "hillGiant"
+    },
+    {
+      "name": "Штормовой великан",
+      "alias": "stormGiant"
+    },
+    {
+      "name": "Рунный великан",
+      "alias": "runeGiant"
+    },
+    {
+      "name": "Болотный великан",
+      "alias": "marshGiant"
+    },
+    {
+      "name": "Вед",
+      "alias": "ved"
+    },
+    {
+      "name": "Таёжный великан",
+      "alias": "taigaGiant"
+    },
+    {
+      "name": "Лесной великан",
+      "alias": "woodGiant"
+    },
+    {
+      "name": "Пещерный великан",
+      "alias": "caveGiant"
+    },
+    {
+      "name": "Пустынный великан",
+      "alias": "desertGiant"
+    },
+    {
+      "name": "Джунглевый великан",
+      "alias": "jungleGiant"
+    },
+    {
+      "name": "Пепельный великан",
+      "alias": "ashGiant"
+    }
+  ]
+}

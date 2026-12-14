@@ -1,0 +1,20 @@
+{
+  "id": 385,
+  "name": "Дополнительные Mагические Тайны",
+  "alias": "extraArcana",
+  "requirements": "Классовая черта Магические Тайны",
+  "description": "Получите дополнительные Магические Тайны",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

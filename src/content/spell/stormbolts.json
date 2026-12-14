@@ -1,0 +1,103 @@
+{
+  "alias": "stormbolts",
+  "name": "Удар бури",
+  "engName": "Stormbolts",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (медный стержень)",
+  "description": "Когда вы произносите это заклинание, из вашего тела разлетаются молнии во всех направлениях. Молнии не наносят вреда естественной растительности или существам в области, которым вы не хотите причинить урон. Любые другие существа в области получают 1d8 урона электричеством за УЗ (максимум 20d8) и оглушаются на 1 раунд. Успешное испытание уменьшает урон вдвое и сводит на нет эффект оглушения.",
+  "shortDescription": "1d8 урона/уровень (максимум 20d8) по целям.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов",
+  "target": "",
+  "area": "облако радиусом 30 футов с центром на вас",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости частично",
+  "spellResistance": 1,
+  "subSchool": "электричество",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 8
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 8
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 8
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воздуха",
+      "alias": "air",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,92 @@
+{
+  "alias": "persistentImage",
+  "name": "Устойчивый образ",
+  "engName": "Persistent Image",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (клочок овечьей шерсти)",
+  "description": "Это заклинание создает зрительную иллюзию предмета, существа или силы, включая зрительные, звуковые (в том числе членораздельную речь), запаховые и температурные составляющие; кроме того, образ меняется по установленной вами программе. Для срабатывания последнего эффекта вам не нужно концентрироваться. От удара она исчезает, если вы не заставляете иллюзию реагировать соответственно.",
+  "shortDescription": "Создает простую иллюзию по вашему выбору со звуками, запахами и температурными эффектами, которая не требует концентрации.",
+  "shortDescriptionComponents": "",
+  "range": "дальняя (400 футов + 40 футов/1 УЗ)",
+  "target": "",
+  "area": "",
+  "effect": "зрительная фикция размером не более четырех кубов 10х10х10 футов плюс (один куб 10х10х10 футов/1 УЗ) (Ф)",
+  "duration": "1 мин./1 У3 (П)",
+  "savingThrow": "Воли разоблачает (при взаимодействии)",
+  "spellResistance": 0,
+  "subSchool": "фикция",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 5
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,17 @@
+{
+  "alias": "bane",
+  "name": "Убийцы",
+  "engName": "Bane",
+  "aura": "Среднее воплощение",
+  "cl": 8,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Это оружие создано, чтобы убивать определенный тип врагов. Против них оружие получает бонус усиления на +2 выше, чем базовый; оно также наносит этим врагам дополнительные <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона. Чтобы случайным образом выбрать, против кого сделано это оружие, бросьте <a href=\"/dice?notation=d100&roll\" class=\"link\">d100</a> и сверьтесь со следующей таблицей:\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td><a href=\"/dice?notation=d100&roll\" class=\"link\">d100</a></td>\n                <td>Противник</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>01-05</td>\n                <td>Аберрации</td>\n            </tr>\n            <tr>\n                <td>О6-09</td>\n                <td>Жиотные</td>\n            </tr>\n            <tr>\n                <td>10-16</td>\n                <td>Конструкции</td>\n            </tr>\n            <tr>\n                <td>17-22</td>\n                <td>Драконы</td>\n            </tr>\n            <tr>\n                <td>23-27</td>\n                <td>Феи</td>\n            </tr>\n            <tr>\n                <td>28-60</td>\n                <td>Гуманоиды (выберите 1 подтип)</td>\n            </tr>\n            <tr>\n                <td>61-65</td>\n                <td>Волшебные звери</td>\n            </tr>\n            <tr>\n                <td>66-70</td>\n                <td>Гуманоидные чудовища</td>\n            </tr>\n            <tr>\n                <td>71-72</td>\n                <td>Жижи</td>\n            </tr>\n            <tr>\n                <td>73-88</td>\n                <td>Потусторонние существа (выберите 1 подтип)</td>\n            </tr>\n            <tr>\n                <td>89-90</td>\n                <td>Растения</td>\n            </tr>\n            <tr>\n                <td>91-98</td>\n                <td>Нежить</td>\n            </tr>\n            <tr>\n                <td>99-100</td>\n                <td>Вредители</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/summonMonsterI\" class=\"link\">призыв чудовища I</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

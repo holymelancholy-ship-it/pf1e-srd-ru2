@@ -1,0 +1,32 @@
+{
+  "id": 731,
+  "alias": "giantMorayEel",
+  "name": "Гигантская мурена",
+  "engName": "Giant moray eel",
+  "cr": 5,
+  "description": "Этот шестнадцатифутовый угорь грациозно скользит в воде. В открытой пасти видны крупные зубы и вторая пара челюстей.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное животное (подводный).",
+  "names": "Гигантская мурена",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

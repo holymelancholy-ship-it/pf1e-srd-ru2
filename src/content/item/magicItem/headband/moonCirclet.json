@@ -1,0 +1,19 @@
+{
+  "alias": "moonCirclet",
+  "name": "Лунный Венец",
+  "engName": "Moon circlet",
+  "slot": {
+    "name": "Лоб",
+    "alias": "headband"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

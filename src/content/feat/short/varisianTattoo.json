@@ -1,0 +1,20 @@
+{
+  "id": 198,
+  "name": "Варисийская татуировка",
+  "alias": "varisianTattoo",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая школа магии</a>",
+  "description": "Татуировки вдохновляют и усиливают ваши природные магические способности",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

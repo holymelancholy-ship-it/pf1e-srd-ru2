@@ -1,0 +1,113 @@
+{
+  "alias": "boilingBlood",
+  "name": "Кипящая Кровь",
+  "engName": "Boiling Blood",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Кровь выбранных существ начинает кипеть. Если цели не удается пройти испытание, она получает 1 очко урона от огня за раунд. Это заклинание не имеет эффекта на существ, у которых нет крови.\nЕсли цель имеет подтип орка, она не получает урон от огня и вместо этого получает +2 бонус боевого духа к <a href=\"/ability/strength\" class=\"link\">Силе</a>.",
+  "shortDescription": "Цели получают урон от огня; орки получают +2 <a href=\"/ability/strength\" class=\"link\">Силы</a>.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо за три уровня, все в пределах 30 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "концентрация + 1 раунд/1 УЗ (П)",
+  "savingThrow": "Стойкость отменяет (см. текст)",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

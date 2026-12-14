@@ -1,0 +1,24 @@
+{
+  "alias": "indomitable",
+  "name": "Неукротимый",
+  "engName": "Indomitable",
+  "benefit": "Ваш сильный и самоуверенный вид делает вас менее подверженным чужой власти и контролю. Вы получаете бонус (штрих) +1 на испытания против заклинаний и эффектов <a href=\"/spell/schools\" class=\"link\">очарования</a>.",
+  "prerequisites": "",
+  "type": {
+    "name": "Клинок свободы",
+    "alias": "libertyEdge",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

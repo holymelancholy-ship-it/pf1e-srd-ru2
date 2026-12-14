@@ -1,0 +1,20 @@
+{
+  "id": 517,
+  "name": "Божественное Возрождение",
+  "alias": "channeledRevival",
+  "requirements": "божественная сила <a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a> (проведение позитивной энергии).",
+  "description": "Можете расходовать божественную силу, чтобы использовать <a href=\"/spell/breathOfLife\" class=\"link\">дыхание жизни</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

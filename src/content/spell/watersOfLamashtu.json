@@ -1,0 +1,98 @@
+{
+  "alias": "watersOfLamashtu",
+  "name": "Воды Ламашту",
+  "engName": "Waters Of Lamashtu",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (толчёный янтарь на 250 зм)",
+  "description": "Это заклинание создаёт то, что кажется чистой прозрачной водой, но на самом деле представляет собой зловонную жидкость, известную как воды Ламашту. Жидкость действует аналогично нечестивой воде (см. <a href=\"/spell/curseWater\" class=\"link\">осквернение воды</a>). Кроме того, существо, которое помазали или напоили этой водой, должно пройти испытание Стойкости (существо, испившее вод Ламашту, получает штраф -4 к испытанию против эффектов этой жидкости). При успехе существу резко становится плохо, его начинает рвать этой водой и оно становится дезориентированным на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда. Провал испытания означает, что вода подействовала. Тогда жертва сходит с ума, получая <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона <a href=\"/ability/intelligence\" class=\"link\">Интеллекту</a>, а её тело скрючивается и деформируется (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>). Под действием этого эффекта <a href=\"/ability/dexterity\" class=\"link\">Ловкость</a> и <a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> жертвы не могут опуститься ниже 1. Заклинание создаёт примерно 2 унции вод Ламашту - этого хватает на один глоток или на одно использование в качестве метательного оружия (если налить в бутылку). Воду можно приготовить с запасом и хранить бесконечно долго, но её нельзя сотворить внутри существа. При длительном применении такой воды - например, если несколько месяцев пить только её - появляются дополнительные эффекты, в том числе частичное или полное превращение в чудовищ, на усмотрение ведущего (такие мутации почти никогда не бывают полезными).",
+  "shortDescription": "Нечестивая вода наносит урон <a href=\"/ability/intelligence\" class=\"link\">Интеллекту</a> и <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>",
+  "shortDescriptionComponents": "Р",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "до 1 глотка вод Ламашту/2 УЗ",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости ослабляет",
+  "spellResistance": 0,
+  "subSchool": "созидание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

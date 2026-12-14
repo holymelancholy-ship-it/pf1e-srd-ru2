@@ -1,0 +1,39 @@
+{
+  "name": "Терновая стена",
+  "alias": "wallOfThorns",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Колючки наносят урон всем, кто пытается пройти.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 5
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 5
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

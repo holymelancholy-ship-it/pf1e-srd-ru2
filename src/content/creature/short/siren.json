@@ -1,0 +1,37 @@
+{
+  "id": 1594,
+  "alias": "siren",
+  "name": "Сирена",
+  "engName": "Siren",
+  "cr": 5,
+  "description": "У этого существа тело ястреба и голова красивой женщины с длинными блестящими волосами.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичный нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>",
+  "names": "Сирена",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

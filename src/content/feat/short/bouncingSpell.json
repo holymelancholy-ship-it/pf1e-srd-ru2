@@ -1,0 +1,20 @@
+{
+  "id": 335,
+  "name": "Рикошетящее Заклинание",
+  "alias": "bouncingSpell",
+  "requirements": "-",
+  "description": "Перенаправить заклинание, которое не подействовало на исходную цель",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

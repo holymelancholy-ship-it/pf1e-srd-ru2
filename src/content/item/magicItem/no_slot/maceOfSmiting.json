@@ -1,0 +1,16 @@
+{
+  "alias": "maceOfSmiting",
+  "name": "Булава сокрушения",
+  "engName": "Mace of smiting",
+  "slot": null,
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

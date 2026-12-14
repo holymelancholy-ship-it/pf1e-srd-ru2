@@ -1,0 +1,17 @@
+{
+  "alias": "spellResistance13",
+  "name": "Чароустойчивый, УкМ 13",
+  "engName": "Spell resistance 13",
+  "aura": "Сильное преграждение",
+  "cl": 15,
+  "bonusPrice": 2,
+  "moneyPrice": null,
+  "description": "Это свойство дает носящему такой доспех устойчивость к магии 13.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/spellResistance\" class=\"link\">устойчивость к магии</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

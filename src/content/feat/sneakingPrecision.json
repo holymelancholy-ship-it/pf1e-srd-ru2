@@ -1,0 +1,32 @@
+{
+  "alias": "sneakingPrecision",
+  "name": "Подлая Точность",
+  "engName": "Sneaking Precision",
+  "description": "При второй скрытой атаке в раунде вы можете применить критическую черту",
+  "requirements": "Атака исподтишка +<a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a>, <a href=\"/feat/criticalFocus\" class=\"link\">Критическая Точность</a>, любая критическая черта, БМА +9.",
+  "fullDescription": "Ваше знание уязвимых мест ваших врагов особенно развито.",
+  "prerequisites": "Атака исподтишка +<a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a>, <a href=\"/feat/criticalFocus\" class=\"link\">Критическая Точность</a>, любая критическая черта, БМА +9.",
+  "benefit": "Всякий раз, когда вы успешно атакуете исподтишка противника во второй раз на своем ходу, вы можете потратить быстрое действие, чтобы применить к нему эффект одной критической черты, которую вы знаете.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "alias": "seeking",
+  "name": "Ищущее",
+  "engName": "Seeking",
+  "aura": "Сильное прорицание",
+  "cl": 12,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Свойство ищущее бывает только у дистанционного оружия. Такое оружие стремится к своей цели, игнорируя различные вероятности промаха (например, за плохую видимость), пока оно направлено на верную клетку. Если такая стрела или иное оружие направлена не на ту клетку (например, при попытке поразить невидимую цель), то она не попадает.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/trueSeeing\" class=\"link\">истинное зрение</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

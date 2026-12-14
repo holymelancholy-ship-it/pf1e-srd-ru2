@@ -1,0 +1,77 @@
+{
+  "alias": "magicFangGreater",
+  "name": "Волшебный клык, высший",
+  "engName": "Magic Fang, Greater",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Это заклинание дает бонус +1 (усиление) за 4 УЗ (максимум +5) к атакам и урону от безоружного удара или одного естественного оружия существа - его пасти, когтей и т. д. Заклинание не меняет тип урона от безоружного удара с несмертельного на смертельный. Этот модификатор не позволяет естественному оружию или безоружному удару преодолевать СУ, кроме СУ/магия. Вы также можете вместо этого заколдовать все виды естественных атак существа, дав им +1 (усиление) вне зависимости от вашего УЗ.\nВысший волшебный клык можно сделать постоянным при помощи заклинания постоянство.",
+  "shortDescription": "Естественное оружие получает +1 (усиление)/4 У3 (до +5).",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

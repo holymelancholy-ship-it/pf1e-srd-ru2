@@ -1,0 +1,32 @@
+{
+  "alias": "glidingSteps",
+  "name": "Скользящий Шаг",
+  "engName": "Gliding Steps",
+  "description": "Используйте ци, чтобы вызвать меньше внеочередных атак во время движения",
+  "requirements": "<a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая Поступь</a>, запас энергии ци",
+  "fullDescription": "Вы катаетесь по поверхности земли, как будто скользите по льду.",
+  "prerequisites": "<a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая Поступь</a>, запас энергии ци.",
+  "benefit": "Если у вас есть хотя бы один ци в вашем запасе энергии ци, при движении вы не провоцируете внеочередные атаки, когда выходите из первого квадрата движения. Вы можете потратить 1 ци, чтобы избежать внеочередных атак в течение всего этого хода.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 213,
+  "name": "Совместное Ремесло",
+  "alias": "cooperativeCrafting",
+  "requirements": "1 пункт навыка в любом <a href=\"/skill/craft\" class=\"link\">Ремесле</a> или Созидательная черта",
+  "description": "+2 бонус к проверкам <a href=\"/skill/craft\" class=\"link\">Ремесла</a> или <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> при совместной работе",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

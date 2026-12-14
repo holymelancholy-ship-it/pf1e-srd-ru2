@@ -1,0 +1,16 @@
+{
+  "alias": "staffOfStealth",
+  "name": "Посох Скрытности",
+  "engName": "Staff Of Stealth",
+  "slot": null,
+  "type": {
+    "name": "Посох",
+    "alias": "stave"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

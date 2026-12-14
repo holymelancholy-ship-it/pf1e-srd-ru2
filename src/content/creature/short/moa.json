@@ -1,0 +1,32 @@
+{
+  "id": 2628,
+  "alias": "moa",
+  "name": "Моа",
+  "engName": "Moa",
+  "cr": 2,
+  "description": "Эта нелетающая птица на мускулистых ногах, оканчивающихся огромными когтями, почти в два раза выше человека.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Моа",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "featherTokenTree",
+  "name": "Чудесное перо, дерево",
+  "engName": "Feather token, tree",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

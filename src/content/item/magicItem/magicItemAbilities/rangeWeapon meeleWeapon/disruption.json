@@ -1,0 +1,17 @@
+{
+  "alias": "disruption",
+  "name": "Разрушительное",
+  "engName": "Disruption",
+  "aura": "Сильное воплощение",
+  "cl": 14,
+  "bonusPrice": 2,
+  "moneyPrice": null,
+  "description": "<dfn>Разрушительное</dfn> оружие губительно для нежити. Любая нежить, пораженная им в бою, должна пройти испытание Воли со СЛ 14, и в случае провала она уничтожается. Только дробящее орудие ближнего боя может быть разрушительным.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/heal\" class=\"link\">излечение</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

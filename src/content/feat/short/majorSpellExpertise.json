@@ -1,0 +1,20 @@
+{
+  "id": 283,
+  "name": "Старший Мастер Заклинаний",
+  "alias": "majorSpellExpertise",
+  "requirements": "<a href=\"/feat/minorSpellExpertise\" class=\"link\">Младший Мастер Заклинаний</a>, возможность использовать заклинания 9 круга",
+  "description": "Используйте заклинание 5 или ниже круга как псевдозаклинание 2 раза в день",
+  "parentFeatId": 282,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

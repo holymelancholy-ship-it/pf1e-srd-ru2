@@ -1,0 +1,16 @@
+{
+  "alias": "minus2SwordCursed",
+  "name": "Меч, проклятый -2",
+  "engName": "-2 sword, cursed",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

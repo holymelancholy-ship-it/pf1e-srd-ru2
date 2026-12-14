@@ -1,0 +1,11 @@
+{
+  "alias": "loremaster",
+  "name": "Хранитель тайн",
+  "description": "Заклинатель, посвятивший свою жизнь исследованиям и размышлениям над загадками мироздания.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

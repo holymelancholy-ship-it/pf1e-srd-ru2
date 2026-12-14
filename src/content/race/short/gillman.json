@@ -1,0 +1,10 @@
+{
+  "alias": "gillman",
+  "name": "Рыболюд",
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  }
+}

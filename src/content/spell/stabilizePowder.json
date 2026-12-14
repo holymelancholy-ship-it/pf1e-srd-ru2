@@ -1,0 +1,73 @@
+{
+  "alias": "stabilizePowder",
+  "name": "Стабилизировать Порох",
+  "engName": "Stabilize Powder",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (несколько капель ликера)",
+  "description": "Боеприпасы, в настоящее время загруженные в выбранное огнестрельное оружие, имеют меньший шанс осечки. Уменьшите диапазон осечки на 1 +1 на каждые пять уровней заклинателя (максимум +5, минимальный шанс осечки 0) для боеприпасов, в настоящее время загруженных в это огнестрельное оружие.",
+  "shortDescription": "Боеприпасы, в выбранном огнестрельном оружии, имеют меньший шанс осечки.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 заряженное огнестрельное оружие",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воля отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

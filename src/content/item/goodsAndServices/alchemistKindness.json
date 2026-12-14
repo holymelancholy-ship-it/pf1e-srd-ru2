@@ -1,0 +1,28 @@
+{
+  "alias": "alchemistKindness",
+  "name": "Доброта Алхимика",
+  "engName": "Alchemist's Kindness",
+  "equipmentSubType": null,
+  "cost": 1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": 20,
+  "description": "Благодаря соленым огурцам и другим средствам, это кристаллический порошок, напоминающий соль. Смешанный с водой, он делает шипучий коктейль, который устраняет последствия похмелья в течение 10 минут после его употребления.",
+  "type": {
+    "name": "Алхимические Средства",
+    "alias": "alchemicalRemedies",
+    "description": "Алхимические средства - это вещества, используемые для преодоления негативного состояния или защиты от определенного вида атак. Вы используете большинство лекарств, выпивая их или нанося их на кожу или одежду. Все эти вещества могут быть изготовлены персонажем с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

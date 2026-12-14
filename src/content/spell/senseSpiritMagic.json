@@ -1,0 +1,52 @@
+{
+  "alias": "senseSpiritMagic",
+  "name": "Ощущение магии духа",
+  "engName": "Sense Spirit Magic",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы получаете большую чувствительность к магии, связанной с вашим основным духом и вашими бродячими духами (любые заклинания в списках заклинаний магии духов для этих духов, а также псевдозаклинания, которые дублируют эффекты этих заклинаний). Вы получаете бонус обстоятельств +10 к проверкам <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> для распознания этих заклинаний, если они сотворены в пределах области, и бонус обстоятельств +2 к испытаниям для сопротивления эффектам таких заклинаний. Если какое-либо из этих заклинаний требует броска атаки, вы никогда не будете <a href=\"/conditions?scroll=flatFooted\" class=\"link\">застигнуты врасплох</a> такими атаками.",
+  "shortDescription": "Получите бонусы к распознанию и сопротивлению заклинаний, связанных с вашими духами.",
+  "shortDescriptionComponents": null,
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "24 часа",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": null,
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

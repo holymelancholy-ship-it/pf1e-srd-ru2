@@ -1,0 +1,20 @@
+{
+  "id": 445,
+  "name": "Разделение Старшего Наговора",
+  "alias": "splitMajorHex",
+  "requirements": "<a href=\"/feat/splitHex\" class=\"link\">Разделение Наговора</a>, УЗ 18",
+  "description": "Выбранный старший наговор может затронуть два существа",
+  "parentFeatId": 444,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

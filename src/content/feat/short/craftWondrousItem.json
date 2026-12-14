@@ -1,0 +1,20 @@
+{
+  "id": 162,
+  "name": "Создание волшебных вещиц",
+  "alias": "craftWondrousItem",
+  "requirements": "УЗ 3",
+  "description": "Позволяет создавать волшебные вещицы",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

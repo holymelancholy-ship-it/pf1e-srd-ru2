@@ -1,0 +1,82 @@
+{
+  "alias": "enervation",
+  "name": "Истощение",
+  "engName": "Enervation",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы выпускаете из пальца черный луч негативной энергии, подавляющий жизненную силу любого живого существа на своем пути. При попадании дистанционной атакой касанием цель получает 1d4 временных отрицательных уровня. Отрицательные уровни складываются. Если существо выживает, то оно возвращает себе потерянные уровни через количество часов, равное вашему УЗ (максимум 15 часов). Обычно временные отрицательные уровни имеют вероятность превратиться в постоянные, но это неверно для заклинания истощения: они слишком быстро снимаются. Нежить, в которую попал такой луч, получает 1d4x5 временных ПЗ на 1 час.",
+  "shortDescription": "Дает существу 1d4 отрицательных уровня.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "",
+  "area": "",
+  "effect": "луч негативной энергии",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

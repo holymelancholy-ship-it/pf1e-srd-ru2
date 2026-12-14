@@ -1,0 +1,20 @@
+{
+  "id": 602,
+  "name": "Финт Парным Оружием",
+  "alias": "twoWeaponFeint",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>.",
+  "description": "Откажитесь от первой рукопашной атаки в пользу финта",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

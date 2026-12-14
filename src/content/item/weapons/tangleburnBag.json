@@ -1,0 +1,34 @@
+{
+  "alias": "tangleburnBag",
+  "name": "Напалмовый Кулек",
+  "engName": "Tangleburn Bag",
+  "type": "Огонь",
+  "cost": 150,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 5,
+  "special": "Опутывание, см. текст",
+  "description": "Этот мешок содержит материалы смоляного кулька и алхимические порошки, которые горят при высокой температуре. Он функционирует как смоляной кулек, плюс прямое попадание по существу наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона огнем, и существо должно пройти испытание Реакции со СЛ 20, иначе загорится. Если существо загорается, в течение следующих 2 раундов для тушения пламени используется испытание Реакции со СЛ 25 вместо испытания со СЛ 15, а использование воды для тушения пламени создает взрыв горящего материала, эквивалентный огню алхимика, наносящему прямое попадание цели (включая урон от брызг). После первых 2 раундов пламя может быть потушено как обычно. Создание этого предмета - проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) со СЛ 30.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

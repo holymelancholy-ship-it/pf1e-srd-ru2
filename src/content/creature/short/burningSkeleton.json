@@ -1,0 +1,34 @@
+{
+  "id": 693,
+  "alias": "burningSkeleton",
+  "name": "Огненный скелет",
+  "engName": "Burning skeleton",
+  "cr": 1,
+  "description": "Огненный скелет окружён аурой пламени, наносящей огненный урон.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральная злая средняя нежить.",
+  "names": "Огненный скелет",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1116
+  ]
+}

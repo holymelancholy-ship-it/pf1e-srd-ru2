@@ -1,0 +1,37 @@
+{
+  "alias": "glaiveGuisarme",
+  "name": "Глефа-Гвизарма",
+  "engName": "Glaive-guisarme",
+  "type": "Р",
+  "cost": 12,
+  "damageS": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "damageM": "<a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 10,
+  "special": "упираемое, длинное, см. текст",
+  "description": "Это древковое оружие сочетает лезвие глефы с гвизармой. Конный противник, пораженный глефой-гвизармой, получает штраф -2 на своей проверке <a href=\"/skill/ride\" class=\"link\">Верховой езды</a>, чтобы оставаться на коне.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

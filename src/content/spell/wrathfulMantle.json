@@ -1,0 +1,78 @@
+{
+  "alias": "wrathfulMantle",
+  "name": "Гневная Мантия",
+  "engName": "Wrathful Mantle",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Мерцающая мантия света окутывает субъекта, излучая свет, как факел. Субъект заклинания получает бонус сопротивления +1 ко всем испытаниям за четыре уровня заклинателя (максимум +5 на 20-м уровне). Субъект может прекратить гневную мантию в любое время как быстрое действие, чтобы нанести <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> пунктов силового урона всем существам в пределах 5 футов.",
+  "shortDescription": "Субъект получает + 1/4 УЗ на все испытания.",
+  "shortDescriptionComponents": "",
+  "range": "касание или 5 футов.; см. текст",
+  "target": "существо (которого коснулись) или все существа в пределах 5 футов.; см. текст",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "сила,свет",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

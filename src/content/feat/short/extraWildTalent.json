@@ -1,0 +1,20 @@
+{
+  "id": 792,
+  "name": "Дополнительный дикий талант",
+  "alias": "extraWildTalent",
+  "requirements": "<a href=\"/class/kineticist\" class=\"link\">Кинетик</a> 6-го уровня",
+  "description": "Получите дикий талант как минимум на 2 уровня заклинаний ниже максимального.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

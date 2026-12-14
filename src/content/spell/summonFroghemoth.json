@@ -1,0 +1,63 @@
+{
+  "alias": "summonFroghemoth",
+  "name": "Призыв лягумота",
+  "engName": "Summon Froghemoth",
+  "castingTime": "1 раунд",
+  "components": "С, Ж",
+  "description": "Это заклинание позволяет вам призвать <a href=\"\" class=\"link\">Лягумота</a>.\nСоюзник появляется там, где вы укажете, и немедленно начинает действовать в ваш ход: нападает на ваших противников как умеет. Если вы способны с ним общаться, то можете приказать не драться, драться с определенным противником или производить иные действия.\nПризванное существо не может призывать других, а также пользоваться средствами для телепортации или путешествия между планами.\nНельзя призвать существо в среду, где оно нежизнеспособно. Призванные существа не могут использовать заклинания и псевдозаклинания, воспроизводящие чары с дорогими реагентами (например <a href=\"/spell/wish\" class=\"link\">желание</a>).\nСущество являются нейтральным по мировоззрению.",
+  "shortDescription": "Призвать <a href=\"/bestiary/beast/froghemoth\" class=\"link\">лягумота</a>.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "одно вызванное существо",
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "призывание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 9
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

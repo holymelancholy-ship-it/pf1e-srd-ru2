@@ -1,0 +1,20 @@
+{
+  "id": 394,
+  "name": "Одобренное Суждение",
+  "alias": "favoredJudgment",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, классовая черта Приговор",
+  "description": "Приговоры оказывают большее влияние на существ определенного типа, выбранных из списка заклятых врагов <a href=\"/class/ranger\" class=\"link\">следопыта</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

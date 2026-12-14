@@ -1,0 +1,37 @@
+{
+  "id": 918,
+  "alias": "gortus",
+  "name": "Гортус",
+  "engName": "Gortus",
+  "cr": 0.5,
+  "description": "",
+  "exp": 200,
+  "fullCreatureType": "<a href=\"/race/tiefling\" class=\"link\">Тифлинг</a>, <a href=\"/class/rogue\" class=\"link\">плут</a> 1. Нейтральное злое среднее потустороннее существо (местный).",
+  "names": "Гортус",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

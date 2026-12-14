@@ -1,0 +1,62 @@
+{
+  "alias": "songOfDiscord",
+  "name": "Песнь раздора",
+  "engName": "Song of Discord",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Под действием этого заклинания все бросаются друг на друга, а не на врагов. Каждый раунд заколдованное существо в 50% случаев атакует ближайшую к нему цель (бросайте d100 отдельно за каждое существо в начале каждого хода). Те, кто не накидываются на ближайшую цель, дейсгвуют как хотят. Те, кто вынужден под действием песни раздора атаковать ближайшее существо, применяют свои самые эффективные и смертоносные средства, но они не трогают существ, лежащих без сознания.",
+  "shortDescription": "Заставляет существ атаковать друг друга.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "",
+  "area": "существа в радиусе 20 футов (облако)",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум,звук",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

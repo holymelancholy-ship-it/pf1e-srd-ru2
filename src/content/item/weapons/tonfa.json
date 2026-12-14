@@ -1,0 +1,37 @@
+{
+  "alias": "tonfa",
+  "name": "Тонфа",
+  "engName": "Tonfa",
+  "type": "Д",
+  "cost": 1,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "блокирующее, монашеское",
+  "description": "Эти L-образные боевые дубинки подходят для нанесения ударов и блокирования. Владелец держит ручку и либо вращает палку, либо наносит удары палкой, закрывающей предплечье.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

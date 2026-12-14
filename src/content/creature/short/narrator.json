@@ -1,0 +1,32 @@
+{
+  "id": 1139,
+  "alias": "narrator",
+  "name": "Рассказчик",
+  "engName": "Storyteller",
+  "cr": 1,
+  "description": null,
+  "exp": 400,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/bard\" class=\"link\">бард</a> 2. Нейтральный средний гуманоид (человек)",
+  "names": "Рассказчик",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

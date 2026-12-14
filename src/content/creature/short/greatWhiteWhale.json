@@ -1,0 +1,32 @@
+{
+  "id": 1467,
+  "alias": "greatWhiteWhale",
+  "name": "Большой белый кит",
+  "engName": "Great white whale",
+  "cr": 14,
+  "description": "Этот огромный кит имеет огромную коробчатую голову над массивной зубастой пастью. Его грубая белая кожа испещрена шрамами.",
+  "exp": 38400,
+  "fullCreatureType": "Нейтральное колоссальное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Большой белый кит",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

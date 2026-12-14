@@ -1,0 +1,37 @@
+{
+  "id": 1394,
+  "alias": "dragonHorse",
+  "name": "Драконовая лошадь",
+  "engName": "Dragon horse",
+  "cr": 9,
+  "description": "Блестящая алебастровая шерсть этой благородной лошади испещрена мускулами, а её копыта переливаются бледно-голубой энергией.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральный добрый крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=air\" class=\"link\">воздушный</a>).",
+  "names": "Драконовая лошадь",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

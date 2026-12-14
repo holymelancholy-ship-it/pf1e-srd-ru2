@@ -1,0 +1,26 @@
+{
+  "alias": "expandedAssertionPool",
+  "name": "Расширенный запас указаний",
+  "engName": "Expanded Assertion Pool",
+  "description": "Ваш запас указаний увеличивается в размере на 2 очка.",
+  "requirements": "Классовая особенность Запас указаний",
+  "fullDescription": "Вашими стараниями ваш запас духовной энергии был расширен.",
+  "prerequisites": "Классовая особенность Запас указаний.",
+  "benefit": "Ваш запас указаний увеличивается в размере на 2 очка.",
+  "normal": null,
+  "special": "Эту черту можно выбирать больше 1 раза.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "legendaryMediums",
+    "name": "Legendary mediums",
+    "order": 0,
+    "abbreviation": "LM"
+  },
+  "helpers": null
+}

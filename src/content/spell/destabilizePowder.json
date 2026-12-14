@@ -1,0 +1,73 @@
+{
+  "alias": "destabilizePowder",
+  "name": "Дестабилизировать Порох",
+  "engName": "Destabilize Powder",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (несколько капель ликера)",
+  "description": "Это заклинание портит боеприпасы в выбранном огнестрельном оружии, что ведет к осечке. Увеличьте диапазон осечки на 1 +1 за пять уровней заклинателя (максимум +5) для боеприпасов, в настоящее время загруженных в это огнестрельное оружие. Если известно об эффекте этого заклинания до применения измененных боеприпасов (проверка СЛ 17 <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> для опознания разыгрываемого заклинания или аналогичного эффекта), пользователь огнестрельного оружия может потратить основное действие, чтобы очистить измененное оружие от испорченного боеприпаса. Это уничтожает боеприпас.",
+  "shortDescription": "Это заклинание портит боеприпасы в выбранном огнестрельном оружии.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 заряженное огнестрельное оружие",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воля отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

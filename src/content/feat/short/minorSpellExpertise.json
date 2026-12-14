@@ -1,0 +1,20 @@
+{
+  "id": 282,
+  "name": "Младший Мастер Заклинаний",
+  "alias": "minorSpellExpertise",
+  "requirements": "Возможность использовать заклинания 4 круга",
+  "description": "Используйте заклинание 1 круга как псевдозаклинание 2 раза в день",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "alias": "bansheeBlast",
+  "name": "Взрыв баньши",
+  "engName": "Banshee Blast",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы создаете конус призрачной энергии, напоминающий кричащих эльфийских призраков, который наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> единиц урона за УЗ (максимум <a href=\"/dice?notation=15d4&roll\" class=\"link\">15d4</a>); успешное испытание Реакции уменьшает этот урон вдвое. Любое существо, провалившее испытание Реакции, должно преуспеть в испытании Воли или впасть в <a href=\"/conditions?scroll=panicked\" class=\"link\">панику</a> на 1 раунд/1 УЗ.",
+  "shortDescription": "Конус наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона за уровень и вызывает <a href=\"/conditions?scroll=panicked\" class=\"link\">панику</a> у существ.",
+  "shortDescriptionComponents": null,
+  "range": "30 футов",
+  "target": null,
+  "area": "взрыв в форме конуса",
+  "effect": null,
+  "duration": "мгновенное и 1 раунд/1 УЗ (см. текст)",
+  "savingThrow": "Реакции 1/2 урона и Воли отменяет (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "смерть,страх,разум,звук",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

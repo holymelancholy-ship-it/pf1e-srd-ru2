@@ -1,0 +1,20 @@
+{
+  "id": 326,
+  "name": "Прикосновение Безмятежности",
+  "alias": "touchOfSerenity",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 18, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +8",
+  "description": "Противники, пораженные безоружными ударами, не могут атаковать или произносить заклинания",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

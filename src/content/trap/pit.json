@@ -1,0 +1,19 @@
+{
+  "alias": "pit",
+  "name": "Яма",
+  "engName": "Pit",
+  "cr": 1,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "открывается яма глубиной 20 футов (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона при падении); испытание Реакции СЛ 20 для избегания урона; несколько целей (все существа в квадрате 10х10 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

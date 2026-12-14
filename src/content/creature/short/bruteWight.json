@@ -1,0 +1,37 @@
+{
+  "id": 736,
+  "alias": "bruteWight",
+  "name": "Огромное умертвие",
+  "engName": "Brute wight",
+  "cr": 5,
+  "description": "Убитые умертвиями великаны превращаются в горбатую, почти неразумную нежить.",
+  "exp": 1600,
+  "fullCreatureType": "Принципиальная злая крупная нежить.",
+  "names": "Огромное умертвие",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,29 @@
+{
+  "alias": "gorgonsFist",
+  "name": "Кулак горгоны",
+  "engName": null,
+  "description": "Ошеломляете противника, у которого снижена скорость",
+  "requirements": "Стиль скорпиона, БМА +6",
+  "fullDescription": "Точным ударом кулака вы ошеломляете противника.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер кулачного боя</a>, <a href=\"/feat/scorpionStyle\" class=\"link\">Стиль скорпиона</a>, БМА +6.",
+  "benefit": "В качестве основного действия вы можете совершить атаку без оружия по противнику, скорость которого снижена (например, эффектом черты <a href=\"/feat/scorpionStyle\" class=\"link\">Стиль скорпиона</a>). При попадании вы наносите обычный урон и ошеломляете противника до конца вашего следующего хода, если только он не пройдет испытание Стойкости со СЛ 10 + 1/2 вашего уровня + модификатор вашей <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>. Эта черта не действует на тех, кто уже ошеломлен.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стиль скорпиона",
+    "alias": "scorpionStyle"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

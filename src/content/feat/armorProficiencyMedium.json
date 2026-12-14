@@ -1,0 +1,29 @@
+{
+  "alias": "armorProficiencyMedium",
+  "name": "Ношение средней брони",
+  "engName": null,
+  "description": "Вы не получаете штрафов к атакам в средней броне",
+  "requirements": "Ношение легкой брони",
+  "fullDescription": "Вы хорошо умеете двигаться в средних доспехах.",
+  "prerequisites": "<a href=\"/feat/armorProficiencyLight\" class=\"link\">Ношение легкой брони</a>.",
+  "benefit": "Когда вы облачены в доспех, который умеете носить, штраф за доспех применяется только к проверкам навыков, связанных с <a href=\"/ability/strength\" class=\"link\">Силой</a> и <a href=\"/ability/dexterity\" class=\"link\">Ловкостью</a>.",
+  "normal": "Если персонаж облачен в доспех, носить который не умеет, штраф за доспехи налагается на все атаки и навыки, для применения которых нужно двигаться.",
+  "special": "Варвары, воины, друиды, жрецы, паладины и следопыты имеют на старте черту <a href=\"/feat/armorProficiencyMedium\" class=\"link\">Ношение средней брони</a>. Им не нужно брать ее отдельно.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Ношение легкой брони",
+    "alias": "armorProficiencyLight"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

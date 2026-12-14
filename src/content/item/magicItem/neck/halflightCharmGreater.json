@@ -1,0 +1,19 @@
+{
+  "alias": "halflightCharmGreater",
+  "name": "Оберег сумрака, великий",
+  "engName": "Halflight Charm, Greater",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "shatteredStarTheAsylumStone",
+    "name": "Shattered Star - The Asylum Stone",
+    "order": 1000,
+    "abbreviation": "SSAS"
+  }
+}

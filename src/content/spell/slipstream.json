@@ -1,0 +1,98 @@
+{
+  "alias": "slipstream",
+  "name": "Скользящий поток",
+  "engName": "Slipstream",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (несколько капель масла и воды)",
+  "description": "Вы создаете небольшую волну воды, которая переносит цель вдоль поверхности воды или земли. При движении по ровной поверхности скорость цели увеличивается на 10 футов. Если вы спускаетесь вниз, скорость увеличивается на 20 футов, но скользящий поток не дает бонуса движения при подъеме в гору. Во время плавания скользящий поток увеличивает скорость плавания цели на 20 футов - если у цели нет скорости плавания, это заклинание дает скорость плавания 20 футов.",
+  "shortDescription": "Волна увеличивает скорость существа.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./уровень (П)",
+  "savingThrow": "Реакции отменяет (безвредно)",
+  "spellResistance": 0,
+  "subSchool": "созидание,вода",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "water",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "wuXingWater",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

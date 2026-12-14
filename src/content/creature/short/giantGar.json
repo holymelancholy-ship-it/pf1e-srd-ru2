@@ -1,0 +1,32 @@
+{
+  "id": 1296,
+  "alias": "giantGar",
+  "name": "Гигантская Щука",
+  "engName": "Giant Gar",
+  "cr": 6,
+  "description": "Эта рыба огромна - гладкий хищник с костистой чешуёй и длинными зубастыми челюстями.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Гигантская Щука",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

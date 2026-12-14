@@ -1,0 +1,20 @@
+{
+  "id": 700,
+  "name": "Пространственный Дервиш",
+  "alias": "dimensionalDervish",
+  "requirements": "Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>, <a href=\"/feat/dimensionalAgility\" class=\"link\">Пространственная Ловкость</a>, <a href=\"/feat/dimensionalAssault\" class=\"link\">Пространственное Нападение</a>, БМА +6.",
+  "description": "Во время действия полной атаки вы можете сотворить <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a> или использовать беспрепятственный шаг как быстрое действие",
+  "parentFeatId": 699,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

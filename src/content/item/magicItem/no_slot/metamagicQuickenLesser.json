@@ -1,0 +1,16 @@
+{
+  "alias": "metamagicQuickenLesser",
+  "name": "Метаскипетр быстрых заклинаний, малый",
+  "engName": "Metamagic, Quicken, lesser",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

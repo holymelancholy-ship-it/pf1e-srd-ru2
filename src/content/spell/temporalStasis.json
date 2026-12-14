@@ -1,0 +1,67 @@
+{
+  "alias": "temporalStasis",
+  "name": "Стазис",
+  "engName": "Temporal Stasis",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (алмазная, изумрудная, рубиновая и сап- фировая пыль общей стоимостью 5 000 зм)",
+  "description": "Вы касаетесь существа (атака касанием в ближнем бою) и погружаете его в состояние стазиса. Время для него перестает идти, а его состояние не меняется. Оно не стареет, в его теле не протекают физиологические процессы, а внешние воздействия не могут ему повредить. Это длится, пока кто-нибудь не снимет чары (например, успешным применением заклинания рассеивание магии или свобода).",
+  "shortDescription": "Помещает существо в анабиоз.",
+  "shortDescriptionComponents": "Р",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "постоянное",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

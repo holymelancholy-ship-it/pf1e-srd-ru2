@@ -1,0 +1,20 @@
+{
+  "id": 397,
+  "name": "Яркое Заклинание",
+  "alias": "flaringSpell",
+  "requirements": "-",
+  "description": "Заклинание с дескриптором огня, света или электричества ослепляет существ, на которых оно воздействует",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

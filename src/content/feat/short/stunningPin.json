@@ -1,0 +1,20 @@
+{
+  "id": 754,
+  "name": "Шокирующее обездвиживание",
+  "alias": "stunningPin",
+  "requirements": "<a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>.",
+  "description": "Используйте <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a> против прижатых противников",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

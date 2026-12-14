@@ -1,0 +1,37 @@
+{
+  "id": 1733,
+  "alias": "duskwalker",
+  "name": "Сумеречный странник",
+  "engName": "Duskwalker",
+  "cr": 0.5,
+  "description": "Глаза этой высокой серокожей женщины сверкают решимостью. Ее мрачный наряд украшен мелкими косточками.",
+  "exp": 200,
+  "fullCreatureType": "Женщина сумеречный странник <a href=\"/class/ranger\" class=\"link\">следопыт</a> 1. Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>)",
+  "names": "Сумеречный странник",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "planarAdventures",
+    "name": "Planar Adventures",
+    "order": 100,
+    "abbreviation": "PA"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 806,
+  "name": "Почувствовать убеждения",
+  "alias": "senseAssumptions",
+  "requirements": "<a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 3 пункта",
+  "description": "Определите, какая ложь была бы невероятной.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

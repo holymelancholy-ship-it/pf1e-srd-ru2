@@ -1,0 +1,16 @@
+{
+  "alias": "harrowDeckOfManyThingsV2",
+  "name": "Колода Харо чудес",
+  "engName": "Harrow Deck of Many Things v2",
+  "slot": null,
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  }
+}

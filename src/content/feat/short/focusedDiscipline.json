@@ -1,0 +1,20 @@
+{
+  "id": 487,
+  "name": "Собранность",
+  "alias": "focusedDiscipline",
+  "requirements": "",
+  "description": "Получите временные боевые бонусы после защиты от эффектов ужаса",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

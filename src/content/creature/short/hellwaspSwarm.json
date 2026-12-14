@@ -1,0 +1,32 @@
+{
+  "id": 1233,
+  "alias": "hellwaspSwarm",
+  "name": "Рой ос Преисподней",
+  "engName": "Hellwasp Swarm",
+  "cr": 8,
+  "description": "Это ужасное жужжащее облако насекомых состоит из чёрных и жёлтых ос с голодными красными глазами.",
+  "exp": 4800,
+  "fullCreatureType": "Принципиальный злой миниатюрный вредитель (экстрапланарный, стая).",
+  "names": "Рой ос Преисподней",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

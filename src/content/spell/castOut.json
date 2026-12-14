@@ -1,0 +1,78 @@
+{
+  "alias": "castOut",
+  "name": "Изгнать",
+  "engName": "Cast Out",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "С помощью ближней атаки вы уничтожаете одно существо и разрушаете любую магию, управляющую им. Цель получает <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> пунктов урона + 1 очко за уровень заклинателя (максимум +15). Кроме того, вы делаете проверку рассеивания против любого эффекта <a href=\"/spell/magicJar\" class=\"link\">Колдовского Сосуда</a> (включая способность Привидения) или заклинаний очарования (принуждение) на целевом существе, начиная с заклинаний самого высокого уровня и продолжая заклинаниями более низкого уровня. Относитесь к этому как к цели заклинания <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>, за исключением того, что заклинание может рассеять одно такое заклинание на каждые четыре уровня заклинателя, которыми вы обладаете. Успешное испытание Воли вдвое уменьшает урон и ограничивает рассеивание одним заклинанием или эффектом. ",
+  "shortDescription": "Наносит существу <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> урона + 1/1 УЗ (макс. +15) и рассеивает эффект.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли частично",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

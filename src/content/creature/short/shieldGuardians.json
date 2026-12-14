@@ -1,0 +1,26 @@
+{
+  "id": 376,
+  "alias": "shieldGuardians",
+  "name": "Голем-страж",
+  "engName": "Shield Guardians",
+  "cr": null,
+  "description": "Талантливый заклинатель, обладающий достаточными ресурсами и вдохновением, может сотворить особую разновидность голема - стража.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Голем-страж",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

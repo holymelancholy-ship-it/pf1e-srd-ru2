@@ -1,0 +1,32 @@
+{
+  "id": 1726,
+  "alias": "elk",
+  "name": "Лось",
+  "engName": "Elk",
+  "cr": 1,
+  "description": "Этот величественный зверь в плечах достигает человеческого роста, его голову венчают ветвистые горделивые рога.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Лось",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

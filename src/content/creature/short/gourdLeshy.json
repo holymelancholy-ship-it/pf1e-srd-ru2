@@ -1,0 +1,37 @@
+{
+  "id": 1607,
+  "alias": "gourdLeshy",
+  "name": "Тыквенный леший",
+  "engName": "Gourd leshy",
+  "cr": 1,
+  "description": "Этот маленький растительный человек ходит на ногах, похожих на спутанные лианы, а вместо головы у него тыква с вырезанными глазами и ртом.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=leshy\" class=\"link\">леший</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>)",
+  "names": "Тыквенный леший",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

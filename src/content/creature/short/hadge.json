@@ -1,0 +1,32 @@
+{
+  "id": 923,
+  "alias": "hadge",
+  "name": "Хэдж",
+  "engName": "Hadge",
+  "cr": 0.5,
+  "description": "",
+  "exp": 200,
+  "fullCreatureType": "<b>Народ:</b> <a href=\"/bestiary/beast/ogrekin\" class=\"link\">Полуогр</a>. Нейтральная злая средняя нежить.",
+  "names": "Хэдж",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

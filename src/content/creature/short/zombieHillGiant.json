@@ -1,0 +1,32 @@
+{
+  "id": 824,
+  "alias": "zombieHillGiant",
+  "name": "Холмовой великан-зомби",
+  "engName": "Zombie hill giant",
+  "cr": 6,
+  "description": "",
+  "exp": 2400,
+  "fullCreatureType": "Зомби, холмовой великан. Нейтральная злая крупная нежить.",
+  "names": "Холмовой великан-зомби",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

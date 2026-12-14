@@ -1,0 +1,40 @@
+{
+  "id": 842,
+  "alias": "daemon",
+  "name": "Даймон",
+  "engName": "Daemon",
+  "cr": null,
+  "description": "Предвестники гибели и воплощения худших способов умереть, даймоны олицетворяют мучительную смерть, всепоглощающий голод, зло и полное уничтожение жизни.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Даймон",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1186,
+    843,
+    844,
+    1238,
+    1239,
+    1297,
+    1355,
+    1356,
+    1357,
+    1358,
+    1145,
+    1648,
+    1649
+  ]
+}

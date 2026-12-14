@@ -1,0 +1,28 @@
+{
+  "alias": "milk",
+  "name": "Молоко",
+  "engName": "Milk",
+  "equipmentSubType": null,
+  "cost": 0.05,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 0.5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Молоко - это питательная жидкость, созданная млекопитающими, в частности коровами, козами, овцами и лошадьми. Свежее молоко густое и имеет свойство расслаиваться. Часто сливкам дают подняться до самого верха, а затем снимают их, а остаток подают в качестве напитка.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

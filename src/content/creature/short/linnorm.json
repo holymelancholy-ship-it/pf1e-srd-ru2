@@ -1,0 +1,34 @@
+{
+  "id": 558,
+  "alias": "linnorm",
+  "name": "Линнорм",
+  "engName": "Linnorm",
+  "cr": null,
+  "description": "Вероломные первобытные драконы северных регионов мира, линнормы подпитываются ненавистью к тем, кого считают низшими существами, и стремятся причинить несчастным жертвам как можно больше страданий.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    559,
+    560,
+    561,
+    1782,
+    1783,
+    1784,
+    1785
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "bodyShield",
+  "name": "Щит Тела",
+  "engName": "Body Shield",
+  "description": "Получите укрытие от атак во время борьбы",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +6.",
+  "fullDescription": "Хитрым маневром вы подставляете противника под удар входящей атаки.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +6.",
+  "benefit": "В качестве прерывающего действия, когда вы захватываете соседнее существо, вы можете выполнить проверку боевого маневра против этого существа, чтобы получить укрытие от одной атаки. Если проверка успешна и атака промахивается по вам, эта атака нацеливается на существо, которое вы использовали в качестве прикрытия, используя тот же бросок атаки. Вы не можете использовать эту черту против существа, которое захватывает вас, и укрытие, которое вы получаете, заканчивается после того, как атака, на которую вы получили укрытие, будет закончена.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

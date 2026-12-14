@@ -1,0 +1,20 @@
+{
+  "id": 813,
+  "name": "Опьяняющая лесть",
+  "alias": "intoxicatingFlattery",
+  "requirements": "<a href=\"/feat/deceitful\" class=\"link\">Обманщик</a>, <a href=\"/skill/bluff\" class=\"link\">Блеф</a> 5 пунктов",
+  "description": "Лесть позволит ослабить проверки на основе <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

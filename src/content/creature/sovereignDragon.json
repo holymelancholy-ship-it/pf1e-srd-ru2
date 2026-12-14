@@ -1,0 +1,152 @@
+{
+  "id": 1627,
+  "isUnique": null,
+  "alias": "sovereignDragon",
+  "name": "Верховный дракон",
+  "engName": "Sovereign Dragon",
+  "description": "Этот величественный дракон покрыт великолепной золотой чешуей, а голову венчают рога подобно короне.",
+  "names": "Верховный дракон;Лунгванг",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Заклинатель</p>\n<p class=\"indent\">Нейтральный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a>.</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 7; <b>Размер:</b> небольшой; <b>КЗ</b> <a href=\"/dice?notation=8d12&roll\" class=\"link\">8d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 50 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +7;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> конус, <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона звуком.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 17, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 14, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 15, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 14, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 15, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 14.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Горы.</p>\n<p class=\"indent\"><b>Климат:</b> Умеренный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любые горы.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Догматический диссонанс (Dogmatic Discordance) (Св):</b> добрые или злые существа получают штраф -2 к испытаниям против заклинаний, псевдозаклинаний, губительного дыхания и ауры верховного дракона.</p>\n<p class=\"indent\"><b>Жестокий ответ (Violent Retort) (Экс):</b> по достижению молодого возраста, когда верховный дракон получает урон от критического удара в ближнем бою, он может в качестве прерывающего действия совершить удар когтями или хвостом по существу, которое нанесло критический удар.</p>\n<p class=\"indent\"><b>Золотые доспехи (Golden Armor) (Св):</b> по достижении пожилого возраста один раз в день в качестве основного действия верховный дракон может покрыть себя золотыми доспехами, получая модификатор +4 (доспехи) к КБ и устойчивость 15 к одному типу энергии, выбранному во время призыва брони. Этот доспех сохраняется количество раундов, равное возрастной категории дракона. Верховный дракон может отозвать доспехи свободным действием.</p>\n<p class=\"indent\"><b>Мастер контрзаклинаний (Master Counterspelling) (Св):</b> великий змей верховный дракон может использовать контрзаклинание один раз в раунд в качестве прерывающего действия. Ему не нужно знать отменяемое заклинание, но вместо этого может потратить любое заклинание на один круг выше, чтобы автоматически отменить заклинание.</p>\n<p class=\"indent\"><b>Смена формы (Change Shape) (Св):</b> по достижении молодого возраста верховный дракон три раза в день может принимать форму любого гуманоида аналогично <a href=\"/spell/polymorph\" class=\"link\">полиморфу</a>.</p>\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Возрастная категория</td>\n                <td>Особые способности</td>\n                <td>УЗ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Змеёныш</td>\n                <td>Догматический диссонанс</td>\n                <td-</td>\n            </tr>\n            <tr>\n                <td>Очень молодой</td>\n                <td>Определение мировоззрения (<a href=\"/spell/detectEvil\" class=\"link\">зло</a>/<a href=\"/spell/detectGood\" class=\"link\">добро</a>)</td>\n                <td-</td>\n            </tr>\n            <tr>\n                <td>Молодой</td>\n                <td>Смена формы, жестокий ответ</td>\n                <td>1</td>\n            </tr>\n            <tr>\n                <td>Юный</td>\n                <td><a href=\"/spell/calmEmotions\" class=\"link\">Спокойствие</a>, пугающее присутствие</td>\n                <td>3</td>\n            </tr>\n            <tr>\n                <td>Подросток</td>\n                <td>СУ 5/магия, устойчивость к магии</td>\n                <td>5</td>\n            </tr>\n            <tr>\n                <td>Взрослый</td>\n                <td><a href=\"/spell/tongues\" class=\"link\">Полиглот</a></td>\n                <td>7</td>\n            </tr>\n            <tr>\n                <td>Зрелый</td>\n                <td>СУ 10/магия</td>\n                <td>9</td>\n            </tr>\n            <tr>\n                <td>Пожилой</td>\n                <td>Золотые доспехи, <a href=\"/spell/sympatheticVibration\" class=\"link\">резонанс</a></td>\n                <td>11</td>\n            </tr>\n            <tr>\n                <td>Старый</td>\n                <td>СУ 15/магия</td>\n                <td>13</td>\n            </tr>\n            <tr>\n                <td>Древний</td>\n                <td><a href=\"/spell/prismaticSpray\" class=\"link\">Радужные брызги</a></td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Змей</td>\n                <td>СУ 20/магия</td>\n                <td>17</td>\n            </tr>\n            <tr>\n                <td>Великий змей</td>\n                <td>Мастер контрзаклинаний, <a href=\"/spell/momentOfPrescience\" class=\"link\">миг предвидения</a></td>\n                <td>19</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "cr": 7,
+  "exp": 3200,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Имперский дракон",
+    "alias": "imperialDragon"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой верховный дракон",
+      "alias": "youngSovereignDragon"
+    },
+    {
+      "name": "Взрослый верховный дракон",
+      "alias": "adultSovereignDragon"
+    },
+    {
+      "name": "Древний верховный дракон",
+      "alias": "ancientSovereignDragon"
+    }
+  ]
+}

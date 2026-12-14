@@ -1,0 +1,16 @@
+{
+  "alias": "adamantineBattleaxe",
+  "name": "Адамантиновый боевой топор",
+  "engName": "Adamantine battleaxe",
+  "slot": null,
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

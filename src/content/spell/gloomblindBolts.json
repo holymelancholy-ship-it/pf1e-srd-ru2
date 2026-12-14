@@ -1,0 +1,82 @@
+{
+  "alias": "gloomblindBolts",
+  "name": "Мрачные болты",
+  "engName": "Gloomblind Bolts",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы создаете один или несколько болтов негативной энергии, наполненных тенью, вытянутой из Теневого Плана. Вы можете стрелять одним болтом, плюс один на каждые четыре уровня после 5-го (максимум до трех болтов на 13-м уровне) по одной или разным целям, но все болты должны быть нацелены на цели в пределах 30 футов друг от друга и требуют дальней касательной атаки, чтобы попасть. Каждая стрела наносит <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> пунктов повреждений живому существу или лечит <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> пунктов повреждений нежити. Кроме того, энергия болта распространяется по коже существа, возможно, ослепляя его на короткое время. Любое существо, пораженное стрелой, должно преуспеть в испытании Реакции, иначе станет ослепленным на 1 раунд.",
+  "shortDescription": "Вы создаете один или несколько болтов негативной энергии, наполненных тенью.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "один или более болтов из энергии",
+  "duration": "мгновенное",
+  "savingThrow": "Реакции отменяет; см. текст",
+  "spellResistance": 1,
+  "subSchool": "созидание,тень",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": [
+    {
+      "name": "Фетчлинг",
+      "alias": "fetchling"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

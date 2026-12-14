@@ -1,0 +1,92 @@
+{
+  "alias": "deathKnell",
+  "name": "Погребальный звон",
+  "engName": "Death Knell",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы собираете остатки жизни умирающего и используете их для обретения силы. При сотворении заклинания вы касаетесь живого существа, имеющего в этот момент -1 или меньше ПЗ. Если существо проваливает испытание Воли, то оно умирает, а вы получаете 1d8 временных ПЗ и +2 (усиление) к Силе. Кроме того, ваш УЗ увеличивается на 1, что влияет на все параметры, определяемые УЗ, но не дает вам доступа к новым заклинаниям. Эффект длится 10 минут за каждую КЗ умершего существа.",
+  "shortDescription": "Добивает умирающего, давая вам 1d8 временных ПЗ, +2 к Сил и +1 УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно живое существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное/10 минут за КЗ существа; см. текст",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "смерть,зло",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

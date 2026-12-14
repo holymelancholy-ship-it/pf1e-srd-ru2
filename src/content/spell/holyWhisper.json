@@ -1,0 +1,58 @@
+{
+  "alias": "holyWhisper",
+  "name": "Святой Шепот",
+  "engName": "Holy Whisper",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы произносите одно слово на исконном языке добра, которое является анафемой для миньонов зла и укрепляет решимость добрых существ. Злые существа во взрыве должны пройти испытание Стойкости или стать дезориентированными на 1 раунд/1 УЗ. Злые посторонние со злым подтипом, злые драконы и нежить во взрыве также получают <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> пунктов урона, если они терпят неудачу в своих испытаниях. Добрые существа в взрыве получают +2 сакральный бонус на броски атаки и урона в течение 1 раунда.",
+  "shortDescription": "Шепот отравляет злых существ, дает добрым существам бонусы.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов",
+  "target": "",
+  "area": "конусообразный взрыв",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости отменяет; см. текст",
+  "spellResistance": 1,
+  "subSchool": "добро",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

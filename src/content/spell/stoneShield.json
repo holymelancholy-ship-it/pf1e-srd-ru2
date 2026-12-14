@@ -1,0 +1,117 @@
+{
+  "alias": "stoneShield",
+  "name": "Каменный щит",
+  "engName": "Stone Shield",
+  "castingTime": "1 прерывающее действие",
+  "components": "С, Ж, СФ",
+  "description": "Каменная плита толщиной в 1 дюйм поднимается из-под земли, вставая между вами и выбранным вами противником. Каменный щит обеспечивает вам укрытие от этого врага до начала вашего следующего хода, предоставляя вам бонус +4 к классу брони и бонус +2 к испытаниям Реакции. Если атака противника промахивается по вам на 4 или меньше, вместо этого удар поражает щит. Каменный щит имеет твердость 8 и 15 ПЗ. Если щит разрушен, заклинание заканчивается, и щит рушится в ничто. Заклинания и эффекты, наносящие урон области, наносят урон щиту.\nВы не можете использовать это заклинание, если вы не примыкаете к большой площади земли или камня, такой как земля или стена. На 4-м уровне <a href=\"/class/archetype/monk/qinggongMonk\" class=\"link\">монах ци-гун</a> может выбрать это заклинание в качестве силы ци, для активации которой необходимо 1 очко ци.",
+  "shortDescription": "Каменная плита поднимается из-под земли, вставая между вами и выбранным вами противником.",
+  "shortDescriptionComponents": "",
+  "range": "0 футов",
+  "target": null,
+  "area": null,
+  "effect": "каменная стена, площадь которой составляет один 5 кв. футов",
+  "duration": "1 раунд",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "созидание,земля",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 1
+    }
+  ],
+  "races": [
+    {
+      "name": "Ореад",
+      "alias": "oread"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

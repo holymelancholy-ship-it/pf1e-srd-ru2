@@ -1,0 +1,137 @@
+{
+  "alias": "nondetection",
+  "name": "Необнаружимость",
+  "engName": "Nondetection",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (алмазная пыль стоимостью 50 зм)",
+  "description": "Защищенное этим заклинанием существо или предмет трудно обнаружить средствами прорицания, такими как ясновидение/яснослышание и поиск предмета, а также всеми заклинаниями обнаружения/определения, или с помощью волшебных предметов вроде хрустального шара. Если кто-то пытается применить подобные заклинания или иные средства против защищенного необнаружимостью существа, то он должен пройти проверку УЗ (1d20 + УЗ) со СЛ 11 + УЗ наложившего необнаружимость. Если вы применяете необнаружимость на себя или вещь, которую носите при себе, СЛ проверки УЗ равна 15 + ваш УЗ.\nВсе снаряжение существа, ставшего необнаружимым, скрыто вместе с ним.",
+  "shortDescription": "Скрывает от тайновидения.",
+  "shortDescriptionComponents": "Р",
+  "range": "касание",
+  "target": "существо или предмет (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 час/1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно‚ предмет)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 4
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

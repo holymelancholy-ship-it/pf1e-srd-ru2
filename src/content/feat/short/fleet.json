@@ -1,0 +1,20 @@
+{
+  "id": 17,
+  "name": "Быстроногий",
+  "alias": "fleet",
+  "requirements": null,
+  "description": "Базовая скорость на 5 футов выше",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

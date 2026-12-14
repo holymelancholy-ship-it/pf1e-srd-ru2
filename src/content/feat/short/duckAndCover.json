@@ -1,0 +1,20 @@
+{
+  "id": 352,
+  "name": "Нырок И Прикрытие",
+  "alias": "duckAndCover",
+  "requirements": "-",
+  "description": "Возьмите результат проверки испытания Реакиции союзника",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

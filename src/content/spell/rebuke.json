@@ -1,0 +1,68 @@
+{
+  "alias": "rebuke",
+  "name": "Упрек",
+  "engName": "Rebuke",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Ваши гневные слова наносят физический вред вашим врагам.\nВаши враги получают <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> пунктов урона за два уровня заклинателя (максимум <a href=\"/dice?notation=5d8&roll\" class=\"link\">5d8</a>) и Ошеломляются на 1 раунд. Половина этого урона является звуковым уроном, но другая половина является результатом божественной силы и поэтому не подлежит уменьшению сопротивлением атакам, основанным на звуке. Упрек особенно разрушителен для противников, которые поклоняются вашему богу, нанося <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона за уровень заклинателя (максимум <a href=\"/dice?notation=10d6&roll\" class=\"link\">10d6</a>) и Шокируя их в течение <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов. Успешное испытание Стойкости вдвое уменьшает урон и сводит на нет Ошеломление или Шок.\nВраги не должны слышать упрек, чтобы он причинил им вред, но он сводится на нет магической тишиной.",
+  "shortDescription": "Противники получают <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> урона/2 УЗ (максимум <a href=\"/dice?notation=5d8&roll\" class=\"link\">5d8</a>).",
+  "shortDescriptionComponents": "",
+  "range": "20 футов",
+  "target": "",
+  "area": "взрыв радиусом 20 футов с центром на вас",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости ослабляет",
+  "spellResistance": 1,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

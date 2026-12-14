@@ -1,0 +1,20 @@
+{
+  "id": 719,
+  "name": "Синергия Скрытности",
+  "alias": "stealthSynergy",
+  "requirements": "",
+  "description": "Возьмите наивысший результат проверок <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>, сделанными вами и вашими союзниками",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

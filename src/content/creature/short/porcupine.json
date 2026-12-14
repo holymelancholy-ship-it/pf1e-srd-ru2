@@ -1,0 +1,34 @@
+{
+  "id": 1652,
+  "alias": "porcupine",
+  "name": "Дикобраз",
+  "engName": "Porcupine",
+  "cr": 0.25,
+  "description": "У этого мелкоглазого грызуна округлое тело с многочисленными иглами, проходящими по всей спине.",
+  "exp": 100,
+  "fullCreatureType": "Нейтральное маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Дикобраз",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1653
+  ]
+}

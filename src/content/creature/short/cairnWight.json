@@ -1,0 +1,37 @@
+{
+  "id": 734,
+  "alias": "cairnWight",
+  "name": "Курганное умертвие",
+  "engName": "Cairn wight",
+  "cr": 4,
+  "description": "Некоторые народы целенаправленно создают умертвий для охраны упокоищ и других мест захоронений.",
+  "exp": 1200,
+  "fullCreatureType": "Принципиальная злая средняя нежить.",
+  "names": "Курганное умертвие",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": 730,
+  "alias": "eel",
+  "name": "Угорь",
+  "engName": "Eel",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1962,
+    1690,
+    731,
+    732
+  ]
+}

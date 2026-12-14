@@ -1,0 +1,123 @@
+{
+  "alias": "ragingRubble",
+  "name": "Бушующий щебень",
+  "engName": "Raging Rubble",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, СФ",
+  "description": "Вы оживляете область из щебня, гравия или других мелких камней, создавая опасную катящуюся область из мусора. Оживленный рой камней занимает пространство 10 футов и действует как рой, повреждая (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> ПЗ) и вызывая <a href=\"/bestiary/appendix/universalMonsterRules?scroll=distraction\" class=\"link\">тошнотворность</a> (СЛ 12) у всего, что находится внутри него. В качестве сопутствующего действия вы можете переместить обломки на расстояние до 10 футов. Если обломки атакованы, считайте их средним <a href=\"/bestiary/beast/animatedObject\" class=\"link\">живым предметом</a> с шаблоном <a href=\"/bestiary/appendix/simpleTemplates?menu=young\" class=\"link\">молодого</a> существа и подтипом роя.",
+  "shortDescription": "Рой щебня атакует и отвлекает.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "один рой камней",
+  "duration": "концентрация + 2 раунда",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "земля",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": [
+    {
+      "name": "Ореад",
+      "alias": "oread"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

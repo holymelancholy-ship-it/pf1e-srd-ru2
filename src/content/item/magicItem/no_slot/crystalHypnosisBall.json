@@ -1,0 +1,16 @@
+{
+  "alias": "crystalHypnosisBall",
+  "name": "Гипнотический шар",
+  "engName": "Crystal hypnosis ball",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

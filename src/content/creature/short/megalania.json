@@ -1,0 +1,32 @@
+{
+  "id": 1799,
+  "alias": "megalania",
+  "name": "Мегалания",
+  "engName": "Megalania",
+  "cr": 7,
+  "description": "У этой гигантской ящерицы короткие, но мощные конечности, мускулистый хвост и колючий гребень, идущий по всей длине тела.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Мегалания",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

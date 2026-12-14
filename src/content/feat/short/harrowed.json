@@ -1,0 +1,20 @@
+{
+  "id": 470,
+  "name": "Гадание",
+  "alias": "harrowed",
+  "requirements": "",
+  "description": "+1 к испытаниям против очарования; можете вытянуть карту Харо для бонусов",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

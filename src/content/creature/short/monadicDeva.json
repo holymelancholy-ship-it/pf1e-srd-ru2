@@ -1,0 +1,41 @@
+{
+  "id": 1165,
+  "alias": "monadicDeva",
+  "name": "Монадический Дэва",
+  "engName": "Monadic Deva",
+  "cr": 12,
+  "description": "У этого ангельского существа гладкая кожа, мускулистое тело, большие золотые крылья и большая булава.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральное доброе среднее потустороннее существо (ангел, водный, экстрапланарный, добрый).",
+  "names": "Монадический Дэва",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

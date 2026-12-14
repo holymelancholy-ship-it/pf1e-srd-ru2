@@ -1,0 +1,82 @@
+{
+  "alias": "mirrorTransport",
+  "name": "Зеркальный транспорт",
+  "engName": "Mirror Transport",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (стеклянный или металлический мрамор и витая петля из пергамента)",
+  "description": "Это заклинание функционирует как <a href=\"mirrorHideaway\" class=\"link\">зеркальное убежище</a>, за исключением того, что любое существо, которое входит в целевое зеркало, может потратить быстрое действие, чтобы выйти через другое зеркало в пределах 500 футов, как если бы оно использовало <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>; это односторонний транспорт. Существо может выйти через зеркало, только если оно может пройти через отверстие того же размера, что и зеркало. Каждый перенос через целевое зеркало сокращает время действия заклинания на 1 час.",
+  "shortDescription": "Зеркало становится многофункциональной дверью в пространстве.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно зеркало",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/УЗ (П)",
+  "savingThrow": "да (объект)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

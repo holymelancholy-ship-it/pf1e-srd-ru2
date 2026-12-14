@@ -1,0 +1,103 @@
+{
+  "alias": "hostileLevitation",
+  "name": "Вражеская Левитация",
+  "engName": "Hostile Levitation",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (кожаная петля с шипами)",
+  "description": "Вы позволяете цели ливитировать в нескольких дюймах от земли, балансируя над твердой поверхностью и уменьшая скорость цели в 2 раза. Цель также получает штраф -4 к ЗБМ на попытки тарана, перетаскивания и перемещения. Выбранное существо, которое атакует оружием ближнего или дальнего боя, становится все более нестабилизированным; первая атака имеет штраф -1 к броскам атаки, вторая -2 и т. д. с максимальным штрафом -5. Действие полного хода, потраченное на стабилизацию, позволяет существу начать снова с -1.\nЭто заклинание не срабатывает, если оно наложено на летающее существо.",
+  "shortDescription": "Левитация для выбранного существа.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воля отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

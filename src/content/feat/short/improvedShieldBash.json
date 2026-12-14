@@ -1,0 +1,20 @@
+{
+  "id": 93,
+  "name": "Удар щитом+",
+  "alias": "improvedShieldBash",
+  "requirements": "Обращение со щитом",
+  "description": "При атаке щитом вы сохраняете бонус щита",
+  "parentFeatId": 89,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

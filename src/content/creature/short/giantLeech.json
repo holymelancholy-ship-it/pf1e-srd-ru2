@@ -1,0 +1,32 @@
+{
+  "id": 654,
+  "alias": "giantLeech",
+  "name": "Гигантская пиявка",
+  "engName": "Giant leech",
+  "cr": 2,
+  "description": "Этот паразит, раздувшийся до чудовищных размеров, медленно ползёт по грязи. Его круглый рот вооружён спиралью острых зубов.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный средний вредитель (подводный).",
+  "names": "Гигантская пиявка",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

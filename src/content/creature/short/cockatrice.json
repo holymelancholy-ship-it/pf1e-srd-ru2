@@ -1,0 +1,32 @@
+{
+  "id": 546,
+  "alias": "cockatrice",
+  "name": "Куролиск",
+  "engName": "Cockatrice",
+  "cr": 3,
+  "description": "Это существо похоже на исхудавшего ощипанного петуха с крыльями летучей мыши и длинным чешуйчатым хвостом.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный небольшой волшебный зверь.",
+  "names": "Куролиск",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

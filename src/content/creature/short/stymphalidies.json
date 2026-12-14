@@ -1,0 +1,32 @@
+{
+  "id": 1832,
+  "alias": "stymphalidies",
+  "name": "Стимфалид",
+  "engName": "Stymphalidies",
+  "cr": 8,
+  "description": "Эта высокая, похожая на ибиса птица кажется вылепленной из серебра и латуни, но движется с плавностью живого существа.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>",
+  "names": "Стимфалид",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

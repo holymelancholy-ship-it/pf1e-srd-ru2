@@ -1,0 +1,31 @@
+{
+  "id": 2675,
+  "alias": "gancanagh",
+  "name": "Ганкане",
+  "engName": "Gancanagh",
+  "cr": 4,
+  "description": "Остроконечные уши и неземная грация этого невероятно красивого мужчины объясняют нечеловеческую красоту.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичное доброе среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (азата, хаотичный, экстрапланарный, добро).",
+  "names": "Ганкане",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

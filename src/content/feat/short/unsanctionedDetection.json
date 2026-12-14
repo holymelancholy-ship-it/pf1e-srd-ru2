@@ -1,0 +1,20 @@
+{
+  "id": 459,
+  "name": "Запретное Обнаружение",
+  "alias": "unsanctionedDetection",
+  "requirements": "Классовая черта Определение мировоззрения (зло)",
+  "description": "Используйте <a href=\"/spell/detectEvil\" class=\"link\">определение мировоззрения (зло)</a>, чтобы получить бонусы на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a> и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

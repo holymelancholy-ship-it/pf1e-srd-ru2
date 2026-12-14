@@ -1,0 +1,37 @@
+{
+  "id": 2490,
+  "alias": "thriaeQueen",
+  "name": "Фрии-королева",
+  "engName": "Thriae Queen",
+  "cr": 18,
+  "description": "У этой высокой, стройной женщины с фиолетовой кожей нижнюю часть тела похожа на насекомое, на лбу имеются усики, а на спине — крылья пчелы.",
+  "exp": 153600,
+  "fullCreatureType": "Принципиальное нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>.",
+  "names": "Фрии-королева;Королева фрий",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

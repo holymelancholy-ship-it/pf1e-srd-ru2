@@ -1,0 +1,20 @@
+{
+  "id": 707,
+  "name": "Срывное Вспоминание",
+  "alias": "disruptiveRecall",
+  "requirements": "Классовая черта Вспоминание Заклинаний, <a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a> 5 рангов.",
+  "description": "Используйте отзыв заклинания после срыва заклинания противника",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

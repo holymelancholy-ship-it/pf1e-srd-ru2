@@ -1,0 +1,34 @@
+{
+  "alias": "paperCandleFirework",
+  "name": "Фейерверк Бумажная Свеча",
+  "engName": "Paper Candle Firework",
+  "type": null,
+  "cost": 1,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": null,
+  "description": "Это взрывное устройство размером с палец с шумом детонирует через 1 раунд после зажигания. Любой, кто находится в одном квадрате с бумажной свечой, когда она взрывается, должен пройти проверку испытания Стойкости со СЛ 15, иначе он будет растерян на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда. Создание этого предмета - проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) со СЛ 20.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

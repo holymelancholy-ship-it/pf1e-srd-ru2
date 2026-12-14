@@ -1,0 +1,41 @@
+{
+  "id": 1107,
+  "alias": "egarthis",
+  "name": "Игартис",
+  "engName": "Egarthis",
+  "cr": 6,
+  "description": "",
+  "exp": 2400,
+  "fullCreatureType": "Мужчина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/sorcerer\" class=\"link\">чародей</a> 5/<a href=\"/class/monk\" class=\"link\">монах</a> 2. Принципиальный злой средний гуманоид.",
+  "names": "Игартис",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    },
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "masksOfTheLivingGod",
+    "name": "Masks of the Living God",
+    "order": 30,
+    "abbreviation": "MLG"
+  },
+  "childs": null
+}

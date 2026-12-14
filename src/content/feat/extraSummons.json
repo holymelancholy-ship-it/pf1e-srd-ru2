@@ -1,0 +1,32 @@
+{
+  "alias": "extraSummons",
+  "name": "Дополнительные Вызовы",
+  "engName": "Extra Summons",
+  "description": "Получите 1 дополнительное использование призыва чудовища в день",
+  "requirements": "Способность Призыв Чудовища как псевдозаклинание, <a href=\"/class/summoner\" class=\"link\">Призыватель</a> 1-го уровня",
+  "fullDescription": "Вы можете призывать чудовищ чаще с каждым днем.",
+  "prerequisites": "Способность Призыв Чудовища как псевдозаклинание, <a href=\"/class/summoner\" class=\"link\">Призыватель</a> 1-го уровня.",
+  "benefit": "Вы получаете 1 дополнительное использование вашего псевдозаклинания Призыва Чудовищ в день.",
+  "normal": "",
+  "special": "Вы можете взять эту черту несколько раз, но это может быть сделано только один раз за каждые пять уровней <a href=\"/class/summoner\" class=\"link\">призывателя</a>, которыми вы обладаете.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

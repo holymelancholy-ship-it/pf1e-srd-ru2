@@ -1,0 +1,72 @@
+{
+  "alias": "holdPortal",
+  "name": "Волшебный засов",
+  "engName": "Hold Portal",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Это заклинание плотно закрывает и запирает дверь, ворота или окно из дерева, металла или камня. Заклинание стук или успешное рассеивание магии снимают этот эффект. СЛ выламывания такой двери на 5 выше обычной.",
+  "shortDescription": "Не позволяет открыть дверь.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одна дверь, до 20 кв. футов/1 УЗ",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": null,
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

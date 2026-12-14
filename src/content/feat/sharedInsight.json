@@ -1,0 +1,32 @@
+{
+  "alias": "sharedInsight",
+  "name": "Общее Внимание",
+  "engName": "Shared insight",
+  "description": "Дайте союзникам +2 бонус на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a>",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/race/halfElf\" class=\"link\">полуэльф</a>",
+  "fullDescription": "Вы ловко направляете внимание окружающих туда, куда хотите.",
+  "prerequisites": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/race/halfElf\" class=\"link\">полуэльф</a>.",
+  "benefit": "В качестве сопутствующего действия можно предоставить всем дружественным существам в пределах 30 футов, которые могут видеть или слышать вас, бонус +2 к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a> на количество раундов, равное вашему модификатору <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> (минимум 1 раунд).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

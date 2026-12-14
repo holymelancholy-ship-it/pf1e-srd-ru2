@@ -1,0 +1,32 @@
+{
+  "id": 2078,
+  "alias": "seishuku",
+  "name": "Сейшуку",
+  "engName": "Seishuku",
+  "cr": 10,
+  "description": "Мужчина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/alchemist\" class=\"link\">алхимик</a> 3/<a href=\"/class/ninja\" class=\"link\">ниндзя</a> 8.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Сейшуку",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "rubyPhoenixTournament",
+    "name": "The Ruby Phoenix Tournament",
+    "order": 1000,
+    "abbreviation": "RPT"
+  },
+  "childs": null
+}

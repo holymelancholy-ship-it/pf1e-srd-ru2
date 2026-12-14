@@ -1,0 +1,37 @@
+{
+  "id": 1779,
+  "alias": "eremite",
+  "name": "Отшельник",
+  "engName": "Eremite",
+  "cr": 20,
+  "description": "Этот пропитанный кровью гуманоид увешан осколками металла. Скелетные крылья торчат из кровоточащих плеч.",
+  "exp": 307200,
+  "fullCreatureType": "Принципиальное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=kyton\" class=\"link\">кайтон</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=lawful\" class=\"link\">принципиальный</a>)",
+  "names": "Отшельник",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

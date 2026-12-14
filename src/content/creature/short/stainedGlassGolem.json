@@ -1,0 +1,32 @@
+{
+  "id": 1253,
+  "alias": "stainedGlassGolem",
+  "name": "Витражный голем",
+  "engName": "Stained Glass Golem",
+  "cr": 8,
+  "description": "Эта зазубренная конструкция из стекла имеет человеческую форму, за исключением того, что одна рука оканчивается зубчатым молотом, а другая — шипом из стекла.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Витражный голем",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

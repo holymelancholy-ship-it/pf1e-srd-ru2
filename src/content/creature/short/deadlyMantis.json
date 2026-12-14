@@ -1,0 +1,32 @@
+{
+  "id": 1684,
+  "alias": "deadlyMantis",
+  "name": "Гибельный богомол",
+  "engName": "Deadly Mantis",
+  "cr": 11,
+  "description": "Это ужасающее чудовище возвышается над самыми могучими деревьями в джунглях, его передние конечности подняты в задумчивой, смертоносной стойке.",
+  "exp": 12800,
+  "fullCreatureType": "Нейтральный колоссальный <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>",
+  "names": "Гибельный богомол",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "innerSeaBestiary",
+    "name": "Inner Sea Bestiary",
+    "order": 100,
+    "abbreviation": "ISB"
+  },
+  "childs": null
+}

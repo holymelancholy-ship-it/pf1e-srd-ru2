@@ -1,0 +1,37 @@
+{
+  "alias": "siangham",
+  "name": "Сьянгам",
+  "engName": "Siangham",
+  "type": "К",
+  "cost": 3,
+  "damageS": "1d4",
+  "damageM": "1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "монашеское",
+  "description": "Короткое древко этого оружия увенчано острым колющим наконечником.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

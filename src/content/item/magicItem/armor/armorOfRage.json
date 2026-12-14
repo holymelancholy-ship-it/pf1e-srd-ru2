@@ -1,0 +1,19 @@
+{
+  "alias": "armorOfRage",
+  "name": "Доспех ярости",
+  "engName": "Armor of rage",
+  "slot": {
+    "name": "Броня",
+    "alias": "armor"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

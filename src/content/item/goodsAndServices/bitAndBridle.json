@@ -1,0 +1,28 @@
+{
+  "alias": "bitAndBridle",
+  "name": "Узда",
+  "engName": "Bit And Bridle",
+  "equipmentSubType": "Снаряжение Для Животных",
+  "cost": 2,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Это приспособление, надеваемое на морду скакуна для управления им при верховой езде. Узду для лошадей, пони и ездовой собаки можно легко купить в большинстве поселений, а удила и уздечки могут быть созданы для любого существа, которое служит скакуном.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 376,
+  "name": "Божественное Вмешательство",
+  "alias": "divineInterference",
+  "requirements": "Сакральный заклинатель, УЗ 10",
+  "description": "Принесите в жертву заклинание, чтобы заставить врага перебросить успешную атаку против вашего союзника",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

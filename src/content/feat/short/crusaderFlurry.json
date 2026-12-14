@@ -1,0 +1,20 @@
+{
+  "id": 717,
+  "name": "Шквал Крестоносца",
+  "alias": "crusaderFlurry",
+  "requirements": "классовая черта божественная сила (проведение энергии), классовая черта град ударов, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> с любимым оружием ближнего боя вашего божества.",
+  "description": "Можете использовать град ударов любимым холодным оружием божества",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

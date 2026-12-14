@@ -1,0 +1,37 @@
+{
+  "alias": "warRazor",
+  "name": "Боевая бритва",
+  "engName": "War razor",
+  "type": "Р",
+  "cost": 8,
+  "damageS": "1d3",
+  "damageM": "1d4",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": null,
+  "description": "Это оружие невероятно легко спрятать. Его носитель получает +2 к проверке <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкости рук</a> для скрытого ношения.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

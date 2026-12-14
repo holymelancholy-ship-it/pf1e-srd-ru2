@@ -1,0 +1,37 @@
+{
+  "id": 2096,
+  "alias": "akhlut",
+  "name": "Ахлут",
+  "engName": "Akhlut",
+  "cr": 13,
+  "description": "Спинной плавник поднимается из хребта этого огромного зверя с чёрно-белым мехом, похожего на волка.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральный огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=cold\" class=\"link\">холодный</a>).",
+  "names": "Ахлут",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

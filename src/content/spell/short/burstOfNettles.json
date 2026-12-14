@@ -1,0 +1,34 @@
+{
+  "name": "Взрыв Крапивы",
+  "alias": "burstOfNettles",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Взрыв наносит <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> урона и <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> кислоты.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

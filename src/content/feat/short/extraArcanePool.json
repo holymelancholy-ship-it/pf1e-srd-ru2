@@ -1,0 +1,20 @@
+{
+  "id": 386,
+  "name": "Дополнительный Магический Запас",
+  "alias": "extraArcanePool",
+  "requirements": "Классовая черта Магический Запас",
+  "description": "Магический Запас увеличивается на 2",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

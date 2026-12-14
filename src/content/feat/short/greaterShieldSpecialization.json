@@ -1,0 +1,20 @@
+{
+  "id": 308,
+  "name": "Специализация На Щите+",
+  "alias": "greaterShieldSpecialization",
+  "requirements": "<a href=\"/feat/greaterShieldFocus\" class=\"link\">Уверенное Владение Щитом+</a>, <a href=\"/feat/shieldSpecialization\" class=\"link\">Специализация На Щите</a>, 12 уровень <a href=\"/class/fighter\" class=\"link\">воина</a>",
+  "description": "+2 бонус к КБ против критических ударов и отменяете критический удар один раз в день",
+  "parentFeatId": 307,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

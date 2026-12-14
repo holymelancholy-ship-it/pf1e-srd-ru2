@@ -1,0 +1,34 @@
+{
+  "id": 2725,
+  "alias": "apostateDevil",
+  "name": "Дьявол-отступник (Деймавигга)",
+  "engName": "Apostate Devil (Deimavigga)",
+  "cr": 17,
+  "description": "Мрачная металлическая маска парит над церемониальными доспехами, которые шевелятся и извиваются, а длинные клинки образуют пальцы на подобных латным рукавицам руках.",
+  "exp": 102400,
+  "fullCreatureType": "Принципиальное злое среднее потустороннее существо (дьявол, злой, принципиальный, экстрапланарный).",
+  "names": "Дьявол-отступник (Деймавигга)",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

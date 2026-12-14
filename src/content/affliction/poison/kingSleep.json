@@ -1,0 +1,31 @@
+{
+  "alias": "kingSleep",
+  "name": "Королевское снотворное",
+  "engName": "King's sleep",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 19",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "потеря 1 пункта <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": 5000,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

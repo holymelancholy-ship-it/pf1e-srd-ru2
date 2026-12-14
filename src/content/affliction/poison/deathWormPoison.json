@@ -1,0 +1,31 @@
+{
+  "alias": "deathWormPoison",
+  "name": "Яд Червя смерти",
+  "engName": "Death worm Poison",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 22",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/constitution\" class=\"link\">Вын</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": "",
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1081,
+  "alias": "goladryth",
+  "name": "Голадрит",
+  "engName": "Goladryth",
+  "cr": 8,
+  "description": "",
+  "exp": 4800,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/grioth\" class=\"link\">гриот</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 6. Хаотичное злое крупное гуманоидное чудовище.",
+  "names": "Голадрит",
+  "isUnique": true,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

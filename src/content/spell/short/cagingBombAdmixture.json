@@ -1,0 +1,34 @@
+{
+  "name": "Примесь Бомбы - Клетка",
+  "alias": "cagingBombAdmixture",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Ваши бомбы создают клетку силы, которая ловит существ внутри радиуса взрыва бомбы.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 6
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 6
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

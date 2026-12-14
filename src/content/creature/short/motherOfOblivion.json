@@ -1,0 +1,32 @@
+{
+  "id": 853,
+  "alias": "motherOfOblivion",
+  "name": "Черная Магга",
+  "engName": "Mother of Oblivion",
+  "cr": 15,
+  "description": "Змеиная шея этой чудовищной твари венчается зубастой рептильей головой, а тело её - спутанная масса шевелящихся щупалец.",
+  "exp": 51200,
+  "fullCreatureType": "Хаотичное злое гигантское потустороннее существо (местный, подводный).",
+  "names": "Черная Магга",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

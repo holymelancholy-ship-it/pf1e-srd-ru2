@@ -1,0 +1,32 @@
+{
+  "id": 1034,
+  "alias": "simulacrumOfDelvahine",
+  "name": "Ложная Дельвэхайн",
+  "engName": "Simulacrum of Delvahine",
+  "cr": 8,
+  "description": "",
+  "exp": 4800,
+  "fullCreatureType": "Женщина, <a href=\"/spell/simulacrum\" class=\"link\">симулякр</a> <a href=\"/bestiary/beast/succubus\" class=\"link\">суккуба</a>, <a href=\"/class/bard\" class=\"link\">бард</a> 1. Хаотичное злое среднее потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Ложная Дельвэхайн",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

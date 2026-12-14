@@ -1,0 +1,24 @@
+{
+  "alias": "impressivePresence",
+  "name": "Впечатляющее присутствие",
+  "engName": "Impressive Presence",
+  "benefit": "Ваше напыщенное щегольство часто обескураживает окружающих. Раз в день как полнораундовое действие вы можете попытаться отвлечь соседних противников длительной демонстрацией своих боевых навыков. Все соседние противники должны пройти проверку Воли со сложностью 10 + 1/2 вашего уровня + ваш модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> или получить потрясенное состояние на 1 раунд.",
+  "prerequisites": "",
+  "type": {
+    "name": "Суверенный двор",
+    "alias": "sovereignCourt",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

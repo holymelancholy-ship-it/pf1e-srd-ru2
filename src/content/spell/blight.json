@@ -1,0 +1,82 @@
+{
+  "alias": "blight",
+  "name": "Увядание",
+  "engName": "Blight",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Это заклинание повреждает одно растение любого размера, нанося 1d6 урона за УЗ (максимум 15d6). Растение может пройти испытание Стойкости, чтобы уменьшить урон от увядания вдвое. Если растение является обычным (не чудовищем), оно не получает шанса пройти испытание, немедленно вянет и умирает. На почву и другие растения вокруг заклинание не влияет.",
+  "shortDescription": "Заставляет растение вянуть, наносит растению-чудовищу 1d6 урона/У3.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "растение (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенно",
+  "savingThrow": "Стойкости 1/2 урона; см. текст",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

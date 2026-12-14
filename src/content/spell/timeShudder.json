@@ -1,0 +1,82 @@
+{
+  "alias": "timeShudder",
+  "name": "Содрогание времени",
+  "engName": "Time Shudder",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (крошечные песочные часы)",
+  "description": "Вы вызываете рябь во времени, которая влияет на всех существ в области. В начале хода каждого существа существует 50% шанс, что существо будет ускорено (как <a href=\"/spell/haste\" class=\"link\">ускорение</a>); в противном случае оно замедляется (как <a href=\"/spell/slow\" class=\"link\">замедление</a>).",
+  "shortDescription": "Ближайшие существа получают <a href=\"/spell/haste\" class=\"link\">ускорение</a> или <a href=\"/spell/slow\" class=\"link\">замедление</a> каждый раунд.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов",
+  "target": null,
+  "area": "эманация радиусом 30 футов, с центром на вас",
+  "effect": null,
+  "duration": "1 раунд",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 2
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

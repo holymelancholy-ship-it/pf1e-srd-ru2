@@ -1,0 +1,16 @@
+{
+  "alias": "crystalBallWithDetectThoughts",
+  "name": "Хрустальный шар, чтение мыслей",
+  "engName": "Crystal ball with detect thoughts",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 553,
+  "alias": "batSwarm",
+  "name": "Стая летучих мышей",
+  "engName": "Bat swarm",
+  "cr": 2,
+  "description": "Воздух наполняется пронзительным писком, обозначая приближение сотен мелких кровососущих летучих мышей.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное миниатюрное животное (стая).",
+  "names": "Стая летучих мышей",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

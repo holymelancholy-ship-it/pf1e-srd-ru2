@@ -1,0 +1,11 @@
+{
+  "alias": "fighter",
+  "name": "Воин",
+  "description": "Храбрый и стойкий мастер владения оружием, привыкший носить доспехи.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

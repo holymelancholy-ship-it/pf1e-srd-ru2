@@ -1,0 +1,20 @@
+{
+  "id": 804,
+  "name": "Игра на публику",
+  "alias": "playToTheCrowd",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> 19, <a href=\"/feat/ironcladLogic\" class=\"link\">Железная логика</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> 5 пунктов, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 5 пунктов",
+  "description": "Изучите предубеждения, чтобы облегчить <a href=\"/skill/diplomacy\" class=\"link\">Дипломатию</a>.",
+  "parentFeatId": 803,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

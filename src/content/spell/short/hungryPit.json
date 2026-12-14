@@ -1,0 +1,65 @@
+{
+  "name": "Голодная Яма",
+  "alias": "hungryPit",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Создает внепространственную яму, нанося <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> урона тем, кто в ней оказывается.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "earth",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "wuXingEarth",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 5
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

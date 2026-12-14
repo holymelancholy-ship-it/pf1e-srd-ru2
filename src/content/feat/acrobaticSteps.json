@@ -1,0 +1,29 @@
+{
+  "alias": "acrobaticSteps",
+  "name": "Легкая поступь+",
+  "engName": null,
+  "description": "При движении вы игнорируете до 20 футов пересеченной местности",
+  "requirements": "Легкая поступь, Лвк 15",
+  "fullDescription": "Вы ловко умеете перебираться через препятствия.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая поступь</a>.",
+  "benefit": "При перемещении вы каждый раунд преодолеваете 15 футов пересеченной местности, как если бы это была ровная поверхность. Эффекты от этой черты складываются с эффектами от <a href=\"/feat/nimbleMoves\" class=\"link\">Легкой поступи</a> (то есть в сумме вы преодолеваете с полной скоростью 20 футов пересеченной местности за один раунд).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Легкая поступь",
+    "alias": "nimbleMoves"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

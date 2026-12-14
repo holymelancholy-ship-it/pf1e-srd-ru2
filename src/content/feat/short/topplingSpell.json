@@ -1,0 +1,20 @@
+{
+  "id": 454,
+  "name": "Роняющее Заклинание",
+  "alias": "topplingSpell",
+  "requirements": "-",
+  "description": "Заклинания с дескриптором силы сбивают цель с ног",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

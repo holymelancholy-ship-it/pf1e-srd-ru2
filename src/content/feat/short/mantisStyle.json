@@ -1,0 +1,24 @@
+{
+  "id": 522,
+  "name": "Стиль Богомола",
+  "alias": "mantisStyle",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/heal\" class=\"link\">Лечение</a> 3 ранга.",
+  "description": "Получите +1 к использованию <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> в день и увеличьте СЛ от <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> на +2",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

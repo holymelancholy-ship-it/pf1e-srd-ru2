@@ -1,0 +1,31 @@
+{
+  "id": 2720,
+  "alias": "siabrae",
+  "name": "Сиабра",
+  "engName": "Siabrae",
+  "cr": 15,
+  "description": "Этот окаменелый скелет одет в гниющие меха. Каменные рога растут на макушке его черепа, а глаза представляют собой полированные белые сферы.",
+  "exp": 51200,
+  "fullCreatureType": "НЗ Средняя нежить (измененный гуманоид, <a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земля</a>).",
+  "names": "Сиабра",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

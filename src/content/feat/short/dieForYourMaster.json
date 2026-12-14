@@ -1,0 +1,20 @@
+{
+  "id": 375,
+  "name": "Умри За Своего Хозяина",
+  "alias": "dieForYourMaster",
+  "requirements": "Опухоль-фамильяр открытие <a href=\"/class/alchemist\" class=\"link\">алхимика</a>",
+  "description": "Опухоль-фамильяр умрает вместо хозяина",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

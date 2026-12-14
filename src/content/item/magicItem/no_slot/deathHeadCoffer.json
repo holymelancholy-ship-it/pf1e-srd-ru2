@@ -1,0 +1,16 @@
+{
+  "alias": "deathHeadCoffer",
+  "name": "Ларец мертвеца",
+  "engName": "Death's Head Coffer",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  }
+}

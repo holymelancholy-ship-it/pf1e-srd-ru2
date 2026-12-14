@@ -1,0 +1,37 @@
+{
+  "id": 2341,
+  "alias": "flailSnail",
+  "name": "Цеповая улитка",
+  "engName": "Flail snail",
+  "cr": 4,
+  "description": "У этой огромной улитки яркая раковина и четыре щупальца на голове, каждое из которых оканчивается похожей на булаву головкой.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Цеповая улитка",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

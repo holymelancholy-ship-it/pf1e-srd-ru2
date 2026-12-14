@@ -1,0 +1,37 @@
+{
+  "alias": "longsword",
+  "name": "Длинный меч",
+  "engName": "Longsword",
+  "type": "Р",
+  "cost": 15,
+  "damageS": "1d6",
+  "damageM": "1d8",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 4,
+  "special": null,
+  "description": "Меч длиной около 3,5 фута.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

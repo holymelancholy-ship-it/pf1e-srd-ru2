@@ -1,0 +1,67 @@
+{
+  "name": "Пристанище",
+  "alias": "refuge",
+  "shortDescriptionComponents": "Р",
+  "shortDescription": "Предмет перемещает своего владельца к вам.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа дерева",
+      "alias": "wuXingWood",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 9
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 9
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 9
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 7
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 7
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 9
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

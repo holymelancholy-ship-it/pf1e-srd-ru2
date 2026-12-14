@@ -1,0 +1,16 @@
+{
+  "alias": "tomeOfLeadershipAndInfluence2",
+  "name": "Трактат о влиянии и лидерстве +2",
+  "engName": "Tome of leadership and influence +2",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

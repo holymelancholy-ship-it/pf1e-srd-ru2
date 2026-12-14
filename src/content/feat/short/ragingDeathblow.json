@@ -1,0 +1,20 @@
+{
+  "id": 720,
+  "name": "Яростный Смертельный Удар",
+  "alias": "ragingDeathblow",
+  "requirements": "Классовая черта Бешеная Ярость.",
+  "description": "Разорвите умирающего врага и получите один раунд ярости",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

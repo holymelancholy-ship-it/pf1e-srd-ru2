@@ -1,0 +1,20 @@
+{
+  "id": 184,
+  "name": "Многорукий боец",
+  "alias": "multiweaponFighting",
+  "requirements": "Лвк 13, три и более руки.",
+  "description": "Это многорукое существо умеет использовать несколько предметов оружия одновременно.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  }
+}

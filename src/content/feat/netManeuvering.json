@@ -1,0 +1,35 @@
+{
+  "alias": "netManeuvering",
+  "name": "Маневры С Сетью",
+  "engName": "Net Maneuvering",
+  "description": "Можете использовать сеть для сбивания с ног или разоружения",
+  "requirements": "<a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение С Экзотическим Оружием</a> (сеть), <a href=\"/feat/netAdept\" class=\"link\">Адепт Сети</a>, БМА +3.",
+  "fullDescription": "С широкими движениями и грубой силой вы можете использовать свою сеть, чтобы поставить противников в невыгодное положение.",
+  "prerequisites": "<a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение С Экзотическим Оружием</a> (сеть), <a href=\"/feat/netAdept\" class=\"link\">Адепт Сети</a>, БМА +3.",
+  "benefit": "В ближнем бою вы можете использовать сеть, чтобы сбивать или разоружать противников, а не запутывать их. Вы получаете +2 бонус на проверки разоружения, сделанные таким образом. Кроме того, если вы опутали противника, вы можете попытаться перетащить или переместить этого противника, пока он находится в пределах досягаемости вашей сети или вы контролируете конец веревки своей сети.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Адепт Сети",
+    "alias": "netAdept"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

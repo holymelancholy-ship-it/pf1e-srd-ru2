@@ -1,0 +1,24 @@
+{
+  "alias": "klar",
+  "name": "Клар",
+  "engName": "Klar",
+  "armorBonus": 1,
+  "maxDexBonus": null,
+  "armorCheckPenalty": -1,
+  "cost": 12,
+  "arcaneSpellFailureChance": 5,
+  "speed30": null,
+  "speed20": null,
+  "weight": 6,
+  "description": "При защите клар действует как легкий деревянный или легкий стальной щит.",
+  "type": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

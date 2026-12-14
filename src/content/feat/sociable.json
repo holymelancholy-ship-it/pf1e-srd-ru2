@@ -1,0 +1,32 @@
+{
+  "alias": "sociable",
+  "name": "Общительный",
+  "engName": "Sociable",
+  "description": "Дайте собзникам +2 бонус к проверке <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>.",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/race/halfElf\" class=\"link\">полуэльф</a>",
+  "fullDescription": "У вас есть способ помочь другим поладить.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/race/halfElf\" class=\"link\">полуэльф</a>.",
+  "benefit": "В качестве сопутствующего действия, вы предоставляете всем дружественным существам в пределах 30 футов, которые могут видеть или слышать вас (включая вас), бонус +2 к проверкам <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> на количество раундов, равное вашему модификатору <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (минимум 1 раунд).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

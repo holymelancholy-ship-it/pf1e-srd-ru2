@@ -1,0 +1,108 @@
+{
+  "alias": "disguiseOther",
+  "name": "Изменение Чужого Облика",
+  "engName": "Disguise Other",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы мгновенно меняете свой внешний вид или другого существа, включая одежду, доспехи, оружие и прочее снаряжение. Вы или другое существо можете выглядеть на 1 фут выше или ниже, казаться тоньше или толще. Вы не можете изменить тип существа (но вы или другое существо можете выглядеть как другой подтип). В остальном выбор деталей за вами: вы можете просто скрыть какую-то важную мелочь или изобразить совсем другое существо.\nЭто заклинание не предоставляет вам способностей или манер принятой формы, а также ничего не делает со звуками и тактильными характеристиками. Если вы используете это заклинание как подспорье в применении навыка <a href=\"/skill/disguise\" class=\"link\">Маскировки</a>, то получаете +10 к проверке навыка. Существо, взаимодействующее с вашей иллюзией, получает шанс пройти испытание Воли, чтобы распознать морок.",
+  "shortDescription": "Меняет внешность себя или другого.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/1 УЗ (П)",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

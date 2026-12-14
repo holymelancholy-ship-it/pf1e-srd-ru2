@@ -1,0 +1,37 @@
+{
+  "id": 1812,
+  "alias": "dandasuka",
+  "name": "Дандаска",
+  "engName": "Dandasuka",
+  "cr": 5,
+  "description": "Это маленькое существо похоже на хорошо одетого и украшенного драгоценностями гнома-бестию, его лицо в основном состоит из рта и клыков.",
+  "exp": 1600,
+  "fullCreatureType": "Принципиальное злое небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=rakshasa\" class=\"link\">ракшаса</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>)",
+  "names": "Дандаска;Кусака",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

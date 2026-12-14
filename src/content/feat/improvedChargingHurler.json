@@ -1,0 +1,35 @@
+{
+  "alias": "improvedChargingHurler",
+  "name": "Метательный Заряд+",
+  "engName": "Improved Charging Hurler",
+  "description": "Ваша цель может быть на любом расстоянии",
+  "requirements": "<a href=\"/feat/chargingHurler\" class=\"link\">Метательный Заряд</a>, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>.",
+  "fullDescription": "Каждая мышца в вашем теле добавляет силу вашему метательному оружию.",
+  "prerequisites": "<a href=\"/feat/chargingHurler\" class=\"link\">Метательный Заряд</a>, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>.",
+  "benefit": "Когда вы используете <a href=\"/feat/chargingHurler\" class=\"link\">Метательный Заряд</a>, ваша цель может быть на любом расстоянии вплоть до максимальной дальности вашего оружия. Если ваша цель находится в пределах 30 футов, вы получаете бонус +2 к броскам урона.",
+  "normal": "Использование <a href=\"/feat/chargingHurler\" class=\"link\">Метательного Заряда</a> требует, чтобы вы находились в пределах 30 футов от вашего противника.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Метательный Заряд",
+    "alias": "chargingHurler"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

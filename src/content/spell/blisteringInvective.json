@@ -1,0 +1,93 @@
+{
+  "alias": "blisteringInvective",
+  "name": "Разъяренная Брань",
+  "engName": "Blistering Invective",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы выпускаете оскорбительную тираду, настолько свирепую и скабрёзную, что враги, которые слышат ее, физически обжигаются вашей яростью. Когда вы разыгрываете это заклинание, сделайте проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы деморализовать каждого врага в радиусе 30 футов от вас. Враги, которые деморализованы таким образом, получают <a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a> пунктов урона от огня и должны преуспеть в испытании Реакции или загореться. Устойчивость к магии может нейтрализовать урон от огня, вызванный этим заклинанием, но не защищает существо от деморализующего эффекта.",
+  "shortDescription": "Сделайте проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> против всех противников в пределах 30 футов; деморализованные также получают урон от огня.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": null,
+  "area": "эманация радиусом 30 футов",
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Реакция ослабляет, см. текст",
+  "spellResistance": 3,
+  "subSchool": "огонь,язык",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

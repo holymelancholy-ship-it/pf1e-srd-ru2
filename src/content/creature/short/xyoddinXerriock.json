@@ -1,0 +1,32 @@
+{
+  "id": 1024,
+  "alias": "xyoddinXerriock",
+  "name": "Зайоддин Зерриок",
+  "engName": "Xyoddin Xerriock",
+  "cr": 13,
+  "description": "",
+  "exp": 25600,
+  "fullCreatureType": "Мужчина, ацланти, ненасытный жуткий зомби, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/npc/aristocrat\" class=\"link\">аристократ</a> 4/<a href=\"/class/rogue\" class=\"link\">плут</a> 9. Хаотичная злая средняя нежить.",
+  "names": "Зайоддин Зерриок",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

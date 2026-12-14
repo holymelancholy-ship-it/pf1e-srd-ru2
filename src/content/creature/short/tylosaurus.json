@@ -1,0 +1,32 @@
+{
+  "id": 1365,
+  "alias": "tylosaurus",
+  "name": "Тилозавр",
+  "engName": "Tylosaurus",
+  "cr": 8,
+  "description": "Из воды вырывается напоминающая гигантскую рыбу массивная ящерица с мощной зубастой пастью.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное гигантское <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Тилозавр",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

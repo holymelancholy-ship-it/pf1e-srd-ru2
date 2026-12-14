@@ -1,0 +1,37 @@
+{
+  "alias": "lance",
+  "name": "Кавалерийская пика",
+  "engName": "Lance",
+  "type": "К",
+  "cost": 10,
+  "damageS": "1d6",
+  "damageM": "1d8",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 10,
+  "special": "длинное",
+  "description": "Кавалерийская пика наносит двойной урон, если ею вооружен всадник, сидящий верхом на атакующем с разбега верховом животном. Пока вы верхом, для использования кавалерийской пики хватает одной руки.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

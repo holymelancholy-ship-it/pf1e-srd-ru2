@@ -1,0 +1,24 @@
+{
+  "alias": "whistleblower",
+  "name": "Осведомитель",
+  "engName": "Whistleblower",
+  "benefit": "Вы в курсе схем лжецов, воров и мошенников. Вы получаете бонус (штрих) +1 на проверки <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>. Этот навык становится для вас классовым.",
+  "prerequisites": "",
+  "type": {
+    "name": "Клинок свободы",
+    "alias": "libertyEdge",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

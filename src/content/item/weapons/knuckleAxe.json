@@ -1,0 +1,37 @@
+{
+  "alias": "knuckleAxe",
+  "name": "Ручной Топор",
+  "engName": "Knuckle Axe",
+  "type": "Р",
+  "cost": 9,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": "монашеское, постановочное",
+  "description": "Ручные топоры, обычно используемые попарно, напоминают лезвия топора, закрепленные на латунных кастетах. Вы можете держать, но не владеть оружием или другим предметом в руке с ручным топором. В отличие от кастета, вы не можете использовать ручные топоры для сотворения заклинания.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

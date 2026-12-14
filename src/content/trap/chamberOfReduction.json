@@ -1,0 +1,19 @@
+{
+  "alias": "chamberOfReduction",
+  "name": "Покой уменьшения",
+  "engName": "Chamber of reduction",
+  "cr": 10,
+  "type": "магическая",
+  "dcPerception": 34,
+  "dcDisableDevice": 34,
+  "trigger": "приближение",
+  "duration": "",
+  "reset": "автоматически",
+  "effect": "эффект закалинания (<a href=\"/spell/reducePersonMass\" class=\"link\">массовое уменьшение гуманоида</a>, повышенное до 9 круга; испытание Стойкости со СЛ 23 отменяет; УЗ 20) и тошнота на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда (испытание Воли со СЛ 23 отменяет); несколько целей (все существа в комнате; максимум 20 существ за раз).",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 472,
+  "name": "Дуэльное мастерство Алдори",
+  "alias": "aldoriDuelingMastery",
+  "requirements": "<a href=\"/feat/quickDraw\" class=\"link\">Быстрое выхватывание</a>, Обращение с экзотическим оружием (дуэльный меч Алдори), <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a> (дуэльный меч Алдори), <a href=\"/feat/weaponFinesse\" class=\"link\">Фехтование</a>.",
+  "description": "Получите боевые преимущества когда используете дуэльный меч Алдори",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

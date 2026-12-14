@@ -1,0 +1,32 @@
+{
+  "id": 1152,
+  "alias": "hippopotamusV2",
+  "name": "Гиппопотам, v2",
+  "engName": "Hippopotamus, v2",
+  "cr": 5,
+  "description": "Этот мясистый бегемот идёт вперед на четырёх коротких ногах. Его челюсти широко разверзлись в угрожаюшем рёве, обнажив массивные, похожие на клыки зубы.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Гиппопотам, v2",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  },
+  "childs": null
+}

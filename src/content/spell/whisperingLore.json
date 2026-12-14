@@ -1,0 +1,102 @@
+{
+  "alias": "whisperingLore",
+  "name": "Шепчущие знания",
+  "engName": "Whispering Lore",
+  "castingTime": "1 полный раунд",
+  "components": "С, Ж, Р/СФ (клюв совы)",
+  "description": "Наложив это заклинание, вы можете получить знания из самой земли. Когда вы идете по местности, она шепчет информацию на понятном вам языке, хотя шепот такой бессвязный, что трудно различить полезную информацию. Этот шепот дает вам бонус понимания +4 к одному типу навыка <a href=\"/skill/knowledge\" class=\"link\">Знания</a>, соответствующему типу местности, в которой вы находитесь. Если вы находитесь в холоде, пустыне, лесу, джунглях, горах, равнинах, болотах или воде, вы получаете бонус к проверкам <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (природа). Если вы находитесь в подземной среде, вы получаете бонус к проверкам <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (подземелий). Если вы находитесь в городской среде, вы получаете бонус к проверкам <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (краеведение). Если вы находитесь на плане, отличном от Материального, вы получаете бонус к проверкам <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (планы). Если вы входите в новую местность, вы теряете бонус навыка предыдущей местности и получаете новый бонус.",
+  "shortDescription": "Получите +4 к одному типу <a href=\"/skill/knowledge\" class=\"link\">Знаний</a> в зависимости от местности.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": [
+    {
+      "name": "Эльф",
+      "alias": "elf"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

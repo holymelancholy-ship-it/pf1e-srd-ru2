@@ -1,0 +1,37 @@
+{
+  "id": 1075,
+  "alias": "azer",
+  "name": "Эйзер",
+  "engName": "Azer",
+  "cr": 2,
+  "description": "Жар исходит от этого приземистого гуманоида с медной кожей. Его голова и плечи пылают гривой огня.",
+  "exp": 600,
+  "fullCreatureType": "Принципиальное нейтральное среднее потустороннее существо (огненный, экстрапланарный).",
+  "names": "Эйзер",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

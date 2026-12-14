@@ -1,0 +1,19 @@
+{
+  "alias": "battlementShield",
+  "name": "Щит Зубчатая Стена",
+  "engName": "Battlement shield",
+  "slot": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "type": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

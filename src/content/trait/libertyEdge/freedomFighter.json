@@ -1,0 +1,24 @@
+{
+  "alias": "freedomFighter",
+  "name": "Борец за свободу",
+  "engName": "Freedom Fighter",
+  "benefit": "Ваша семья очень долго сражалась с тиранией, и вы стали очень сведущи в партизанской войне. Вы получаете бонус (штрих) +1 на проверки <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> и бонус (штрих) +1 на атаки во время предбоевого раунда.",
+  "prerequisites": "",
+  "type": {
+    "name": "Клинок свободы",
+    "alias": "libertyEdge",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "alias": "agileManeuvers",
+  "name": "Ловкий маневр",
+  "engName": null,
+  "description": "При подсчете МБМ учитывается модификатор Ловкости",
+  "requirements": null,
+  "fullDescription": "Применяя боевые маневры, вы полагаетесь на скорость вместо грубой силы.",
+  "prerequisites": "",
+  "benefit": "Определяя МБМ, вы добавляете к БМА и модификатору размера бонус <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> вместо бонуса <a href=\"/ability/strength\" class=\"link\">Силы</a>.",
+  "normal": "Определяя МБМ, вы прибавляете к БМА модификаторы <a href=\"/ability/strength\" class=\"link\">Силы</a> и размера.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

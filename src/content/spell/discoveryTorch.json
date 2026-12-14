@@ -1,0 +1,93 @@
+{
+  "alias": "discoveryTorch",
+  "name": "Факел Путешественника",
+  "engName": "Discovery Torch",
+  "castingTime": "1 раунд",
+  "components": "С, Ж",
+  "description": "Предмет, которого вы коснулись излучает 20-футовый радиус яркого света. Эффект выглядит как обычное пламя, но не создает тепла и не использует кислород. Союзники в области этого света получают +2 бонус к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a> и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>, а также при проверке <a href=\"/skill/knowledge\" class=\"link\">Знаний</a> на опознания монстров, которые также находятся в области, и их особых способностей и уязвимостей.\nКогда <a href=\"/class/inquisitor\" class=\"link\">инквизитор</a> разыгрывает это заклинание, излучение света удваивается (излучение радиусом 40 футов), пока у этого <a href=\"/class/inquisitor\" class=\"link\">инквизитора</a> действует приговор.\nЗаклинания света противостоят и рассеивают заклинания тьмы равного или более низкого уровня.",
+  "shortDescription": "Предмет, которого вы коснулись излучает 20-футовый радиус света, дающий бонус к <a href=\"/skill/perception\" class=\"link\">Вниманию</a> и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "предмет которого коснулись",
+  "area": null,
+  "effect": null,
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "свет",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1661,
+  "alias": "derhii",
+  "name": "Дерхий",
+  "engName": "Derhii",
+  "cr": 5,
+  "description": "Мощные чёрные крылья выходят из спины этого крупного примата, который держит в обезьяньих лапах зловеще изогнутый меч.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>",
+  "names": "Дерхий;Летающая обезьяна",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

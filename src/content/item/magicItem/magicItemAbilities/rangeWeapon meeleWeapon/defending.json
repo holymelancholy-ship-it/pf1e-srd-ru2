@@ -1,0 +1,17 @@
+{
+  "alias": "defending",
+  "name": "Защитное",
+  "engName": "Defending",
+  "aura": "Среднее преграждение",
+  "cl": 8,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "<dfn>Защитное</dfn> оружие позволяет владельцу полностью или частично превращать его бонусы усиления в бонусы к КБ (складывающиеся с любыми иными бонусами). В начале своего хода владелец выбирает (свободное действие), сколько пунктов бонуса усиления он применяет таким образом. КБ повышается до начала его следующего хода.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/shield\" class=\"link\">щит</a> или <a href=\"/spell/shieldOfFaith\" class=\"link\">щит веры</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

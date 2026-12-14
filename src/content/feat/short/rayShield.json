@@ -1,0 +1,20 @@
+{
+  "id": 285,
+  "name": "Отражающий Лучи Щит",
+  "alias": "rayShield",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/missileShield\" class=\"link\">Отбивая Щитом</a>, <a href=\"/feat/spellbreaker\" class=\"link\">Разрушитель Заклинаний</a>",
+  "description": "Отражайте одну дальнюю касательную атаку за раунд щитом",
+  "parentFeatId": 284,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

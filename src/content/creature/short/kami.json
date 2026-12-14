@@ -1,0 +1,35 @@
+{
+  "id": 1774,
+  "alias": "kami",
+  "name": "Ками",
+  "engName": "Kami",
+  "cr": null,
+  "description": "Ками - это древние, мистические и потусторонние духи, созданные эоны назад богами.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Ками",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    2384,
+    2376,
+    2378,
+    2388,
+    2390
+  ]
+}

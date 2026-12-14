@@ -1,0 +1,39 @@
+{
+  "id": 2692,
+  "alias": "solarDragon",
+  "name": "Солнечный дракон",
+  "engName": "Solar Dragon",
+  "cr": 5,
+  "description": "Этот царственный дракон светится, как солнце. Его полированные крылья переливаются цветом пламени, а голову украшает корона из рогов.",
+  "exp": 1600,
+  "fullCreatureType": null,
+  "names": "Солнечный дракон",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": [
+    2694,
+    2695,
+    2693
+  ]
+}

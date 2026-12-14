@@ -1,0 +1,36 @@
+{
+  "alias": "seizeTheMoment",
+  "name": "Воспользоваться Моментом",
+  "engName": "Seize The Moment",
+  "description": "Когда союзник подтверждает критический удар, вы получаете внеочередную атаку",
+  "requirements": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный Критический Удар</a>.",
+  "fullDescription": "Вы и ваши союзники готовы атаковать всякий раз, когда один из вас наносит критический удар.",
+  "prerequisites": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный Критический Удар</a>.",
+  "benefit": "Когда союзник, у которого также есть эта черта, подтверждает критический удар по противнику, которому вы также угрожаете, вы можете совершить внеочередную атаку против этого противника.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

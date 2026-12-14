@@ -1,0 +1,32 @@
+{
+  "alias": "favoredJudgment",
+  "name": "Одобренное Суждение",
+  "engName": "Favored Judgment",
+  "description": "Приговоры оказывают большее влияние на существ определенного типа, выбранных из списка заклятых врагов <a href=\"/class/ranger\" class=\"link\">следопыта</a>",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, классовая черта Приговор",
+  "fullDescription": "Ваш приговор против определенного типа существ особенно жесткий.",
+  "prerequisites": "<a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> 13, классовая черта Приговор.",
+  "benefit": "Выберите предпочтительный народ из списка заклятых врагов <a href=\"/class/ranger\" class=\"link\">следопыта</a>. Любой священный или нечестивый бонус, который вы получаете от Приговора, на 1 выше за атаки, которые вы совершаете против существ, которые соответствуют выбранному заклятому врагу.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

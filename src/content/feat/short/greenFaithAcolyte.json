@@ -1,0 +1,20 @@
+{
+  "id": 482,
+  "name": "Послушник Зелёной веры",
+  "alias": "greenFaithAcolyte",
+  "requirements": "последователь Зелёной веры.",
+  "description": "Ваши заклинания более эффективны на растениях",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

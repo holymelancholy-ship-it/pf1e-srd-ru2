@@ -1,0 +1,16 @@
+{
+  "alias": "bagOfDevouring",
+  "name": "Прожорливая сумка",
+  "engName": "Bag of devouring",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

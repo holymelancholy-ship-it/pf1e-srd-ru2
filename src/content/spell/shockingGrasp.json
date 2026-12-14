@@ -1,0 +1,93 @@
+{
+  "alias": "shockingGrasp",
+  "name": "Шоковое прикосновение",
+  "engName": "Shocking Grasp",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы совершаете атаку касанием в ближнем бою и в случае успеха наносите 1d6 урона электричеством за единицу УЗ (максимум 5d6). Вы получаете +3 к этой атаке, если противник носит металлические доспехи или оружие либо состоит из металла.",
+  "shortDescription": "Прикосновение наносит 1d6/УЗ урона электричеством (до 5d6).",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо или предмет (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "электричество",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воздуха",
+      "alias": "air",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

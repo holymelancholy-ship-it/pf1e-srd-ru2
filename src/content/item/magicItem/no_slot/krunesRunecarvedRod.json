@@ -1,0 +1,16 @@
+{
+  "alias": "krunesRunecarvedRod",
+  "name": "Украшенный рунами скипетр Круна",
+  "engName": "Krune’s rune-carved rod",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "pathfinderSocietyScenario4_26",
+    "name": "Pathfinder Society Scenario #4-26: The Waking Rune",
+    "order": 1000,
+    "abbreviation": "PSS4_26"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": 528,
+  "name": "Стиль Джанна",
+  "alias": "janniStyle",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 3 ранга, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 3 ранга.",
+  "description": "Получите только -1 штраф к КБ при атаке с разбега, фланкирующие противники получают только +1 бонус атаки против вас",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

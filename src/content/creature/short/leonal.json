@@ -1,0 +1,37 @@
+{
+  "id": 799,
+  "alias": "leonal",
+  "name": "Леонал",
+  "engName": "Leonal",
+  "cr": 12,
+  "description": "Этот гуманоид с головой льва имеет золотой мех, острые зубы и длинные кошачьи когти на руках и ногах.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральное доброе среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=agathion\" class=\"link\">агафион</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=good\" class=\"link\">добрый</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Леонал",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

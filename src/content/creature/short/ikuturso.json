@@ -1,0 +1,37 @@
+{
+  "id": 2355,
+  "alias": "ikuturso",
+  "name": "Ику-турсо",
+  "engName": "Iku-Turso",
+  "cr": 8,
+  "description": "Это гротескное существо с изумрудной чешуёй напоминает помесь угря, хаулиоды и когтистого гуманоида.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Ику-турсо",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

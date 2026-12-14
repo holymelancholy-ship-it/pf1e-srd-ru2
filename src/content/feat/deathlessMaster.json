@@ -1,0 +1,35 @@
+{
+  "alias": "deathlessMaster",
+  "name": "Бессмертный Мастер",
+  "engName": "Deathless Master",
+  "description": "Не теряйте ПЗ использовании черты <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, <a href=\"/race/orc\" class=\"link\">орк</a> или <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>, <a href=\"/feat/deathlessInitiate\" class=\"link\">Бессмертный Посвященный</a>, <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, <a href=\"/feat/ironhide\" class=\"link\">Железношкурый</a>, БМА +9.",
+  "fullDescription": "Даже если вы получили тяжелую рану, вы можете отмахнуться от урона и продолжить беспощадную атаку.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, <a href=\"/race/orc\" class=\"link\">орк</a> или <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>, <a href=\"/feat/deathlessInitiate\" class=\"link\">Бессмертный Посвященный</a>, <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, <a href=\"/feat/ironhide\" class=\"link\">Железношкурый</a>, БМА +9.",
+  "benefit": "Когда у вас 0 или меньше пунктов здоровья, вы не теряете 1 очко жизни при выполнении действия.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Бессмертный Посвященный",
+    "alias": "deathlessInitiate"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

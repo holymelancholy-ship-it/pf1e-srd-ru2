@@ -1,0 +1,44 @@
+{
+  "id": 1332,
+  "alias": "mudElemental",
+  "name": "Элементаль Грязи",
+  "engName": "Mud elemental",
+  "cr": null,
+  "description": "Эта живая куча грязи едва способна сохранять видимость гуманоидной формы, сделанной из капающей жижи.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Элементаль Грязи",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1333,
+    1334,
+    1335,
+    1336,
+    1337,
+    1338
+  ]
+}

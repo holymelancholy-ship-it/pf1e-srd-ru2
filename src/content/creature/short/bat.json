@@ -1,0 +1,37 @@
+{
+  "id": 551,
+  "alias": "bat",
+  "name": "Летучая мышь",
+  "engName": "Bat",
+  "cr": 0.125,
+  "description": "Большая часть летучих мышей ест фрукты или насекомых, но как минимум один их вид питается кровью",
+  "exp": 50,
+  "fullCreatureType": "Нейтральное миниатюрное животное.",
+  "names": "Летучая мышь",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1191,
+    553,
+    552,
+    1190
+  ]
+}

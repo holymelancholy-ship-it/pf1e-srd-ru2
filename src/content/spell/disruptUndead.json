@@ -1,0 +1,77 @@
+{
+  "alias": "disruptUndead",
+  "name": "Разрушение нежити",
+  "engName": "Disrupt Undead",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "С вашей руки срывается луч позитивной энергии; вы должны попасть им в цель, предприняв дистанционную атаку касанием. Если цель - нежить, то она получает 1d6 урона.",
+  "shortDescription": "Наносит нежити 1d6 урона.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "",
+  "area": "",
+  "effect": "луч",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 0
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 0
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 0
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 0
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 0
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

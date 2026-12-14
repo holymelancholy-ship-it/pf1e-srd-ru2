@@ -1,0 +1,67 @@
+{
+  "alias": "mentalBlock",
+  "name": "Ментальный блок",
+  "engName": "Mental Block",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы блокируете доступ к процедурной памяти цели, не позволяя ей использовать свой опыт и знания. Цель теряет все ранги навыков, известные заклинания, подготовленные заклинания и активированные черты, а также свои экстраординарные и сверхъестественные способности и псевдозаклинания. Каждый раунд в конце хода цели цель может сделать еще одно испытание Воли, чтобы закончить этот эффект.",
+  "shortDescription": "Не позволяйте цели использовать свои ранги навыков, заклинания, черты и способности.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/уровень (П)",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "разум",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

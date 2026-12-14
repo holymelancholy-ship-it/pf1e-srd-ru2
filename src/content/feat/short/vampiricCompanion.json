@@ -1,0 +1,20 @@
+{
+  "id": 837,
+  "name": "Вампирический спутник",
+  "alias": "vampiricCompanion",
+  "requirements": "<a href=\"/race/dhampir\" class=\"link\">Дампир</a> или вампир, недоброе мировоззрение, 10 уровень в классе, дающем <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a> или <a href=\"/bestiary/animalCompanion\" class=\"link\">верного зверя</a>",
+  "description": "Получите компаньона-нежить.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "monsterCodex",
+    "name": "Monster Codex",
+    "order": 100,
+    "abbreviation": "MC"
+  }
+}

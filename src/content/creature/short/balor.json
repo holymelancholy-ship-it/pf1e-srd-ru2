@@ -1,0 +1,37 @@
+{
+  "id": 391,
+  "alias": "balor",
+  "name": "Балор",
+  "engName": "Balor",
+  "cr": 20,
+  "description": "Рогатая голова и  клыкастая пасть этой пылающей крылатой бестии олицетворяют собой совершенство в его демоническом проявлении.",
+  "exp": 307200,
+  "fullCreatureType": "Хаотичное злое крупное потустороннее существо (демон, злой, хаотичный, экстрапланарный)",
+  "names": "Балор",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

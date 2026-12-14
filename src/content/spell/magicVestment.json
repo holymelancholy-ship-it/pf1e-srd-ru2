@@ -1,0 +1,87 @@
+{
+  "alias": "magicVestment",
+  "name": "Волшебное одеяние",
+  "engName": "Magic Vestment",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Доспех или щит получает +1 (усиление) за 4 УЗ (максимум +5 на 20 уровне). Обычная одежда для этого заклинания считается доспехом, не дающим никаких модификаторов к КБ.",
+  "shortDescription": "Доспех или щит получают +1 (усиление)/4 УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один доспех или щит (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

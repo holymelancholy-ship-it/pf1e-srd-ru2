@@ -1,0 +1,34 @@
+{
+  "alias": "flashPowder",
+  "name": "Порошок-вспышка",
+  "engName": "Flash Powder",
+  "type": "Свет",
+  "cost": 50,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": "Область, см. текст",
+  "description": "Этот грубый серый порошок воспламеняется и сгорает почти мгновенно, если подвергается воздействию пламени, значительного трения или даже простой силы, например, бросая его в пол (основное действие). Существа в радиусе 10 футов ослеплены на 1 раунд (Стойкость СЛ 13 отменяет). Сложность создания с помощью навыка <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) равна 20.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

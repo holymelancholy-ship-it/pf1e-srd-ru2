@@ -1,0 +1,20 @@
+{
+  "id": 338,
+  "name": "Эктоплазматическое Заклинание",
+  "alias": "ectoplasmicSpell",
+  "requirements": "-",
+  "description": "Заклинание полностью влияет на бестелесных и эфирных существ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

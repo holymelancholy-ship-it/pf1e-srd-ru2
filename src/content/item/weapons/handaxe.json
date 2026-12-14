@@ -1,0 +1,37 @@
+{
+  "alias": "handaxe",
+  "name": "Топорик",
+  "engName": "Handaxe",
+  "type": "Р",
+  "cost": 6,
+  "damageS": "1d4",
+  "damageM": "1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": null,
+  "description": "Этот одноручный топор короткий (примерно 1 фут в длину) и предназначен для использования одной рукой. В отличие от метательных топоров, он плохо сбалансирован для изящного броска, а вместо этого тяжелее в голове. Томагавки, боевые топоры и другие подобные названия обычно относятся к ручным топорам.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

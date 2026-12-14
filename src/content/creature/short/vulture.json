@@ -1,0 +1,34 @@
+{
+  "id": 1228,
+  "alias": "vulture",
+  "name": "Гриф",
+  "engName": "Vulture",
+  "cr": 0.5,
+  "description": "У этого грифа с тёмными перьями лысая шея и голова, а на его длинном крючковатом клюве видны остатки падали.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное небольшое животное.",
+  "names": "Гриф",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    859
+  ]
+}

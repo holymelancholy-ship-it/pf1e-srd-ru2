@@ -1,0 +1,20 @@
+{
+  "id": 464,
+  "name": "Боевой Жрец",
+  "alias": "warriorPriest",
+  "requirements": "Умение накладывать божественные заклинания, <a href=\"/god/domain\" class=\"link\">сферы</a> или таинства",
+  "description": "+1 бонус на проверки инициативы и +2 бонус на проверки концентрации для заклинаний в защите",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

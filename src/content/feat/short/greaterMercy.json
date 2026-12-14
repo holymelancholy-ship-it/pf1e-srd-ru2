@@ -1,0 +1,20 @@
+{
+  "id": 401,
+  "name": "Избавление+",
+  "alias": "greaterMercy",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, классовая черта Возложение Рук, классовая черта Избавление",
+  "description": "Возложение рук лечит дополнительные хиты, если цель не нуждается в милосердии",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

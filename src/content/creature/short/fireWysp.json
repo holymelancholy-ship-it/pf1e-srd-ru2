@@ -1,0 +1,37 @@
+{
+  "id": 1519,
+  "alias": "fireWysp",
+  "name": "Огненный Висп",
+  "engName": "Fire Wysp",
+  "cr": 2,
+  "description": "Эта сфера элементальной материи издаёт странный гул, который резонирует элементальной силой.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=elemental\" class=\"link\">элементаль</a>).",
+  "names": "Огненный Висп",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

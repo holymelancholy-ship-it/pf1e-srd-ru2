@@ -1,0 +1,78 @@
+{
+  "alias": "tirelessPursuers",
+  "name": "Неутомимое Преследователи",
+  "engName": "Tireless Pursuers",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (твердое печенье, разбитое на кусочки)",
+  "description": "Вы и одно существо за 3 УЗ укрепляете свое тело от стрессов долгого путешествия. Вы вдвое уменьшаете урон, причиненный спринтом и форсированными маршами. Кроме того, на время действия заклинания вы игнорируете любую усталость, вызванную таким путешествием. Как только заклинание заканчивается, если у вас все еще есть несмертельный урон, вызванный спринтом или маршем, вы Утомлены или в Бессилии, если уже Утомлены.",
+  "shortDescription": "Несколько существ игнорируют усталость, когда торопятся.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "вы сами плюс одно прикосновение к существу/3 УЗ",
+  "area": "",
+  "effect": "",
+  "duration": "1 час/1 УЗ (П)",
+  "savingThrow": "Стойкости отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

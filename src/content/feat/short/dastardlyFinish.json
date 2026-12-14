@@ -1,0 +1,20 @@
+{
+  "id": 218,
+  "name": "Подлый Конец",
+  "alias": "dastardlyFinish",
+  "requirements": "Атака исподтишка +<a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a>",
+  "description": "Вы можете совершить Добивающий удар для Оцепеневших или Шокированных целей",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

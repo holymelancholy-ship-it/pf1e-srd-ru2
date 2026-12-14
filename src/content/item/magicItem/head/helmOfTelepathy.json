@@ -1,0 +1,19 @@
+{
+  "alias": "helmOfTelepathy",
+  "name": "Шлем телепатии",
+  "engName": "Helm of telepathy",
+  "slot": {
+    "name": "Голова",
+    "alias": "head"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

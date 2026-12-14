@@ -1,0 +1,35 @@
+{
+  "alias": "sapMaster",
+  "name": "Мастер Гири",
+  "engName": "Sap Master",
+  "description": "При нанесении несмертельного урона наносите удвоенный урон от атаки исподтишка",
+  "requirements": "Атака исподтишка +<a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a>, <a href=\"/feat/sapAdept\" class=\"link\">Адепт Гири</a>.",
+  "fullDescription": "Вы нокаутируете врагов своевременной неожиданной атакой.",
+  "prerequisites": "Атака исподтишка +<a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a>, <a href=\"/feat/sapAdept\" class=\"link\">Адепт Гири</a>.",
+  "benefit": "Всякий раз, когда вы используете дробящее оружие, чтобы нанести несмертельный урон атакой исподтишка противнику, застигнутому врасплох, бросайте кубик атаки исподтишка дважды, получая в результате ваш несмертельный урон атаки исподтишка для этой атаки.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Адепт Гири",
+    "alias": "sapAdept"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

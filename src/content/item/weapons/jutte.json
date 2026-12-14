@@ -1,0 +1,37 @@
+{
+  "alias": "jutte",
+  "name": "Ютт",
+  "engName": "Jutte",
+  "type": "Д",
+  "cost": 8,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "разоружающее, монашеское",
+  "description": "Это похожее на дубинку оружие оснащено металлическим крюком, который можно использовать, чтобы заблокировать и закрепить оружие противника. Некоторые варианты снабжены заостренным металлическим шипом или лезвием.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

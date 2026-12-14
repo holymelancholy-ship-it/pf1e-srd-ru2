@@ -1,0 +1,58 @@
+{
+  "alias": "wordOfResolve",
+  "name": "Слово Решимости",
+  "engName": "Word Of Resolve",
+  "castingTime": "1 прерывающее действие",
+  "components": "С, СФ",
+  "description": "Вы сосредотачиваете свою ауру на одном союзнике, позволяя ему перебросить неудачное испытание против эффекта обольщения или ужаса с +4 священным бонусом. Если у вас нет классовой способности Аура Доблести, это заклинание не имеет эффект на ужас. Если у вас нет классовой способности Аура Решимости, это заклинание не имеет эффект на обольщение.",
+  "shortDescription": "Союзник спасается от обольщения или ужаса.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один союзник",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воля отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": null,
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

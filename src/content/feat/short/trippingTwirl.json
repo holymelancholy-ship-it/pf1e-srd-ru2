@@ -1,0 +1,20 @@
+{
+  "id": 424,
+  "name": "Сбивающий Вихрь",
+  "alias": "trippingTwirl",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/trippingStaff\" class=\"link\">Сбивающий Посох</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> (боевой посох), <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное Оружие</a> (боевой посох), БМА +12",
+  "description": "Используйте боевой посох, чтобы сбить с ног всех ближайших врагов",
+  "parentFeatId": 423,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "alias": "chainOfPerdition",
+  "name": "Цепь Вечных Мук",
+  "engName": "Chain Of Perdition",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (звено цепи)",
+  "description": "Плавающая цепь силы с крючками на каждом конце появляется в незанятом пространстве по вашему выбору в пределах диапазона. Эта цепь - Средний предмет, который имеет 10-футовый радиус действия. Физические атаки не могут поразить или разрушить цепь вечных мук, но <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>, <a href=\"/spell/disintegrate\" class=\"link\">дезинтеграция</a>, <a href=\"/magicItem/sphereOfAnnihilation\" class=\"link\">сфера аннигиляции</a> или <a href=\"/magicItem/cancellation\" class=\"link\">скипетр отмены</a> воздействуют на нее нормально. КБ цепи против касательных атак - это 10 + ваш Модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (<a href=\"/class/oracle\" class=\"link\">оракул</a> и <a href=\"/class/sorcerer\" class=\"link\">чародей</a>), модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> (<a href=\"/class/wizard\" class=\"link\">волшебник</a>) или модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> (<a href=\"/class/cleric\" class=\"link\">жрец</a>).\nЦепь может совершать боевые манёвры грязный приём (ослепление или опутывание), перетаскивание, перемещение и сбивания с ног, используя ваш уровень заклинателя вместо МБМ и ваш модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (<a href=\"/class/sorcerer\" class=\"link\">чародей</a>), <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> (<a href=\"/class/wizard\" class=\"link\">волшебник</a>) или <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> (<a href=\"/class/cleric\" class=\"link\">жрец</a>) вместо модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> или <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>. Цепь не провоцирует внеочередные атаки при совершении боевых маневров. Она не страдает ни штрафом, ни шансом промаха из-за тьмы, невидимости или других форм плохой видимости.\nВ качестве сопутствующего действия вы можете двигать цепь до 30 футов. Если цепь выходит за пределы диапазона действия заклинания или исчезает из виду, она возвращается к вам.\nЕсли существо, которое атакует цепь, имеет устойчивость к магии, вы должны сделать проверку уровня заклинателя (<a href=\"/dice?notation=1d20&roll\" class=\"link\">1d20</a> + уровень заклинателя) на эту устойчивость к магии, когда цепь впервые совершает успешный маневр против этого существа. Если УкМ успешна, заклинание рассеивается. Если нет, то оружие оказывает свое обычное полное воздействие на это существо на время действия заклинания.",
+  "shortDescription": "Создает летающую цепь силы.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "10-футовая цепь",
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "сила",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

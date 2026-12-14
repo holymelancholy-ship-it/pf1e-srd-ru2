@@ -1,0 +1,88 @@
+{
+  "alias": "sacredBond",
+  "name": "Священная Связь",
+  "engName": "Sacred Bond",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Ф (пара золотых браслетов 100 зм каждый, которые носят и вы, и цель)",
+  "description": "Чтобы использовать это заклинание, вы сначала касаетесь предполагаемого получателя, создавая эмпатическое поле целительных энергий между вами.\nПосле того, как заклинание прочитано, вы и цель можете накладывать заклинания воплощения (исцеления) с диапазоном касания друг на друга, пока вы находитесь в пределах досягаемости (25 футов + 5 футов/2 УЗ). Если вы или цель удалите свой браслет, заклинание немедленно заканчивается.",
+  "shortDescription": "Применяйте касательные целительные заклинания на расстоянии.",
+  "shortDescriptionComponents": "Ф",
+  "range": "касание; см. текст",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./1 УЗ (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "исцеление",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

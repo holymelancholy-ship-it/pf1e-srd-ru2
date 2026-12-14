@@ -1,0 +1,37 @@
+{
+  "id": 1546,
+  "alias": "thrasfyr",
+  "name": "Трасфир",
+  "engName": "Thrasfyr",
+  "cr": 17,
+  "description": "Ни медведь, ни бык, ни змея, это огромное шестиногое существо заковано в цепи и покрыто мерцающей красной чешуёй.",
+  "exp": 102400,
+  "fullCreatureType": "Хаотичный злой огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>).",
+  "names": "Трасфир",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

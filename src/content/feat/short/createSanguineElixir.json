@@ -1,0 +1,20 @@
+{
+  "id": 371,
+  "name": "Создать Эликсир Наследия",
+  "alias": "createSanguineElixir",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 15, <a href=\"/feat/brewPotion\" class=\"link\">Создание Зелий</a>, <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) 12 рангов, <a href=\"/class/sorcerer\" class=\"link\">чародей</a> 3-го уровня",
+  "description": "Создайте эликсир, позволяющий другому использовать силу <a href=\"/class/sorcerer/bloodline\" class=\"link\">наследия</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

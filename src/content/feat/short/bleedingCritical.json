@@ -1,0 +1,24 @@
+{
+  "id": 51,
+  "name": "Критическое кровотечение",
+  "alias": "bleedingCritical",
+  "requirements": "Критическая точность, БМА +11",
+  "description": "От вашего критического удара противник истекает кровью (2d6)",
+  "parentFeatId": 49,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

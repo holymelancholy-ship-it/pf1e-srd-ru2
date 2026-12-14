@@ -1,0 +1,19 @@
+{
+  "alias": "annihilationSpectacles",
+  "name": "Очки Аннигиляции",
+  "engName": "Annihilation spectacles",
+  "slot": {
+    "name": "Глаза",
+    "alias": "eyes"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

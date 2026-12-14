@@ -1,0 +1,20 @@
+{
+  "id": 396,
+  "name": "Огненная Музыка",
+  "alias": "fireMusic",
+  "requirements": "<a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a> 5 рангов, способность читать заклинания <a href=\"/class/bard\" class=\"link\">бардов</a>, способность читать мистические заклинания огня из какого-либо другого класса колдовства",
+  "description": "Замените урон <a href=\"/spell/list/bard\" class=\"link\">заклинаний барда</a> на урон от огня, призванные монстры получают огненные атаки",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

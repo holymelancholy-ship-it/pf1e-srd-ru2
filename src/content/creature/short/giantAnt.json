@@ -1,0 +1,36 @@
+{
+  "id": 613,
+  "alias": "giantAnt",
+  "name": "Гигантский муравей",
+  "engName": "Giant ant",
+  "cr": 2,
+  "description": "Огромный шестиногий муравей размером с пони обнажает ядовитое жало и щёлкает жвалами, готовясь напасть.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный средний вредитель.",
+  "names": "Гигантский муравей",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    614,
+    615,
+    616
+  ]
+}

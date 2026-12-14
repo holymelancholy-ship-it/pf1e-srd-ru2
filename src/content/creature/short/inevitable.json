@@ -1,0 +1,40 @@
+{
+  "id": 1417,
+  "alias": "inevitable",
+  "name": "Неотвратимый",
+  "engName": "Inevitable",
+  "cr": 0,
+  "description": "Первоначально изобретённые и выкованные на Внешних Планах <a href=\"/bestiary/beast/axiomite\" class=\"link\">аксиомитами</a>, неотвратимые — живые машины, единственная цель которых - искать и уничтожать агентов Хаоса везде, где они появятся.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Неотвратимый;Неизбежный",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1418,
+    1419,
+    1420,
+    1421,
+    1422
+  ]
+}

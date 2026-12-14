@@ -1,0 +1,74 @@
+{
+  "name": "Трансформация",
+  "alias": "transformation",
+  "shortDescriptionComponents": "Р",
+  "shortDescription": "Дает бонусы в бою.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 6
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 6
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 6
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 6
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

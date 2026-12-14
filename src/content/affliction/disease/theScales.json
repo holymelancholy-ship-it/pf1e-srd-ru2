@@ -1,0 +1,35 @@
+{
+  "alias": "theScales",
+  "name": "Чешуя",
+  "engName": "The Scales",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 16",
+  "onset": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> дня",
+  "frequency": "1/2 дня",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд. Рептилии и существа с подтипом <a href=\"/bestiary/appendix/creatureTypes?scroll=reptilian\" class=\"link\">рептилоид</a> получают штраф -2 на испытания и должны пройти 3 испытания подряд для исцеления",
+  "cost": null,
+  "description": "Болезнь утолщает кожу и растрескивает ее до сухих, шелушащихся чешуек.",
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Контакт",
+      "alias": "contact"
+    },
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "lostCitiesOfGolarion",
+    "name": "Lost Cities of Golarion",
+    "order": 1000,
+    "abbreviation": "LCOG"
+  }
+}

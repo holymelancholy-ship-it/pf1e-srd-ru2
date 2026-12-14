@@ -1,0 +1,20 @@
+{
+  "id": 681,
+  "name": "Начало Залпа",
+  "alias": "openingVolley",
+  "requirements": "",
+  "description": "Успешная дальняя атака дает +4 при следующем броске атаки в ближнем бою",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

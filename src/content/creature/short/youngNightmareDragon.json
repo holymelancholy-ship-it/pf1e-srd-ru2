@@ -1,0 +1,37 @@
+{
+  "id": 1391,
+  "alias": "youngNightmareDragon",
+  "name": "Молодой Кошмарный Дракон",
+  "engName": "Young Nightmare Dragon",
+  "cr": 6,
+  "description": "Этот чёрный дракон с красными оборками выглядит ужасно искаженным и оставляет тени.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Молодой Кошмарный Дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

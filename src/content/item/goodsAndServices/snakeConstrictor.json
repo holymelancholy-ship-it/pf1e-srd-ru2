@@ -1,0 +1,28 @@
+{
+  "alias": "snakeConstrictor",
+  "name": "Змея, Удав",
+  "engName": "Snake, Constrictor",
+  "equipmentSubType": "Животные И Фамильяры",
+  "cost": 5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 60,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти средние рептилии - обитают в теплом климате. Несколько агрессивные удавы сжимают свою добычу до смерти, прежде чем съесть ее. Из-за своего размера эти змеи менее популярны среди странствующих заклинателей, но они могут быть весьма полезны в лаборатории. Более подробную информацию об <a href=\"/bestiary/beast/constrictorSnake\" class=\"link\">удавах</a> можно найти на <a href=\"/bestiary/beast/constrictorSnake\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

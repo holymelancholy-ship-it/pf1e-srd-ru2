@@ -1,0 +1,26 @@
+{
+  "alias": "acrobatic",
+  "name": "Акробат",
+  "engName": null,
+  "description": "+2 к проверкам Акробатики и Полета",
+  "requirements": null,
+  "fullDescription": "Вы хорошо прыгаете и управляете телом в полете.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +2 к проверкам <a href=\"/feat/acrobatic\" class=\"link\">Акробатики</a> и <a href=\"/skill/fly\" class=\"link\">Полета</a>. Если у вас 10 или более пунктов в одном из этих навыков, бонус к нему возрастает до +4.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

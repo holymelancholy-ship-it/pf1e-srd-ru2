@@ -1,0 +1,32 @@
+{
+  "alias": "destructiveDispel",
+  "name": "Разрушительное Рассеивание",
+  "engName": "Destructive Dispel",
+  "description": "При успешном рассеивании противник должен пройти испытание или будет оглушен",
+  "requirements": "Способность разыгрывать <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a> или <a href=\"/spell/dispelMagicGreater\" class=\"link\">высшее рассеивание магии</a>, УЗ 11.",
+  "fullDescription": "Когда вы рассеиваете магическую защиту противника, эта защита рушится с изнурительными эффектами.",
+  "prerequisites": "Способность разыгрывать <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a> или <a href=\"/spell/dispelMagicGreater\" class=\"link\">высшее рассеивание магии</a>, УЗ 11.",
+  "benefit": "Когда вы успешно делаете проверку <a href=\"/spell/dispelMagic\" class=\"link\">рассеивания магии</a> против оппонента, этот противник должен успешно пройти испытание Стойкости (СЛ равна СЛ заклинания, использованного для рассеивания) или быть шокированным до начала вашего следующего хода. Если испытание успешно, противник вместо этого дезориентирован до начала вашего следующего хода.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

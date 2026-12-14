@@ -1,0 +1,19 @@
+{
+  "alias": "poisonNeedleTrap",
+  "name": "Ядовитая Игла",
+  "engName": "Poison needle Trap",
+  "cr": 4,
+  "type": "механическая",
+  "dcPerception": 25,
+  "dcDisableDevice": 20,
+  "trigger": "касание (попытка взломать замок)",
+  "duration": "",
+  "reset": "нет",
+  "effect": "атака в ближнем бою +10 (<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> и <a href=\"/afflictions\" class=\"link\">яд гигантской осы</a>).",
+  "book": {
+    "alias": "masksOfTheLivingGod",
+    "name": "Masks of the Living God",
+    "order": 30,
+    "abbreviation": "MLG"
+  }
+}

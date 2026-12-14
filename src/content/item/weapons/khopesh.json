@@ -1,0 +1,37 @@
+{
+  "alias": "khopesh",
+  "name": "Хопеш",
+  "engName": "Khopesh",
+  "type": "Р",
+  "cost": 20,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 8,
+  "special": "сбивающее",
+  "description": "Этот тяжелый клинок имеет выпуклый изгиб в конце, что делает его общую форму похожей на боевую секиру. Типичный хопеш составляет от 20 до 24 дюймов в длину. Его изогнутая форма позволяет владельцу сбивать с ног противников. Элегантная форма хопеша побуждает некоторых мастеров покрывать их витиеватым декором.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

@@ -1,0 +1,37 @@
+{
+  "alias": "spikedArmor",
+  "name": "Шипованный доспех",
+  "engName": "Spiked armor",
+  "type": "К",
+  "cost": -1,
+  "damageS": "1d4",
+  "damageM": "1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": -1,
+  "special": null,
+  "description": "Вы можете оснастить свои доспехи шипами, которые причиняют урон как при захвате, так и в результате отдельной атаки.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

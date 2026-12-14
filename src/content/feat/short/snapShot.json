@@ -1,0 +1,20 @@
+{
+  "id": 586,
+  "name": "Выстрел Навскидку",
+  "alias": "snapShot",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый Выстрел</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, БМА +6.",
+  "description": "При использовании оружия дальнего боя угрожайте квадратам в пределах 5 футов от вас",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

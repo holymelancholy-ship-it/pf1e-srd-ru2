@@ -1,0 +1,11 @@
+{
+  "alias": "sorcerer",
+  "name": "Чародей",
+  "description": "Заклинатель с врожденным талантом к магии и сверхъестественными способностями.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

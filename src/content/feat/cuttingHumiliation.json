@@ -1,0 +1,32 @@
+{
+  "alias": "cuttingHumiliation",
+  "name": "Унижение",
+  "engName": "Cutting Humiliation",
+  "description": "Унизьте кого-либо, чтобы ослабить его проверки <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>.",
+  "requirements": "<a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 5 пунктов",
+  "fullDescription": "Вы знаете, как глубоко ранить врага унижением.",
+  "prerequisites": "<a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 5 пунктов.",
+  "benefit": "Когда вы успешно деморализовали цель, используя проверку словесного <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> в социальной ситуации (вместо проверки <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> от таких способностей, как <a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация силы</a> или <a href=\"/feat/enforcer\" class=\"link\">Страхолюдина</a>), вы можете вместо этого унизить цель, заставив ее получить штраф -2 на проверки навыков, основанных на <a href=\"/ability/charisma\" class=\"link\">Харизме</a>, и проверки <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> на 1 час + 1 дополнительный час за каждые 5, на которые результат вашей проверки превышает СЛ. Цель может снять эффект досрочно, потратив 10 минут на то, чтобы прийти в себя. Если вы провалите эту проверку, любое существо, ставшее свидетелем неудачи, получает невосприимчивость к вашему унижению от этой черты на 24 часа. Если проваливаете проверку на 5 или более, вы станете униженным на 1 час вместо вашей цели.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 0,
+    "abbreviation": "UI"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

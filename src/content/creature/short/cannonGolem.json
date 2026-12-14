@@ -1,0 +1,32 @@
+{
+  "id": 1850,
+  "alias": "cannonGolem",
+  "name": "Пушечный голем",
+  "engName": "Cannon golem",
+  "cr": 15,
+  "description": "Это груда зазубренного металла поднимается в форме гуманоида, его огромная пушка следит за движениями с механической точностью.",
+  "exp": 51200,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>",
+  "names": "Пушечный голем",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

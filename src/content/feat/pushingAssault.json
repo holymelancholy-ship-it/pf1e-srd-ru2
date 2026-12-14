@@ -1,0 +1,32 @@
+{
+  "alias": "pushingAssault",
+  "name": "Отбрасывающий Штурм",
+  "engName": "Pushing assault",
+  "description": "Отталкивайте врага двуручным оружием",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, БМА +1",
+  "fullDescription": "Удар, наносимый двуручным оружием, может оттолкнуть противника такого же размера назад.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный удар</a>, БМА +1.",
+  "benefit": "Когда вы поражаете существо вашего размера или меньше с помощью атаки двуручным оружием, модифицированной <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительным ударом</a>, вы можете отодвинуть цель на 5 футов от себя, а не нанести дополнительный урон от <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительного удара</a>. Если вы нанесете критический удар, вы можете вместо этого оттолкнуть цель на 10 футов от вас. Это движение не провоцирует внеочередные атаки, и цель должна завершить этот ход в безопасном месте, в котором она может стоять. Вы сами выбираете, какой эффект применить после броска атаки, но до того, как урон будет нанесен.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

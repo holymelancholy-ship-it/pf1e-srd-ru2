@@ -1,0 +1,20 @@
+{
+  "id": 698,
+  "name": "Пространственная Ловкость",
+  "alias": "dimensionalAgility",
+  "requirements": "Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>.",
+  "description": "Можете предпринять любые дополнительные действия, оставшиеся после использования <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a> или беспрепятственного шага",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

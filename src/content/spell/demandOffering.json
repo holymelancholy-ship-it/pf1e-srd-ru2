@@ -1,0 +1,112 @@
+{
+  "alias": "demandOffering",
+  "name": "Требование подношения",
+  "engName": "Demand Offering",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Существо, которое проваливает испытание, использует прерывающее действие, чтобы передать вам любой предмет, которым оно в данный момент владеет или держит. Если у цели нет возможности прерывающего действия, она использует сопутствующее действие в начале своего следующего хода, чтобы передать вам объект. Если цель в настоящее время держит или владеет более чем одним предметом, случайным образом определите, какой предмет она вам дает. Если вы больше не находитесь рядом с существом, когда оно должно дать вам предмет, заклинание заканчивается без эффекта. На существо, которое не держит предмет, когда вы читаете заклинание, оно не действует.",
+  "shortDescription": "Заставьте существо дать вам объект, который оно держит.",
+  "shortDescriptionComponents": "",
+  "range": "5 футов",
+  "target": "одно существо ",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное or 1 round",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

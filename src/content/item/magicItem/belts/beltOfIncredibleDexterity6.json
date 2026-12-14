@@ -1,0 +1,19 @@
+{
+  "alias": "beltOfIncredibleDexterity6",
+  "name": "Пояс невероятной ловкости +6",
+  "engName": "Belt of incredible dexterity +6",
+  "slot": {
+    "name": "Пояс",
+    "alias": "belts"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

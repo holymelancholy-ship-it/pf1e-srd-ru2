@@ -1,0 +1,41 @@
+{
+  "id": 718,
+  "alias": "darkStalker",
+  "name": "Тёмный охотник",
+  "engName": "Dark stalker",
+  "cr": 4,
+  "description": "Лицо этого высокого гуманоида скрыто чёрным платком, над которым виднеются лишь бледные брови и чёрные бездушные глаза.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичный нейтральный средний гуманоид (тёмный народ).",
+  "names": "Тёмный охотник",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

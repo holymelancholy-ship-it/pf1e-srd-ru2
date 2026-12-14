@@ -1,0 +1,26 @@
+{
+  "alias": "unluck",
+  "name": "Невезение",
+  "engName": "Unluck",
+  "typeDescription": null,
+  "save": "Воли со СЛ 20 отменяет, дополнительных испытаний нет",
+  "onset": null,
+  "frequency": "1/час",
+  "effect": "существо должно перебросить результат любой проверки по выбору ведущего и использовать худший",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": null,
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Проклятие",
+    "alias": "curse"
+  },
+  "secondaryTypes": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

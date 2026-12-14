@@ -1,0 +1,16 @@
+{
+  "alias": "tomeOfClearThought5",
+  "name": "Трактат о ясном мышлении +5",
+  "engName": "Tome of clear thought +5",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

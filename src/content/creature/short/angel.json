@@ -1,0 +1,32 @@
+{
+  "id": 312,
+  "alias": "angel",
+  "name": "Ангел",
+  "engName": "Angel",
+  "cr": null,
+  "description": "Ангелы - народ небожителей, обитающий на добрых Внешних планах.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Ангел",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": null,
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2673,
+    2674,
+    313,
+    314,
+    315,
+    1164,
+    1165,
+    1166
+  ]
+}

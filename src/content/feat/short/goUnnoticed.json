@@ -1,0 +1,20 @@
+{
+  "id": 252,
+  "name": "Остаться Незамеченным",
+  "alias": "goUnnoticed",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, небольшой или меньше размер",
+  "description": "Совершите проверку <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> против застигнутых врасплох противников в первом раунде боя",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

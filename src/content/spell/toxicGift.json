@@ -1,0 +1,78 @@
+{
+  "alias": "toxicGift",
+  "name": "Токсический Подарок",
+  "engName": "Toxic Gift",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы можете разыграть это заклинание, только если вы в настоящее время отравлены ядом. Вы обращаетесь к яду в своем теле и дублируете его эффекты в цели, на которую теперь воздействует тот же самый яд, которым вы отравлены, за исключением того, что оно использует СЛ этого заклинания вместо СЛ яда. Если вы затронуты более чем одним ядом, вы должны выбрать один, чтобы поразить цель.",
+  "shortDescription": "Цель переносит эффект яда от вас.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "живое существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное; см. текст",
+  "savingThrow": "Стойкость отменяет (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "яд",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

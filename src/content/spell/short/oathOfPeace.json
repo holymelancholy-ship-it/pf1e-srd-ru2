@@ -1,0 +1,29 @@
+{
+  "name": "Обет Мира",
+  "alias": "oathOfPeace",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Дает +5 КБ и СУ 10/зло, не может атаковать.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 4
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

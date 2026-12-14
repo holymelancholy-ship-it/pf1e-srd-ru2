@@ -1,0 +1,19 @@
+{
+  "alias": "bootsOfLevitation",
+  "name": "Сапоги левитации",
+  "engName": "Boots of levitation",
+  "slot": {
+    "name": "Ноги",
+    "alias": "feet"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 567,
+  "alias": "heavyPony",
+  "name": "Пони-тяжеловоз",
+  "engName": "Heavy pony",
+  "cr": 1,
+  "description": "Существуют и более крепкие пони, но они нечасто встречаются, и в отличие от обычных лошадей, их редко называют «пони-тяжеловоз».",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Пони-тяжеловоз",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

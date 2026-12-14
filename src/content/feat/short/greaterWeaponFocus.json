@@ -1,0 +1,20 @@
+{
+  "id": 147,
+  "name": "Уверенное владение оружием+",
+  "alias": "greaterWeaponFocus",
+  "requirements": "Уверенное владение оружием, 8 уровень воина",
+  "description": "+1 к атакам выбранным оружием",
+  "parentFeatId": 139,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

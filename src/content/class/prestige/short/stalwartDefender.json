@@ -1,0 +1,11 @@
+{
+  "alias": "stalwartDefender",
+  "name": "Стойкий защитник",
+  "description": "Мастер защиты области и удержания линии любой ценой.",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "alias": "barkskin",
+  "name": "Дубовая кожа",
+  "engName": "Barkskin",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Дубовая кожа делает более прочной шкуру заколдованного существа. Она дает ему бонус +2 (усиление) к уже имеющейся природной броне. Этот бонус увеличивается на +1 за каждые ваши 3 УЗ после З-го, до максимума +5 на 12-м уровне.\nБонус усиления от дубовой кожи складывается с естественной броней существа, но не с другими эффектами, дающими бонус усиления к естественной броне. Если для существа не указано никакой естественной брони, считается, что его базовый модификатор естественной брони равен 0.",
+  "shortDescription": "Дает +2 (усиление) или более к естественной броне.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно живое существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

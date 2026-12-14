@@ -1,0 +1,123 @@
+{
+  "alias": "visionOfHell",
+  "name": "Видение Ада",
+  "engName": "Vision Of Hell",
+  "castingTime": "1 основное действие",
+  "components": "С, Р (щепотка серы)",
+  "description": "Вы накладываете реалистичную Иллюзию ужасающего адского пейзажа на область. Сооружения, оборудование и существа в пределах области не скрыты, хотя цвета окружающей среды выглядят как адские. Хотя вы готовы к этим изображениям и не подвержены их влиянию, любое другое существо в пределах области должно пройти испытание Воли или стать потрясенным, а также получить штраф -2 к испытаниям против эффектов ужаса; потрясение и штраф сохраняются до тех пор, пока существо остается в области. Зло и любые существа с любым злым мировоззрением не страдают от этого заклинания.",
+  "shortDescription": "Призрачный адский пейзаж делает существ потрясенными.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "эманация радиусом 50-футов",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 0,
+  "subSchool": "морок,зло,ужас",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

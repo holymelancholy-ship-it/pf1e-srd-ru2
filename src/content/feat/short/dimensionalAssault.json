@@ -1,0 +1,20 @@
+{
+  "id": 699,
+  "name": "Пространственное Нападение",
+  "alias": "dimensionalAssault",
+  "requirements": "Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>, <a href=\"/feat/dimensionalAgility\" class=\"link\">Пространственная Ловкость</a>.",
+  "description": "Можете использовать <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a> или беспрепятственный шаг как часть действия атаки",
+  "parentFeatId": 698,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

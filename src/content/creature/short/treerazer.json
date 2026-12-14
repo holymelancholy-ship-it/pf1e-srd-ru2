@@ -1,0 +1,32 @@
+{
+  "id": 1126,
+  "alias": "treerazer",
+  "name": "Древотёс",
+  "engName": "Treerazer",
+  "cr": 25,
+  "description": "Этот крылатый ящероподобный демон ростом в двадцать футов орудует истекающим кислотой топором. Над клыкастым клювом горят два красных глаза.",
+  "exp": 1638400,
+  "fullCreatureType": "Хаотичное злое огромное потустороннее существо (демон, местный)",
+  "names": "Древотёс",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "childs": null
+}

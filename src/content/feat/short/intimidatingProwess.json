@@ -1,0 +1,20 @@
+{
+  "id": 21,
+  "name": "Внушительный вид",
+  "alias": "intimidatingProwess",
+  "requirements": null,
+  "description": "Добавление модификатора Силы к проверкам Запугивания",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

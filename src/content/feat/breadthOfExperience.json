@@ -1,0 +1,32 @@
+{
+  "alias": "breadthOfExperience",
+  "name": "Широта Опыта",
+  "engName": "Breadth of experience",
+  "description": "+2 бонус на все проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> и <a href=\"/skill/profession\" class=\"link\">Профессии</a>",
+  "requirements": "<a href=\"/race/dwarf\" class=\"link\">Дварф</a>, <a href=\"/race/elf\" class=\"link\">эльф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>; 100+ лет",
+  "fullDescription": "Хотя вы еще молоды для своего вида, у вас есть знания и обучение на протяжении всей жизни.",
+  "prerequisites": "<a href=\"/race/dwarf\" class=\"link\">Дварф</a>, <a href=\"/race/elf\" class=\"link\">эльф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>; 100+ лет.",
+  "benefit": "Вы получаете бонус +2 на все проверки <a href=\"/skill/knowledge\" class=\"link\">Знаний</a> и <a href=\"/skill/profession\" class=\"link\">Профессий</a>, а также можете делать проверки с этими навыками без подготовки.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

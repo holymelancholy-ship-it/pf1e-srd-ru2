@@ -1,0 +1,73 @@
+{
+  "alias": "spearOfPurity",
+  "name": "Копье Чистоты",
+  "engName": "Spear Of Purity",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы выбрасываете чистое белое или золотое копье света из вашего священного символа, воздействуя на любую цель в пределах дистанции как дальнюю атаку касанием.\nЗлое существо, пораженное копьем, получает <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> пунктов урона за два уровня заклинателя (максимум <a href=\"/dice?notation=5d8&roll\" class=\"link\">5d8</a>). Вместо этого злое потусторонне существо получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона за уровень заклинателя (максимум <a href=\"/dice?notation=10d6&roll\" class=\"link\">10d6</a>) и является ослепленным на 1 раунд. Успешное испытание Воли уменьшает урон наполовину и отменяет эффект слепоты. Это заклинание наносит только половину урона существам, которые не являются ни злом, ни добром, и они не ослепляются. Копье не имеет эффекта на добрых существ.",
+  "shortDescription": "Повреждение и возможно ослепление злых существ.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "копьевидный снаряд позитивной энергии",
+  "duration": "мгновенное (1 раунд)",
+  "savingThrow": "Воля частично (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "добро",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

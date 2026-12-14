@@ -1,0 +1,112 @@
+{
+  "alias": "enshroudThoughts",
+  "name": "Окутанные мысли",
+  "engName": "Enshroud Thoughts",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы получаете защиту от ментального наблюдения других, в том числе от эффектов заклинаний прорицания, таких как <a href=\"/spell/detectThoughts\" class=\"link\">чтение мыслей</a> и <a href=\"/spell/seekThoughts\" class=\"link\">поиск мыслей</a>, а также от заклинаний очарования, таких как <a href=\"/spell/modifyMemory\" class=\"link\">манипуляция памятью</a> и <a href=\"/spell/memoryLapse\" class=\"link\">провал памяти</a>. Если другое существо пытается нацелить вас воздействующим на разум заклинание, которое обнаруживает или изменяет ваши мысли или воспоминания, заклинатель должен преуспеть в проверке уровня заклинателя против СЛ, равной 11 + ваш уровень заклинателя, иначе заклинание не сработает. Только заклинания, которые обнаруживают или изменяют ваши мысли или воспоминания, блокируются этим заклинанием; такие эффекты, как <a href=\"/spell/clairaudienceClairvoyance\" class=\"link\">ясновидение/яснослышание</a>, <a href=\"/spell/detectEvil\" class=\"link\">определение мировоззрения (зло)</a> и <a href=\"/spell/locateCreature\" class=\"link\">поиск существа</a>, продолжают влиять на вас как обычно.",
+  "shortDescription": "Защитите себя от обнаружения мыслей и изменения памяти.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами ",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/уровень (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "разум",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

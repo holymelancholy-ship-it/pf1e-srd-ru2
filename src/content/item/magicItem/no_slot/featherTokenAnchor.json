@@ -1,0 +1,16 @@
+{
+  "alias": "featherTokenAnchor",
+  "name": "Чудесное перо, якорь",
+  "engName": "Feather token, anchor",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

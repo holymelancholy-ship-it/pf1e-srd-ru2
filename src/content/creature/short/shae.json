@@ -1,0 +1,39 @@
+{
+  "id": 1498,
+  "alias": "shae",
+  "name": "Шей",
+  "engName": "Shae",
+  "cr": 4,
+  "description": "Белая фарфоровая маска и элегантная белая одежда создают контраст неясному, сотканному из теней женскому телу.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Шей",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1072
+  ]
+}

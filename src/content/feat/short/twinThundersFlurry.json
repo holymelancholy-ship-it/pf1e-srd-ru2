@@ -1,0 +1,20 @@
+{
+  "id": 599,
+  "name": "Шквал Громов-Близнецов",
+  "alias": "twinThundersFlurry",
+  "requirements": "<a href=\"/race/dwarf\" class=\"link\">Дварф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>, умение народа Умение Защищаться; <a href=\"/feat/improvedTwoWeaponFighting\" class=\"link\">Парное Оружие+</a> и <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>, или классовая черта Град Ударов; <a href=\"/feat/twinThunders\" class=\"link\">Громы-Близнецы</a>; <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> для обоих орудий в руках; БМА +6.",
+  "description": "Сбейте с ног гиганта до огромного размера и нанесите +2 урона против гигантов",
+  "parentFeatId": 598,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

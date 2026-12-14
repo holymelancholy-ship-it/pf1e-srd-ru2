@@ -1,0 +1,32 @@
+{
+  "id": 899,
+  "alias": "sentinelHut",
+  "name": "Сторожевая избушка",
+  "engName": "Sentinel hut",
+  "cr": 8,
+  "description": "Эта странная безоконная хижина с крутой соломенной крышей и единственной дверью, раскрашенной в красный цвет, стоит на огромной паре узловатых ног.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральная огромная конструкция.",
+  "names": "Сторожевая избушка",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": null
+}

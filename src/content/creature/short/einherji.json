@@ -1,0 +1,37 @@
+{
+  "id": 1736,
+  "alias": "einherji",
+  "name": "Эйнхерий",
+  "engName": "Einherji",
+  "cr": 10,
+  "description": "Этот высокий воин в шлеме, держащий в руках массивный боевой топор и щит, мрачен и свиреп.",
+  "exp": 9600,
+  "fullCreatureType": "Хаотичное нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>)",
+  "names": "Эйнхерий",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

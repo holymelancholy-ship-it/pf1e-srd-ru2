@@ -1,0 +1,37 @@
+{
+  "id": 1308,
+  "alias": "seugathi",
+  "name": "Сеугати",
+  "engName": "Seugathi",
+  "cr": 6,
+  "description": "У этого червеобразного монстра уродливое лицо с глазами и крючковатыми челюстями. Он владеет жезлом и мечом в своих двойных хвостах-щупальцах.",
+  "exp": 2400,
+  "fullCreatureType": "Хаотичная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Сеугати",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

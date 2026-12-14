@@ -1,0 +1,20 @@
+{
+  "id": 461,
+  "name": "Вариативная Божественная Сила",
+  "alias": "versatileChanneler",
+  "requirements": "Классовая черта Божественная Сила, поклонение божеству с нейтральным мировозрением или без божества, но иметь нейтральное мировозрение",
+  "description": "Направляйте как положительную, так и отрицательную энергию",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

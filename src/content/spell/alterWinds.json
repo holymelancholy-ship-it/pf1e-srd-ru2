@@ -1,0 +1,104 @@
+{
+  "alias": "alterWinds",
+  "name": "Изменение Ветров",
+  "engName": "Alter Winds",
+  "castingTime": "1 минута",
+  "components": "С, Ж",
+  "description": "Вы незаметно усиливаете или уменьшаете воздействие естественных ветров в области заклинания - неподвижной эманации вокруг точки, к которой вы прикоснулись во время его сотворения. В пределах этой области сила естественных (но не магических) эффектов ветра либо увеличивается, либо уменьшается на одну ступень. Максимальная сила ветра, на которую вы можете повлиять с помощью этого заклинания, зависит от вашего УЗ, как показано в таблице ниже. Заклинание не влияет на магические эффекты ветра.",
+  "shortDescription": "Увеличение/уменьшение силы естественных ветров.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "",
+  "area": "неподвижная эманация радиусом 10 футов",
+  "effect": "",
+  "duration": "1 час/1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "воздух",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воздуха",
+      "alias": "air",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа дерева",
+      "alias": "wuXingWood",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Официальный перевод от Hobby Games",
+      "alias": null,
+      "isMain": true
+    }
+  ]
+}

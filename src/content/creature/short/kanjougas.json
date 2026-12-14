@@ -1,0 +1,32 @@
+{
+  "id": 1078,
+  "alias": "kanjougas",
+  "name": "Канжугас",
+  "engName": "Kanjougas",
+  "cr": 8,
+  "description": "",
+  "exp": 4800,
+  "fullCreatureType": "Мужчина, ирорианская мумия, <a href=\"/class/monk\" class=\"link\">монах</a> 4. Принципиальная нейтральная средняя нежить.",
+  "names": "Канжугас",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

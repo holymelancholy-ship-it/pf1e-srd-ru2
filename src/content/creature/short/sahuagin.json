@@ -1,0 +1,37 @@
+{
+  "id": 686,
+  "alias": "sahuagin",
+  "name": "Сахваджин",
+  "engName": "Sahuagin",
+  "cr": 2,
+  "description": "У  этого покрытого чешуёй гуманоида длинный рыбий хвост и рыбья же голова с зубастой пастью, а между когтей на руках и ногах - перепонки.",
+  "exp": 600,
+  "fullCreatureType": "Принципиальное злое среднее гуманоидное чудовище (подводный).",
+  "names": "Сахваджин",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

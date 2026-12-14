@@ -1,0 +1,37 @@
+{
+  "id": 1272,
+  "alias": "manananggal",
+  "name": "Манананггал",
+  "engName": "Manananggal",
+  "cr": 7,
+  "description": "Это существо представляет собой туловище женщины без ног, взмахивающее крыльями, похожими на крылья летучей мыши, а её клыкастое лицо превращается в маску ненависти.",
+  "exp": 3200,
+  "fullCreatureType": "Хаотичная злая средняя нежить.",
+  "names": "Манананггал",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

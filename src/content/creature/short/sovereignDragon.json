@@ -1,0 +1,41 @@
+{
+  "id": 1627,
+  "alias": "sovereignDragon",
+  "name": "Верховный дракон",
+  "engName": "Sovereign Dragon",
+  "cr": 7,
+  "description": "Этот величественный дракон покрыт великолепной золотой чешуей, а голову венчают рога подобно короне.",
+  "exp": 3200,
+  "fullCreatureType": null,
+  "names": "Верховный дракон;Лунгванг",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1628,
+    1629,
+    1630
+  ]
+}

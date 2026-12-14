@@ -1,0 +1,32 @@
+{
+  "id": 1794,
+  "alias": "kangaroo",
+  "name": "Кенгуру",
+  "engName": "Kangaroo",
+  "cr": 0.5,
+  "description": "Это существо с мышиной мордой высотой со взрослого человека стоит на мощных задних лапах и имеет толстый хвост, тянущийся сзади.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Кенгуру",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

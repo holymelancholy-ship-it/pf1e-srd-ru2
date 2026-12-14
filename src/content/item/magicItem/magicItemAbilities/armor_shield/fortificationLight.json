@@ -1,0 +1,17 @@
+{
+  "alias": "fortificationLight",
+  "name": "Укрепленньй, легко",
+  "engName": "Fortification, Light",
+  "aura": "Сильное преграждение",
+  "cl": 13,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Эти доспехи и щиты формируют магическое силовое поле, эффективно защищающее уязвимые зоны владельца. Когда по владельцу наносят критический удар или атаку исподтишка, есть шанс 25%, что доспех отменит их эффект, а владелец получит лишь урон, как от обычного попадания.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/limitedWish\" class=\"link\">ограниченное желание</a> или <a href=\"/spell/miracle\" class=\"link\">чудо</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

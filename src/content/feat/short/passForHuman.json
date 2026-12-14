@@ -1,0 +1,20 @@
+{
+  "id": 289,
+  "name": "Похож На Человека",
+  "alias": "passForHuman",
+  "requirements": "<a href=\"/race/halfElf\" class=\"link\">Полуэльф</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/halfling\" class=\"link\">полурослик</a>",
+  "description": "+10 к проверке <a href=\"/skill/disguise\" class=\"link\">Маскировки</a>, чтобы выглядеть как человек",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

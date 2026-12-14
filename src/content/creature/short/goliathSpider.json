@@ -1,0 +1,32 @@
+{
+  "id": 648,
+  "alias": "goliathSpider",
+  "name": "Паук-голиаф",
+  "engName": "Goliath spider",
+  "cr": 11,
+  "description": "У этого массивного коричнево-зелёного птицееда размером с большой дом огромные, острые как бритва клыки.",
+  "exp": 12800,
+  "fullCreatureType": "Нейтральный колоссальный вредитель.",
+  "names": "Паук-голиаф",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

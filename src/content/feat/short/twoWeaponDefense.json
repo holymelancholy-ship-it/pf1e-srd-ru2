@@ -1,0 +1,20 @@
+{
+  "id": 100,
+  "name": "Парное парирование",
+  "alias": "twoWeaponDefense",
+  "requirements": "Парное оружие",
+  "description": "Вы получаете +1 (щит) к КБ, когда деретесь парным оружием",
+  "parentFeatId": 97,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 626,
+  "alias": "rhinoceros",
+  "name": "Носорог",
+  "engName": "Rhinoceros",
+  "cr": 4,
+  "description": "Голова этого носорога опущена к самой земле, а изогнутые уши прижаты к шее.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Носорог",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    627
+  ]
+}

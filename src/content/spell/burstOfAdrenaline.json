@@ -1,0 +1,62 @@
+{
+  "alias": "burstOfAdrenaline",
+  "name": "Прилив адреналина",
+  "engName": "Burst of Adrenaline",
+  "castingTime": "1 прерывающее действие",
+  "components": "С, Ж",
+  "description": "Вы задействуете внутренние резервы силы своего тела. Когда вы собираетесь сделать бросок <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a> на основе <a href=\"/ability/strength\" class=\"link\">Силы</a>, <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> или <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>, вы можете разыграть это заклинание, чтобы получить бонус улучшения +8 к <a href=\"/ability/strength\" class=\"link\">Силе</a>, <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> или <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> для этого броска, но после этого вы утомлены на 1 раунд.",
+  "shortDescription": "Получите бонус +8 к <a href=\"/ability/strength\" class=\"link\">Сил</a>, <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> или <a href=\"/ability/constitution\" class=\"link\">Вын</a> на один бросок, а затем утомитесь на 1 раунд.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

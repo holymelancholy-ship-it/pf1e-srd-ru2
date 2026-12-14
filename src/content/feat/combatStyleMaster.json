@@ -1,0 +1,32 @@
+{
+  "alias": "combatStyleMaster",
+  "name": "Мастер Боевого Стиля",
+  "engName": "Combat Style Master",
+  "description": "Можете менять стили как свободное действие",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, две или более черты стиля, БМА +6 или <a href=\"/class/monk\" class=\"link\">монах</a> 5-го уровня.",
+  "fullDescription": "Вы переключаетесь между стилями боя, комбинируя их для усиления эффекта.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, две или более черты стиля, БМА +6 или <a href=\"/class/monk\" class=\"link\">монах</a> 5-го уровня.",
+  "benefit": "Вы можете изменить свой стиль как свободное действие. В начале боя выберите один из ваших стилей. Вы начинаете бой в этом стиле, даже в предбоевом раунде.",
+  "normal": "Требуется быстрое действие, чтобы начать или изменить ваш стиль.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

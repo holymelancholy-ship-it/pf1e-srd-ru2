@@ -1,0 +1,32 @@
+{
+  "id": 1131,
+  "alias": "spineDragon",
+  "name": "Шипастый Дракон",
+  "engName": "Spine Dragon",
+  "cr": 16,
+  "description": "Этот дракон носит на себе целый лес бритвенно-острых шипов. Крылья его прозрачны и на вид кажутся стеклянными.",
+  "exp": 76800,
+  "fullCreatureType": "Хаотичный нейтральный гигантский дракон (земляной)",
+  "names": null,
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "childs": null
+}

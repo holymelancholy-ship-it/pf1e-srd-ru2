@@ -1,0 +1,20 @@
+{
+  "id": 188,
+  "name": "Сильная хватка",
+  "alias": "snatch",
+  "requirements": "Размер не менее огромного.",
+  "description": "Существо может с лёгкостью хватать других существ.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  }
+}

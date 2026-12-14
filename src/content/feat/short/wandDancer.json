@@ -1,0 +1,20 @@
+{
+  "id": 491,
+  "name": "Танцующий с жезлом",
+  "alias": "wandDancer",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 5, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>.",
+  "description": "Двигайтесь до и после использования предмета для активации заклинаний",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": 564,
+  "isUnique": false,
+  "alias": "horse",
+  "name": "Лошадь",
+  "engName": "Horse",
+  "description": "Эта гордая лошадь легко и грациозно несётся через луга с такой быстротой, что её свободные доспехи наполняются ветром.",
+  "names": "Лошадь",
+  "rootPageDescription": null,
+  "cr": 1,
+  "exp": 400,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "initiative": 2,
+  "senses": "нюх, сумеречное зрение",
+  "perception": 6,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 16,
+  "dexterity": 14,
+  "constitution": 17,
+  "intelligence": 2,
+  "wisdom": 13,
+  "charisma": 7,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 15,
+  "hitPointsDescription": "<a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a>+6",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 6,
+  "reflex": 5,
+  "will": 1,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": "50 футов",
+  "meleeAttacks": "2 копыта -2 (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1)",
+  "rangedAttacks": null,
+  "space": "10 футов",
+  "reach": "5 футов",
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 1,
+  "combatManeuverBonus": 5,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 17,
+  "combatManeuverDefenseComment": "21 против сбивания с ног",
+  "feats": "<a href=\"/feat/run\" class=\"link\">Бегун</a><sup>Д</sup>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>",
+  "skills": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> +6",
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": "смирный",
+  "environment": "равнины с умеренным климатом",
+  "organization": "одиночка, пара или табун (3-30)",
+  "treasure": "нет",
+  "specialAbilities": "<p class=\"indent\"><b>Смирный (Экс):</b> если лошадь специально не обучена как боевое животное, её копыта считаются вспомогательными атаками.</p>",
+  "fullDescription": "<p class=\"indent\">Высота лошадей в холке - от 5 до 6 футов, а весят они от 1 000 до 1 500 фунтов.</p>\n<p class=\"indent\">Указанные параметры соответствуют обычной скаковой лошади, называемой также легкоаллюрной или «легкой».</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "animalCompanion": [
+    {
+      "name": "Лошадь",
+      "alias": "horse",
+      "typeAlias": "animalCompanion",
+      "typeName": "Верный зверь"
+    }
+  ],
+  "sizeType": {
+    "name": "Крупный (длинный)",
+    "alias": "largeLong"
+  },
+  "parent": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Скакун Тёмного Всадника",
+      "alias": "theDarkRidersMount"
+    },
+    {
+      "name": "Тяжеловоз",
+      "alias": "heavyHorse"
+    },
+    {
+      "name": "Пони",
+      "alias": "pony"
+    },
+    {
+      "name": "Пони-тяжеловоз",
+      "alias": "heavyPony"
+    },
+    {
+      "name": "Дымка",
+      "alias": "shadowmist"
+    }
+  ]
+}

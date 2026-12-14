@@ -1,0 +1,28 @@
+{
+  "alias": "anvil",
+  "name": "Наковальня",
+  "engName": "Anvil",
+  "equipmentSubType": null,
+  "cost": 5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": "10-100 фунтов",
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Хотя размеры наковальни различаются в зависимости от типа кузнечного дела, для которого они используются, все наковальни имеют одинаковую форму и конструкцию. Кузнечные наковальни намного тяжелее и крупнее (100 фунтов), чем станочные наковальни (50 фунтов), которые, в свою очередь, намного больше, чем ювелирные серебряные или золотые наковальни (10 фунтов). Многие работы по металлообработке невозможны без надлежащей наковальни.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

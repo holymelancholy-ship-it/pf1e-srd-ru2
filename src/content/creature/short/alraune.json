@@ -1,0 +1,37 @@
+{
+  "id": 2115,
+  "alias": "alraune",
+  "name": "Альраун",
+  "engName": "Alraune",
+  "cr": 13,
+  "description": "Привлекательная зелёнокожая женщина сидит в глубине этого огромного, душистого цветка.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральное злое крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a>.",
+  "names": "Альраун",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

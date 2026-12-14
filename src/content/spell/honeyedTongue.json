@@ -1,0 +1,88 @@
+{
+  "alias": "honeyedTongue",
+  "name": "Медовые Уста",
+  "engName": "Honeyed Tongue",
+  "castingTime": "1 основное действие",
+  "components": "С, Р/СФ (капля меда)",
+  "description": "Это заклинание усиливает вашу <a href=\"https://pathfinder.family/skill/diplomacy\" class=\"link\">Дипломатию</a>. Находясь под действием заклинания, вы бросаете по два кубика каждый раз, когда делаете проверку <a href=\"https://pathfinder.family/skill/diplomacy\" class=\"link\">Дипломатии</a>, чтобы изменить отношение существа, получив самый высокий бросок.\nЕсли это приводит к броску, достаточно низкому, чтобы уменьшить отношение существа на шаг, то это существо получает некоторую подсказку, что вы манипулируете им с помощью заклинания. В качестве альтернативы вы можете разыграть это заклинание перед проверкой <a href=\"https://pathfinder.family/skill/diplomacy\" class=\"link\">Дипломатии</a> для сбора информации, получая +5 бонус мастерства на проверку.",
+  "shortDescription": "Бросайте 2 кубика при использовании <a href=\"https://pathfinder.family/skill/diplomacy\" class=\"link\">Дипломатии</a>, берите более высокий бросок.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

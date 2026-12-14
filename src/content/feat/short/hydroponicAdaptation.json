@@ -1,0 +1,20 @@
+{
+  "id": 778,
+  "name": "Гидропонная адаптация",
+  "alias": "hydroponicAdaptation",
+  "requirements": "<a href=\"/race/gathlain\" class=\"link\">гатлейн</a>, скорость полёта от народа",
+  "description": "Раз в день преобразуйте скорость полёта в скорость плавания за 1 раунд",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "legacyOfTheFirstWorld",
+    "name": "Legacy of the First World",
+    "order": 100,
+    "abbreviation": "LOTFW"
+  }
+}

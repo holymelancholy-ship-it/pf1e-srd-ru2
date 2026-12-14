@@ -1,0 +1,37 @@
+{
+  "alias": "axeOrcDouble",
+  "name": "Двусторонний орочий топор",
+  "engName": "Axe, orc double",
+  "type": "Р",
+  "cost": 60,
+  "damageS": "1d6/1d6",
+  "damageM": "1d8/1d8",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 15,
+  "special": "двустороннее",
+  "description": "Примитивное, но смертоносное оружие, длинная рукоять которого с обоих концов увенчана тяжелыми лезвиями. Это двустороннее оружие.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

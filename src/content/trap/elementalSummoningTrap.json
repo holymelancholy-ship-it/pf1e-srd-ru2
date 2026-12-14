@@ -1,0 +1,19 @@
+{
+  "alias": "elementalSummoningTrap",
+  "name": "Ловушка Призыва Элементаля",
+  "engName": "Elemental Summoning Trap",
+  "cr": 6,
+  "type": "магическая",
+  "dcPerception": 30,
+  "dcDisableDevice": 30,
+  "trigger": "приближение (сигнал тревоги)",
+  "duration": "",
+  "reset": "автоматически (10 минут)",
+  "effect": "эффект заклинания (<a href=\"/spell/summonMonsterV\" class=\"link\">призыв чудовища V</a>, <a href=\"/bestiary/beast/fireElementalLarge\" class=\"link\">крупный элементаль огня</a>).",
+  "book": {
+    "alias": "cityOfGoldenDeath",
+    "name": "City of Golden Death",
+    "order": 30,
+    "abbreviation": "CGD"
+  }
+}

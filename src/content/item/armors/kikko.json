@@ -1,0 +1,24 @@
+{
+  "alias": "kikko",
+  "name": "Доспехи Кикко",
+  "engName": "Kikko",
+  "armorBonus": 5,
+  "maxDexBonus": 4,
+  "armorCheckPenalty": -3,
+  "cost": 250,
+  "arcaneSpellFailureChance": 20,
+  "speed30": 20,
+  "speed20": 15,
+  "weight": 25,
+  "description": "Доспехи кикко состоят из хитроумного расположения шестиугольных пластин, сделанных из железа и пришитых к ткани, что дает владельцу большую гибкость, чем у многих доспехов, которые обеспечивают подобную защиту. Пластины могут быть оставлены открытыми или скрытыми слоем ткани.",
+  "type": {
+    "name": "Средняя броня",
+    "alias": "mediumArmor"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

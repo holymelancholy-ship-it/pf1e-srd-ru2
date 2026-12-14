@@ -1,0 +1,30 @@
+{
+  "alias": "invisibleInkSuperior",
+  "name": "Невидимые Чернила, превосходные",
+  "engName": "Invisible Ink, superior",
+  "equipmentSubType": null,
+  "cost": 75,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": 25,
+  "description": "Эти чернила связаны либо с двумя редкими реагентами, либо с одним уникальным реагентом, например, с кровью определенного человека (СЛ 35 обнаружения без реагента).",
+  "type": {
+    "name": "Алхимические Инструменты",
+    "alias": "alchemicalTools",
+    "description": "Алхимические инструменты - это предметы, которые могут оказаться чрезвычайно полезными в самых разных ситуациях, включая сражения, исследования подземелий или создание других алхимических предметов. Все эти инструменты может изготовить персонаж с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+  },
+  "parents": [
+    "Невидимые Чернила"
+  ],
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

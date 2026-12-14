@@ -1,0 +1,58 @@
+{
+  "alias": "fireOfVengeance",
+  "name": "Огонь Мести",
+  "engName": "Fire of Vengeance",
+  "castingTime": "1 быстрое действие",
+  "components": "С, Ж",
+  "description": "После наложения этого заклинания следующее существо, на которое вы нападаете, используя свою классовую способность Сокрушение Зла, поглощается священным огнем, который вспыхивает, когда цель атакует кого-то, кроме вас. Если в любое время во время действия эффекта Сокрушения Зла цель совершает атаку, которая не включает вас, она получает <a href=\"/dice?notation=3d8&roll\" class=\"link\">3d8</a> пунктов урона от огня. После срабатывания таким образом, или когда истекает срок действия способности сокрушение зла, заклинание заканчивается.",
+  "shortDescription": "Атакованное существо получает <a href=\"/dice?notation=3d8&roll\" class=\"link\">3d8</a> урона.",
+  "shortDescriptionComponents": "",
+  "range": "специальная; см. текст",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "см. текст",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "огонь",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

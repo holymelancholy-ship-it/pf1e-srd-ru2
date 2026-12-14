@@ -1,0 +1,35 @@
+{
+  "alias": "kirinStrike",
+  "name": "Удар Кирина",
+  "engName": "Kirin Strike",
+  "description": "Получите +2 интуитивный бонус, чтобы идентифицировать существо",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/kirinStyle\" class=\"link\">Стиль Кирина</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) 9 рангов, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (подземелье, краеведение, природа, планы или религия) 3 ранга.",
+  "fullDescription": "Вы прочитали тексты идеального пути и знаете, как опознать слабые места ваших врагов.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/kirinStyle\" class=\"link\">Стиль Кирина</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) 9 рангов, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (подземелье, краеведение, природа, планы или религия) 3 ранга.",
+  "benefit": "Вы получаете +2 интуитивный бонус на проверку <a href=\"/skill/knowledge\" class=\"link\">Знаний</a>, сделанных для опознания существ, включая те, которые позволяет <a href=\"/feat/kirinStyle\" class=\"link\">Стиль Кирина</a>. При использовании стиля Кирина против существа, которое вы определили с помощью этой черты, в качестве быстрого действия после того, как вы ударили существо атакой ближнего или дальнего боя, вы можете добавить в свой урон модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> два раза (минимум 2).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стиль Кирина",
+    "alias": "kirinStyle"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

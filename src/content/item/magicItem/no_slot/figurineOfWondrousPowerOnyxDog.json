@@ -1,0 +1,16 @@
+{
+  "alias": "figurineOfWondrousPowerOnyxDog",
+  "name": "Чудесная статуэтка, ониксовая собака",
+  "engName": "Figurine of wondrous power, onyx dog",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

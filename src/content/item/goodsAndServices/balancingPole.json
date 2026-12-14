@@ -1,0 +1,28 @@
+{
+  "alias": "balancingPole",
+  "name": "Балансирующий Шест",
+  "engName": "Balancing Pole",
+  "equipmentSubType": null,
+  "cost": 0.8,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 12,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эта гибкая жердь имеет длину от 15 до 30 футов и при правильном использовании помогает сохранять равновесие при пересечении узких переходов. Использование уравновешивающего шеста дает вам +1 ситуативный бонус к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, сделанным для пересечения узкой поверхности.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

@@ -1,0 +1,10 @@
+{
+  "alias": "duskwalker",
+  "name": "Сумеречный странник",
+  "book": {
+    "alias": "planarAdventures",
+    "name": "Planar Adventures",
+    "order": 0,
+    "abbreviation": "PA"
+  }
+}

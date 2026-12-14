@@ -1,0 +1,16 @@
+{
+  "alias": "candleOfInvocation",
+  "name": "Свеча воззвания",
+  "engName": "Candle of invocation",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1718,
+  "alias": "faun",
+  "name": "Фавн",
+  "engName": "Faun",
+  "cr": 1,
+  "description": "У этой причудливой фигуры верхняя часть туловища, руки и голова человеческие, но ноги, хвост и закрученные рога на голове - козлиные.",
+  "exp": 400,
+  "fullCreatureType": "Хаотичная добрая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>",
+  "names": "Фавн",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 205,
+  "name": "Финишный Удар",
+  "alias": "bashingFinish",
+  "requirements": "<a href=\"/feat/shieldMaster\" class=\"link\">Мастер Щита</a>, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>, БМА +11",
+  "description": "Совершите удар щитом свободным действием после критического удара",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

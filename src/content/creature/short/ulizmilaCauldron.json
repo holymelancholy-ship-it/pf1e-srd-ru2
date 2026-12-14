@@ -1,0 +1,32 @@
+{
+  "id": 886,
+  "alias": "ulizmilaCauldron",
+  "name": "Котёл Улизмилы",
+  "engName": "Ulizmila's cauldron",
+  "cr": 2,
+  "description": "",
+  "exp": 600,
+  "fullCreatureType": "Нейтральная средняя конструкция.",
+  "names": "Котёл Улизмилы",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "hollowLastHope",
+    "name": "Hollow's Last Hope",
+    "order": 30,
+    "abbreviation": "HLH"
+  },
+  "childs": null
+}

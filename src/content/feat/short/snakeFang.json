@@ -1,0 +1,20 @@
+{
+  "id": 542,
+  "name": "Клык Змеи",
+  "alias": "snakeFang",
+  "requirements": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/snakeSidewind\" class=\"link\">Выпад Змеи</a>, <a href=\"/feat/snakeStyle\" class=\"link\">Стиль Змеи</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 6 рангов, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 9 рангов.",
+  "description": "Если противник промахнулся по вам, немедленно используйте внеочередную атаку",
+  "parentFeatId": 541,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "alias": "virtue",
+  "name": "Благо",
+  "engName": "Virtue",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Своим прикосновением вы чуть-чуть увеличиваете живучесть существа, давая ему один временный ПЗ.",
+  "shortDescription": "Дает 1 временный ПЗ.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута",
+  "savingThrow": "нет",
+  "spellResistance": 2,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 0
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 0
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 0
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 0
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 0
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 0
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 0
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 0
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 0
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 0
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

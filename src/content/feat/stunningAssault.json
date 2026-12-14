@@ -1,0 +1,32 @@
+{
+  "alias": "stunningAssault",
+  "name": "Оглушающий Штурм",
+  "engName": "Stunning assault",
+  "description": "Обменяйте бонус атаки ближнего боя, чтобы оглушить противников",
+  "requirements": "<a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, БМА +16",
+  "fullDescription": "Ваши мощные, но неточные атаки могут оглушить ваших врагов.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный удар</a>, БМА +16.",
+  "benefit": "Вы можете выбрать штраф -5 на все броски атак ближнего боя и проверки боевых маневров, для попытки оглушения цели, которых вы ударили своими атаками ближнего боя, на 1 раунд. Успешная проверка Стойкости отменяет эффект. СЛ этого испытания 10 + ваш базовый модификатор атаки.\nВы должны выбрать использовать эту черту перед броском атаки, и его эффекты сохраняются до вашего следующего хода.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

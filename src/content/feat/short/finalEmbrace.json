@@ -1,0 +1,20 @@
+{
+  "id": 645,
+  "name": "Последнее Объятие",
+  "alias": "finalEmbrace",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/ability/intelligence\" class=\"link\">Инт</a> 3; <a href=\"/bestiary/beast/naga\" class=\"link\">нага</a>, змеелюд или существа, которые имеют специальную атаку сдавливание; БМА +3.",
+  "description": "Получите специальные атаки сдавливание и захват",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

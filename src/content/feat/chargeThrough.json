@@ -1,0 +1,32 @@
+{
+  "alias": "chargeThrough",
+  "name": "Атака с разбега с вторжением",
+  "engName": "Charge through",
+  "description": "Совершите Вторжение как свободное действие при атаке с разбега",
+  "requirements": "<a href=\"/feat/improvedOverrun\" class=\"link\">Вторжение+</a>, БМА +1",
+  "fullDescription": "Вы можете захватить врагов во время атаки с разбега.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/feat/improvedOverrun\" class=\"link\">Вторжение+</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный удар</a>, БМА +1.",
+  "benefit": "Совершая атаку с разбега, вы можете попытаться совершить Вторжение для одного существа на пути в качестве свободного действия. Если Вторжение прошло успешно, вы можете завершить атаку с разбега. Если Вторжение не удалось, ваше движение заканчивается в пространстве прямо перед этим существом.",
+  "normal": "У вас должен быть четкий путь к цели вашей атаки.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

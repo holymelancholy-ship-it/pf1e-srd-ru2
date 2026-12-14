@@ -1,0 +1,35 @@
+{
+  "id": 704,
+  "alias": "elephant",
+  "name": "Слон",
+  "engName": "Elephant",
+  "cr": 7,
+  "description": "На голове этих больших толстокожих животных расположены внушительные бивни и длинный цепкий хобот.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное огромное животное.",
+  "names": "Слон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    705,
+    706
+  ]
+}

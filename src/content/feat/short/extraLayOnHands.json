@@ -1,0 +1,20 @@
+{
+  "id": 30,
+  "name": "Дополнительные возложения рук",
+  "alias": "extraLayOnHands",
+  "requirements": "Классовая особенность возложение рук",
+  "description": "Вы можете использовать возложение рук еще 2 раза в день",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

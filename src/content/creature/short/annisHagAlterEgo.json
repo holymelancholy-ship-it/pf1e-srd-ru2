@@ -1,0 +1,32 @@
+{
+  "id": 1523,
+  "alias": "annisHagAlterEgo",
+  "name": "Чёрная карга, Альтер Эго",
+  "engName": "Annis Hag Alter Ego",
+  "cr": 6,
+  "description": "Эта длинноволосая ведьма ростом с огра. Выражение её лица пустое, как будто её бородавчатое лицо всего лишь маска.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Чёрная карга, Альтер Эго",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

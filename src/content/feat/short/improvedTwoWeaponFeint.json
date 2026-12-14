@@ -1,0 +1,20 @@
+{
+  "id": 603,
+  "name": "Финт Парным Оружием+",
+  "alias": "improvedTwoWeaponFeint",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 17, <a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedTwoWeaponFighting\" class=\"link\">Парное Оружие+</a>, <a href=\"/feat/twoWeaponFeint\" class=\"link\">Финт Парным Оружием</a>, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>, БМА +6.",
+  "description": "Сделайте проверку <a href=\"/skill/bluff\" class=\"link\">Блефа</a> вместо вашей первой атаки",
+  "parentFeatId": 602,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

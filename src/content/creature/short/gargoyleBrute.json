@@ -1,0 +1,31 @@
+{
+  "id": 2728,
+  "alias": "gargoyleBrute",
+  "name": "Скотская гаргулья",
+  "engName": "Gargoyle Brute",
+  "cr": 9,
+  "description": null,
+  "exp": 6400,
+  "fullCreatureType": "Хаотичное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a> (земляной).",
+  "names": "Скотская гаргулья",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

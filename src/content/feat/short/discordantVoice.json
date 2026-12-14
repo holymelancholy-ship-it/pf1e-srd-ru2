@@ -1,0 +1,20 @@
+{
+  "id": 712,
+  "name": "Неблагозвучный Голос",
+  "alias": "discordantVoice",
+  "requirements": "классовая черта Выступление барда, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (ораторское искусство или пение) 10 рангов.",
+  "description": "При использовании выступления барда союзники наносят <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> дополнительного звукового урона",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

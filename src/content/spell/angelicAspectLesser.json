@@ -1,0 +1,87 @@
+{
+  "alias": "angelicAspectLesser",
+  "name": "Ангельский аспект, низший",
+  "engName": "Angelic Aspect, Lesser",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы принимаете аспект ангельского существа, включая некоторые его физические характеристики. Вы получаете сумеречное зрение, устойчивость к кислоте 5, устойчивость к холоду 5 и преимущества <a href=\"/spell/protectionFromEvil\" class=\"link\">защиты от зла</a>.",
+  "shortDescription": "Вы принимаете аспект ангельского существа и некоторые характеристики.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "добро",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "championsOfPurity",
+    "name": "Champions of Purity",
+    "order": 100,
+    "abbreviation": "CP"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

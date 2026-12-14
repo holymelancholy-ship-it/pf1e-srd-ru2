@@ -1,0 +1,92 @@
+{
+  "alias": "paranoia",
+  "name": "Паранойя",
+  "engName": "Paranoia",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Цель считает, что все, кого она видит, - враги. Цель становится враждебной ко всем существам, рассматривая всех существ как врагов и только себя как союзника. Цель должна пытаться совершать внеочередные атаки всякий раз, когда какое-либо существо ее провоцирует. Наконец, всякий раз, когда цель находится рядом с двумя или более существами, ее паранойя подавляет ее, и она получает -2 штраф на броски атаки, броски урона от оружия, проверки характеристик, проверки навыков и испытания.",
+  "shortDescription": "Цель становится враждебной ко всем существам.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/уровень (П)",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "фантазм,разум",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

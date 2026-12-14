@@ -1,0 +1,32 @@
+{
+  "id": 2846,
+  "alias": "trumpeterSwan",
+  "name": "Лебедь-трубач",
+  "engName": "Trumpeter Swan",
+  "cr": 0.3333333333333333,
+  "description": "У этой крупной водоплавающей птицы широкий размах крыльев, полностью белые перья, чёрный клюв и длинная изогнутая шея.",
+  "exp": null,
+  "fullCreatureType": "Нейтральное небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Лебедь-трубач",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

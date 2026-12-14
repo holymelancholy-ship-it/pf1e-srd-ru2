@@ -1,0 +1,32 @@
+{
+  "id": 1026,
+  "alias": "ordikonTheMithralMage",
+  "name": "Ордикон‚ мифральный маг",
+  "engName": "Ordikon, the Mithral Mage",
+  "cr": 14,
+  "description": "",
+  "exp": 38400,
+  "fullCreatureType": "Мужчина, ацланти, мифралокожий, <a href=\"/race/human\" class=\"link\">человек</a> <a href=\"/class/wizard\" class=\"link\">волшебник</a> (школа <a href=\"/spell/school/transmutation\" class=\"link\">превращения</a>) 13. Нейтральный злой средний гуманоид (человек).",
+  "names": "Ордикон‚ мифральный маг",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

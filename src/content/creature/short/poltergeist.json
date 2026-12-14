@@ -1,0 +1,37 @@
+{
+  "id": 1137,
+  "alias": "poltergeist",
+  "name": "Полтергейст",
+  "engName": "Poltergeist",
+  "cr": 2,
+  "description": "Призрачная фигура скелета поднимается среди вихря инструментов, тарелок, посуды и других незакрепленных предметов.",
+  "exp": 600,
+  "fullCreatureType": "Принципиальная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=incorporeal\" class=\"link\">бестелесный</a>). ",
+  "names": "Полтергейст",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

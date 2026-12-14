@@ -1,0 +1,19 @@
+{
+  "alias": "necklaceOfStrangulation",
+  "name": "Ожерелье удушения",
+  "engName": "Necklace of strangulation",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

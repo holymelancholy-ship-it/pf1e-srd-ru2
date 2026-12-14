@@ -1,0 +1,34 @@
+{
+  "id": 1125,
+  "alias": "daughterOfUrgathoa",
+  "name": "Дочь Ургатоа",
+  "engName": "Daughter of Urgathoa",
+  "cr": 8,
+  "description": "То, что некогда было женщиной, превратилось в чудовище из эктоплазмы с рогами, копытами и громадным когтем в форме длинной косы.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральная злая крупная нежить.",
+  "names": null,
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "childs": [
+    1705
+  ]
+}

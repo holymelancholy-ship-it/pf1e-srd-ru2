@@ -1,0 +1,37 @@
+{
+  "id": 1038,
+  "alias": "theHorrorTree",
+  "name": "Страх-дерево",
+  "engName": "The horror tree",
+  "cr": 14,
+  "description": "",
+  "exp": 38400,
+  "fullCreatureType": "Уникальный, нежить, <a href=\"/bestiary/beast/treant\" class=\"link\">древень</a>. Нейтральная злая гигантская нежить.",
+  "names": "Страх-дерево",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1184,
+  "alias": "badger",
+  "name": "Барсук",
+  "engName": "Badger",
+  "cr": 0.5,
+  "description": "Коренастый барсук плетется вперед. Толкая свой приплюснутый нос о землю, он беспрерывно принюхивается.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное небольшое животное.",
+  "names": "Барсук",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1185
+  ]
+}

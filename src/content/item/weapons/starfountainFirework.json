@@ -1,0 +1,34 @@
+{
+  "alias": "starfountainFirework",
+  "name": "Фейерверк Звездный Фонтан",
+  "engName": "Starfountain Firework",
+  "type": "Огонь",
+  "cost": 500,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 100,
+  "special": "Область",
+  "description": "Этот пучок труб размером с пень сразу же начинает испускать дуги разноцветных искр при активации. Начиная через <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов после зажигания, он громко выпускает ярко окрашенные полосы крошечных пылающих частиц в течение 4 раундов. На открытом воздухе эти частицы взлетают высоко в небо, прежде чем рассеяться. Внутри или в закрытом помещении фейерверк с рикошетом наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов огненного урона каждый раунд в радиусе 20 футов (Реакция СЛ 15 в половину). Существа, провалившие испытание, ослепляются на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда и глохнут на 1 час. Создание этого предмета - проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) со СЛ 25.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

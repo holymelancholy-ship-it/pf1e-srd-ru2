@@ -1,0 +1,34 @@
+{
+  "alias": "bansheeBallerinaFirework",
+  "name": "Фейерверк Танцующая банши",
+  "engName": "Banshee Ballerina Firework",
+  "type": "Звук",
+  "cost": 75,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": "Область, см. текст",
+  "description": "Этот небольшой фейерверк ярко горит и издает громкий жуткий свистящий звук. Вы можете использовать фейерверк как жидкостное оружие. Любые существа в пределах 5 футов от шума плучают эффект глухоты, пока они остаются в этой области, поскольку даже самые громкие звуки, которые они издают, заглушаются звуком фейерверка. Фейерверк горит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1 раунд перед тем, как потухнуть с тихим клубом дыма. Сложность создания с помощью навыка <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) равна 30.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

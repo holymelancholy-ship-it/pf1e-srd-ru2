@@ -1,0 +1,68 @@
+{
+  "alias": "leadBlades",
+  "name": "Свинцовые Клинки",
+  "engName": "Lead Blades",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Заклинание свинцовые клинки усиливает размах и увеличивает удельный вес оружия ближнего боя в тот момент, когда вы поражаете им противника. Всё оружие ближнего боя, которое у вас было при себе на момент сотворения заклинания, наносит урон, как если бы оно было на одну категорию крупнее. Например, <a href=\"/weapons?menu=alphabet_М&scroll=swordBastard\" class=\"link\">меч-бастард</a> среднего размера обычно наносит <a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a> урона, а с заклинанием свинцовые клинки его урон увеличивается до <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a>. Преимуществами от этого заклинания может воспользоваться лишь сам заклинатель. Если его оружием совершит атаку кто-то другой, оно нанесёт обычный урон.",
+  "shortDescription": "Урон от оружия ближнего боя как бы на один размер больше.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "касание",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Официальный перевод от Hobby Games",
+      "alias": null,
+      "isMain": true
+    }
+  ]
+}

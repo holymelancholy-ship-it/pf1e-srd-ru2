@@ -1,0 +1,32 @@
+{
+  "id": 1947,
+  "alias": "ayalaJaveski",
+  "name": "Аяла Джавески",
+  "engName": "Ayala Javeski",
+  "cr": 3,
+  "description": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/bestiary/beast/wererat\" class=\"link\">крыса-оборотень</a> (естественный), <a href=\"/class/fighter\" class=\"link\">воин</a> 1 / <a href=\"/class/rogue\" class=\"link\">плут</a> (<a href=\"/class/archetype/rogue/acrobat\" class=\"link\">акробат</a>) 2.",
+  "exp": 800,
+  "fullCreatureType": "Принципиальный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>).</p>",
+  "names": "Аяла Джавески",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

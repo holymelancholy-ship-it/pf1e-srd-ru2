@@ -1,0 +1,102 @@
+{
+  "alias": "summonSwarm",
+  "name": "Призыв стаи тварей",
+  "engName": "Summon Swarm",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р/СФ (кусок красной ткани)",
+  "description": "Вы призываете стаю тварей: <a href=\"/bestiary/beast/ratSwarm\" class=\"link\">крыс</a>, <a href=\"/bestiary/beast/spiderSwarm\" class=\"link\">пауков</a> или <a href=\"/bestiary/beast/batSwarm\" class=\"link\">летучих мышей</a> по своему выбору.\nСущества, составляющие стаю, кусают всех, кто оказывается в его пределах.\nВы можете призвать тварей прямо на клетки, уже занятые другими существами.\nЕсли в пределы стаи тварей никто не попал, она движется и бросается на ближайшее живое существо. Вы не можете управлять ее движением или назначать цели.",
+  "shortDescription": "Призывает стаю летучих мышей, пауков или крыс.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "",
+  "area": "",
+  "effect": "одна стая крыс, пауков или летучих мышей",
+  "duration": "концентрация + 2 раунда",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "призывание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,99 @@
+{
+  "name": "Божественное наставление",
+  "alias": "guidance",
+  "shortDescriptionComponents": "",
+  "shortDescription": "+1 к одной атаке, испытанию или проверке навыка.",
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Адепт",
+      "alias": "adept",
+      "level": 0
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 0
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 0
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 0
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 0
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 0
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 0
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 0
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 0
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 0
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 0
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 0
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 0
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 0
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 0
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

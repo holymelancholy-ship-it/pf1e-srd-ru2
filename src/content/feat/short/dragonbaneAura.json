@@ -1,0 +1,20 @@
+{
+  "id": 377,
+  "name": "Аура Драконьего Проклятия",
+  "alias": "dragonbaneAura",
+  "requirements": "Классовая черта Аура доблести, УЗ 8",
+  "description": "Аура доблести расширяется и дает защиту от оружия драконьего дыхания.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

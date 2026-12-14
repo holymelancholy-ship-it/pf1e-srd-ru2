@@ -1,0 +1,92 @@
+{
+  "alias": "bloodInTheWater",
+  "name": "Кровь в воде",
+  "engName": "Blood In The Water",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Как часть применения этого заклинания, вы должны нанести себе 1 очко колющего или рубящего урона, чтобы высвободить свою кровь. Это приводит к тому, что вы получаете 1 пункт урона от кровотечения. Пока заклинание действует, все акулы, хищники в глубинах и существа со способностью кровавое безумие в области получают бонус +2 к <a href=\"/ability/strength\" class=\"link\">Силе</a> и <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> и получают штраф -2 к КБ. Это рассматривается как кровавое безумие для целей других черт и эффектов и не складывается с эффектами настоящего кровавого безумия. Если кровотечение прекращается, заклинание немедленно прекращается.",
+  "shortDescription": "Предоставьте водным хищникам +2 к <a href=\"/ability/strength\" class=\"link\">Силе</a> и <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> и штраф -2 к КБ.",
+  "shortDescriptionComponents": "",
+  "range": "20 футов",
+  "target": null,
+  "area": "эманация радиусом 20 футов с центром на вас",
+  "effect": null,
+  "duration": "1 раунд/уровень",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "эмоции",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "monsterCodex",
+    "name": "Monster Codex",
+    "order": 100,
+    "abbreviation": "MC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

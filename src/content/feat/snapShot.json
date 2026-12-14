@@ -1,0 +1,32 @@
+{
+  "alias": "snapShot",
+  "name": "Выстрел Навскидку",
+  "engName": "Snap Shot",
+  "description": "При использовании оружия дальнего боя угрожайте квадратам в пределах 5 футов от вас",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый Выстрел</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, БМА +6.",
+  "fullDescription": "С оружием дальнего боя вы можете использовать любую брешь в защите противника.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый Выстрел</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, БМА +6.",
+  "benefit": "Во время использования оружия дальнего боя, которым вы обладаете с чертой <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, вы угрожаете квадратам в пределах 5 футов от вас. Вы можете совершать внеочередные атаки с этим оружием дальнего боя. Вы не провоцируете внеочередные атаки при проведении дистанционной атаки, если это внеочередная атака.",
+  "normal": "Владея оружием дальнего боя, вы не угрожаете никакими квадратами и не можете совершать никаких внеочередных атак этим оружием.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

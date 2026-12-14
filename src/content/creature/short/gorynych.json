@@ -1,0 +1,37 @@
+{
+  "id": 1724,
+  "alias": "gorynych",
+  "name": "Горыныч",
+  "engName": "Gorynych",
+  "cr": 15,
+  "description": "Этот гладкий трёхглавый дракон встаёт на задние лапы, расправляет крылья и выдыхает пламя из трёх клыкастых пастей.",
+  "exp": 51200,
+  "fullCreatureType": "Хаотичный злой огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a>",
+  "names": "Горыныч",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

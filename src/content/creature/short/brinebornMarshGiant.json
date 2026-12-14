@@ -1,0 +1,32 @@
+{
+  "id": 1176,
+  "alias": "brinebornMarshGiant",
+  "name": "Морерожденный болотный великан",
+  "engName": "Brineborn Marsh Giant",
+  "cr": 9,
+  "description": "С рыбоподобного лица этого зеленокожего толстого перепончатопалого великана смотрят холодные чёрные глаза.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичный злой крупный гуманоид (великан, водный).",
+  "names": "Морерожденный болотный великан",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

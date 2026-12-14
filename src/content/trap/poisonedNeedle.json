@@ -1,0 +1,19 @@
+{
+  "alias": "poisonedNeedle",
+  "name": "Отравленная игла",
+  "engName": "Poisoned needle",
+  "cr": 4,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "касание (открывание дверцы шкафа)",
+  "duration": "",
+  "reset": "ремонт",
+  "effect": "действие: яд (<a href=\"/afflictions\" class=\"link\">яд пурпурного червя</a>; испытание Стойкости со СЛ 24).",
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

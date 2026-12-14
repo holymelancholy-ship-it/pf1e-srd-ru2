@@ -1,0 +1,32 @@
+{
+  "id": 1435,
+  "alias": "baboon",
+  "name": "Бабуин",
+  "engName": "Baboon",
+  "cr": 0.5,
+  "description": "Это толстое волосатое животное с противопоставленными большими пальцами, с ярко выраженной мордой и ярко-красными ягодицами.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Бабуин",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

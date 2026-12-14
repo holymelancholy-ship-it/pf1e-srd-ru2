@@ -1,0 +1,32 @@
+{
+  "id": 1096,
+  "alias": "mudgrabber",
+  "name": "Илохват",
+  "engName": "Mudgrabber",
+  "cr": 1,
+  "description": "Эти полуразумные создания обитают на побережьях и живут лишь для того, чтобы утолять свой голод. В некоторых странах люди едят их клешни, мясо которых по вкусу напоминает крабовое. Илохваты не могут говорить, но неплохо понимают речь.",
+  "exp": 400,
+  "fullCreatureType": "Хаотичный нейтральный средний волшебный зверь.",
+  "names": "Илохват",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "starter",
+    "name": "Starter",
+    "order": 30,
+    "abbreviation": "S"
+  },
+  "childs": null
+}

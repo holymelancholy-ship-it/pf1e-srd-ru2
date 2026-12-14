@@ -1,0 +1,123 @@
+{
+  "alias": "fullPouch",
+  "name": "Полный мешок",
+  "engName": "Full Pouch",
+  "castingTime": "1 быстрое действи",
+  "components": "С, Ж, Р (алхимические реагенты или травы стоимостью 1 зм)",
+  "description": "Вы накладываете это заклинание, доставая расходуемый алхимический предмет для использования. Объект должен быть алхимическим предметом, но не дозой яда, болезни, магическим зельем, или другим типом расходуемого предмета. Предмет делится на две почти идентичные копии, вторая из которых так же появляется у вас в руке. Новый предмет функционирует так же, как и оригинал, за исключением того, что он чуть худшего качества. Сложность испытания против нового алхимического предмета равна сложности испытания против оригинала, или же сложности против данного заклинания, в зависимости от того, что выше.",
+  "shortDescription": "создайте дубликат алхимического предмета чуть худшего качества.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "1 предмет (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости отменяет (предмет)",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "arcaneAnthology",
+    "name": "Arcane Anthology",
+    "order": 1000,
+    "abbreviation": "AA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

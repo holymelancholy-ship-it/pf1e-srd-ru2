@@ -1,0 +1,156 @@
+{
+  "id": 1369,
+  "isUnique": null,
+  "alias": "brineDragon",
+  "name": "Соляной дракон",
+  "engName": "Brine dragon",
+  "description": "Сине-зеленая оборка на шее отходит от головы этого дракона, образуя тело из блестящей чешуи и гребешков, похожих на плавники.",
+  "names": "Соляной дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Принципиальный нейтральный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=water\" class=\"link\">водяной</a>).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 3; <b>Размер:</b> маленький; <b>КЗ</b> <a href=\"/dice?notation=4d12&roll\" class=\"link\">4d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 60 футов, плавание 60 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +3;</p>\n<p class=\"indent\"><b><a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">Губительное дыхание</a>:</b> линия, <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона кислотой.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 16, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 15, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 11, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 13, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 10, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 11.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Вода.</p>\n<p class=\"indent\"><b>Климат:</b> Экстрапланарный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любые водоёмы (План Воды).</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Дыхание под водой (Water breathing) (Экс):</b> соляной дракон может дышать под водой сколь угодно долго и может использовать <a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">губительное дыхание</a>, заклинания и прочие способности, находясь под водой.</p>\n<p class=\"indent\"><b>Опрокидывание (Capsize) (Экс):</b> по достижении пожилого возраста соляной дракон может попытаться опрокинуть лодку или корабль, протаранив их в качестве <a href=\"/specialAttacks?scroll=charge\" class=\"link\">атаки с разбега</a> и выполнив проверку МБМ. СЛ этой проверки равна 25 или результат проверки <a href=\"/skill/profession\" class=\"link\">Профессии</a> (моряк) капитана лодки, в зависимости от того, что выше. Если корабль больше соляного дракона, то за каждую категорию размера дракон получает кумулятивный штраф -10 к проверке.</p>\n<p class=\"indent\"><b>Иссушающий укус (Desiccating Bite) (Св):</b> укус древнего соляного дракона вызывает слабость, нанося <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> пункта вытягивания <a href=\"/ability/strength\" class=\"link\">Силы</a>, в дополнение к обычному урону. Укус великого змея наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов вытягивания <a href=\"/ability/strength\" class=\"link\">Силы</a>. Испытание Стойкости (СЛ такая же, как и у <a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">губительного дыхания</a> дракона) отменяет вытягивание <a href=\"/ability/strength\" class=\"link\">Силы</a>.</p>\n<p class=\"indent\"><b>Болезненные удары (Painful Strikes) (Св):</b> по достижении возраста великого змея естественные атаки соляного дракона настолько насыщены солью и кислотными кристаллами, что каждый раз, когда он поражает существо одной из этих атак, цель должна пройти испытание Стойкости (СЛ такая же, как и у <a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">губительного дыхания</a> дракона) или быть <a href=\"/conditions?scroll=stunned\" class=\"link\">шокированной</a> на раунд от боли.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Пс):</b> соляной дракон получает следующие псевдозаклинания, которые может неограниченно использовать (если не указано иное) по достижении указанного возраста: очень молодой - <a href=\"/spell/speakWithAnimals\" class=\"link\">разговор с животными</a> (только рыбы); молодой - <a href=\"/spell/obscuringMist\" class=\"link\">непроглядный туман</a>; юный - <a href=\"/spell/waterBreathing\" class=\"link\">дыхание под водой</a>; взрослый - <a href=\"/spell/controlWater\" class=\"link\">власть над водой</a>; древний - <a href=\"/spell/horridWilting\" class=\"link\">жуткое иссушение</a> (3/день); великий змей - <a href=\"/spell/tsunami\" class=\"link\">цунами</a> (3/день).</p>\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Возрастная категория</td>\n                <td>Особые способности</td>\n                <td>УЗ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Змеёныш</td>\n                <td>Невосприимчивость к кислоте, дыхание под водой</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Очень молодой</td>\n                <td><a href=\"/spell/speakWithAnimals\" class=\"link\">Разговор с животными</a> (только рыбы)</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Молодой</td>\n                <td><a href=\"/spell/obscuringMist\" class=\"link\">непроглядный туман</a></td>\n                <td>1</td>\n            </tr>\n            <tr>\n                <td>Юный</td>\n                <td><a href=\"/spell/waterBreathing\" class=\"link\">Дыхание под водой</a></td>\n                <td>3</td>\n            </tr>\n            <tr>\n                <td>Подросток</td>\n                <td>СУ 5/магия, устойчивость к магии</td>\n                <td>5</td>\n            </tr>\n            <tr>\n                <td>Взрослый</td>\n                <td><a href=\"/bestiary/appendix/universalMonsterRules?scroll=frightfulPresence\" class=\"link\">Пугающее присутствие</a>, <a href=\"/spell/controlWater\" class=\"link\">власть над водой</a></td>\n                <td>7</td>\n            </tr>\n            <tr>\n                <td>Зрелый</td>\n                <td>СУ 10/магия</td>\n                <td>9</td>\n            </tr>\n            <tr>\n                <td>Пожилой</td>\n                <td>Опрокидывание</td>\n                <td>11</td>\n            </tr>\n            <tr>\n                <td>Старый</td>\n                <td>СУ 15/магия</td>\n                <td>13</td>\n            </tr>\n            <tr>\n                <td>Древний</td>\n                <td>Иссушающий укус, <a href=\"/spell/horridWilting\" class=\"link\">жуткое иссушение</a></td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Змей</td>\n                <td>СУ 20/магия</td>\n                <td>17</td>\n            </tr>\n            <tr>\n                <td>Великий змей</td>\n                <td>Болезненные удары, <a href=\"/spell/tsunami\" class=\"link\">цунами</a></td>\n                <td>19</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "cr": 3,
+  "exp": 800,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Первобытный Дракон",
+    "alias": "primalDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой Соляной дракон",
+      "alias": "youngbrineDragon"
+    },
+    {
+      "name": "Взрослый Солевой дракон",
+      "alias": "adultBrineDragon"
+    },
+    {
+      "name": "Древний Солевой дракон",
+      "alias": "ancientBrineDragon"
+    }
+  ]
+}

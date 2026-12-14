@@ -1,0 +1,28 @@
+{
+  "alias": "companion",
+  "name": "Компаньон",
+  "engName": "Companion",
+  "equipmentSubType": null,
+  "cost": null,
+  "costSpecial": "5 мм-10 зм",
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Будь то наглая распутница, жиголо, шлюха, эскорт или дорогая красотка, этот человек доступен для искателя приключений, который нуждается в близости. Час отвлечения обычно стоит несколько серебряных монет плюс стоимость комнаты.",
+  "type": {
+    "name": "Жилье И Услуги",
+    "alias": "lodgingAndServices",
+    "description": "Иногда лучшее решение проблемы - нанять того, кто решит ее за тебя. Цены на проживание и услуги указаны в типичном городе или поселке."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

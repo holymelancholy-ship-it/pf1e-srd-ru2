@@ -1,0 +1,36 @@
+{
+  "id": 884,
+  "alias": "giantMosquito",
+  "name": "Гигантский комар",
+  "engName": "Giant mosquito",
+  "cr": 6,
+  "description": "Под яростно бьющимися крыльями этого массивного комара свисает раздутый красный живот.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный средний вредитель.",
+  "names": "Гигантский комар",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1210,
+    1211,
+    1274
+  ]
+}

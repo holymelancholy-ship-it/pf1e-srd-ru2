@@ -1,0 +1,109 @@
+{
+  "alias": "hydraulicPush",
+  "name": "Гидравлический Толчок",
+  "engName": "Hydraulic Push",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы вызываете быстрый поток воды, который опрокидывает и накрывает одно существо или квадрат. Вы можете использовать этот поток воды, как Таран против любого существо или предмета. Ваш МБМ для этого Тарана равен вашему уровню заклинателя плюс ваш модификатор <a href=\"https://pathfinder.family/ability/intelligence\" class=\"link\">Интеллекта</a>, <a href=\"https://pathfinder.family/ability/wisdom\" class=\"link\">Мудрости</a> или <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>, в зависимости от того, что выше. Этот маневр не провоцирует внеочередную атаку. Гидравлический Толчок гасит любые обычные огни на существе, объекте или в одном 5-футовом квадрате, на который оно направлено. Волшебные огни не затронуты.",
+  "shortDescription": "Волна водяного тарана несется на врага.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо или предмет",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "вода",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "water",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "wuXingWater",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

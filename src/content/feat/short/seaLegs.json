@@ -1,0 +1,20 @@
+{
+  "id": 658,
+  "name": "Морская Походка",
+  "alias": "seaLegs",
+  "requirements": "<a href=\"/skill/profession\" class=\"link\">Профессия</a> (матрос) 5 разрядов.",
+  "description": "Получите +2 к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, <a href=\"/skill/climb\" class=\"link\">Лазания</a> и <a href=\"/skill/swim\" class=\"link\">Плавания</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

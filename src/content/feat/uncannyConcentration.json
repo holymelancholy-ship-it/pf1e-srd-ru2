@@ -1,0 +1,32 @@
+{
+  "alias": "uncannyConcentration",
+  "name": "Невероятная Концентрация",
+  "engName": "Uncanny Concentration",
+  "description": "Не делайте проверки концентрации при сильном движении, получите бонус +2 ко всем другим проверкам концентрации",
+  "requirements": "<a href=\"/feat/combatCasting\" class=\"link\">Боевая Магия</a>",
+  "fullDescription": "Вы научились входить в более глубокое состояние при использовании заклинаний, что позволяет вам игнорировать отвлечения, урон, погодные эффекты и даже эффекты других заклинаний.",
+  "prerequisites": "<a href=\"/feat/combatCasting\" class=\"link\">Боевая Магия</a>.",
+  "benefit": "Вам не нужно проверять концентрацию, когда на вас воздействуют энергии или сильное движение или ненастная погода. Вы получаете бонус +2 ко всем другим проверкам концентрации.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

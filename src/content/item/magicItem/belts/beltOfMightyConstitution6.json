@@ -1,0 +1,19 @@
+{
+  "alias": "beltOfMightyConstitution6",
+  "name": "Пояс недюжинной выносливости +6",
+  "engName": "Belt of mighty constitution +6",
+  "slot": {
+    "name": "Пояс",
+    "alias": "belts"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

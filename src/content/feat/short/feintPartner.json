@@ -1,0 +1,24 @@
+{
+  "id": 683,
+  "name": "Партнерский Финт",
+  "alias": "feintPartner",
+  "requirements": "<a href=\"/skill/bluff\" class=\"link\">Блеф</a> 1 ранг.",
+  "description": "Когда союзник успешно выполняет финт, противник теряет бонус <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> против вашей следующей атаки",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

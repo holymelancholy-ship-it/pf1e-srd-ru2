@@ -1,0 +1,20 @@
+{
+  "id": 395,
+  "name": "Аура Бесстрашия",
+  "alias": "fearlessAura",
+  "requirements": "Классовая черта Аура Доблести, УЗ 8",
+  "description": "Аура доблести расширяется и делает союзников невосприимчивыми к эффектам страха",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

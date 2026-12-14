@@ -1,0 +1,20 @@
+{
+  "id": 648,
+  "name": "Мастер Постановочного Оружия",
+  "alias": "performanceWeaponMastery",
+  "requirements": "",
+  "description": "Все оружие, которым вы владеете, действует так, как если бы оно имело качество постановочное",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

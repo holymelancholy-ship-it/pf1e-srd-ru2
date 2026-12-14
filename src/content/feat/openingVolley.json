@@ -1,0 +1,32 @@
+{
+  "alias": "openingVolley",
+  "name": "Начало Залпа",
+  "engName": "Opening Volley",
+  "description": "Успешная дальняя атака дает +4 при следующем броске атаки в ближнем бою",
+  "requirements": "",
+  "fullDescription": "Ваш дальний штурм оставляет вашего противника дезориентированным и уязвимым для вашей рукопашной атаки.",
+  "prerequisites": "",
+  "benefit": "Всякий раз, когда вы наносите урон с помощью дистанционной атаки, вы получаете +4 ситуативный бонус на следующий бросок атаки ближнего боя, который вы делаете против оппонента. Эта атака должна произойти до конца вашего следующего хода.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

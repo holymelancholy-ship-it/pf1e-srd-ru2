@@ -1,0 +1,19 @@
+{
+  "alias": "fogCuttingLenses",
+  "name": "Противотуманные очки",
+  "engName": "FogCutting lenses",
+  "slot": {
+    "name": "Глаза",
+    "alias": "eyes"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

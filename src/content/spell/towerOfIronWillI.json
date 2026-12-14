@@ -1,0 +1,58 @@
+{
+  "alias": "towerOfIronWillI",
+  "name": "Башня стальной воли I",
+  "engName": "Tower of Iron Will I",
+  "castingTime": "1 прерывающее действие",
+  "components": "С",
+  "description": "Вы проецируете крепость ментальной силы, которая блокирует психическую энергию других, наделяя ментальной силой и устойчивостью всех, кто находится в этой области. Все существа внутри области получают УкМ, равную 10 + удвоенный уровень этого заклинания против психической магии и любых воздействующих на разум эффектов. Существа внутри области не получают этой защиты от ваших заклинаний или особых способностей.",
+  "shortDescription": "В качестве прерывающего действия дайте существам в радиусе 10 футов УкМ против экстрасенсорной магии и воздействующих на разум эффектов.",
+  "shortDescriptionComponents": "",
+  "range": "10 футов",
+  "target": null,
+  "area": "эманация радиусом 10 футов, с центром на вас",
+  "effect": null,
+  "duration": "1 раунд",
+  "savingThrow": "нет",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

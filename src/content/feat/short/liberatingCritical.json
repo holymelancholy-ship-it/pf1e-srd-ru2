@@ -1,0 +1,20 @@
+{
+  "id": 829,
+  "name": "Освобождающий критический удар",
+  "alias": "liberatingCritical",
+  "requirements": "БМА +9",
+  "description": "Рассейте воздействующие на разум эффекты критическим ударом.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Техника охотника на вампиров",
+      "alias": "vampireHunterTechnique"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

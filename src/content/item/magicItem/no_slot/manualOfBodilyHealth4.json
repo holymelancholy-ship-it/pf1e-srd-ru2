@@ -1,0 +1,16 @@
+{
+  "alias": "manualOfBodilyHealth4",
+  "name": "Сборник оздоровительных упражнений +4",
+  "engName": "Manual of bodily health +4",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

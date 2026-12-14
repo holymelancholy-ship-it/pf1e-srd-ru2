@@ -1,0 +1,41 @@
+{
+  "id": 1122,
+  "alias": "iramine",
+  "name": "Ирамин",
+  "engName": "Iramine",
+  "cr": 8,
+  "description": "",
+  "exp": 4800,
+  "fullCreatureType": "Женщина, <a href=\"/race/elf\" class=\"link\">эльф</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 1/<a href=\"/class/wizard\" class=\"link\">волшебник</a> (<a href=\"/spell/school/evocation\" class=\"link\">школа разрушения</a>) 5/<a href=\"/class/prestige/eldritchKnight\" class=\"link\">рыцарь-колдун</a> 3. Принципиальный злой средний гуманоид (эльф).",
+  "names": "Ирамин",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "cityOfGoldenDeath",
+    "name": "City of Golden Death",
+    "order": 30,
+    "abbreviation": "CGD"
+  },
+  "childs": null
+}

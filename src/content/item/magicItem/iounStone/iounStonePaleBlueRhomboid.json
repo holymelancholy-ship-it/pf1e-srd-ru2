@@ -1,0 +1,19 @@
+{
+  "alias": "iounStonePaleBlueRhomboid",
+  "name": "Камень иуна, бледно-голубой ромбоид",
+  "engName": "Ioun stone, pale blue rhomboid",
+  "slot": {
+    "name": "Камень Иуна",
+    "alias": "iounStone"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

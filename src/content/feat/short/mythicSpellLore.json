@@ -1,0 +1,20 @@
+{
+  "id": 846,
+  "name": "Знание мифических заклинаний",
+  "alias": "mythicSpellLore",
+  "requirements": "Способность использовать заклинания",
+  "description": "Используйте мифическую силу для мифических версий своих заклинаний.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Мифическая",
+      "alias": "mythic"
+    }
+  ],
+  "book": {
+    "alias": "mythicAdventures",
+    "name": "Mythic Adventures",
+    "order": 100,
+    "abbreviation": "MA"
+  }
+}

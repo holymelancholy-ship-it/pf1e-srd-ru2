@@ -1,0 +1,37 @@
+{
+  "id": 1824,
+  "alias": "androsphinx",
+  "name": "Андросфинкс",
+  "engName": "Androsphinx",
+  "cr": 9,
+  "description": "У этого царственного льва с птичьими крыльями голова человека, одетая в золотые одежды могущественного фараона.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичный добрый крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>",
+  "names": "Андросфинкс",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1242,
+  "alias": "frostDrake",
+  "name": "Морозный Дрейк",
+  "engName": "Frost Drake",
+  "cr": 7,
+  "description": "У этого двуногого дракона тускло-голубая чешуя с оттенком ярко-синего льда. Ледяной туман выходит из его мощных челюстей.",
+  "exp": 3200,
+  "fullCreatureType": "Хаотичный злой крупный дракон (холодный).",
+  "names": "Морозный Дрейк",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

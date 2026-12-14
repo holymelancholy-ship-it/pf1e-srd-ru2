@@ -1,0 +1,17 @@
+{
+  "alias": "determination",
+  "name": "Восстанавливающий",
+  "engName": "Determination",
+  "aura": "Среднее воплощение",
+  "cl": 10,
+  "bonusPrice": null,
+  "moneyPrice": 30000,
+  "description": "Щит или доспехи с этим свойством дают возможность сражаться против, казалось бы, невозможных шансов. Один раз в день, когда владелец достигает 0 или меньше очков жизни, предмет автоматически предоставляет заклинание <a href=\"/spell/breathOfLife\" class=\"link\">Дыхание Жизни</a>.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/breathOfLife\" class=\"link\">Дыхание Жизни</a>",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

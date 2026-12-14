@@ -1,0 +1,19 @@
+{
+  "alias": "maskOfGiantsGreater",
+  "name": "Маска Великанов (великая)",
+  "engName": "Mask of giants (greater)",
+  "slot": {
+    "name": "Голова",
+    "alias": "head"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

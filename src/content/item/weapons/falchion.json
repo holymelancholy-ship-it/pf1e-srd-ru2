@@ -1,0 +1,37 @@
+{
+  "alias": "falchion",
+  "name": "Фальшион",
+  "engName": "Falchion",
+  "type": "Р",
+  "cost": 75,
+  "damageS": "1d6",
+  "damageM": "2d4",
+  "criticalRoll": "18-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 8,
+  "special": null,
+  "description": "Этот меч, который является, по сути, двуручной саблей, имеет волнистое лезвие, которое придает ему остроту и эффективность.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

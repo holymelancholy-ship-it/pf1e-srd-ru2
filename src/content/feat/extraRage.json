@@ -1,0 +1,26 @@
+{
+  "alias": "extraRage",
+  "name": "Длительная ярость",
+  "engName": null,
+  "description": "Еще 6 раундов ярости в день",
+  "requirements": "Классовая особенность ярость",
+  "fullDescription": "Вы можете дольше находиться в ярости.",
+  "prerequisites": "Классовая особенность ярость.",
+  "benefit": "Вы можете применять ярость на 6 раундов в день больше.",
+  "normal": "",
+  "special": "Вы можете брать эту черту несколько раз. Ее эффекты складываются.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

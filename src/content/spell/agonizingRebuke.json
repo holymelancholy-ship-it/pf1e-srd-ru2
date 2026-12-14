@@ -1,0 +1,108 @@
+{
+  "alias": "agonizingRebuke",
+  "name": "Агонизирующий упрек",
+  "engName": "Agonizing Rebuke",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Словом и жестом вы внушаете своей цели предчувствие, что любое нападение на вас вызывает у нее психическое расстройство и боль. Каждый раз, когда цель атакует вас, направляет на вас вредоносное заклинание или иным образом предпринимает действия, которые могут вам навредить, она получает <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов несмертельного урона.",
+  "shortDescription": "Нанесите <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> несмертельного урона атакующему вас.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/уровень",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "фантазм,эмоции,разум,боль",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": [
+    {
+      "name": "Хобгоблин",
+      "alias": "hobgoblin"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

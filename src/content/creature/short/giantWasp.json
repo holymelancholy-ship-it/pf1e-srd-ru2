@@ -1,0 +1,32 @@
+{
+  "id": 635,
+  "alias": "giantWasp",
+  "name": "Гигантская оса",
+  "engName": "Giant wasp",
+  "cr": 3,
+  "description": "Эта оса размером с лошадь покрыта поперечными чёрно-жёлтыми полосами, а её жало размером с меч сочится ядом.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный крупный вредитель.",
+  "names": "Гигантская оса",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

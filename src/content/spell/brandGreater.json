@@ -1,0 +1,68 @@
+{
+  "alias": "brandGreater",
+  "name": "Метка, Высшая",
+  "engName": "Brand, Greater",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, СФ",
+  "description": "Высшая Метка выгравирует на существе несмываемую руну или слово не более 6 символов, нанося <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пункт урона и не может быть удалена, даже временно. Метка может быть размещена на любой открытой части существа, обычно на голове или предплечье. Кроме того, Высшая Метка ярко светит, как факел, когда она находится в пределах 30 футов от видимого символа вашей веры. Пока Метка пылает, получатель Дезориентирован.\nПодобно эффекту <a href=\"/spell/bestowCurse\" class=\"link\">проклятия</a>, Высшая Метка не может быть развеяна, но она может быть удалена любым способом, который устраняет <a href=\"/spell/markOfJustice\" class=\"link\">Метку Справедливости</a>.",
+  "shortDescription": "Создает постоянную метку на целевом существе, которая светится рядом с вашим священным символом.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "постоянное",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

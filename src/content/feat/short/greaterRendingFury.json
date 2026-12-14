@@ -1,0 +1,20 @@
+{
+  "id": 581,
+  "name": "Раздирающий Гнев++",
+  "alias": "greaterRendingFury",
+  "requirements": "<a href=\"/feat/improvedRendingFury\" class=\"link\">Раздирающий Гнев+</a>, <a href=\"/feat/rendingFury\" class=\"link\">Раздирающий Гнев</a>, БМА +12, особая атака <a href=\"/bestiary/appendix/universalMonsterRules\" class=\"link\">Раздирание</a>.",
+  "description": "Когда вы раздираете противника, вы наносите урон кровотечением",
+  "parentFeatId": 580,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

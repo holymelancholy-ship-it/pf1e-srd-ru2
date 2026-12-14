@@ -1,0 +1,32 @@
+{
+  "id": 1064,
+  "alias": "hak",
+  "name": "Хэк",
+  "engName": "Hak",
+  "cr": 0,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": "Аллозавр, верный зверь. Нейтральное среднее животное.",
+  "names": "Хэк",
+  "isUnique": true,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

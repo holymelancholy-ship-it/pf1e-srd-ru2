@@ -1,0 +1,20 @@
+{
+  "id": 610,
+  "name": "Дистанционный Метатель",
+  "alias": "distanceThrower",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13.",
+  "description": "Уменьшите штрафы за метательное оружие на 2",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

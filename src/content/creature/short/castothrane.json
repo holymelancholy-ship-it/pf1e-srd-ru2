@@ -1,0 +1,32 @@
+{
+  "id": 2751,
+  "alias": "castothrane",
+  "name": "Кастотран",
+  "engName": "Castothrane",
+  "cr": 12,
+  "description": "Мужчина, <a href=\"/race/human\" class=\"link\">человек</a>, скелет-боец (Tome of Horrors Complete 734), <a href=\"/class/fighter\" class=\"link\">воин</a> 11 ",
+  "exp": 19200,
+  "fullCreatureType": "Принципиальная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>.",
+  "names": "Кастотран",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

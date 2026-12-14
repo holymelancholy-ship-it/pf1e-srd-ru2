@@ -1,0 +1,24 @@
+{
+  "alias": "fieldPlate",
+  "name": "Полевая броня",
+  "engName": "Field plate",
+  "armorBonus": 7,
+  "maxDexBonus": 1,
+  "armorCheckPenalty": -5,
+  "cost": 1200,
+  "arcaneSpellFailureChance": 35,
+  "speed30": 20,
+  "speed20": 15,
+  "weight": 50,
+  "description": "Эта тяжелая броня аналогична полному латному доспеху, но легче по конструкции, жертвуя частью защиты ради большей гибкости и подвижности.",
+  "type": {
+    "name": "Тяжелая броня",
+    "alias": "heavyArmor"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

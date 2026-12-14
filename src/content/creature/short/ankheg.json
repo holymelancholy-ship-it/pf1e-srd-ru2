@@ -1,0 +1,32 @@
+{
+  "id": 316,
+  "alias": "ankheg",
+  "name": "Анкег",
+  "engName": "Ankheg",
+  "cr": 3,
+  "description": "Это шестиногое чудовище, похожее на жука, клацает жвалами, с которых капает едкая зелёная слюна.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный крупный волшебный зверь.",
+  "names": "Анкег",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

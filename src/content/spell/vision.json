@@ -1,0 +1,77 @@
+{
+  "alias": "vision",
+  "name": "Видение",
+  "engName": "Vision",
+  "castingTime": "1 основное действие",
+  "components": "",
+  "description": "Это заклинание работает так же, как знание легенд, но гораздо быстрее; при этом оно требует от вас большего напряжения. Вы задаетесь вопросом о каком-то существе, месте или предмете, затем творите заклинание. Если существо, предмет или место находится непосредственно рядом с вами, вы получаете какое-то видение, связанное с ним, успешно пройдя проверку УЗ (1d20 + 1 за УЗ; максимум +25) со СЛ 20. Если у вас есть только подробная информация, то сложность проверки равна 25, а видение оказывается менее детальным. Если вы располагаете только слухами, то СЛ равна 30, а сведения оказываются довольно невнятными. По завершении действия заклинания вы становитесь утомленным.",
+  "shortDescription": "Аналог знания легенд, но быстрее.",
+  "shortDescriptionComponents": "Р",
+  "range": "",
+  "target": null,
+  "area": null,
+  "effect": null,
+  "duration": "",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": null,
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

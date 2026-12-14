@@ -1,0 +1,19 @@
+{
+  "alias": "lensOfDetection",
+  "name": "Поисковая лупа",
+  "engName": "Lens of detection",
+  "slot": {
+    "name": "Глаза",
+    "alias": "eyes"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 513,
+  "alias": "boar",
+  "name": "Кабан",
+  "engName": "Boar",
+  "cr": 2,
+  "description": "Маленькие залитые кровью глазки этого агрессивного зверя гневно поблёскивают над полным острых клыков рылом.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Кабан",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    514
+  ]
+}

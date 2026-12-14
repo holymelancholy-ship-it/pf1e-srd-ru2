@@ -1,0 +1,37 @@
+{
+  "alias": "harpoon",
+  "name": "Гарпун",
+  "engName": "Harpoon",
+  "type": "К",
+  "cost": 5,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 16,
+  "special": "захватывающее, см. текст",
+  "description": "Гарпун - копье с крюком, 50 футов или меньше в длине. Если Вы опытны с гарпуном, это - ловящее оружие. Вес гарпуна включает 10 фунтов для веса 50 футов пеньковой веревки. Вес может быть уменьшен при помощи длинны веревки. Если Вы не опытны с гарпуном, рассматриваете его как копье.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

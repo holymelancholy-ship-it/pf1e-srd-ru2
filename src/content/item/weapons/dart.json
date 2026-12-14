@@ -1,0 +1,34 @@
+{
+  "alias": "dart",
+  "name": "Дротик",
+  "engName": "Dart",
+  "type": "К",
+  "cost": 0.5,
+  "damageS": "1d3",
+  "damageM": "1d4",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "20",
+  "misfire": null,
+  "capacity": null,
+  "weight": 0.5,
+  "special": null,
+  "description": "Это метательное оружие больше стрелы и короче копья, с утяжеленным наконечником и меньшей дальностью, чем у копья. Большинство дротиков представляют собой деревянные древки с толстым металлическим наконечником.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

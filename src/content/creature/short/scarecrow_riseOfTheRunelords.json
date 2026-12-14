@@ -1,0 +1,32 @@
+{
+  "id": 814,
+  "alias": "scarecrow_riseOfTheRunelords",
+  "name": "Пугало",
+  "engName": "Scarecrow",
+  "cr": 7,
+  "description": "",
+  "exp": 3200,
+  "fullCreatureType": "Пробуждённый <a href=\"/bestiary/beast/fleshGolem\" class=\"link\">мясной голем</a>. Хаотичная злая крупная конструкция.",
+  "names": "Пугало",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 507,
+  "name": "Обман С Сетью",
+  "alias": "netTrickery",
+  "requirements": "<a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение С Экзотическим Оружием</a> (сеть), <a href=\"/feat/netAdept\" class=\"link\">Адепт Сети</a>, <a href=\"/feat/netManeuvering\" class=\"link\">Маневры С Сетью</a>, БМА +6.",
+  "description": "Можете использовать сеть, чтобы ослепить вашего оппонента",
+  "parentFeatId": 506,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1861,
+  "alias": "coldRider",
+  "name": "Хладный всадник",
+  "engName": "Cold rider",
+  "cr": 8,
+  "description": "Шлем этой гуманоидной фигуры в ледяных доспехах венчают зазубренные закрученные рога из тёмно-синего льда.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=cold\" class=\"link\">холодный</a>)",
+  "names": "Хладный всадник",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

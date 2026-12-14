@@ -1,0 +1,34 @@
+{
+  "id": 2683,
+  "alias": "nosferatu",
+  "name": "Носферату",
+  "engName": "Nosferatu",
+  "cr": 10,
+  "description": "У этого мрачно одетого, измождённого человек с пожелтевшими крысиными клыками и оборванными когтистыми пальцами звериный вид.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (изменённый гуманоид, человек).",
+  "names": "Носферату",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

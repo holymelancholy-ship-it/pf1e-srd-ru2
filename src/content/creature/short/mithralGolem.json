@@ -1,0 +1,32 @@
+{
+  "id": 1536,
+  "alias": "mithralGolem",
+  "name": "Мифраловый голем",
+  "engName": "Mithral golem",
+  "cr": 16,
+  "description": "Эта огромная гуманоидная конструкция, сделанная из полированного серебристого металла, движется с поразительной грацией и скоростью.",
+  "exp": 76800,
+  "fullCreatureType": "Нейтральная огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Мифраловый голем",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

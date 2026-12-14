@@ -1,0 +1,37 @@
+{
+  "alias": "kusarigama",
+  "name": "Кусиригама",
+  "engName": "Kusarigama",
+  "type": "Р или Д",
+  "cost": 12,
+  "damageS": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a>/<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>/<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": "двустороннее, захватывающее, монашеское, длинное, сбивающее",
+  "description": "Это оружие имеет одиночную каму или серп, удерживаемую в левой руке, прикрепленную 10 футовой крошечной цепью к утяжеленному металлическому шару. Серп может использоваться для сбивания с ног, атак, ударов и блоков, в то время как шар вращается на высокой скорости и затем врезается в противника, или используется для запутывания меча или копья противника, позволяя владельцу затем атаковать с помощью серпа. В руках существа среднего размера кусиригама концом с серпом наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов режущего урона, а шар наносит <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> пункта дробящего урона.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

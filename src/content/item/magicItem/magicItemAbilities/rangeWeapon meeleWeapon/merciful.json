@@ -1,0 +1,17 @@
+{
+  "alias": "merciful",
+  "name": "Милосердное",
+  "engName": "Merciful",
+  "aura": "Слабое воплощение",
+  "cl": 5,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Это оружие наносит дополнительные <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона, и весь урон от него является несмертельным. Оружие может по волшебному слову отключать это свойство (нанося после этого смертельный урон, но без дополнительных <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>), пока второе волшебное слово не включит его вновь.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/cureLightWounds\" class=\"link\">исцеление легких ранений</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

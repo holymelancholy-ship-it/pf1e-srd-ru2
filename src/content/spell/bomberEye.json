@@ -1,0 +1,63 @@
+{
+  "alias": "bomberEye",
+  "name": "Взгляд бомбометателя",
+  "engName": "Bomber's Eye",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Этот экстракт позволяет вам метать оружие дальше и прицельнее. Пока экстракт действует, он увеличивает дистанцию любого метательного оружия на 10 футов. Кроме того, вы получаете бонус +1 (интуитивный) к проверкам атаки метательным оружием.",
+  "shortDescription": "Увеличивает дальность метательного оружия; +1 к атаке.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

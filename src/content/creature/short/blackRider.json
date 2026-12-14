@@ -1,0 +1,32 @@
+{
+  "id": 890,
+  "alias": "blackRider",
+  "name": "Чёрный всадник",
+  "engName": "Black rider",
+  "cr": 13,
+  "description": "Человек с закрученными бараньими рогами сидит верхом на фыркающем бьющим копытами черном боевом коне, сжимая темное, повидавшее битвы копье.",
+  "exp": 25600,
+  "fullCreatureType": "Принципиальная нейтральная средняя фея.",
+  "names": "Чёрный всадник",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": null
+}

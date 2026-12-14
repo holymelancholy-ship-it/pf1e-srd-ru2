@@ -1,0 +1,20 @@
+{
+  "id": 539,
+  "name": "Ответный Удар Журавля",
+  "alias": "craneRiposte",
+  "requirements": "<a href=\"/feat/craneStyle\" class=\"link\">Стиль Журавля</a>, <a href=\"/feat/craneWing\" class=\"link\">Крылья Журавля</a>, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +8 или <a href=\"/class/monk\" class=\"link\">монах</a> 7-го уровня.",
+  "description": "Когда вы избегаете атаки из-за черты <a href=\"/feat/craneWing\" class=\"link\">Крылья Журавля</a>, вы можете совершить внеочередную атаку",
+  "parentFeatId": 538,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

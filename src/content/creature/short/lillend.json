@@ -1,0 +1,41 @@
+{
+  "id": 305,
+  "alias": "lillend",
+  "name": "Лилленд",
+  "engName": "Lillend",
+  "cr": 7,
+  "description": "Это создание имеет вид соблазнительной крылатой эльфийки со змеиным хвостом вместо ног.",
+  "exp": 3200,
+  "fullCreatureType": "Хаотичное доброе крупное потустороннее существо (азата, добрый, хаотичный, экстрапланарный).",
+  "names": "Лилленд",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

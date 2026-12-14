@@ -1,0 +1,63 @@
+{
+  "alias": "thunderingDrums",
+  "name": "Громовые Барабаны",
+  "engName": "Thundering Drums",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы ударяете землю перед собой, наполняя область перед вами громом грохочущих барабанов. Любое существо в этой области получает <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> пунктов звукового урона за уровень заклинателя (максимум <a href=\"/dice?notation=5d8&roll\" class=\"link\">5d8</a>) и подвержено сотрясению. Успешное испытание Стойкости вдвое уменьшает урон и сводит на нет вероятность быть сбитым с ног.",
+  "shortDescription": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> урона/1 УЗ и сбит с ног.",
+  "shortDescriptionComponents": "",
+  "range": "15 футов",
+  "target": "",
+  "area": "конусообразный взрыв",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкость частично;",
+  "spellResistance": 1,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

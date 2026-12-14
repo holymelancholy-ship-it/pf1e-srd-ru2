@@ -1,0 +1,16 @@
+{
+  "alias": "stoneOfWeight",
+  "name": "Тяжелый камень",
+  "engName": "Stone of weight",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

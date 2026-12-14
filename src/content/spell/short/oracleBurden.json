@@ -1,0 +1,29 @@
+{
+  "name": "Бремя Оракула",
+  "alias": "oracleBurden",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Цель подвержена негативным эффектам проклятия оракула.",
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

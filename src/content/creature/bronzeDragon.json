@@ -1,0 +1,156 @@
+{
+  "id": 418,
+  "isUnique": false,
+  "alias": "bronzeDragon",
+  "name": "Бронзовый дракон",
+  "engName": "Bronze dragon",
+  "description": "Этот стройный дракон покрыт тусклой металлической чешуёй, переливающейся цветом от бронзового до синего в крапинку.",
+  "names": "Бронзовый дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Принципиальный добрый дракон (водяной).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 5; <b>Размер:</b> небольшой; <b>КЗ</b> <a href=\"/dice?notation=6d12&roll\" class=\"link\">6d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 40 футов, плавание 60 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +5;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> линия, <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона электричеством.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 13, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 14, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 14, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 15, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 14.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Вода.</p>\n<p class=\"indent\"><b>Климат:</b> Умеренный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> побережья с умеренным климатом.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Водоворот (Экс):</b> по достижении древнего возраста бронзовый дракон может в качестве основного действия создать водоворот, аналогичный способности <a href=\"/bestiary/beast/waterElementalElder\" class=\"link\">древнего элементаля воды</a>. Дракон может поддерживать водоворот на протяжении 1 раунда за возрастную категорию.</p>\n<p class=\"indent\"><b>Дыхание под водой (Экс):</b> бронзовый дракон может дышать под водой сколь угодно долго и может использовать губительное дыхание, заклинания и прочие способности, находясь под водой.</p>\n<p class=\"indent\"><b>Отторгающее дыхание (Св):</b> вместо линии электричества бронзовый дракон может выдохнуть конус отторгающего газа. Цели проходят испытание Воли и при провале должны удаляться от дракона на протяжении <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов плюс 1 раунд за возрастную категорию, не совершая иных действий. Это эффект принуждения, воздействующий на разум.</p>\n<p class=\"indent\"><b>Повелитель волн (Св):</b> по достижении юного возраста бронзовый дракон может повелевать водой, удваивая обычную скорость плавания для себя, всех существ и кораблей в радиусе 50 футов. Длительность действия этой способности - до 10 минут в день за возрастную категорию.</p>\n<p class=\"indent\"><b>Приливная волна (Св):</b> по достижении возраста великого змея бронзовый дракон может раз в день в качестве основного действия обрушить на врагов массу воды. Эта способность охватывает побережье длиной 120 футов и действует на всех существ, находящихся в пределах 40 футов от кромки воды, - действие этой способности аналогично лавине, как если бы все существа были в её центральной зоне. Успешно пройденное испытание Реакции уменьшает получаемый урон вдвое (СЛ такая же, как у губительного дыхания этого дракона). Существа, провалившие испытание, получают полный урон, и в следующем после обрушения волны раунде их уносит на 60 футов от берега и погружает на 20 футов под воду.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Пс):</b> бронзовый дракон получает следующие псевдозаклинания, которые может неограниченно использовать по достижении указанного возраста: очень молодой - <a href=\"/spell/speakWithAnimals\" class=\"link\">разговор с животными</a>; юный - <a href=\"/spell/createFoodAndWater\" class=\"link\">создание еды и питья</a>; взрослый - <a href=\"/spell/fogCloud\" class=\"link\">облако тумана</a>; пожилой - <a href=\"/spell/detectThoughts\" class=\"link\">чтение мыслей</a>; древний - <a href=\"/spell/controlWater\" class=\"link\">власть над водой</a>; великий змей - <a href=\"/spell/controlWeather\" class=\"link\">управление погодой</a>.</p>\n<p class=\"indent\"><b>Смена формы (Св):</b> по достижении молодого возраста бронзовый дракон 3 раза в день может менять свою форму аналогично заклинанию <a href=\"/spell/polymorph\" class=\"link\">полиморф</a>, принимая облик любого животного или гуманоида.</p>\n<p class=\"indent\"><b>Электрическая аура (Св):</b> пожилого бронзового дракона окружает электрическая аура. Существа в пределах 5 футов получают <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона электричеством в начале хода дракона. Аура древнего дракона увеличивается в радиусе до 10 футов, а аура великого змея наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона. Бронзовый дракон может приостановить действие ауры в любой момент.</p>\n<div class=\"tableBlock\"><table class=\"commonTable\"><thead><tr><td>Возрастная категория</td><td>Особые способности</td><td>УЗ</td></tr></thead><tbody><tr><td>Змеёныш</td><td>Водяной подтип, дыхание под водой, невосприимчивость к электричеству, отторгающее дыхание</td><td>-</td></tr><tr><td>Очень молодой</td><td><a href=\"/spell/speakWithAnimals\" class=\"link\">Разговор с животными</a></td><td>-</td></tr><tr><td>Молодой</td><td>Смена формы</td><td>1</td></tr><tr><td>Юный</td><td>Повелитель волн, <a href=\"/spell/createFoodAndWater\" class=\"link\">создание еды и питья</a></td><td>3</td></tr><tr><td>Подросток</td><td>СУ 5/магия, устойчивость к магии</td><td>5</td></tr><tr><td>Взрослый</td><td>Пугающее присутствие, <a href=\"/spell/fogCloud\" class=\"link\">облако тумана</a></td><td>7</td></tr><tr><td>Зрелый</td><td>СУ 10/магия</td><td>9</td></tr><tr><td>Пожилой</td><td><a href=\"/spell/detectThoughts\" class=\"link\">Чтение мыслей</a>, электрическая аура</td><td>11</td></tr><tr><td>Старый</td><td>СУ 15/магия</td><td>13</td></tr><tr><td>Древний</td><td><a href=\"/spell/controlWater\" class=\"link\">Власть над водой</a>, водоворот</td><td>15</td></tr><tr><td>Змей</td><td>СУ 20/магия</td><td>17</td></tr><tr><td>Великий змей</td><td>Приливная волна, <a href=\"/spell/controlWeather\" class=\"link\">управление погодой</a></td><td>19</td></tr></tbody></table></div>",
+  "cr": 5,
+  "exp": 1600,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Металлический Дракон",
+    "alias": "metallicDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой бронзовый дракон",
+      "alias": "bronzeDragonYoung"
+    },
+    {
+      "name": "Взрослый бронзовый дракон",
+      "alias": "bronzeDragonAdult"
+    },
+    {
+      "name": "Древний бронзовый дракон",
+      "alias": "bronzeDragonAncient"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 409,
+  "name": "Ци Стойка",
+  "alias": "kiStand",
+  "requirements": "Запас энергии ци",
+  "description": "Встаньте быстрым действием и потратьте 1 очко ци, чтобы при этом не спровоцировать внеочередную атаку",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

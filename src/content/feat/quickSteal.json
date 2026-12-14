@@ -1,0 +1,32 @@
+{
+  "alias": "quickSteal",
+  "name": "Быстрая Кража",
+  "engName": "Quick Steal",
+  "description": "Можете украсть вместо одной из ваших рукопашных атак",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedSteal\" class=\"link\">Кража+</a>, БМА +6.",
+  "fullDescription": "Вы освобождаете противников от их вещей, даже когда наносите удары.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedSteal\" class=\"link\">Кража+</a>, БМА +6.",
+  "benefit": "В свой ход вы можете использовать один боевой маневр Кража вместо одной из ваших рукопашных атак. Вы должны выбрать рукопашную атаку с самым высоким базовым бонусом атаки, чтобы совершить боевой маневр Кража.",
+  "normal": "Боевой маневр Кража - основное действие.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

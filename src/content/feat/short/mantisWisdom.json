@@ -1,0 +1,20 @@
+{
+  "id": 523,
+  "name": "Мудрость Богомола",
+  "alias": "mantisWisdom",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/mantisStyle\" class=\"link\">Стиль Богомола</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/heal\" class=\"link\">Лечение</a> 6 рангов.",
+  "description": "Считайте половину своих уровней не-<a href=\"/class/monk\" class=\"link\">монаха</a> уровнями <a href=\"/class/monk\" class=\"link\">монаха</a> для эффектов <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a>.",
+  "parentFeatId": 522,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

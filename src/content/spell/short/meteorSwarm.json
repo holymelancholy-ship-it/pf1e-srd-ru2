@@ -1,0 +1,63 @@
+{
+  "name": "Метеориты",
+  "alias": "meteorSwarm",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Призывает четыре сферы, наносящие по 6d6 урона огнем.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "fire",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "wuXingFire",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 9
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 9
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 9
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

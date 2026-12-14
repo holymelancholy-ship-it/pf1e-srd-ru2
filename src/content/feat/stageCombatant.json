@@ -1,0 +1,32 @@
+{
+  "alias": "stageCombatant",
+  "name": "Сценический Боец",
+  "engName": "Stage Combatant",
+  "description": "Без штрафа наносите несмертельный урон",
+  "requirements": "<a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, БМА +5",
+  "fullDescription": "Вы мастер сценических и нелетальных боев.",
+  "prerequisites": "<a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, БМА +5",
+  "benefit": "Когда вы совершаете атаку оружием, в котором есть <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, вы не получаете штрафа за бросок атаки, когда пытаетесь совершить атаку, которая не наносит никакого урона или несмертельный урон.",
+  "normal": "При совершении атак, которые не наносят урон или несмертельный урон, вы получаете штраф -4 к броскам атаки.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

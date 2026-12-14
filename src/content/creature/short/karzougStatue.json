@@ -1,0 +1,32 @@
+{
+  "id": 1037,
+  "alias": "karzougStatue",
+  "name": "Статуя Карзуга",
+  "engName": "Karzoug statue",
+  "cr": 16,
+  "description": "",
+  "exp": 76800,
+  "fullCreatureType": "Особый <a href=\"/bestiary/beast/stoneGolem\" class=\"link\">каменный голем</a>. Нейтральная огромная конструкция.",
+  "names": "Статуя Карзуга",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

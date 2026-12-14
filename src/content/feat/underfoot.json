@@ -1,0 +1,32 @@
+{
+  "alias": "underfoot",
+  "name": "Между Ног",
+  "engName": "Underfoot",
+  "description": "+4 к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, чтобы пройти мимо более крупных противников",
+  "requirements": "<a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, размер небольшой или меньше",
+  "fullDescription": "Вы можете проскользнуть под врага и вокруг ваших больших противников.",
+  "prerequisites": "<a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, размер небольшой или меньше.",
+  "benefit": "Вы получаете бонус +4 к уклонению с помощью проверок <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, чтобы пройти мимо противников, не провоцируя внеочередных атак, если они больше, чем вы. Кроме того, вы получаете бонус уклонения +2 к классу брони против внеочередных атак, возникающих при выходе из опасной зоны более крупного противника (это суммируется с бонусом +4, предоставленным <a href=\"/feat/mobility\" class=\"link\">Подвижностью</a>, для общего бонуса +6).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

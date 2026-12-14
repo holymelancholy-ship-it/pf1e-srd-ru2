@@ -1,0 +1,20 @@
+{
+  "id": 214,
+  "name": "Космополит",
+  "alias": "cosmopolitan",
+  "requirements": "-",
+  "description": "Читайте и говорите на двух дополнительных языках",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

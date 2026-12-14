@@ -1,0 +1,32 @@
+{
+  "id": 1662,
+  "alias": "dimetrodon",
+  "name": "Диметродон",
+  "engName": "Dimetrodon",
+  "cr": 3,
+  "description": "Массивный парус на спине этого приземистого рептильного существа изгибается и дергается, когда зверь идёт вперёд.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Диметродон",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

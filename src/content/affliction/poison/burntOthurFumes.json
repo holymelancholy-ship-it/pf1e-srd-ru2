@@ -1,0 +1,31 @@
+{
+  "alias": "burntOthurFumes",
+  "name": "Дым офура",
+  "engName": "Burnt othur fumes",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 18",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": null,
+  "initialEffect": "потеря 1 пункта <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>",
+  "secondaryEffect": "1d3 урона <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>",
+  "cure": "2 испытания подряд",
+  "cost": 2100,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Дыхание",
+      "alias": "inhaled"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 278,
+  "name": "Долгое Эхо",
+  "alias": "lingeringPerformance",
+  "requirements": "Классовая способность Выступление Барда",
+  "description": "Выступление Барда продолжается 2 раунда после прекращения выступления",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

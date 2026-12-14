@@ -1,0 +1,35 @@
+{
+  "id": 1429,
+  "alias": "merrow",
+  "name": "Мерроу",
+  "engName": "Merrow",
+  "cr": null,
+  "description": "У этого великана бледно-зелёная чешуйчатая кожа и большие перепончатые руки и ноги. По бокам шеи расположены жабры.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Мерроу",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1430,
+    1431
+  ]
+}

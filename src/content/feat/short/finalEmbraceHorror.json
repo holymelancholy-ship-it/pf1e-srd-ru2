@@ -1,0 +1,20 @@
+{
+  "id": 646,
+  "name": "Ужас Последнего Объятия",
+  "alias": "finalEmbraceHorror",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/ability/intelligence\" class=\"link\">Инт</a> 3; <a href=\"/bestiary/beast/naga\" class=\"link\">нага</a>, змеелюд или существа, которые имеют специальную атаку сдавливание; <a href=\"/feat/finalEmbrace\" class=\"link\">Последнее Объятие</a>; БМА +6.",
+  "description": "Существа, которые получают от вас урон от сжатия, также потрясены",
+  "parentFeatId": 645,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

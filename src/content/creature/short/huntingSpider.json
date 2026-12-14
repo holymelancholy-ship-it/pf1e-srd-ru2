@@ -1,0 +1,32 @@
+{
+  "id": 642,
+  "alias": "huntingSpider",
+  "name": "Паук-скакун",
+  "engName": "Hunting spider",
+  "cr": 1,
+  "description": "Из глубин воронкообразной паутины бесшумно выползает паук размером с человека.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный средний вредитель.",
+  "names": "Паук-скакун",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2592,
+  "alias": "kandamereus",
+  "name": "Кандамерей",
+  "engName": "Kandamereus",
+  "cr": 14,
+  "description": "Мужчина, <a href=\"/bestiary/beast/mummy\" class=\"link\">мумия</a>, <a href=\"/class/cleric\" class=\"link\">жрец</a> <a href=\"/god?menu=type_other&scroll=groetus\" class=\"link\">Гротуса</a> 11.",
+  "exp": 38400,
+  "fullCreatureType": "Хаотичная злая <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>.",
+  "names": "Кандамерей",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  },
+  "childs": null
+}

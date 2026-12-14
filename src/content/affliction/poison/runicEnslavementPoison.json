@@ -1,0 +1,31 @@
+{
+  "alias": "runicEnslavementPoison",
+  "name": "Яд рунного порабощения",
+  "engName": "Runic enslavement poison",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 20",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "замешательство на 1 раунд и потеря 1d4 <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> (если из-за этого <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> <a href=\"/bestiary/beast/giant\" class=\"link\">великана</a> снизится до 0, он немедденно превращается в рунного раба)",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "3 испытания подряд",
+  "cost": 10000,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

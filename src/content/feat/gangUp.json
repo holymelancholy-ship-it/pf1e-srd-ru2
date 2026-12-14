@@ -1,0 +1,32 @@
+{
+  "alias": "gangUp",
+  "name": "В Банде",
+  "engName": "Gang up",
+  "description": "Фланкируйте противника, если к нему примыкают как минимум два союзника",
+  "requirements": "<a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>",
+  "fullDescription": "Вы искусны в бою с превышающим числом врагов.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>.",
+  "benefit": "Считается, что вы фланкируете противника, если хотя бы два ваших союзника угрожают этому противнику, независимо от вашего фактического положения.",
+  "normal": "Вы должны быть расположены напротив союзника, чтобы фланкировать противника.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

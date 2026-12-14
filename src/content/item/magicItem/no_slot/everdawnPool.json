@@ -1,0 +1,16 @@
+{
+  "alias": "everdawnPool",
+  "name": "Бассейн вечного рассвета",
+  "engName": "Everdawn Pool",
+  "slot": null,
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  }
+}

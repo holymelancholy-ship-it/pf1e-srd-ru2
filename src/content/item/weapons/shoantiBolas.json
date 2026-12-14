@@ -1,0 +1,34 @@
+{
+  "alias": "shoantiBolas",
+  "name": "Шоантийские болас",
+  "engName": "Shoanti bolas",
+  "type": "Д и К",
+  "cost": 15,
+  "damageS": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "damageM": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": "сбивающее",
+  "description": "Эти болас действуют как обычные, но наносят смертельный урон вместо несмертельного",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "childs": null
+}

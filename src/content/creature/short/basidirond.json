@@ -1,0 +1,32 @@
+{
+  "id": 322,
+  "alias": "basidirond",
+  "name": "Базидиронд",
+  "engName": "Basidirond",
+  "cr": 5,
+  "description": "Организм этого странного растения состоит из четырёх напоминающих паучьи лапы побегов, длинных жгутиков зелёного цвета и колоколовидной шляпки, заполненной спорами.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное среднее растение.",
+  "names": "Базидиронд",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

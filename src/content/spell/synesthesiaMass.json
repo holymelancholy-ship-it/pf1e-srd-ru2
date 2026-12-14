@@ -1,0 +1,57 @@
+{
+  "alias": "synesthesiaMass",
+  "name": "Синестезия, массовая",
+  "engName": "Synesthesia, Mass",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание действует как <a href=\"/spell/synesthesia\" class=\"link\">синестезия</a>, за исключением указанного выше.",
+  "shortDescription": "Несколько существ двигаются с половинной скоростью, получают штрафы и испытывают проблемы с произнесением заклинаний.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно или более живых существ, все в пределах 30 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/уровень",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "фантазм,разум",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

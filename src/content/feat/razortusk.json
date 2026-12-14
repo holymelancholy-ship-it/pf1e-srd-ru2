@@ -1,0 +1,32 @@
+{
+  "alias": "razortusk",
+  "name": "Бритвозуб",
+  "engName": "Razortusk",
+  "description": "Получите атаку укусом",
+  "requirements": "<a href=\"/race/halfOrc\" class=\"link\">Полуорк</a>",
+  "fullDescription": "Ваши мощные челюсти и стальные зубы достаточно смертоносны, чтобы атаковать укусом.",
+  "prerequisites": "<a href=\"/race/halfOrc\" class=\"link\">Полуорк</a>.",
+  "benefit": "Вы можете атаковать укусом, нанося <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов урона, плюс ваш модификатор <a href=\"/ability/strength\" class=\"link\">Силы</a>. Вы считаете себя опытным в этой атаке и можете применять черты или эффекты, соответствующие естественным атакам. Если этот укус используется как часть действия полной атаки, он считается вторичной атакой и совершается при полном БМА -5 и добавляет половину модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> к урону.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

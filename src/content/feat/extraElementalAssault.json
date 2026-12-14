@@ -1,0 +1,26 @@
+{
+  "alias": "extraElementalAssault",
+  "name": "Дополнительная стихийная атака",
+  "engName": "Extra Elemental Assault",
+  "description": "Стихийная атака длится ещё 2 раунда в день.",
+  "requirements": "<a href=\"/race/suli\" class=\"link\">Сули</a>",
+  "fullDescription": "Вы открыли бо&#x301;льшую силу стихий.",
+  "prerequisites": "<a href=\"/race/suli\" class=\"link\">Сули</a>",
+  "benefit": "Ваша способность стихийная атака длится ещё 2 раунда в день.",
+  "normal": "",
+  "special": "Вы можете брать эту черту несколько раз. Её эффекты складываются.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 0,
+    "abbreviation": "ARG"
+  },
+  "helpers": null
+}

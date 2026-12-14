@@ -1,0 +1,32 @@
+{
+  "alias": "ironcladLogic",
+  "name": "Железная логика",
+  "engName": "Ironclad Logic",
+  "description": "Получите бонус +4 на проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и используйте <a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> в словесных дуэлях.",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> 19, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> 3 пункта",
+  "fullDescription": "Вы апеллируете к здравым рассуждениям и фактам, а не к эмоциям, когда пытаетесь повлиять на других.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> 19, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> 3 пункта.",
+  "benefit": "Вы получаете бонус +4 на проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> всякий раз, когда добавляете модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>. Если у вас минимум 10 пунктов в <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и значение <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> 27 или выше, этот бонус увеличивается до +8. Этот бонус не складывается с бонусом от <a href=\"/feat/skillFocus\" class=\"link\">Эксперта</a> (<a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a>), но сама черта считается <a href=\"/feat/skillFocus\" class=\"link\">Экспертом</a> (<a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a>) для выполнения требований черт и других элементов правил. В словесных дуэлях при использовании тактики, которой назначили основанный на <a href=\"/ability/intelligence\" class=\"link\">Интеллекте</a> навык, вы можете добавить модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> вместо модификатора <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> на проверку соответствующего навыка.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 0,
+    "abbreviation": "UI"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 937,
+  "alias": "yap",
+  "name": "Яп",
+  "engName": "Yap",
+  "cr": 4,
+  "description": "",
+  "exp": 1200,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/pixie\" class=\"link\">пикси</a>. Нейтральная добрая небольшая фея.",
+  "names": "Яп",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

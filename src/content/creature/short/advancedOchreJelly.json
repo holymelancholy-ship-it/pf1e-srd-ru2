@@ -1,0 +1,32 @@
+{
+  "id": 950,
+  "alias": "advancedOchreJelly",
+  "name": "Усиленное бурое желе",
+  "engName": "Advanced ochre jelly",
+  "cr": 6,
+  "description": "",
+  "exp": 2400,
+  "fullCreatureType": "Особое <a href=\"/bestiary/beast/ochreJelly\" class=\"link\">бурое желе</a>. Нейтральная крупная жижа.",
+  "names": "Усиленное бурое желе",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

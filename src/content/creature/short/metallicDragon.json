@@ -1,0 +1,32 @@
+{
+  "id": 1367,
+  "alias": "metallicDragon",
+  "name": "Металлический Дракон",
+  "engName": "Metallic Dragon",
+  "cr": null,
+  "description": "Металлические драконы в основном добрые и зачастую становятся защитниками земель, в которых обитают.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Металлический Дракон",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    418,
+    422,
+    426,
+    430,
+    434
+  ]
+}

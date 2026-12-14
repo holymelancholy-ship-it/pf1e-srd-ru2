@@ -1,0 +1,156 @@
+{
+  "id": 1377,
+  "isUnique": null,
+  "alias": "crystalDragon",
+  "name": "Кристаллический дракон",
+  "engName": "Crystal dragon",
+  "description": "У этого ярко сверкающего дракона чешуя, зубы и когти из разноцветных кристаллов, а крылья представляют собой листы гибкого стекла.",
+  "names": "Кристаллический дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Хаотичный добрый <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 2; <b>Размер:</b> маленький; <b>КЗ</b> <a href=\"/dice?notation=3d12&roll\" class=\"link\">3d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 60 футов, рытьё 30 футов, лазание 30 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +2;</p>\n<p class=\"indent\"><b><a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">Губительное дыхание</a>:</b> конус, <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> урона звуком.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 9, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 16, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 10, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 11, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 16.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Подземелье.</p>\n<p class=\"indent\"><b>Климат:</b> Экстрапланарный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любые подземелья (План Земли).</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Острая бритва (Razor Sharp) (Пс):</b> Все естественные атаки кристаллического дракона наносят режущий урон.</p>\n<p class=\"indent\"><b>Отражение луча (Ray Reflection) (Экс):</b> чешуя древнего кристаллического дракона отражает заклинания-лучи обратно в источник луча, если луч не может преодолеть устойчивость к магии дракона.</p>\n<p class=\"indent\"><b>Сверкающая аура (Scintillating Aura) (Св):</b> по достижении возраста великого змея кристаллический дракон излучает ауру мерцающего света своей украшенной драгоценными камнями чешуёй в радиусе 60 футов. Все в этой области должны проходить испытание Воли каждый раунд, чтобы не оказаться в <a href=\"/conditions?scroll=stunned\" class=\"link\">шоке</a> (если у жертвы 15 или меньше КЗ) или в <a href=\"/conditions?scroll=confused\" class=\"link\">замешательстве</a> (если у жертвы больше 15 КЗ) в течение 1 раунда. СЛ испытания равна СЛ испытания <a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">губительного дыхания</a> дракона. Это эффект, влияющий на разум. Дракон может активировать или подавить эту ауру свободным действием.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Spell-Like Abilities) (Пс):</b> кристаллический дракон получает следующие псевдозаклинания, которые может неограниченно использовать (если не указано иное) по достижении указанной возрастной категории: очень молодой - <a href=\"/spell/colorSpray\" class=\"link\">цветные брызги</a>; юный - <a href=\"/spell/glitterdust\" class=\"link\">блестки</a>; взрослый - <a href=\"/spell/rainbowPattern\" class=\"link\">радужный узор</a>; пожилой - <a href=\"/spell/stoneToFlesh\" class=\"link\">превращение камня в плоть</a> (3 раза в день); древний - <a href=\"/spell/prismaticSpray\" class=\"link\">радужные брызги</a> (3 раза в день); великий змей - <a href=\"/spell/imprisonment\" class=\"link\">заключение</a> (1/день).</p>\n<p class=\"indent\"><b>Виброчувствительность (Tremorsense) (Экс):</b> кристаллические драконы не получают <a href=\"/bestiary/appendix/universalMonsterRules?scroll=tremorsense\" class=\"link\">виброчувствительность</a> до достижения молодого возраста (30 футов), улучшаясь у взрослых (60 футов) и пожилых (120 футов).</p>\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Возрастная категория</td>\n                <td>Особые способности</td>\n                <td>УЗ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Змеёныш</td>\n                <td>Невосприимчивость к звуку, острая бритва</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Очень молодой</td>\n                <td><a href=\"/spell/colorSpray\" class=\"link\">Цветные брызги</a></td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Молодой</td>\n                <td>Виброчувствительность</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Юный</td>\n                <td><a href=\"/spell/glitterdust\" class=\"link\">Блестки</a></td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Подросток</td>\n                <td>СУ 5/магия, устойчивость к магии</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Взрослый</td>\n                <td><a href=\"/bestiary/appendix/universalMonsterRules?scroll=frightfulPresence\" class=\"link\">Пугающее присутствие</a>, <a href=\"/spell/rainbowPattern\" class=\"link\">радужный узор</a></td>\n                <td>1</td>\n            </tr>\n            <tr>\n                <td>Зрелый</td>\n                <td>СУ 10/магия</td>\n                <td>3</td>\n            </tr>\n            <tr>\n                <td>Пожилой</td>\n                <td><a href=\"/spell/stoneToFlesh\" class=\"link\">Превращение камня в плоть</a></td>\n                <td>5</td>\n            </tr>\n            <tr>\n                <td>Старый</td>\n                <td>СУ 15/магия</td>\n                <td>7</td>\n            </tr>\n            <tr>\n                <td>Древний</td>\n                <td>Отражение луча, <a href=\"/spell/prismaticSpray\" class=\"link\">радужные брызги</a></td>\n                <td>9</td>\n            </tr>\n            <tr>\n                <td>Змей</td>\n                <td>СУ 20/магия</td>\n                <td>11</td>\n            </tr>\n            <tr>\n                <td>Великий змей</td>\n                <td><a href=\"/spell/imprisonment\" class=\"link\">Заключение</a>, сверкающая аура</td>\n                <td>13</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "cr": 2,
+  "exp": 600,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Первобытный Дракон",
+    "alias": "primalDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой Кристаллический дракон",
+      "alias": "youngCrystalDragon"
+    },
+    {
+      "name": "Взрослый Кристаллический дракон",
+      "alias": "adultCrystalDragon"
+    },
+    {
+      "name": "Древний Кристаллический дракон",
+      "alias": "ancientCrystalDragon"
+    }
+  ]
+}

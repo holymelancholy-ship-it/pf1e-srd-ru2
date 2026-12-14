@@ -1,0 +1,19 @@
+{
+  "alias": "darkwoodBuckler",
+  "name": "Баклер из сумеречного дерева",
+  "engName": "Darkwood buckler",
+  "slot": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "type": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

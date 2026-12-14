@@ -1,0 +1,24 @@
+{
+  "alias": "influential",
+  "name": "Влиятельный",
+  "engName": "Influential",
+  "benefit": "Когда вы делаете предложение, собеседник думает, что изначально это была его идея. Вы получаете бонус +3 на проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>, чтобы попросить это существо сделать для вас что-либо.",
+  "prerequisites": "",
+  "type": {
+    "name": "Суверенный двор",
+    "alias": "sovereignCourt",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

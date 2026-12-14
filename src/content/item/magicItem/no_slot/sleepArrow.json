@@ -1,0 +1,16 @@
+{
+  "alias": "sleepArrow",
+  "name": "Снотворная стрела",
+  "engName": "Sleep arrow",
+  "slot": null,
+  "type": {
+    "name": "Оружие дальнего боя",
+    "alias": "rangeWeapon"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

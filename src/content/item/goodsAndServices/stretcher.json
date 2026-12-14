@@ -1,0 +1,28 @@
+{
+  "alias": "stretcher",
+  "name": "Носилки",
+  "engName": "Stretcher",
+  "equipmentSubType": null,
+  "cost": 1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 10,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Носилки позволяют двум людям разделить ношу переноски одного тяжелого предмета. Вы также можете использовать его, чтобы перетащить груз, который вы не можете нести самостоятельно. Носилки вмещают до 300 фунтов.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

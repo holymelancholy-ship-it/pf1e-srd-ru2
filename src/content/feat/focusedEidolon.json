@@ -1,0 +1,32 @@
+{
+  "alias": "focusedEidolon",
+  "name": "Концентрирующий Эйдолон",
+  "engName": "Focused Eidolon",
+  "description": "Получите +4 на проверки концентрации пока находитесь рядом с <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a>",
+  "requirements": "Классовая черта Защита Союзника",
+  "fullDescription": "Ваша связь с <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a> помогает вам сосредоточиться.",
+  "prerequisites": "Классовая черта Защита Союзника.",
+  "benefit": "Пока вы находитесь рядом с <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a>, вы получаете бонус +4 к проверкам концентрации.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "alias": "indigoDreams",
+  "name": "Индиго мечты",
+  "engName": "Indigo dreams",
+  "typeDescription": null,
+  "save": "Стойкости СЛ 13",
+  "onset": "10 мин.",
+  "frequency": "1/мин. до 6 мин.",
+  "effect": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> урона <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": 150,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    }
+  ],
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "asidArrow",
+  "name": "Кислотная стрела",
+  "engName": "Asid arrow",
+  "cr": 3,
+  "type": "магическая",
+  "dcPerception": 27,
+  "dcDisableDevice": 27,
+  "trigger": "приближение (<a href=\"/spell/alarm\" class=\"link\">сигнал тревоги</a>)",
+  "duration": "",
+  "reset": "нет",
+  "effect": "аналогично заклинанию <a href=\"/spell/acidArrow\" class=\"link\">кислотная стрела</a>: дистанционная атака касанием +2; 264 урона кислотой на 4 раунда.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

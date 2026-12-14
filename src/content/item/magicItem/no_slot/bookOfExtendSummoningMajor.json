@@ -1,0 +1,16 @@
+{
+  "alias": "bookOfExtendSummoningMajor",
+  "name": "Книга длительного призыва, средняя",
+  "engName": "Book of extend summoning, major",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

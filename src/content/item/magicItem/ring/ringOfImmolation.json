@@ -1,0 +1,19 @@
+{
+  "alias": "ringOfImmolation",
+  "name": "Кольцо самосожжения",
+  "engName": "Ring of Immolation",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1949,
+  "alias": "abyssalLarva",
+  "name": "Демоническая ларва",
+  "engName": "Abyssal Larva",
+  "cr": 4,
+  "description": "Жирная личинка цвета несвежего гноя оставляет следы слизи на полу. Её голова смутно напоминает человеческую, а пасть полна острых зубов. ",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичное злое крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=chaotic\" class=\"link\">хаотичный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>)",
+  "names": "Демоническая ларва",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

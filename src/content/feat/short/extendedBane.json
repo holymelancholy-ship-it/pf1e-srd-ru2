@@ -1,0 +1,20 @@
+{
+  "id": 387,
+  "name": "Расширенная Отповедь",
+  "alias": "extendedBane",
+  "requirements": "Классовая черта Отповедь",
+  "description": "Отповедь продлевается на количество раундов, равное вашей <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

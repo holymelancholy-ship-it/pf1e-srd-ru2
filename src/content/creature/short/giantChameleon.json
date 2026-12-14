@@ -1,0 +1,32 @@
+{
+  "id": 1207,
+  "alias": "giantChameleon",
+  "name": "Гигантский хамелеон",
+  "engName": "Giant Chameleon",
+  "cr": 3,
+  "description": "Глаза этой чешуйчатой ​​ящерицы, почти невидимой в окружающей среде, бегают независимо друг от друга.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Гигантский хамелеон",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

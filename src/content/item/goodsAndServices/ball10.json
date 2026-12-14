@@ -1,0 +1,30 @@
+{
+  "alias": "ball10",
+  "name": "Мяч, 10 дюймов",
+  "engName": "Ball, 1 in.0",
+  "equipmentSubType": null,
+  "cost": 6,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": null,
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": [
+    "Мяч"
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

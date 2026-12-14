@@ -1,0 +1,20 @@
+{
+  "id": 639,
+  "name": "Мастер-Осадный Инженер",
+  "alias": "masterSiegeEngineer",
+  "requirements": "<a href=\"/feat/siegeEngineer\" class=\"link\">Осадный Инженер</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (инженерное дело) 10 рангов.",
+  "description": "Экипаж может заряжать осадную машину как сопутствующее действие",
+  "parentFeatId": 638,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

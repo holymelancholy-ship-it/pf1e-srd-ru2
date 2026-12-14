@@ -1,0 +1,20 @@
+{
+  "id": 834,
+  "name": "Знающий о вампирах",
+  "alias": "vampireScholar",
+  "requirements": null,
+  "description": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (история) и <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (высший свет) становятся классовыми и вы знаете больше о вампирах.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Техника охотника на вампиров",
+      "alias": "vampireHunterTechnique"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

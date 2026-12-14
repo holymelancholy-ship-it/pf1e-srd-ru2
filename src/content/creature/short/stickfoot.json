@@ -1,0 +1,32 @@
+{
+  "id": 916,
+  "alias": "stickfoot",
+  "name": "Липконог",
+  "engName": "Stickfoot",
+  "cr": 1,
+  "description": "",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Липконог",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

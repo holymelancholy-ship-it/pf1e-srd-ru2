@@ -1,0 +1,103 @@
+{
+  "alias": "unbreakableHeart",
+  "name": "Несокрушимое Сердце",
+  "engName": "Unbreakable Heart",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Цель получает бонус +4 (боевой дух) к испытаниям против воздействующих на разум эффектов, связанных с негативными эмоциями (например, <a href=\"/spell/crushingDespair\" class=\"link\">сокрушительное отчаяние</a>, <a href=\"/spell/rage\" class=\"link\">ярость</a> или эффекты ужаса) или заставляющих причинить вред союзнику (например, <a href=\"/spell/confusion\" class=\"link\">замешательство</a>). Если на момент сотворения заклинания к цели уже применён такой эффект, то на время действия заклинания этот эффект подавляется. Оно не влияет на воздействующие на разум эффекты, связанные с позитивными эмоциями (например, <a href=\"/spell/goodHope\" class=\"link\">надежда</a> или способность <a href=\"/class/bard\" class=\"link\">барда</a> песнь отваги). Существо, находящееся под действием этого заклинания, можно обворожить или иным образом подчинить своей воле. Но если такое существо получает приказ навредить или иным образом противостоять своему настоящему союзнику, оно может совершить новое испытание против этого эффекта. В таком случае оно может пройти это испытание дважды и выбрать лучший результат. Заклинание <a href=\"/spell/calmEmotions\" class=\"link\">спокойствие</a> нейтрализует и рассеивает несокрушимое сердце.",
+  "shortDescription": "Существо подавляет негативные эмоции",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

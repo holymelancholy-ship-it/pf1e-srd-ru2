@@ -1,0 +1,37 @@
+{
+  "id": 2748,
+  "alias": "ukwar",
+  "name": "Уквар",
+  "engName": "Ukwar",
+  "cr": 11,
+  "description": "Женщина, <a href=\"/bestiary/appendix/simpleTemplate?menu=advanced\" class=\"link\">усиленный</a> <a href=\"/bestiary/beast/fext\" class=\"link\">фекст</a>",
+  "exp": 12800,
+  "fullCreatureType": "Принципиальная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>.",
+  "names": "Уквар",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

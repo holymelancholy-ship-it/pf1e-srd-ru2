@@ -1,0 +1,83 @@
+{
+  "alias": "thunderFire",
+  "name": "Громовой Выстрел",
+  "engName": "Thunder Fire",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (кусок отработанного громового камня)",
+  "description": "Целевое огнестрельное оружие создает громкий выстрел, даже если огнестрельное оружие не заряжено. Каждое существо в пределах 15 футов от существа, владеющего или несущего огнестрельное оружие, должно успешно пройти испытание Стойкости или быть оглушенными в течение 1 минуты. Существо, владеющее или несущее огнестрельное оружие, получает штраф -4 в этом испытании, и его возможность осечки увеличивается на 1 в течение <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов. Если огнестрельное оружие было заряжено, когда оно стало целью этого заклинания, то боеприпасы теряются.",
+  "shortDescription": "Боеприпасы при прицельном огне оглушают противников.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 заряженное огнестрельное оружие",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воля отменяет (предмет), см. текст",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

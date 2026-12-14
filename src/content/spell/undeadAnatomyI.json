@@ -1,0 +1,98 @@
+{
+  "alias": "undeadAnatomyI",
+  "name": "Анатомия Нежити I",
+  "engName": "Undead Anatomy I",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (кусочек существа, чью форму вы планируете принять)",
+  "description": "Когда вы сотворяете это заклинание, вы можете принять форму любой небольшой или средней телесной нежити, которая должна иметь приблизительно гуманоидную форму (например, <a href=\"/bestiary/beast/ghoul\" class=\"link\">упырь</a>, <a href=\"/bestiary/beast/skeleton\" class=\"link\">скелет</a> или <a href=\"/bestiary/beast/zombie\" class=\"link\">зомби</a>). Вы получаете атаку укусом (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> для среднего размера, <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> для небольшого), две атаки когтями или крушащий удар (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> для среднего размера, <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> для небольшого) и ночное зрение 60 футов. Если нежить обычно имеет любые из перечисленных ниже способностей, вы их тоже получаете: лазание 30 футов, полет 30 футов (средняя маневренность), плавание 30 футов, сумеречное зрение, и нюх.\nВ этой форме вы определяетесь как нежить (например, с <a href=\"/spell/detectUndead\" class=\"link\">обнаружением нежити</a>, но не для магии, которая раскрывает вашу истинную форму, например, <a href=\"/spell/trueSeeing\" class=\"link\">истинное зрение</a>), и считаетесь нежитью для проведения энергии, заклинаний исцеления ранений и нанесения ранений, но не для других эффектов, которые по-особому влияют на нежить (например, <a href=\"/spell/searingLight\" class=\"link\">палящий свет</a>).\n<dfn>Небольшая нежить:</dfn> Если вы принимаете форму небольшой нежити, вы получаете бонус +2 к своей <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и +1 бонус естественной брони.\n<dfn>Средняя нежить:</dfn> Если вы принимаете форму средней нежити, вы получаете бонус +2 к вашей <a href=\"/ability/strength\" class=\"link\">Силе</a> и +2 бонус естественной брони.",
+  "shortDescription": "Примите форму и некоторые из способностей Небольшой или Средней нежити.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": "полиморф",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

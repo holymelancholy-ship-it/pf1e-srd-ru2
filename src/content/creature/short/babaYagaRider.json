@@ -1,0 +1,30 @@
+{
+  "id": 889,
+  "alias": "babaYagaRider",
+  "name": "Всадник Бабы Яги",
+  "engName": "Baba Yaga rider",
+  "cr": null,
+  "description": "Каждое столетие в год, предшествующий возвращению Королевы Ведьм в Иррисен, три феи верхом на колдовских животных спускаются на землю. Они возвещают о прибытии Бабы Яги.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": [
+    890,
+    891,
+    892
+  ]
+}

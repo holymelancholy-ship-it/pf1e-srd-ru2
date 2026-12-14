@@ -1,0 +1,20 @@
+{
+  "id": 243,
+  "name": "До Конца",
+  "alias": "fightOn",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13; <a href=\"/race/dwarf\" class=\"link\">дварф</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/orc\" class=\"link\">орк</a>",
+  "description": "Получите временные ПЗ при уменьшении до 0",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

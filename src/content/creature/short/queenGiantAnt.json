@@ -1,0 +1,32 @@
+{
+  "id": 616,
+  "alias": "queenGiantAnt",
+  "name": "Матка",
+  "engName": "Queen (giant ant)",
+  "cr": 4,
+  "description": "Муравьиная матка - громадный муравей с огромным брюхом.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный крупный вредитель.",
+  "names": "Матка",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

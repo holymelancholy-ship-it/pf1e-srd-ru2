@@ -1,0 +1,35 @@
+{
+  "alias": "moonlightStalkerMaster",
+  "name": "Мастер-Лунный Охотник",
+  "engName": "Moonlight Stalker Master",
+  "description": "Пока вы невидимы шанс промаха увеличивается на 10%",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/blindFight\" class=\"link\">Бой Вслепую</a>, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedFeint\" class=\"link\">Финт+</a>, <a href=\"/feat/moonlightStalker\" class=\"link\">Лунный Сталкер</a>, <a href=\"/feat/moonlightStalkerFeint\" class=\"link\">Финт Лунного Сталкера</a>, <a href=\"/skill/bluff\" class=\"link\">Блеф</a> 9 рангов, особенность народа ночное зрение или сумеречное зрение.",
+  "fullDescription": "Вы оставляете своих противников в тени, а вы скользите сквозь тьму.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/blindFight\" class=\"link\">Бой Вслепую</a>, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedFeint\" class=\"link\">Финт+</a>, <a href=\"/feat/moonlightStalker\" class=\"link\">Лунный Сталкер</a>, <a href=\"/feat/moonlightStalkerFeint\" class=\"link\">Финт Лунного Сталкера</a>, <a href=\"/skill/bluff\" class=\"link\">Блеф</a> 9 рангов, особенность народа ночное зрение или сумеречное зрение.",
+  "benefit": "Пока вы невидимы для противника, шанс промаха у ваших противников увеличивается на 10%. Если оппонент промахивается по вам из-за плохой видимости, вы можете потратить прерывающее действие чтобы передвинутся на 5 футов, это движение не провоцирует внеочередные атаки и не считается Широким шагом.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Финт Лунного Охотника",
+    "alias": "moonlightStalkerFeint"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

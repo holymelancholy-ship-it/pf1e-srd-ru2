@@ -1,0 +1,118 @@
+{
+  "alias": "firstWorldRevisions",
+  "name": "Переделка Первым Миром",
+  "engName": "First World Revisions",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Целевой <a href=\"/race/wayang\" class=\"link\">ваянг</a> превращается внешне в <a href=\"/race/gnome\" class=\"link\">гнома</a>. <a href=\"/race/wayang\" class=\"link\">Ваянг</a> теряет штрих народа Ночное зрение и получает штрих народа Сумеречное зрение вместо него. Трансформация не влияет на мировоззрение и личность <a href=\"/race/wayang\" class=\"link\">ваянга</a>, но заклинание скрывает его мировоззрение как заклинание <a href=\"/spell/undetectableAlignment\" class=\"link\">скрытое мировоззрение</a>. Заклинание дает цели бонус +20 к проверкам <a href=\"/skill/disguise\" class=\"link\">Маскировки</a>, чтобы сойти за <a href=\"/race/gnome\" class=\"link\">гнома</a>, хотя он кажется гномским аналогом самого себя и может быть признан таковым другими <a href=\"/race/wayang\" class=\"link\">ваянгами</a>, которые его знают.",
+  "shortDescription": "Измените внешность <a href=\"/race/wayang\" class=\"link\">ваянга</a> в <a href=\"/race/gnome\" class=\"link\">гнома</a>.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "доброволец-<a href=\"/race/wayang\" class=\"link\">ваянг</a> (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "24 часа (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "полиморфизм",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": [
+    {
+      "name": "Ваянг",
+      "alias": "wayang"
+    }
+  ],
+  "book": {
+    "alias": "bloodOfShadows",
+    "name": "Blood of Shadows",
+    "order": 1000,
+    "abbreviation": "BS"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2906,
+  "alias": "endsVoice",
+  "name": "Вестник конца",
+  "engName": "End's Voice",
+  "cr": 15,
+  "description": "Фигуру этого парящего над землёй внушительного безликого существа скрывает длинный алый плащ, из-под которого виднеются лишённые ступней ноги. В руках оно сжимает грозный цеп, потрескивающий голубоватыми электрическими разрядами.",
+  "exp": 51200,
+  "fullCreatureType": "Хаотичное нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=chaotic\" class=\"link\">хаотичный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Вестник конца",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  },
+  "childs": null
+}

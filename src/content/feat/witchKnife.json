@@ -1,0 +1,32 @@
+{
+  "alias": "witchKnife",
+  "name": "Ведьмин Кинжал",
+  "engName": "Witch Knife",
+  "description": "Используйте кинжал как фокус для заклинаний покровителей",
+  "requirements": "<a href=\"/class/witch\" class=\"link\">Ведьма</a>",
+  "fullDescription": "Вы усиливаете свои заклинания <a href=\"/class/witch\" class=\"link\">ведьмы</a>, включив использование специального церемониального ножа во время ваших заклинаний.",
+  "prerequisites": "<a href=\"/class/witch\" class=\"link\">Ведьма</a>.",
+  "benefit": "Каждый день, когда вы готовите свои заклинания, вы можете выбрать искусно сделанный или магический кинжал, превращая его в ведьмим кинжал, который служит дополнительным компонентом фокусировки для заклинаний покровителя ведьмы. Добавьте +1 к СЛ всех ваших заклинаний покровителя.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "alias": "gunslinger",
+  "name": "Стрелок",
+  "description": "Громовая артиллерия, которая часто встречается там, где идут ожесточенные бои.",
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  }
+}

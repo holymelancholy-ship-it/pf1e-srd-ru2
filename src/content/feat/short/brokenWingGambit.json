@@ -1,0 +1,24 @@
+{
+  "id": 596,
+  "name": "Гамбит Сломанных Крыльев",
+  "alias": "brokenWingGambit",
+  "requirements": "<a href=\"/skill/bluff\" class=\"link\">Блеф</a> 5 рангов.",
+  "description": "Дайте противнику бонус, чтобы попасть по вам, но его атака провоцирует внеочередную атаку",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

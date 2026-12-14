@@ -1,0 +1,20 @@
+{
+  "id": 562,
+  "name": "Захват Черепахи",
+  "alias": "snappingTurtleClutch",
+  "requirements": "<a href=\"/feat/snappingTurtleStyle\" class=\"link\">Стиль Черепахи</a>, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +3 или <a href=\"/class/monk\" class=\"link\">монах</a> 3-го уровня.",
+  "description": "Ваш бонус щита применяется к вашему ЗБМ и КБ касания",
+  "parentFeatId": 561,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

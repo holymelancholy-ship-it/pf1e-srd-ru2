@@ -1,0 +1,20 @@
+{
+  "id": 422,
+  "name": "Мастер Посоха",
+  "alias": "quarterstaffMaster",
+  "requirements": "<a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> (Боевой Посох), БМА +5",
+  "description": "Используйте боевой посох как полуторное оружие",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

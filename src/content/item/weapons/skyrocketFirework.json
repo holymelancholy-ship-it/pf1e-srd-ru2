@@ -1,0 +1,34 @@
+{
+  "alias": "skyrocketFirework",
+  "name": "Ракета-шутиха",
+  "engName": "Skyrocket Firework",
+  "type": "Огонь",
+  "cost": 50,
+  "damageS": "<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>",
+  "damageM": "<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "Область",
+  "description": "Если поджечь фитиль, эта деревянная труба начинает трястись и испускать горсть белых искр, горящих как факел. Один раунд спустя она взлетает, двигаясь со скоростью 90 футов за <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов прежде чем громко взорваться вспышкой света и звука, нанеся <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов урона от огня при взрыве радиусом 10 футов (Реакция СЛ 15 в половину). Тот, кто получает урон от взрыва, либо ослеплен, либо оглушен (шанс 50% любого) в течение 1 раунда. Создание предмета - это проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) со СЛ 25.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

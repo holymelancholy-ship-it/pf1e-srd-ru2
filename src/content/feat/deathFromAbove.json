@@ -1,0 +1,32 @@
+{
+  "alias": "deathFromAbove",
+  "name": "Смерть Свыше",
+  "engName": "Death From Above",
+  "description": "Получите +5 бонус к броскам атаки при атаке с разбега с возвышенности или в полете",
+  "requirements": "",
+  "fullDescription": "Вы позволяете гравитации добавить дополнительную силу вашим атакам с разбега.",
+  "prerequisites": "",
+  "benefit": "Всякий раз, когда вы атакуете с разбега противника с возвышенности или сверху во время полета, вы получаете бонус +5 к броскам атаки вместо бонусов от атаки с разбега и нахождения на возвышенности.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

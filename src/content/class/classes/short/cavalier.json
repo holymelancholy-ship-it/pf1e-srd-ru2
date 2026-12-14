@@ -1,0 +1,11 @@
+{
+  "alias": "cavalier",
+  "name": "Кавалерист",
+  "description": "Верхом на могучем коне, кавалерист - храбрый воин, использующий свое остроумие, обаяние и силу, чтобы сплотить своих спутников и достичь своих целей.",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "alias": "distance",
+  "name": "Дальнобойное",
+  "engName": "Distance",
+  "aura": "Среднее прорицание",
+  "cl": 6,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Это свойство применимо только к дистанционному оружию. Его шаг дистанции вдвое больше, чем у обычного оружия соответствующего типа.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/clairaudienceClairvoyance\" class=\"link\">ясновидение/яснослышание</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

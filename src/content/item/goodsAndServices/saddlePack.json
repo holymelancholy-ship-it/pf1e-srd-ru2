@@ -1,0 +1,30 @@
+{
+  "alias": "saddlePack",
+  "name": "Седло, вьючное",
+  "engName": "Saddle, Pack",
+  "equipmentSubType": "Снаряжение Для Животных",
+  "cost": 5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 15,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Вьючное седло предназначено для перевозки снаряжения и припасов, а не поездок верхом. При помощи этого седла на животное можно навьючить возможный для него вес.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": [
+    "Седло"
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

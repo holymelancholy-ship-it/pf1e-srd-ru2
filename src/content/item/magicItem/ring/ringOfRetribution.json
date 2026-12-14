@@ -1,0 +1,19 @@
+{
+  "alias": "ringOfRetribution",
+  "name": "Кольцо Возмездия",
+  "engName": "Ring Of Retribution",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "alias": "dimensionalAssault",
+  "name": "Пространственное Нападение",
+  "engName": "Dimensional Assault",
+  "description": "Можете использовать <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a> или беспрепятственный шаг как часть действия атаки",
+  "requirements": "Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>, <a href=\"/feat/dimensionalAgility\" class=\"link\">Пространственная Ловкость</a>.",
+  "fullDescription": "Вы были обучены использовать магическое движение как часть вашей боевой тактики.",
+  "prerequisites": "Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>, <a href=\"/feat/dimensionalAgility\" class=\"link\">Пространственная Ловкость</a>.",
+  "benefit": "В качестве действия полного хода вы используете беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a> в качестве особой атаки с разбега. Это позволяет вам при телепортации удвоить вашу текущую скорость (до максимальной дальности, разрешенной заклинанием или способностью) и сделать атаку, обычно разрешенную для атаки с разбега.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Пространственная Ловкость",
+    "alias": "dimensionalAgility"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

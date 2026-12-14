@@ -1,0 +1,20 @@
+{
+  "id": 391,
+  "name": "Дополнительные Вызовы",
+  "alias": "extraSummons",
+  "requirements": "Способность Призыв Чудовища как псевдозаклинание, <a href=\"/class/summoner\" class=\"link\">Призыватель</a> 1-го уровня",
+  "description": "Получите 1 дополнительное использование призыва чудовища в день",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "kiThrow",
+  "name": "Бросок Ци",
+  "engName": "Ki throw",
+  "description": "Бросьте противника на соседнюю клетку попытке сбить врага с ног атакой",
+  "requirements": "<a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>",
+  "fullDescription": "Ваш физический контроль и овладение импульсом позволяет вам бросать врагов.",
+  "prerequisites": "<a href=\"/feat/improvedTrip\" class=\"link\">Сбивание с ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер кулачного боя</a>.",
+  "benefit": "В случае успешного маневра сбивание с ног без оружия против цели вашего размера или меньше, вы можете бросить цель в любую клетку, которой вы угрожаете, а не на свою собственную клетку. Это движение не провоцирует внеочередные атаки, и вы не можете бросить существо в пространство, занятое другими существами.",
+  "normal": "",
+  "special": "<a href=\"/class/monk\" class=\"link\">Монах</a> может получить <a href=\"/feat/kiThrow\" class=\"link\">бросок Ци</a> как дополнительную черту на 10-м уровне. <a href=\"/class/monk\" class=\"link\">Монах</a> с этой чертой может воздействовать на существ, размер которых превышает его собственный размер, тратя 1 очко Ци на разницу в размерах.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

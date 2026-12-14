@@ -1,0 +1,32 @@
+{
+  "id": 2620,
+  "alias": "kentrosaurus",
+  "name": "Кентрозавр",
+  "engName": "Kentrosaurus",
+  "cr": 5,
+  "description": "У этого четвероного динозавра два ряда шипов на спине, хвост с шипами и ещё два шипа торчат из плеч.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Кентрозавр",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

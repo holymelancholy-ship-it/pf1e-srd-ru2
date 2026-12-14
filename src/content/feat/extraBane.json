@@ -1,0 +1,32 @@
+{
+  "alias": "extraBane",
+  "name": "Дополнительная Отповедь",
+  "engName": "Extra Bane",
+  "description": "Может использовать Отповедь еще 3 раза в день",
+  "requirements": "Классовая черта Отповедь.",
+  "fullDescription": "Вы можете использовать свою способность Отповедь чаще, чем обычно.",
+  "prerequisites": "Классовая черта Отповедь.",
+  "benefit": "Вы можете использовать свою способность Отповедь 3 дополнительных раунда в день.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

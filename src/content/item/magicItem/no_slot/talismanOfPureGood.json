@@ -1,0 +1,16 @@
+{
+  "alias": "talismanOfPureGood",
+  "name": "Талисман чистого добра",
+  "engName": "Talisman of pure good",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

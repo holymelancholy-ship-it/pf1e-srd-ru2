@@ -1,0 +1,19 @@
+{
+  "alias": "insanityMist",
+  "name": "Туман безумия",
+  "engName": "Insanity mist",
+  "cr": 8,
+  "type": "механическая",
+  "dcPerception": 25,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "ремонт",
+  "effect": "ядовитый газ (туман безумия); неотвратимая; отложенный эффект (1 раунд); несколько целей (все в помещении 10х10 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

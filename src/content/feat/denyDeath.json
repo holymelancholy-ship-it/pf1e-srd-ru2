@@ -1,0 +1,32 @@
+{
+  "alias": "denyDeath",
+  "name": "Отрицание Смерти",
+  "engName": "Deny Death",
+  "description": "Используйте ци, чтобы отрицать смерть",
+  "requirements": "Запас энергии ци, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>",
+  "fullDescription": "Ваша энергия ци настолько сильна, что может отрицать смерть.",
+  "prerequisites": "Запас энергии ци, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>",
+  "benefit": "Пока у вас есть 1 ци в вашем запасе энергии ци, когда вы проваливаете проверку <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> чтобы стабилизироваться, вы не теряете 1 хит. Если вы успешно пройдете проверку, вы можете потратить 1 ци на лечение <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов здоровья. Если вы бросите критические 20 на при проверке стабилизации, вы можете вместо этого потратить 1 ци на лечение <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов здоровья.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

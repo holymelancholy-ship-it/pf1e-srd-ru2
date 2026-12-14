@@ -1,0 +1,31 @@
+{
+  "alias": "stripedToadstool",
+  "name": "Полосатая поганка",
+  "engName": "Striped toadstool",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 11",
+  "onset": "10 минут",
+  "frequency": "1/минута до 4 минут",
+  "effect": "1d3 урона <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> и 1 пункт урона <a href=\"/ability/intelligence\" class=\"link\">Интеллекту</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": 180,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

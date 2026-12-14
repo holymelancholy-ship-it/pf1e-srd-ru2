@@ -1,0 +1,32 @@
+{
+  "id": 1614,
+  "alias": "imperialDragon",
+  "name": "Имперский дракон",
+  "engName": "Imperial Dragon",
+  "cr": null,
+  "description": "Хотя наиболее широко известны <a href=\"/bestiary/beast/chromaticDragon\" class=\"link\">цветные</a> и <a href=\"/bestiary/beast/metallicDragon\" class=\"link\">металлические</a> драконы, существуют и другие категории истинных драконов. Здесь представлены пять имперских драконов, царственных хранителей древних земель и служителей космического равновесия.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Имперский дракон",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1619,
+    1627,
+    1615,
+    1623,
+    1631
+  ]
+}

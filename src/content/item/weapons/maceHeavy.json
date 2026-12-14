@@ -1,0 +1,37 @@
+{
+  "alias": "maceHeavy",
+  "name": "Тяжелая булава",
+  "engName": "Mace, heavy",
+  "type": "Д",
+  "cost": 12,
+  "damageS": "1d6",
+  "damageM": "1d8",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 8,
+  "special": null,
+  "description": "Навершие этой булавы тяжелее, а рукоять длиннее, чем у легкой булавы.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

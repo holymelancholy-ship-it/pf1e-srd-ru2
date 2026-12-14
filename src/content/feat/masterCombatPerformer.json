@@ -1,0 +1,32 @@
+{
+  "alias": "masterCombatPerformer",
+  "name": "Мастер Боевого Выступления",
+  "engName": "Master Combat Performer",
+  "description": "Сделайте проверку боевого выступления как свободное действие",
+  "requirements": "<a href=\"/feat/performingCombatant\" class=\"link\">Артистичный Боец</a> или как минимум три черты выступления, БМА +6.",
+  "fullDescription": "Вы мастер техники и оружия на арене и на сцене.",
+  "prerequisites": "<a href=\"/feat/performingCombatant\" class=\"link\">Артистичный Боец</a> или как минимум три черты выступления, БМА +6.",
+  "benefit": "Вы можете делать проверки боевого выступления в качестве свободного действия. Вы владеете всем оружием с особыми свойствами постановочное.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

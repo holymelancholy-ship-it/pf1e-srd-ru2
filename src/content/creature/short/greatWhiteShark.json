@@ -1,0 +1,32 @@
+{
+  "id": 307,
+  "alias": "greatWhiteShark",
+  "name": "Большая белая акула",
+  "engName": "Great White Shark",
+  "cr": 4,
+  "description": "Этот огромный серебристый зверь представляет собой величественный экземпляр, его гигантские челюсти усеяны рядами зазубренных зубов.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Большая белая акула",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

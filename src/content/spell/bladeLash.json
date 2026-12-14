@@ -1,0 +1,57 @@
+{
+  "alias": "bladeLash",
+  "name": "Плеть из клинка",
+  "engName": "Blade Lash",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Ваше оружие удлиняется и становится похожим на кнут. В рамках произнесения этого заклинания вы можете использовать это оружие, чтобы попытаться совершить боевой маневр сбивания с ног против одного существа в пределах 20 футов, и вы получаете бонус +10 на свой бросок, после чего оружие возвращается к своей предыдущей форме.",
+  "shortDescription": "Используйте свое оружие как кнут, чтобы сбить противника с ног.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "ваше оружие ближнего боя",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

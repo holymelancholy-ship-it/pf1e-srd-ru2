@@ -1,0 +1,58 @@
+{
+  "alias": "heroDefiance",
+  "name": "Героическая Бравада",
+  "engName": "Hero's Defiance",
+  "castingTime": "1 прерывающее действие",
+  "components": "С",
+  "description": "За мгновение до того, как у вас уменьшится до 0 или меньше пунктов здоровья, вы можете израсходовать свою способность Возложение Рук, чтобы излечить себя, как если бы вы использовали Возложение Рук, плюс дополнительные <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов здоровья.\nЕсли это лечение увеличивает общее количество очков жизни выше 0, вы не падаете и можете продолжать действовать. Если у вас больше нет использования Возложения Рук, это заклинание не действует.",
+  "shortDescription": "Позволяет использовать Возложение Рук без сознания.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "лечение",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

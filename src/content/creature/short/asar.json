@@ -1,0 +1,32 @@
+{
+  "id": 1112,
+  "alias": "asar",
+  "name": "Асар",
+  "engName": "Asar",
+  "cr": 4,
+  "description": "",
+  "exp": 1200,
+  "fullCreatureType": "<a href=\"/bestiary/beast/skeletalChampion\" class=\"link\">Скелет-воитель</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 2. Нейтральная злая средняя нежить.",
+  "names": "Асар",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "cryptOfTheEverflame",
+    "name": "Crypt of the Everflame",
+    "order": 30,
+    "abbreviation": "CE"
+  },
+  "childs": null
+}

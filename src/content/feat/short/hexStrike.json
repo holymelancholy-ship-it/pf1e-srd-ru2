@@ -1,0 +1,20 @@
+{
+  "id": 742,
+  "name": "Удар Наговора",
+  "alias": "hexStrike",
+  "requirements": "Классовая черта Наговоры, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "description": "При успешном невооруженном ударе вы можете использовать наговор",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

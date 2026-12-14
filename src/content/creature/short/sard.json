@@ -1,0 +1,37 @@
+{
+  "id": 1545,
+  "alias": "sard",
+  "name": "Сард",
+  "engName": "Sard",
+  "cr": 19,
+  "description": "Это извивающееся и безлистное дерево передвигается на паучьих лапах. В трещинах его коры танцуют мерцающие пылинки кроваво-красных молний.",
+  "exp": 204800,
+  "fullCreatureType": "Хаотичное злое колоссальное <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a>.",
+  "names": "Сард",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

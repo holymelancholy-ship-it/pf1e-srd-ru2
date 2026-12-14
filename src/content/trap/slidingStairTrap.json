@@ -1,0 +1,19 @@
+{
+  "alias": "slidingStairTrap",
+  "name": "Наклонившиеся Ступени",
+  "engName": "Sliding Stair Trap",
+  "cr": 1,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 25,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "автоматическая (через 1 минуту)",
+  "effect": "лестница превращается в скат. Персонажи, которые находятся наверху спуска, рядом с дверью, могут пройти испытание Реакции со СЛ 15, чтобы отпрыгнуть назад и избежать ловушки. Те, кто скатится вниз, могут пройти проверку <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> со СЛ 25, чтобы не оказаться распластанными.",
+  "book": {
+    "alias": "masksOfTheLivingGod",
+    "name": "Masks of the Living God",
+    "order": 30,
+    "abbreviation": "MLG"
+  }
+}

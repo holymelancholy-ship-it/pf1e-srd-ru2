@@ -1,0 +1,20 @@
+{
+  "id": 178,
+  "name": "Фирменный подвиг",
+  "alias": "signatureDeed",
+  "requirements": "Классовая способность Выдержка, 11 уровень стрелка",
+  "description": "Использование одного подвига 1 раз/раунд тратит на 1 единицу выдержки меньше",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта выдержки",
+      "alias": "grit"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "demonArmor",
+  "name": "Демонический доспех",
+  "engName": "Demon armor",
+  "slot": {
+    "name": "Броня",
+    "alias": "armor"
+  },
+  "type": {
+    "name": "Доспех",
+    "alias": "armor"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 796,
+  "name": "Расширенный запас указаний",
+  "alias": "expandedAssertionPool",
+  "requirements": "Классовая особенность Запас указаний",
+  "description": "Ваш запас указаний увеличивается в размере на 2 очка.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "legendaryMediums",
+    "name": "Legendary mediums",
+    "order": 1000,
+    "abbreviation": "LM"
+  }
+}

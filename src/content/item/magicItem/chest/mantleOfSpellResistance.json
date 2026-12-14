@@ -1,0 +1,19 @@
+{
+  "alias": "mantleOfSpellResistance",
+  "name": "Накидка устойчивости к магии",
+  "engName": "Mantle of spell resistance",
+  "slot": {
+    "name": "Торс",
+    "alias": "chest"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

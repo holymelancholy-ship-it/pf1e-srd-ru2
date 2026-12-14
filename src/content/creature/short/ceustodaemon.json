@@ -1,0 +1,40 @@
+{
+  "id": 1145,
+  "alias": "ceustodaemon",
+  "name": "Кейстодаймон",
+  "engName": "Ceustodaemon",
+  "cr": 6,
+  "description": "Это коричневое, косматое, покрытое шерстью животное стоит на серых копытах. Его голова напоминает голову маниакальной рогатой обезьяны.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное злое крупное потустороннее существо (даймон, злой, экстрапланарный).",
+  "names": "Кейстодаймон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1156,
+    1157
+  ]
+}

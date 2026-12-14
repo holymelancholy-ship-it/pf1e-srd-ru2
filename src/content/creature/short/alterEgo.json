@@ -1,0 +1,28 @@
+{
+  "id": 1522,
+  "alias": "alterEgo",
+  "name": "Альтер Эго",
+  "engName": "Alter Ego",
+  "cr": null,
+  "description": "Альтер эго возникает, когда частичка личности существа вырывается на свободу и сливается в независимое существо.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Альтер Эго",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": [
+    1523
+  ]
+}

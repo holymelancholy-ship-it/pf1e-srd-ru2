@@ -1,0 +1,32 @@
+{
+  "id": 1142,
+  "alias": "giantRotGrub",
+  "name": "Гигантский трупный червь",
+  "engName": "Giant Rot Grub",
+  "cr": 3,
+  "description": "Эта подергивающаяся бледная личинка размером с большую собаку. Круглый рот подрагивает и ловит воздух на одном конце пульсирующего тела.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>.",
+  "names": "Гигантский трупный червь",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

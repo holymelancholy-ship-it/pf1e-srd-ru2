@@ -1,0 +1,63 @@
+{
+  "alias": "instantEnemy",
+  "name": "Мгновенный Враг",
+  "engName": "Instant Enemy",
+  "castingTime": "1 быстрое действие",
+  "components": "С, Ж",
+  "description": "С помощью этого заклинания вы определяете цель как своего заклятого врага на время длительности заклинания. Выберите один из ваших заклятых типов врагов. На время действия заклинания вы относитесь к цели так, как будто это тот тип заклятого врага для всех целей.",
+  "shortDescription": "Цель рассматривается как выбранный вами тип врага.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо, которое не твой заклятый враг",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

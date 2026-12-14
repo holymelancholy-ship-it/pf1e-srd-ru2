@@ -1,0 +1,36 @@
+{
+  "alias": "atlatlDart",
+  "name": "Дротик Для Атлатля",
+  "engName": "Atlatl Dart",
+  "type": null,
+  "cost": 1,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": null,
+  "description": "Дротик для атлатля эквивалентен пилуму, за исключением оперения. Если дротик без атлатля, трактуйте его как пилум.",
+  "proficientCategory": {
+    "name": "Боеприпас",
+    "alias": "ammunition"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": [
+    "Атлатль"
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

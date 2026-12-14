@@ -1,0 +1,17 @@
+{
+  "alias": "wild",
+  "name": "Дикий",
+  "engName": "Wild",
+  "aura": "Среднее превращение",
+  "cl": 9,
+  "bonusPrice": 3,
+  "moneyPrice": null,
+  "description": "Носящий такой доспех или щит сохраняет его 6онус брони/щита, а также его бонус усиления, когда находится в природном облике. Обычно такие доспехи и щиты украшены узорами из листьев. В природном облике при этом такой доспех или щит не виден.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/balefulPolymorph\" class=\"link\">губительный полиморф</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

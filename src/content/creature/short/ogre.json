@@ -1,0 +1,41 @@
+{
+  "id": 628,
+  "alias": "ogre",
+  "name": "Огр",
+  "engName": "Ogre",
+  "cr": 3,
+  "description": "На одутловатом лице этого великана выделяются крохотные глазки, в которых нет ни доброты, ни проблеска разума, и огромный рот, полный кривых зубов.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичный злой крупный гуманоид (великан).",
+  "names": "Огр",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    815,
+    816,
+    817
+  ]
+}

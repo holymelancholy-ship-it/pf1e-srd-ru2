@@ -1,0 +1,35 @@
+{
+  "id": 540,
+  "alias": "crocodile",
+  "name": "Крокодил",
+  "engName": "Crocodile",
+  "cr": 2,
+  "description": "Эта рептилия с ошеломляющей скоростью выпрыгивает на берег из-под воды, волоча за собой мощный хвост, и издаёт угрожающий рык.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Крокодил",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    541,
+    1556
+  ]
+}

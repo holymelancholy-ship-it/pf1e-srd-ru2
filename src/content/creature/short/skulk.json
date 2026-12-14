@@ -1,0 +1,41 @@
+{
+  "id": 838,
+  "alias": "skulk",
+  "name": "Скрытник",
+  "engName": "Skulk",
+  "cr": 1,
+  "description": "У этого гладкокожего безволосого гуманоида проницательные глаза и кожа, которая смещается и меняется, имитируя окружение.",
+  "exp": 400,
+  "fullCreatureType": "Хаотичный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (скрытник).",
+  "names": "Скрытник",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    839,
+    2533,
+    952
+  ]
+}

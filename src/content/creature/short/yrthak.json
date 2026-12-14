@@ -1,0 +1,37 @@
+{
+  "id": 1604,
+  "alias": "yrthak",
+  "name": "Иртхак",
+  "engName": "Yrthak",
+  "cr": 9,
+  "description": "У этой летающей рептилии большие кожистые крылья и ярко окрашенный гребень на рогатой узкомордой голове.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральный огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>",
+  "names": "Иртхак",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

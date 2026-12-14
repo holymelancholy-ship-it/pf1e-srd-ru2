@@ -1,0 +1,32 @@
+{
+  "id": 505,
+  "alias": "yellowMuskZombie",
+  "name": "Жёлтомускусный зомби",
+  "engName": "Yellow musk zombie",
+  "cr": 0.5,
+  "description": "Жёлтомускусный зомби - гниющее существо, из которого пробиваются влажные зелёные побеги.",
+  "exp": 200,
+  "fullCreatureType": "<b>Народ:</b> <a href=\"/race/human\" class=\"link\">Человек</a>. Нейтральное злое среднее растение.",
+  "names": "Жёлтомускусный зомби",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

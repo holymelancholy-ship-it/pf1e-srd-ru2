@@ -1,0 +1,20 @@
+{
+  "id": 225,
+  "name": "Глаз Как У Орла",
+  "alias": "eagleEyes",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, расовый штрих Острые чувства",
+  "description": "Игнорировать до -5 из-за расстояния при визуальных проверках восприятия <a href=\"/skill/perception\" class=\"link\">Внимания</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

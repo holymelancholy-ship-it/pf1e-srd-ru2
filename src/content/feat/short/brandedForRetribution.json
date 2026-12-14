@@ -1,0 +1,20 @@
+{
+  "id": 653,
+  "name": "Клеймо Для Возмездия",
+  "alias": "brandedForRetribution",
+  "requirements": "классовая черта Отповедь.",
+  "description": "Дайте оружию союзника свойство Отповеди против заклейменного противника",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

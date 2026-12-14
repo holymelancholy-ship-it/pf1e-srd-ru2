@@ -1,0 +1,32 @@
+{
+  "alias": "ruggedNortherner",
+  "name": "Закалённый северянин",
+  "engName": "Rugged Northerner",
+  "description": "Уменьшены эффекты обморожения, переохлаждения и сильного холода",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/skill/survival\" class=\"link\">Выживание</a> 1.",
+  "fullDescription": "Вы приспособились к суровым условиям, поскольку долго жили в холодном климате.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/skill/survival\" class=\"link\">Выживание</a> 1.",
+  "benefit": "лютый мороз вы воспринимаете как сильный холод, а сильный холод - как холодную погоду. Обычная холодная погода на вас не влияет. Кроме того, вы не испытываете эффектов утомления от обморожения и переохлаждения.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

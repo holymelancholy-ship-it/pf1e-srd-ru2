@@ -1,0 +1,26 @@
+{
+  "id": 1793,
+  "alias": "marsupial",
+  "name": "Сумчатый",
+  "engName": "Marsupial",
+  "cr": null,
+  "description": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Сумчатый",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": null,
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1794,
+    1795
+  ]
+}

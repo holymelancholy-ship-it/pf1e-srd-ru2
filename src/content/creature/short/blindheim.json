@@ -1,0 +1,37 @@
+{
+  "id": 1199,
+  "alias": "blindheim",
+  "name": "Блайндхейм",
+  "engName": "Blindheim",
+  "cr": 2,
+  "description": "У этого похожего на лягушку существа размером с невысокого коренастого гуманоида перепончатые лапы с когтями и светящиеся белые глаза.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный небольшой волшебный зверь.",
+  "names": "Блайндхейм;Слепище",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

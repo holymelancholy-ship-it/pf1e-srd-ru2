@@ -1,0 +1,20 @@
+{
+  "id": 131,
+  "name": "Залп",
+  "alias": "manyshot",
+  "requirements": "Быстрый выстрел, Лвк 17, БМА +6",
+  "description": "Выстрел двумя стрелами одновременно",
+  "parentFeatId": 130,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

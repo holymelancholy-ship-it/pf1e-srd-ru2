@@ -1,0 +1,17 @@
+{
+  "alias": "throwing",
+  "name": "Метательное",
+  "engName": "Throwing",
+  "aura": "Слабое превращение",
+  "cl": 5,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Это свойство бывает только у оружия ближнего боя. Такое оружие получает шаг дистанции 10 футов и может использоваться как метательное любым, кто умеет им пользоваться обычным образом. ",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/magicStone\" class=\"link\">волшебный камень</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "alias": "coneOfCold",
+  "name": "Конус холода",
+  "engName": "Cone of Cold",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (маленький конус из хрусталя или стекла)",
+  "description": "Вырываясь из вашей руки, конус холода делает воздух перед вами пронизывающе-ледяным, промораживая все в области действия. Оказавшиеся в его пределах существа получают 1d6 урона холодом за единицу вашего УЗ (максимум 15d6).",
+  "shortDescription": "1d6/УЗ урона холодом.",
+  "shortDescriptionComponents": "",
+  "range": "60 футов",
+  "target": "",
+  "area": "взрыв в форме конуса",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Реакции 1/2 урона",
+  "spellResistance": 1,
+  "subSchool": "холод",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 5
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "water",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "wuXingWater",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 723,
+  "alias": "direTiger",
+  "name": "Свирепый тигр",
+  "engName": "Dire tiger",
+  "cr": 8,
+  "description": "Этот крупный тигр готовится к прыжку и угрожающе рычит, демонстрируя длинные верхние клыки, похожие на сабли.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Свирепый тигр;Смилодон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

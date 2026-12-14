@@ -1,0 +1,32 @@
+{
+  "id": 537,
+  "alias": "crabSwarm",
+  "name": "Стая крабов",
+  "engName": "Crab swarm",
+  "cr": 4,
+  "description": "Кишащая масса клацающих панцирей и щёлкающих клешней буквально вываливается из прибоя, оставляя на песке следы тысяч ног.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный миниатюрный вредитель (подводный, стая).",
+  "names": "Стая крабов",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

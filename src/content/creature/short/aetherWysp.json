@@ -1,0 +1,37 @@
+{
+  "id": 1516,
+  "alias": "aetherWysp",
+  "name": "Эфирный Висп",
+  "engName": "Aether Wysp",
+  "cr": 2,
+  "description": "Эта сфера элементальной материи издаёт странный гул, который резонирует элементальной силой.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aether\" class=\"link\">эфирный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=elemental\" class=\"link\">элементаль</a>).",
+  "names": "Эфирный Висп",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

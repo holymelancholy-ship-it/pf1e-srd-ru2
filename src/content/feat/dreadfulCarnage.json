@@ -1,0 +1,35 @@
+{
+  "alias": "dreadfulCarnage",
+  "name": "Ужасная Бойня",
+  "engName": "Dreadful carnage",
+  "description": "Совершите свободную проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, когда вы сбиваете врага с ног",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/furiousFocus\" class=\"link\">Яростный Фокус</a>, БМА +11",
+  "fullDescription": "Убийство врага деморализует других ваших ближайших противников.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный удар</a>, <a href=\"/feat/furiousFocus\" class=\"link\">Яростный фокус</a>, БМА +11.",
+  "benefit": "Всякий раз, когда вы уменьшаете ПЗ противника до 0 или меньше очков жизни, вы можете сделать проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы деморализовать всех врагов в пределах 30 футов в качестве свободного действия. Враги, которые не видят ни вас, ни врага, ПЗ которого вы сократили до 0 или меньше, не затрагиваются.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Яростный Фокус",
+    "alias": "furiousFocus"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

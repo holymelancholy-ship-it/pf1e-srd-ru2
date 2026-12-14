@@ -1,0 +1,16 @@
+{
+  "alias": "elixirOfThePeaks",
+  "name": "Горный эликсир",
+  "engName": "Elixir of the peaks",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

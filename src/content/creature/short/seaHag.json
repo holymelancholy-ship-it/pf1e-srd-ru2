@@ -1,0 +1,39 @@
+{
+  "id": 521,
+  "alias": "seaHag",
+  "name": "Морская карга",
+  "engName": "Sea hag",
+  "cr": 4,
+  "description": "Волосы этой древней ведьмы походят на гниющие водоросли, а сама она настолько костлявая, что её дряблая зеленоватая кожа болтается, как мешок.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичное злое среднее гуманоидное чудовище (подводный).",
+  "names": "Морская карга",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1688
+  ]
+}

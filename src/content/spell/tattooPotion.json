@@ -1,0 +1,93 @@
+{
+  "alias": "tattooPotion",
+  "name": "Зелье-татуировка",
+  "engName": "Tattoo Potion",
+  "castingTime": "1 минута",
+  "components": "С, Ж, Р (зелье для татуировки, специальные чернила стоимостью 500 зм)",
+  "description": "При использовании этого заклинания, вы смешиваете специальные чернила для татуировок в зелье по вашему выбору. По завершении произнесения заклинания, зелье будет шипеть и пузыриться - если никто не выпьет его в течении 1 минуты после произнесения заклинания, зелье испаряется и разрушается.\nКогда кто-то выпивает зелье-татуировку, это не вызывает эффекта зелья. Вместо этого, зелье превращается в <a href=\"/magicItems/tattooMagic?scroll=spellTattoo\" class=\"link\">татуировку заклинаний</a>, находящееся в категории «торс» у выпившего - если у него уже есть магическая татуировка в этом месте, эффект зелья-татуировки уходит в пустую. Как только зелье трансформируется в <a href=\"/magicItems/tattooMagic?scroll=spellTattoo\" class=\"link\">татуировку заклинаний</a>, оно остается на месте постоянно, вплоть до того, пока не будет использовано как <a href=\"/magicItems/tattooMagic?scroll=spellTattoo\" class=\"link\">татуировка заклинаний</a>.",
+  "shortDescription": "Сделайте так, чтобы выпитое зелье превратилось в <a href=\"/magicItems/tattooMagic?scroll=spellTattoo\" class=\"link\">татуировку заклинаний</a>.",
+  "shortDescriptionComponents": "Р",
+  "range": "одно зелье",
+  "target": null,
+  "area": null,
+  "effect": "одна <a href=\"/magicItems/tattooMagic?scroll=spellTattoo\" class=\"link\">татуировка заклинаний</a>",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "innerSeaMagic",
+    "name": "Inner Sea Magic",
+    "order": 30,
+    "abbreviation": "ISM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

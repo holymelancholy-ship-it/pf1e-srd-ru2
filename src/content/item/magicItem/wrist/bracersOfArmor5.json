@@ -1,0 +1,19 @@
+{
+  "alias": "bracersOfArmor5",
+  "name": "Наручи защиты +5",
+  "engName": "Bracers of armor +5",
+  "slot": {
+    "name": "Предплечья",
+    "alias": "wrist"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

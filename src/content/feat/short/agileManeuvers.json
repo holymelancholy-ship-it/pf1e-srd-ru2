@@ -1,0 +1,20 @@
+{
+  "id": 63,
+  "name": "Ловкий маневр",
+  "alias": "agileManeuvers",
+  "requirements": null,
+  "description": "При подсчете МБМ учитывается модификатор Ловкости",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

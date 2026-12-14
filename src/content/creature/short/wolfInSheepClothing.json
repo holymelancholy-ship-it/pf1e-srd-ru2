@@ -1,0 +1,32 @@
+{
+  "id": 858,
+  "alias": "wolfInSheepClothing",
+  "name": "Волк в овечьей шкуре",
+  "engName": "Wolf-in-Sheep's-Clothing",
+  "cr": 8,
+  "description": "На старом пне неподвижно сидит небольшое животное. Казалось бы, ничего необычного. Но мгновение спустя оказывается, что у пня есть зубастая пасть.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральная средняя аберрация.",
+  "names": "Волк в овечьей шкуре",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

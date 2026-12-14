@@ -1,0 +1,37 @@
+{
+  "id": 591,
+  "alias": "magmaMephit",
+  "name": "Магмовый мефит",
+  "engName": "Magma mephit",
+  "cr": 3,
+  "description": "Магмовые мефиты обычно встречаются на плане Огня. Они тупы и грубы.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное небольшое потустороннее существо (огненный).",
+  "names": "Магмовый мефит",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

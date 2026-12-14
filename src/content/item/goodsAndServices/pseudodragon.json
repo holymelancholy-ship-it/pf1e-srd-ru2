@@ -1,0 +1,28 @@
+{
+  "alias": "pseudodragon",
+  "name": "Псевдодракон",
+  "engName": "Pseudodragon",
+  "equipmentSubType": "Животные И Фамильяры;Животные-Защитники И Охотники",
+  "cost": 200,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 7,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "<a href=\"/bestiary/beast/pseudodragon\" class=\"link\">Псевдодраконы</a>, обитающие в основном в лесах умеренного пояса, достаточно умны, поэтому некоторые считают их рабами продаж.\nГорстка <a href=\"/bestiary/beast/pseudodragon\" class=\"link\">псевдодраконов</a> предлагает себя нанять авантюристам, как правило, за половину их указанной цены за неделю работы. Дополнительную информацию можно получить на <a href=\"/bestiary/beast/pseudodragon\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 569,
+  "alias": "froghemoth",
+  "name": "Лягумот",
+  "engName": "Froghemoth",
+  "cr": 13,
+  "description": "Это огромное лягушкоподобное чудовище стоит на задних лапах, а вместо передних конечностей у него четыре огромных извивающихся щупальца.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральная огромная аберрация.",
+  "names": "Лягумот",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

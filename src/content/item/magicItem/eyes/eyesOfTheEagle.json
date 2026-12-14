@@ -1,0 +1,19 @@
+{
+  "alias": "eyesOfTheEagle",
+  "name": "Глаза орла",
+  "engName": "Eyes of the eagle",
+  "slot": {
+    "name": "Глаза",
+    "alias": "eyes"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

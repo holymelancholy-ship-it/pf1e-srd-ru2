@@ -1,0 +1,19 @@
+{
+  "alias": "empoweredDisintegrate",
+  "name": "Мощная дезинтеграция",
+  "engName": "Empowered disintegrate",
+  "cr": 16,
+  "type": "магическая",
+  "dcPerception": 33,
+  "dcDisableDevice": 33,
+  "trigger": "видимость (<a href=\"/spell/trueSeeing\" class=\"link\">истинное зрение</a>)",
+  "duration": "",
+  "reset": "нет",
+  "effect": "аналогично заклинанию мощная <a href=\"/spell/disintegrate\" class=\"link\">дезинтеграция</a>, дистанционная атака касанием +9, <a href=\"/dice?notation=30d6&roll\" class=\"link\">30d6</a> урона + 50%‚ испытание Стойкости (СЛ 19) снижает урон до <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> + 50%.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

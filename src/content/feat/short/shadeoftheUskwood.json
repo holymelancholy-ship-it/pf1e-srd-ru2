@@ -1,0 +1,20 @@
+{
+  "id": 486,
+  "name": "Сень леса Уск",
+  "alias": "shadeoftheUskwood",
+  "requirements": "нейтральный злой, божество-покровитель Зон-Кутон.",
+  "description": "Добавьте злые заклинания в <a href=\"/spell/list/druid\" class=\"link\">список заклинаний друида</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

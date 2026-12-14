@@ -1,0 +1,28 @@
+{
+  "alias": "markerDye",
+  "name": "Маркерная Краска",
+  "engName": "Marker Dye",
+  "equipmentSubType": null,
+  "cost": 15,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": 15,
+  "description": "Этот краситель (доступен в нескольких цветах) оставляет заметное пятно везде, где его разбрызгивают. Стирание не действует в течение первых 72 часов (хотя магия может стереть ее), но полностью исчезает через 2 недели. Вы можете бросить ее как жидкостное оружие.",
+  "type": {
+    "name": "Алхимические Инструменты",
+    "alias": "alchemicalTools",
+    "description": "Алхимические инструменты - это предметы, которые могут оказаться чрезвычайно полезными в самых разных ситуациях, включая сражения, исследования подземелий или создание других алхимических предметов. Все эти инструменты может изготовить персонаж с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

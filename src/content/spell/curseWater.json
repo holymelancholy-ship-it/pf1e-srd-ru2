@@ -1,0 +1,82 @@
+{
+  "alias": "curseWater",
+  "name": "Осквернение воды",
+  "engName": "Curse Water",
+  "castingTime": "1 минута",
+  "components": "С, Ж, Р (5 фунтов серебряного порошка стоимостью 25 зм)",
+  "description": "Это заклинание заряжает склянку (1 пинту) воды негативной энергией, превращая содержимое в нечестивую воду. Нечестивая вода наносит урон добрым потусторонним существам, подобно тому как святая вода наносит урон нежити и злым потусторонним существам.",
+  "shortDescription": "Создает нечестивую воду.",
+  "shortDescriptionComponents": "Р",
+  "range": "касание",
+  "target": "склянка воды (которой коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": "зло",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

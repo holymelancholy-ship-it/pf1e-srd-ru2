@@ -1,0 +1,20 @@
+{
+  "id": 780,
+  "name": "Яростная концентрация",
+  "alias": "ragingConcentration",
+  "requirements": "Классовая особенность Кровавое сотворение заклинаний",
+  "description": "Во время кровавого неистовства добавьте бонус боевого духа к <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> для проверок концентрации.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  }
+}

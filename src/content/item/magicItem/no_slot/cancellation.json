@@ -1,0 +1,16 @@
+{
+  "alias": "cancellation",
+  "name": "Скипетр отмены",
+  "engName": "Cancellation",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

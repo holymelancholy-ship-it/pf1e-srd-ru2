@@ -1,0 +1,29 @@
+{
+  "name": "Пробуждение Света",
+  "alias": "wakeOfLight",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Магический след помогает добрым существам, мешает злым.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "alias": "javelin",
+  "name": "Пилум",
+  "engName": "Javelin",
+  "type": "К",
+  "cost": 1,
+  "damageS": "1d4",
+  "damageM": "1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "30",
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": null,
+  "description": "Тонкое метательное копье. Оно не предназначено для рукопашной схватки, а потому в ближнем бою вы получаете штраф -4 за неумение с ним обращаться.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": [
+    "Огненное копье"
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 614,
+  "name": "Зубодробитель",
+  "alias": "jawbreaker",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/heal\" class=\"link\">Лечение</a> 6 рангов.",
+  "description": "С успешной проверкой <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> вы можете искалечить рот противника",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "alias": "waraxeDwarven",
+  "name": "Дварфийская секира",
+  "engName": "Waraxe, dwarven",
+  "type": "Р",
+  "cost": 30,
+  "damageS": "1d8",
+  "damageM": "1d10",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 8,
+  "special": null,
+  "description": "Это оружие представляет собой тяжелое богато украшенное лезвие‚ насаженное на толстую тяжелую рукоять. Чтобы орудовать секирой одной рукой, нужна особая подготовка, которая и делает дварфийскую секиру экзотическим оружием. Она считается особым оружием, если персонаж соответствующего размера держит ее двумя руками. Дварфийская секира считается особым оружием для дварфов, даже если они держат секиру одной рукой.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

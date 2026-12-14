@@ -1,0 +1,32 @@
+{
+  "id": 996,
+  "alias": "myriana",
+  "name": "Майриана",
+  "engName": "Myriana",
+  "cr": 10,
+  "description": "",
+  "exp": 9600,
+  "fullCreatureType": "Женщина, усиленная <a href=\"/bestiary/beast/nymph\" class=\"link\">нимфа</a>, <a href=\"/bestiary/beast/ghost\" class=\"link\">привидение</a>. Хаотичная нейтральная средняя нежить (бестелесный, изменённая фея).",
+  "names": "Майриана",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

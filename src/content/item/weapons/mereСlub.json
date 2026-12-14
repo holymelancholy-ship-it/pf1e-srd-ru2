@@ -1,0 +1,37 @@
+{
+  "alias": "mereСlub",
+  "name": "Простая Дубинка",
+  "engName": "Mere Сlub",
+  "type": "Д или К",
+  "cost": 2,
+  "damageS": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "damageM": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": "хрупкое",
+  "description": "Оружие каменного века, традиционно изготовленное из резного камня, простая - короткая, плоская, остроконечная дубинка.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 36,
+  "name": "Жестокий удар++",
+  "alias": "greaterVitalStrike",
+  "requirements": "Жестокий удар+, БМА +16",
+  "description": "Вы наносите одной атакой четырехкратный базовый урон",
+  "parentFeatId": 35,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

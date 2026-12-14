@@ -1,0 +1,20 @@
+{
+  "id": 674,
+  "name": "Опытный Водитель",
+  "alias": "skilledDriver",
+  "requirements": "",
+  "description": "Получите +4 бонуса к проверкам вождения с одним транспортным средством",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

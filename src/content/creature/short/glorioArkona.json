@@ -1,0 +1,32 @@
+{
+  "id": 2841,
+  "alias": "glorioArkona",
+  "name": "Глорио Аркона",
+  "engName": "Glorio Arkona",
+  "cr": 14,
+  "description": "Когда Бахор появляется в человеческом обличье, он обычно делает это в облике Глорио Аркона, красивого мужчины-вудрани с чёрными волосами до плеч, подстриженной бородкой и усами.",
+  "exp": 38400,
+  "fullCreatureType": "<a href=\"/bestiary/beast/commonRakshasa\" class=\"link\">Ракшаса</a>, <a href=\"/class/rogue\" class=\"link\">плут</a> 8.</p>\n<p class=\"indent\">Принципиальное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>).",
+  "names": "Глорио Аркона",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

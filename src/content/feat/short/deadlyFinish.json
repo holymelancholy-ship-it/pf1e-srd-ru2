@@ -1,0 +1,20 @@
+{
+  "id": 721,
+  "name": "Смертельный Финал",
+  "alias": "deadlyFinish",
+  "requirements": "БМА +11.",
+  "description": "Поверженные вами враги должны пройти испытание Стойкости или умереть",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

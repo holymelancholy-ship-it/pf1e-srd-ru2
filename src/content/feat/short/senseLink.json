@@ -1,0 +1,20 @@
+{
+  "id": 435,
+  "name": "Смысловая Ссылка",
+  "alias": "senseLink",
+  "requirements": "Классовая черта Связь Чувств",
+  "description": "Получите +4 бонус на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a>, разделяя свои чувства с <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

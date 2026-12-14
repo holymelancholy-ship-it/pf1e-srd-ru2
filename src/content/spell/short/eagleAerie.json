@@ -1,0 +1,44 @@
+{
+  "name": "Орлиный Выводок",
+  "alias": "eagleAerie",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Призвать 1 <a href=\"/bestiary/beast/giantEagle\" class=\"link\">гигантского орла</a>/3 УЗ",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 6
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 6
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 6
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 6
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

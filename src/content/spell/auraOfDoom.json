@@ -1,0 +1,88 @@
+{
+  "alias": "auraOfDoom",
+  "name": "Аура Рока",
+  "engName": "Aura Of Doom",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (костяная мука)",
+  "description": "Вы излучаете почти ощутимую ауру ужаса. Все недружественные существа в области этого заклинания или те, которые позже входят в область, должны пройти испытание Воли, чтобы не стать потрясенным. Успешное испытание подавляет эффект. Существа, которые покидают область и возвращаются, должны снова пройти испытание, чтобы избежать эффектов.",
+  "shortDescription": "Существа в вашей ауре становятся потрясенными.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": null,
+  "area": "эманация радиусом 20 футов, с центром на вас",
+  "effect": null,
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "эмоция,ужас,разум",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

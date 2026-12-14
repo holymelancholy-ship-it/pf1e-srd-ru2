@@ -1,0 +1,31 @@
+{
+  "alias": "dragonBreathPoison",
+  "name": "Яд Драконьего Дыхания",
+  "engName": "Dragon's Breath Poison",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 20",
+  "onset": "5 минут",
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "потеря сознания на 10 минут, длительность накапливается",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    }
+  ],
+  "book": {
+    "alias": "masksOfTheLivingGod",
+    "name": "Masks of the Living God",
+    "order": 30,
+    "abbreviation": "MLG"
+  }
+}

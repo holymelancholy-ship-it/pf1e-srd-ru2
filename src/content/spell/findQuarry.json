@@ -1,0 +1,83 @@
+{
+  "alias": "findQuarry",
+  "name": "Поиск Добычи",
+  "engName": "Find Quarry",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы чувствуете, что хорошо известное существо, которое вы можете ясно визуализировать, находится в радиусе 20 миль от вашего текущего местоположения, а также расстояние и направление к существу относительно вас. Вы также различаете, движется ли существо, его направление, скорость и способ передвижения. Радиус вы можете увеличить на 5 миль за каждые два уровня заклинателя, которые у вас есть выше 10-го (максимум до 45-мильного радиуса на 20-м уровне). Все, что может помешать <a href=\"/spell/locateCreature\" class=\"link\">поиску существа</a>, также не позволяет работать и этому заклинанию.",
+  "shortDescription": "Вы можете почувствовать, находится ли конкретное существо в пределах 20 миль от вашего местоположения.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

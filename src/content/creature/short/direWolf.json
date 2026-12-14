@@ -1,0 +1,32 @@
+{
+  "id": 347,
+  "alias": "direWolf",
+  "name": "Свирепый волк",
+  "engName": "Dire wolf",
+  "cr": 3,
+  "description": "Огромный чёрный волк размером с коня скалится, обнажая длинные и острые клыки.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Свирепый волк",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

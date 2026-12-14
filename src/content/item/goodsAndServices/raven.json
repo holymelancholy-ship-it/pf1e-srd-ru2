@@ -1,0 +1,28 @@
+{
+  "alias": "raven",
+  "name": "Ворон",
+  "engName": "Raven",
+  "equipmentSubType": "Животные И Фамильяры",
+  "cost": 2,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 3,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти маленькие птички известны своим интеллектом и даже играют друг с другом в игры в дикой природе. Они едят насекомых и обитают в удивительно разнообразных средах обитания. Более подробную информацию о <a href=\"/bestiary/beast/raven\" class=\"link\">воронах</a> можно найти на <a href=\"/bestiary/beast/raven\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,24 @@
+{
+  "id": 606,
+  "name": "Драматическая Демонстрация",
+  "alias": "dramaticDisplay",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>.",
+  "description": "Получите +2 к проверкам <a href=\"/skill/perform\" class=\"link\">Исполнения</a>, броскам атаки и проверкам боевого маневра",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта выступления",
+      "alias": "performance"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

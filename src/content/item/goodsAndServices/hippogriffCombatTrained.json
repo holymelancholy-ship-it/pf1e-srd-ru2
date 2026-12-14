@@ -1,0 +1,59 @@
+{
+  "alias": "hippogriffCombatTrained",
+  "name": "Гиппогриф, Боевой",
+  "engName": "Hippogriff, Combat Trained",
+  "equipmentSubType": "Скакуны",
+  "cost": 5000,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 500,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Менее умные и более простые в обучении, чем <a href=\"/bestiary/beast/griffon\" class=\"link\">грифоны</a>, из гиппогрифов получаются надежные крылатые скакуны.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "hippogriffEgg",
+      "name": "Яйцо Гиппогрифа",
+      "engName": "Hippogriff Egg",
+      "equipmentSubType": "Скакуны",
+      "cost": 200,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 10,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Хотя взрослого гиппогрифа обучить легче, чем <a href=\"/bestiary/beast/griffon\" class=\"link\">грифона</a>, яйца этих существ по-прежнему ценятся заводчиками.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Гиппогриф, Боевой"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1285,
+  "alias": "gnaeusGnaru",
+  "name": "Гней Гнару",
+  "engName": "Gnaeus Gnaru",
+  "cr": 7,
+  "description": "Мужчина, <a href=\"/race/dhampir\" class=\"link\">дампир</a>, <a href=\"/class/magus\" class=\"link\">колдун</a> 8.",
+  "exp": 3200,
+  "fullCreatureType": "Принципиальный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (дампир).",
+  "names": "Гней Гнару",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarCurseOfTheLadyLight",
+    "name": "Shattered Star - Curse of the Lady's Light",
+    "order": 1000,
+    "abbreviation": "SSCLL"
+  },
+  "childs": null
+}

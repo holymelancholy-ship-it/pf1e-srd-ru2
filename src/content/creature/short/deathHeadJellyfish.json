@@ -1,0 +1,32 @@
+{
+  "id": 1727,
+  "alias": "deathHeadJellyfish",
+  "name": "Медуза-мёртвая голова",
+  "engName": "Death's head jellyfish",
+  "cr": 1,
+  "description": "У этой медузы с длинными щупальцами широкий колокол с узором в форме черепа.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Медуза-мёртвая голова",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

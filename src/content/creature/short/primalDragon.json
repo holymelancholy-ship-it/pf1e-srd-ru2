@@ -1,0 +1,32 @@
+{
+  "id": 1368,
+  "alias": "primalDragon",
+  "name": "Первобытный Дракон",
+  "engName": "Primal Dragon",
+  "cr": null,
+  "description": "Хотя цветные и металлические драконы являются наиболее широко известными, существуют и другие категории истинных драконов - могущественных существ, пришедших с планов элементалей и плана теней.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Первобытный Дракон",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1369,
+    1381,
+    1373,
+    1377,
+    1385
+  ]
+}

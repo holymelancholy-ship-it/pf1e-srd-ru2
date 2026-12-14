@@ -1,0 +1,37 @@
+{
+  "id": 955,
+  "alias": "wardenOfWind",
+  "name": "Страж ветра",
+  "engName": "Warden of wind",
+  "cr": 12,
+  "description": "",
+  "exp": 19200,
+  "fullCreatureType": "Усиленный <a href=\"/bestiary/beast/cloudGiant\" class=\"link\">облачный великан</a>. Нейтральный добрый или нейтральный злой огромный гуманоид (великан).",
+  "names": "Страж ветра",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

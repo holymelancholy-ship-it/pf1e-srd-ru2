@@ -1,0 +1,16 @@
+{
+  "alias": "orbOfStorms",
+  "name": "Держава штормов",
+  "engName": "Orb of storms",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

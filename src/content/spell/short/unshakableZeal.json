@@ -1,0 +1,54 @@
+{
+  "name": "Непоколебимое рвение",
+  "alias": "unshakableZeal",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Предоставьте преимущества при будущих попытках после неудачных проверок и защитите от эффектов страха и эмоций.",
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 6
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

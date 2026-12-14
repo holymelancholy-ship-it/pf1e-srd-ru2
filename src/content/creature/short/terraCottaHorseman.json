@@ -1,0 +1,32 @@
+{
+  "id": 1835,
+  "alias": "terraCottaHorseman",
+  "name": "Терракотовый всадник",
+  "engName": "Terra-Cotta Horseman",
+  "cr": 7,
+  "description": "У этой идеально вылепленной, тонко детализированной глиняной фигуры в натуральную величину взгляд яростной решимости и по мечу в каждой руке.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральная средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>",
+  "names": "Терракотовый всадник",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

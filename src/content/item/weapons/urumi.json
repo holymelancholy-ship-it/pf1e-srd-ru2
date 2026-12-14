@@ -1,0 +1,37 @@
+{
+  "alias": "urumi",
+  "name": "Уруми",
+  "engName": "Urumi",
+  "type": "Р",
+  "cost": 30,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": "18-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 6,
+  "special": "",
+  "description": "Этот невероятно тонкий гибкий клинок выглядит как стальной пояс. Он сродни металлическому кнуту, но способен рассекать плоть и держать удар не хуже кованого клинка. Созданный ради гибкости, уруми получает только половину урона при попытке его разрушить.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

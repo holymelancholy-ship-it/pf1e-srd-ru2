@@ -1,0 +1,32 @@
+{
+  "id": 1725,
+  "alias": "antelope",
+  "name": "Антилопа",
+  "engName": "Antelope",
+  "cr": 0.5,
+  "description": "У этого грациозного животного длинные стройные ноги и пара острых, крепких выгнутых назад рогов на голове.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Антилопа",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

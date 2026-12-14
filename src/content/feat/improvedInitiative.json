@@ -1,0 +1,26 @@
+{
+  "alias": "improvedInitiative",
+  "name": "Улучшенная инициатива",
+  "engName": null,
+  "description": "+4 к проверкам инициативы",
+  "requirements": null,
+  "fullDescription": "Вы очень быстро реагируете на опасность.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +4 к инициативе.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

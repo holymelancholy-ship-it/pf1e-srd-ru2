@@ -1,0 +1,32 @@
+{
+  "id": 1768,
+  "alias": "motherOfThorns",
+  "name": "Мать шипов",
+  "engName": "Mother of Thorns",
+  "cr": 12,
+  "description": null,
+  "exp": 19200,
+  "fullCreatureType": "Женщина <a href=\"/bestiary/beast/pakalchi\" class=\"link\">пакальчи</a> <a href=\"/class/rogue\" class=\"link\">плут</a> 6. Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=sahkil\" class=\"link\">сакил</a>)",
+  "names": "Мать шипов",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

@@ -1,0 +1,26 @@
+{
+  "alias": "skillFocus",
+  "name": "Эксперт",
+  "engName": null,
+  "description": "+3 к проверкам одного навыка (+6 при 10 пунктах)",
+  "requirements": null,
+  "fullDescription": "Выберите один навык. Его использование дается вам особенно хорошо.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +3 ко всем проверкам этого навыка. Если у вас в нем 10 или больше пунктов, этот бонус возрастает до +6.",
+  "normal": "",
+  "special": "Эту черту можно брать несколько раз. Ее эффекты не складываются. Каждый раз она должна применяться к другому навыку.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

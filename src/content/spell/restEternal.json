@@ -1,0 +1,93 @@
+{
+  "alias": "restEternal",
+  "name": "Вечный покой",
+  "engName": "Rest Eternal",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р/СФ (пепел и пузырек святой или нечестивой воды)",
+  "description": "Вы накладываете проклятие на мертвое существо, которое препятствует возвращению его духа. Любой, кто использует заклинание, которое позволяет общаться с мертвым существом, возвращает его к жизни или превращает в нежить, должно пройти проверку УЗ со СЛ 11 + ваш УЗ. Вечный покой нельзя рассеять, но его можно отменить снятием проклятия или разрушением чар.",
+  "shortDescription": "Мертвое существо не может быть воскрешено.",
+  "shortDescriptionComponents": "Р",
+  "range": "касание",
+  "target": "одно мертвое существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "постоянное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "проклятие",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 5
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "alias": "improvedFeint",
+  "name": "Финт+",
+  "engName": null,
+  "description": "Финт как сопутствующее действие",
+  "requirements": "Защитная стойка",
+  "fullDescription": "Вы умеете сбивать противника с толку.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>.",
+  "benefit": "В качестве сопутствующего действия вы можете совершать проверки <a href=\"/skill/bluff\" class=\"link\">Блефа</a> для исполнения финта.",
+  "normal": "Для финта требуется основное действие.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Защитная стойка",
+    "alias": "combatExpertise"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

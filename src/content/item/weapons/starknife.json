@@ -1,0 +1,37 @@
+{
+  "alias": "starknife",
+  "name": "Нож-звезда",
+  "engName": "Starknife",
+  "type": "К",
+  "cost": 24,
+  "damageS": "1d3",
+  "damageM": "1d4",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": "20",
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": null,
+  "description": "Четыре клинка, крестообразно расходящихся от центрального кольца, внутри которого расположена поперечная рукоять.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

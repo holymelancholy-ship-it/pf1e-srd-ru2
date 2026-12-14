@@ -1,0 +1,58 @@
+{
+  "alias": "rallyPoint",
+  "name": "Точка Сбора",
+  "engName": "Rally Point",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы создаете место, способное на короткое время усилить любое доброе существо, которое соприкасается с ним. Доброе существо, которое входит в этот квадрат (даже если оно просто является частью его обычного хода), получает +2 бонус боевого духа на атаки, испытания и 2 временных хитпоинта на уровень заклинателя в течение 1 раунда. Не добрые существа не получают никакой выгоды от этого заклинания.\nСущество не может получить бонус более одного раза от одного и того же заклинания.",
+  "shortDescription": "Квадрат дает хорошие бонусы существам.",
+  "shortDescriptionComponents": "",
+  "range": "5 футов",
+  "target": "",
+  "area": "один 5-футовый квадрат",
+  "effect": "",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "принуждение,добро,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

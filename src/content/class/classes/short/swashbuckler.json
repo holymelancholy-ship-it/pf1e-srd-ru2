@@ -1,0 +1,11 @@
+{
+  "alias": "swashbuckler",
+  "name": "Бретёр",
+  "description": "Сочетая доблесть воина с решимостью стрелка, бретёр - акробатический боец ближнего боя.",
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 0,
+    "abbreviation": "ACG"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "alias": "egoWhipII",
+  "name": "Кнут Эго II",
+  "engName": "Ego Whip II",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Вы можете использовать свою психическую силу, чтобы подавить эго цели, оставив цель чувствовать себя безнадежной и неуверенной в себе. Выберите <a href=\"/ability/intelligence\" class=\"link\">Интеллект</a>, <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> или <a href=\"/ability/charisma\" class=\"link\">Харизму</a>. Цель получает штраф -4 к этой характеристике, а также ошеломляется в течение <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> первых раундов, на который он воздействует. Успешное испытание Воли отменяет эффект ошеломления и сокращает продолжительность штрафа до 1 раунда. Это заклинание может быть занижено.",
+  "shortDescription": "Заставляет существо получить штраф -4 к <a href=\"/ability/intelligence\" class=\"link\">Интеллекту</a>, <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> или <a href=\"/ability/charisma\" class=\"link\">Харизме</a> и быть ошеломленным <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/УЗ",
+  "savingThrow": "Воли частично",
+  "spellResistance": 1,
+  "subSchool": "принуждение,эмоции,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

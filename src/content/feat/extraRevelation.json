@@ -1,0 +1,32 @@
+{
+  "alias": "extraRevelation",
+  "name": "Дополнительное откровение",
+  "engName": "Extra revelation",
+  "description": "Получите одно дополнительное откровение",
+  "requirements": "Классовая способность Откровение",
+  "fullDescription": "Вы открыли новый аспект своей тайны.",
+  "prerequisites": "Классовая способность Откровение.",
+  "benefit": "Вы получаете одно дополнительное откровение. Вы должны выполнить все предпосылки для этого откровения.",
+  "normal": "",
+  "special": "Вы можете получить <a href=\"/feat/extraRevelation\" class=\"link\">Дополнительное Откровение</a> несколько раз.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "bagOfTricksRust",
+  "name": "Сумка сюрпризов, оранжевая",
+  "engName": "Bag of tricks, rust",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

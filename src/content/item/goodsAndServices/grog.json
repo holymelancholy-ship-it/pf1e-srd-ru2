@@ -1,0 +1,28 @@
+{
+  "alias": "grog",
+  "name": "Грог (кружка)",
+  "engName": "Grog",
+  "equipmentSubType": null,
+  "cost": 0.02,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 0.5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Грязная смесь разных спиртов и всего, что было под рукой, грог изобрели пираты и матросы, и ему так и не удалось выползти на сушу. Грог - не лучший выбор напитка, но любой, кто провел достаточно времени на корабле, хотя бы раз его попробовал.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 729,
+  "name": "Спина К Спине+",
+  "alias": "improvedBackToBack",
+  "requirements": "<a href=\"/feat/backToBack\" class=\"link\">Спина к Спине</a>, <a href=\"/skill/perception\" class=\"link\">Внимание</a> 5 рангов.",
+  "description": "Дайте соседнему союзнику +2 к КБ против противников, которые взяли вас в тиски",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

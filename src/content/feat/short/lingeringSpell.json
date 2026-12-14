@@ -1,0 +1,20 @@
+{
+  "id": 342,
+  "name": "Затяжное Заклинание",
+  "alias": "lingeringSpell",
+  "requirements": "-",
+  "description": "Заклинание с мгновенным эффектом на область длится 1 раунд",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

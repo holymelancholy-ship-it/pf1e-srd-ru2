@@ -1,0 +1,37 @@
+{
+  "id": 1729,
+  "alias": "jorogumo",
+  "name": "Дзёрогумо",
+  "engName": "Jorogumo",
+  "cr": 12,
+  "description": "Восемь тонких паучьих лапок, покрытых густыми чёрными волосками, тянутся от спины этой красивой чёрноволосой женщины.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральное злое среднее <a href=\\\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\\\" class=\\\"link\\\">гуманоидное чудовище</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>)",
+  "names": "Дзёрогумо",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

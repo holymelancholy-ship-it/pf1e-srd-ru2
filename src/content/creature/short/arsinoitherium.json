@@ -1,0 +1,32 @@
+{
+  "id": 1426,
+  "alias": "arsinoitherium",
+  "name": "Арсиноитерий",
+  "engName": "Arsinoitherium",
+  "cr": 7,
+  "description": "Это существо, очень похожее на носорога, около шести футов в высоту и десяти футов в длину, с парой массивных ножеподобных рогов, изгибающихся вверх от носа.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Арсиноитерий",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

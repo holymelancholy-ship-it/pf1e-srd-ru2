@@ -1,0 +1,31 @@
+{
+  "alias": "redDrip",
+  "name": "Красная капля",
+  "engName": "Red Drip",
+  "typeDescription": "грибок",
+  "save": "Стойкости СЛ 18",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд или ампутация инфицированной руки",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Контакт",
+      "alias": "contact"
+    }
+  ],
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  }
+}

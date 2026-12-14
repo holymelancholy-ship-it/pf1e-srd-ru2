@@ -1,0 +1,32 @@
+{
+  "alias": "landingRoll",
+  "name": "Перекат",
+  "engName": "Landing Roll",
+  "description": "Если вы сбиты с ног, передвиньтесь на 5 футов прерывающим действием",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>.",
+  "fullDescription": "Вы выучили технику безопасного переката после подсечки.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>.",
+  "benefit": "Если вы сбиты с ног, вы можете потратить прерывающее действие чтобы переместится на 5 футов, не провоцируя внеочередную атаку. Это не считается широким шагом. Вы падаете распластанным после этого движения.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

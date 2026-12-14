@@ -1,0 +1,19 @@
+{
+  "alias": "glovesOfSwimmingAndClimbing",
+  "name": "Перчатки плавания и лазания",
+  "engName": "Gloves of swimming and climbing",
+  "slot": {
+    "name": "Руки",
+    "alias": "hands"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 610,
+  "alias": "seaSerpent",
+  "name": "Морской змей",
+  "engName": "Sea serpent",
+  "cr": 12,
+  "description": "Огромный, размером с корабль, змей угрожающе шипит, изогнув шипастую шею подобно готовящейся к броску змее.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральный гигантский волшебный зверь (подводный).",
+  "names": "Морской змей",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2475
+  ]
+}

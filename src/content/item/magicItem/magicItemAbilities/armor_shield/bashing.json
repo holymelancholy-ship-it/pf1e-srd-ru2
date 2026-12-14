@@ -1,0 +1,17 @@
+{
+  "alias": "bashing",
+  "name": "Ударный",
+  "engName": "Bashing",
+  "aura": "Среднее превращение",
+  "cl": 8,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Щит с этим свойством предназначен для нанесения им ударов. Он наносит урон, как если бы был на 2 размера больше (леткий щит среднего размера наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона, тяжелый щит среднего размера - <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> урона). При ударе он работает как +1 оружие. Это свойство бывает только у легких и тяжелых щитов.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/bullStrength\" class=\"link\">бычья сила</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "alias": "excoriatingStare",
+  "name": "Прожигающий взгляд",
+  "engName": "Excoriating Stare",
+  "description": "Болезненный взгляд вызывает дезориентацию",
+  "requirements": "<a href=\"/class/mesmerist\" class=\"link\">Гипнотизёр</a> 11 уровня, классовая способность Болезненный взгляд",
+  "fullDescription": "Ваш болезненный взгляд прожигает ваших противников изнутри.",
+  "prerequisites": "<a href=\"/class/mesmerist\" class=\"link\">Гипнотизёр</a> 11 уровня, классовая способность Болезненный взгляд",
+  "benefit": "Всякий раз, когда вы активируете болезненный взгляд, цель должна преуспеть в испытании Воли (СЛ = 10 + 1/2 уровня <a href=\"/class/mesmerist\" class=\"link\">гипнотизёра</a> + модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>) или станет чувствовать дезориентацию из-за боли в течение 1 раунда.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта взгляда",
+      "alias": "stare"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 0,
+    "abbreviation": "OA"
+  },
+  "helpers": [
+    {
+      "name": "Андрей Игнатьев",
+      "alias": "https://vk.com/id236176443",
+      "isMain": true
+    }
+  ]
+}

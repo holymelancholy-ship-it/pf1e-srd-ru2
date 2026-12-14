@@ -1,0 +1,32 @@
+{
+  "alias": "splitHex",
+  "name": "Разделение Наговора",
+  "engName": "Split Hex",
+  "description": "Выбранный наговор может затронуть два существа",
+  "requirements": "<a href=\"/class/witch\" class=\"link\">Ведьма</a> 10-го уровня",
+  "fullDescription": "Вы можете разделить эффект одного из ваших наговоров, воздействуя на другое существо, которое вы можете видеть.",
+  "prerequisites": "<a href=\"/class/witch\" class=\"link\">Ведьма</a> 10-го уровня.",
+  "benefit": "Когда вы используете один из ваших наговоров (не старших наговоров или великих наговоров), который нацелен на одно существо, вы можете выбрать другое существо в пределах 30 футов от первой цели, которое также будет целью наговора.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

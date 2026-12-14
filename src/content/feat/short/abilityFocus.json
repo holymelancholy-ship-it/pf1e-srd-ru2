@@ -1,0 +1,20 @@
+{
+  "id": 191,
+  "name": "Усиленная способность",
+  "alias": "abilityFocus",
+  "requirements": "Особая атака.",
+  "description": "Одной из особых атак существа труднее противостоять.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": 430,
+  "isUnique": false,
+  "alias": "copperDragon",
+  "name": "Медный дракон",
+  "engName": "Copper dragon",
+  "description": "Сверкающая медная чешуя покрывает всё тело этого длиннокрылого дракона, от увенчанной рогами головы до самого кончика рельефного хвоста.",
+  "names": "Медный дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Хаотичный добрый дракон (земляной).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 4; <b>Размер:</b> маленький; <b>КЗ</b> <a href=\"/dice?notation=5d12&roll\" class=\"link\">5d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 40 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +4;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> линия, <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона кислотой.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 11, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 16, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 12, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 13, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 12.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Холмы.</p>\n<p class=\"indent\"><b>Климат:</b> Тропический.</p>\n<p class=\"indent\"><b>Среда обитания:</b> тёплые холмы.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Всеобщий смех (Пс):</b> по достижении древнего возраста медный дракон раз в день может в качестве основного действия рассказать уморительную шутку. Все существа в радиусе 10 футов за возрастную категорию должны пройти испытание Воли или смеяться на протяжении 1 раунда за возрастную категорию. Эта способность эквивалентна заклинанию 6 круга, а её действие аналогично заклинанию <a href=\"/spell/hideousLaughter\" class=\"link\">безудержный смех</a>. СЛ испытания зависит от <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> дракона.</p>\n<p class=\"indent\"><b>Замедляющая аура (Св):</b> пожилого медного дракона окружает замедляющая аура. Существа в пределах 5 футов должны пройти испытание Воли и при провале замедляются (аналогично заклинанию <a href=\"/spell/slow\" class=\"link\">замедление</a>) на 1 раунд. Аура древнего дракона увеличивается в радиусе до 10 футов, а аура великого змея замедляет проваливших испытание существ на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда. СЛ испытания такая же, как у губительного дыхания этого дракона. Медный дракон может приостановить или возобновить действие ауры в любой момент в качестве свободного действия.</p>\n<p class=\"indent\"><b>Замедляющее дыхание (Св):</b> вместо линии кислоты медный дракон может выдохнуть конус замедляющего газа. Оказавшиеся в нём должны пройти испытание Стойкости и при провале замедляются (аналогично заклинанию <a href=\"/spell/slow\" class=\"link\">замедление</a>) на <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов плюс 1 раунд за возрастную категорию дракона.</p>\n<p class=\"indent\"><b>Знаток ловушек (Экс):</b> по достижении юного возраста медный дракон получает бонус +1 к <a href=\"/skill/craft\" class=\"link\">Ремеслу</a> (капканщик) и проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a> при поиске ловушек за каждую возрастную категорию. По достижении зрелого возраста он может использовать <a href=\"/skill/disableDevice\" class=\"link\">Механику</a> для обезвреживания магических ловушек, как если бы он обладал классовой особенностью <a href=\"/class/rogue\" class=\"link\">плута</a> поиск ловушек.</p>\n<p class=\"indent\"><b>Невероятное уклонение (Экс):</b> по достижении молодого возраста медный дракон приучается всегда быть начеку и его нельзя застать врасплох. Эта способность аналогична одноимённой особенности <a href=\"/class/rogue\" class=\"link\">плута</a>.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Пс):</b> медный дракон получает следующие псевдозаклинания, которые может неограниченно использовать по достижении указанного возраста: очень молодой - <a href=\"/spell/grease\" class=\"link\">масло</a>; юный - <a href=\"/spell/hideousLaughter\" class=\"link\">безудержный смех</a>; взрослый - <a href=\"/spell/stoneShape\" class=\"link\">преображение камня</a>; пожилой - превращение <a href=\"/spell/transmuteMudToRock\" class=\"link\">грязи в камень</a>/<a href=\"/spell/transmuteRockToMud\" class=\"link\">камня в грязь</a>; древний - <a href=\"/spell/wallOfStone\" class=\"link\">каменная стена</a>; великий змей - <a href=\"/spell/moveEarth\" class=\"link\">движение грунта</a>.</p>\n<p class=\"indent\"><b>Скалолазание (Экс):</b> медный дракон может взбираться на каменные поверхности как под воздействием заклинания <a href=\"/spell/spiderClimb\" class=\"link\">паучьи лапы</a>.</p>\n<p class=\"indent\"><b>Убийственная шутка (Пс):</b> по достижении возраста великого змея медный дракон раз в день может в качестве основного действия рассказать шутку, способную убить. Эта способность влияет на одну цель, а её действие аналогично заклинанию <a href=\"/spell/powerWordKill\" class=\"link\">слово силы: смерть</a>. Это языковой звуковой эффект.</p>\n<div class=\"tableBlock\"><table class=\"commonTable\"><thead><tr><td>Возрастная категория</td><td>Особые способности</td><td>УЗ</td></tr></thead><tbody><tr><td>Змеёныш</td><td>Замедляющее дыхание, земляной подтип, невосприимчивость к кислоте, скалолазание</td><td>-</td></tr><tr><td>Очень молодой</td><td><a href=\"/spell/grease\" class=\"link\">Масло</a></td><td>-</td></tr><tr><td>Молодой</td><td>Невероятное уклонение</td><td>1</td></tr><tr><td>Юный</td><td>Безудержный смех, знаток ловушек</td><td>3</td></tr><tr><td>Подросток</td><td>СУ 5/магия, устойчивость к магии</td><td>5</td></tr><tr><td>Взрослый</td><td>Преображение камня, пугающее присутствие</td><td>7</td></tr><tr><td>Зрелый</td><td>СУ 10/магия</td><td>9</td></tr><tr><td>Пожилой</td><td>Замедляющая аура, превращение <a href=\"/spell/transmuteMudToRock\" class=\"link\">грязи в камень</a>/<a href=\"/spell/transmuteRockToMud\" class=\"link\">камня в грязь</a></td><td>11</td></tr><tr><td>Старый</td><td>СУ 15/магия</td><td>13</td></tr><tr><td>Древний</td><td>Всеобщий смех, <a href=\"/spell/wallOfStone\" class=\"link\">каменная стена</a></td><td>15</td></tr><tr><td>Змей</td><td>СУ 20/магия</td><td>17</td></tr><tr><td>Великий змей</td><td><a href=\"/spell/moveEarth\" class=\"link\">Движение грунта</a>, убийственная шутка</td><td>19</td></tr></tbody></table></div>",
+  "cr": 4,
+  "exp": 1200,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Металлический Дракон",
+    "alias": "metallicDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой медный дракон",
+      "alias": "copperDragonYoung"
+    },
+    {
+      "name": "Взрослый медный дракон",
+      "alias": "copperDragonAdult"
+    },
+    {
+      "name": "Древний медный дракон",
+      "alias": "copperDragonAncient"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 483,
+  "alias": "gelatinousCube",
+  "name": "Желатиновый куб",
+  "engName": "Gelatinous cube",
+  "cr": 3,
+  "description": "Внутри подрагивающего куба слизи виднеются куски сломанного оружия, монетки и частично переваренный скелет.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральная крупная жижа.",
+  "names": "Желатиновый куб",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

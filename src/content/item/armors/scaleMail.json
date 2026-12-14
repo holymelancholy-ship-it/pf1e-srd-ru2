@@ -1,0 +1,24 @@
+{
+  "alias": "scaleMail",
+  "name": "Чешуйчатый доспех",
+  "engName": "Scale mail",
+  "armorBonus": 5,
+  "maxDexBonus": 3,
+  "armorCheckPenalty": -4,
+  "cost": 50,
+  "arcaneSpellFailureChance": 25,
+  "speed30": 20,
+  "speed20": 15,
+  "weight": 30,
+  "description": "Чешуйчатый доспех набирают из десятков наложенных внахлест металлических пластинок. Подобно кольчугам и ламеллярным доспехам, чешуйчатая кольчуга имеет гибкое расположение чешуек в попытке избежать помех подвижности носящего, но за счет отсутствия дополнительных защитных слоев брони. В комплект входят латные рукавицы.",
+  "type": {
+    "name": "Средняя броня",
+    "alias": "mediumArmor"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

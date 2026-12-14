@@ -1,0 +1,72 @@
+{
+  "alias": "entropicShield",
+  "name": "Щит энтропии",
+  "engName": "Entropic Shield",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вокруг вас образуется магическое поле, сияющее радужными цветами. Оно отражает подлетающие к вам стрелы, лучи и иные дистанционные атаки. Каждая такая атака, требующая проверки попадания, получает вероятность промаха 20% (плохая видимость). Этот щит не защищает ни от каких иных форм нападения.",
+  "shortDescription": "Когда цель этого заклинания атакуют дистанционно, удар промахивается с вероятностью 20%.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 У3 (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

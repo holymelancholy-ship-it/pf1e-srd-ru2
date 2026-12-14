@@ -1,0 +1,20 @@
+{
+  "id": 266,
+  "name": "Кража+",
+  "alias": "improvedSteal",
+  "requirements": "Инт 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>.",
+  "description": "Вы приноровились снимать предметы с противников.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

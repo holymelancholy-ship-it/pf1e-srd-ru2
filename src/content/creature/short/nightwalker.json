@@ -1,0 +1,37 @@
+{
+  "id": 1579,
+  "alias": "nightwalker",
+  "name": "Ночной ходок",
+  "engName": "Nightwalker",
+  "cr": 16,
+  "description": "Этот возвышающейся великан цвета ночи являет демонические особенности, в том числе огромную пару бараньих рогов. Его руки заканчиваются массивными лезвиями.",
+  "exp": 76800,
+  "fullCreatureType": "Хаотичная злая огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=nightshade\" class=\"link\">ночная тень</a>).",
+  "names": "Ночной ходок",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

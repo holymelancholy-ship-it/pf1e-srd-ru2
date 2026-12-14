@@ -1,0 +1,27 @@
+{
+  "id": 2281,
+  "alias": "demodand",
+  "name": "Демоданд",
+  "engName": "Demodand",
+  "cr": 0,
+  "description": "Отвратительный народ существ, наполненных непостоянной жестокостью своих хозяев. ",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Демоданд",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": null,
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    2284,
+    2291,
+    2287
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "alias": "venomousBolt",
+  "name": "Ядовитый Болт",
+  "engName": "Venomous Bolt",
+  "castingTime": "1 быстрое действие",
+  "components": "С, Ж",
+  "description": "Вы окропляете одну стрелу или арбалетный болт естественным ядом, когда стреляете. В дополнение к обычному урону, на каждого, кого ударила эта стрела или болт, действует заклинание <a href=\"https://pathfinder.family/spell/poison\" class=\"link\">яд</a>. Если стрела не была выпущена немедленно, заклинание заканчивается без эффекта.",
+  "shortDescription": "Стрела или болт отравляют цель.",
+  "shortDescriptionComponents": "",
+  "range": "0 футов",
+  "target": "одна стрела или болт",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости отменяет; см. текст;",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

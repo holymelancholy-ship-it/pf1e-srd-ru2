@@ -1,0 +1,103 @@
+{
+  "alias": "vineStrike",
+  "name": "Удар лозой",
+  "engName": "Vine Strike",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Из вашего тела вырываются щетинки, застревающие в противнике и распускающиеся в запутанные лозы, пока вы бьете цель. Пока вы находитесь под эффектом заклинания, 1 из ваших естественных атак или 1 безоружный удар наносят дополнительно <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона, и каждое существо, пораженное этой естественной атакой или безоружным ударом должно пройти испытание Реакции или будет опутано на время действия заклинания; при успешном прохождении испытания Реакции, существо получает невосприимчивость к эффекту опутывания на 1 раунд. Существа, опутанные с помощью этого заклинания могут использовать основное действие, что бы убрать лозы, но могут быть опутанным последующими атаками.",
+  "shortDescription": "Усильте одну из ваших естественных или безоружных атак колючей лозой.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "Реакции отменяет (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "созидание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateWilderness",
+    "name": "Ultimate Wilderness",
+    "order": 100,
+    "abbreviation": "UW"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2404,
+  "alias": "nue",
+  "name": "Нуэ",
+  "engName": "Nue",
+  "cr": 10,
+  "description": "У этого чудовища, материализовавшегося из пагубного чёрного облака, голова клыкастой обезьяны, тело тигра, хвостом выступает гадюка.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Нуэ",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

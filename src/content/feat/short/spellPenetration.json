@@ -1,0 +1,20 @@
+{
+  "id": 108,
+  "name": "Преодолевающая магия",
+  "alias": "spellPenetration",
+  "requirements": null,
+  "description": "+2 к проверкам УЗ для преодоления УкМ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

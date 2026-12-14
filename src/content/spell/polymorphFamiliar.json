@@ -1,0 +1,72 @@
+{
+  "alias": "polymorphFamiliar",
+  "name": "Полиморф фамильяра",
+  "engName": "Polymorph Familiar",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание действует как <a href=\"/spell/beastShapeI\" class=\"link\">облик зверя I</a>, за исключением того, что оно дает вашему <a href=\"/bestiary/familiar\" class=\"link\">фамильяру</a> форму любого Небольшого животного. Ваш фамильяр сохраняет все свои особые способности и продолжает давать вам особую способность, связанную с его обычной формой (например, бонус летучей мыши-фамильяра к проверкам <a href=\"/skill/fly\" class=\"link\">Полета</a>).\nНа 7 УЗ это заклинание действует как <a href=\"/spell/beastShapeII\" class=\"link\">облик зверя II</a>. На 9 УЗ он действует как <a href=\"/spell/beastShapeIII\" class=\"link\">облик зверя III</a>. На 11 УЗ он действует как <a href=\"/spell/beastShapeIV\" class=\"link\">облик зверя IV</a>.",
+  "shortDescription": "Придайте своему <a href=\"/bestiary/familiar\" class=\"link\">фамильяру</a> форму другого животного.",
+  "shortDescriptionComponents": null,
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "ваш фамильяр",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 2,
+  "subSchool": "полиморфизм",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

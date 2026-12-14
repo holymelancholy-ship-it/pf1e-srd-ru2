@@ -1,0 +1,32 @@
+{
+  "id": 1746,
+  "alias": "ahrimanLordOfAllDivs",
+  "name": "Ахриман, Повелитель всех дивов",
+  "engName": "Ahriman, Lord of All Divs",
+  "cr": 26,
+  "description": "У этого человекоподобного существа голова хищного рогатого льва. Хор мучительных криков эхом раздаётся из его разинутой пасти.",
+  "exp": 2457600,
+  "fullCreatureType": "Нейтральное злое огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=div\" class=\"link\">див</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>)",
+  "names": "Ахриман, Повелитель всех дивов",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "mythicRealms",
+    "name": "Mythic Realms",
+    "order": 1000,
+    "abbreviation": "MR"
+  },
+  "childs": null
+}

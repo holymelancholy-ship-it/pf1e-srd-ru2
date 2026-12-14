@@ -1,0 +1,32 @@
+{
+  "alias": "crushingBlow",
+  "name": "Сокрушающий Удар",
+  "engName": "Crushing Blow",
+  "description": "<a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a> снижает КБ цели",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>.",
+  "fullDescription": "Ваше внимание позволяет вам разгромить оборону противника.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>.",
+  "benefit": "Вы можете сделать попытку <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a> как действие полного хода. В случае успеха вместо оглушения цели вы уменьшаете КБ цели на величину, равную вашему модификатору <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>, на 1 минуту. Этот штраф не суммируется с другими штрафами, примененными из-за Сокрушающего Удара.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": 621,
+  "name": "Кавалерийский Строй",
+  "alias": "cavalryFormation",
+  "requirements": "<a href=\"/feat/mountedCombat\" class=\"link\">Бой Верхом</a>.",
+  "description": "Можете делить пространство с другими скакунами, делать атаку с разбега через пространство, занятое союзным скакуном",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

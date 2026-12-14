@@ -1,0 +1,32 @@
+{
+  "alias": "doubleBane",
+  "name": "Двойная Отповедь",
+  "engName": "Double Bane",
+  "description": "Примените свою отповедь ко второму оружию",
+  "requirements": "Классовая черта Отповедь, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>.",
+  "fullDescription": "Вы расширяете свой эффект отповеди на два оружия.",
+  "prerequisites": "Классовая черта Отповедь, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>.",
+  "benefit": "Вы можете применить свою Отповедь ко второму оружию, которым вы владеете. Пока ваша классовая черта Отповедь активна, в начале каждого вашего хода в качестве свободного действия вы выбираете, применять ли способность к одному оружию или к другому, или к обоим. За каждый раунд, пока вы применяете свою Отповедь на два оружия, вы расходуете 2 раунда использования этой черты.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

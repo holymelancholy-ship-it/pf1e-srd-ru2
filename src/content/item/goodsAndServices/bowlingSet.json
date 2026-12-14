@@ -1,0 +1,28 @@
+{
+  "alias": "bowlingSet",
+  "name": "Набор Для Боулинга",
+  "engName": "Bowling Set",
+  "equipmentSubType": null,
+  "cost": null,
+  "costSpecial": "5 см-10 зм",
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 15,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эта простая игра с 10 кеглями часто усложняется из-за неровностей шара, кеглей и игрового поля.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

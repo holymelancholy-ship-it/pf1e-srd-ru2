@@ -1,0 +1,37 @@
+{
+  "id": 524,
+  "alias": "couatl",
+  "name": "Коатль",
+  "engName": "Couatl",
+  "cr": 10,
+  "description": "У этого крылатого змея разноцветное оперение, а взгляд его полон мудрости.",
+  "exp": 9600,
+  "fullCreatureType": "Принципиальное доброе крупное потустороннее существо (местный).",
+  "names": "Коатль",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

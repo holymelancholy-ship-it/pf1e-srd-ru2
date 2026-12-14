@@ -1,0 +1,32 @@
+{
+  "id": 374,
+  "alias": "goblinDog",
+  "name": "Гоблинова собака",
+  "engName": "Goblin dog",
+  "cr": 1,
+  "description": "Эта облезлая псина своей мордой напоминает крысу-переростка: у неё такой же приплюснутый нос, глаза-бусинки и выступающие зубы.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Гоблинова собака",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

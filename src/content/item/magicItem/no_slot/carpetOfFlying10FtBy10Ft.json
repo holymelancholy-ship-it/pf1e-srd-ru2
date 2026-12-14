@@ -1,0 +1,16 @@
+{
+  "alias": "carpetOfFlying10FtBy10Ft",
+  "name": "Ковёр-самолет, 10x10 футов",
+  "engName": "Carpet of flying, 10 ft. by 10 ft.",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

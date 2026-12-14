@@ -1,0 +1,31 @@
+{
+  "id": 2701,
+  "alias": "astralDragonYoung",
+  "name": "Молодой астральный дракон",
+  "engName": "Young Astral Dragon",
+  "cr": 9,
+  "description": "Этот величественный дракон кажется мерцающим, будто окружённый тысячами водоворотов астральных мыслей.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (экстрапланарный).",
+  "names": "Молодой астральный дракон",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": 1615,
+  "alias": "forestDragon",
+  "name": "Лесной дракон",
+  "engName": "Forest Dragon",
+  "cr": 6,
+  "description": "У этого массивного змеевидного, бескрылого существа нефритовые чешуйки и рога. Когда крадётся он издаёт звуки, напоминающие шлифовальные камни.",
+  "exp": 2400,
+  "fullCreatureType": null,
+  "names": "Лесной дракон;Дилунг",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1616,
+    1617,
+    1618
+  ]
+}

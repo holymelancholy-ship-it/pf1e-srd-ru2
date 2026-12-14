@@ -1,0 +1,20 @@
+{
+  "id": 771,
+  "name": "Дополнительная стихийная атака",
+  "alias": "extraElementalAssault",
+  "requirements": "<a href=\"/race/suli\" class=\"link\">Сули</a>",
+  "description": "Стихийная атака длится ещё 2 раунда в день.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  }
+}

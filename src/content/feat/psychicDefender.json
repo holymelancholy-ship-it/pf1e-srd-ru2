@@ -1,0 +1,26 @@
+{
+  "alias": "psychicDefender",
+  "name": "Экстрасенсорный защитник",
+  "engName": "Psychic Defender",
+  "description": "Получите бесплатные временные ПЗ при начале экстрасенсорной дуэли.",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/psychicSensitivity\" class=\"link\">Экстрасенсорная чувствительность</a> или способность использовать экстрасенсорные заклинания или псевдозаклинания, уровень персонажа 3",
+  "fullDescription": "Вы эксперт защиты себя во время экстрасенсорных дуэлей.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/psychicSensitivity\" class=\"link\">Экстрасенсорная чувствительность</a> или способность использовать экстрасенсорные заклинания или псевдозаклинания, уровень персонажа 3.",
+  "benefit": "Каждый раз, когда вы вступаете в экстрасенсорную дуэль, вы получаете количество временных ПЗ, равное вашему уровню проявления. Эти временные ПЗ сохраняются до конца экстрасенсорной дуэли.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 0,
+    "abbreviation": "OA"
+  },
+  "helpers": null
+}

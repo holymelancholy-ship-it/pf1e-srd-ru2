@@ -1,0 +1,32 @@
+{
+  "alias": "defendingEidolon",
+  "name": "Защитный Эйдолон",
+  "engName": "Defending Eidolon",
+  "description": "Ваш <a href=\"/bestiary/eidolon\" class=\"link\">эйдолон</a> жертвует своими атаками, чтобы защитить вас",
+  "requirements": "Классовая черта Защита Союзника",
+  "fullDescription": "Вы обучили своего <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a> защищать вас.",
+  "prerequisites": "Классовая черта Защита Союзника.",
+  "benefit": "Всякий раз, когда вы находитесь рядом с вашим <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a>, вы можете выбрать для <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a> штраф -1 к броскам атаки ближнего боя и проверкам боевого маневра, чтобы получить +1 бонус уклонения к вашему классу брони. Когда базовый бонус атаки вашего <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a> достигает +5, и за каждые последующие +5 штраф увеличивается на -1, а бонус уклонения увеличивается на +1. Вы должны использовать эту черту, когда ваш <a href=\"/bestiary/eidolon\" class=\"link\">эйдолон</a> совершает атаку или действие полной атаки с использованием оружия ближнего боя или естественного оружия, и его действие длится до следующего хода вашего <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a> или до тех пор, пока вы больше не будете рядом с <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a>, в зависимости от того, что наступит раньше.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

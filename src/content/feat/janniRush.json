@@ -1,0 +1,35 @@
+{
+  "alias": "janniRush",
+  "name": "Натиск Джанна",
+  "engName": "Janni Rush",
+  "description": "Всегда считайте, что вы разбежались для прыжков и наносите двойной урон при прыжке.",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/janniStyle\" class=\"link\">Стиль Джанна</a>, <a href=\"/feat/janniTempest\" class=\"link\">Бушующий Джани</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 8 рангов, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 8 рангов.",
+  "fullDescription": "Когда вы атакуете в прыжке, ваши удары наносят дополнительный урон.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/janniStyle\" class=\"link\">Стиль Джанна</a>, <a href=\"/feat/janniTempest\" class=\"link\">Бушующий Джани</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 8 рангов, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 8 рангов.",
+  "benefit": "При использовании Стиля Джанна вы всегда считаетесь разбежавшимся при прыжках. Кроме того, если вы выполняете прыжок как часть атаки с разбега и наносите удар без оружия по указанному противнику, удар позволяет вам дважды бросить кубики урона безоружного удара и сложить результаты вместе перед добавлением модификаторов (например, от <a href=\"/ability/strength\" class=\"link\">Силы</a>) или дополнительные игральные кости (такие как основанный на точности урон). Дополнительные кубики урона не умножаются при успешном критическом попадании.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Буря Джанна",
+    "alias": "janniTempest"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

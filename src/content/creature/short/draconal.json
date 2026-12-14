@@ -1,0 +1,41 @@
+{
+  "id": 798,
+  "alias": "draconal",
+  "name": "Драконал",
+  "engName": "Draconal",
+  "cr": 20,
+  "description": "Это благородное существо кажется отчасти змеем, отчасти гуманоидом, отчасти драконом, с огромными крыльями и короной из рогов.",
+  "exp": 307200,
+  "fullCreatureType": "Нейтральное доброе крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=agathion\" class=\"link\">агафион</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=good\" class=\"link\">добрый</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Драконал",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

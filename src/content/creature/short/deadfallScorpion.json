@@ -1,0 +1,32 @@
+{
+  "id": 1475,
+  "alias": "deadfallScorpion",
+  "name": "Буреломный скорпион",
+  "engName": "Deadfall scorpion",
+  "cr": 8,
+  "description": "Толстые листы мха и прочего лесного мусора цепляются за тёмно-зеленый панцирь этого огромного скорпиона.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный огромный вредитель.",
+  "names": "Буреломный скорпион",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

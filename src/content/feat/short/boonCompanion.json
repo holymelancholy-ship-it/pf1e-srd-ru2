@@ -1,0 +1,20 @@
+{
+  "id": 818,
+  "name": "Усилить спутника",
+  "alias": "boonCompanion",
+  "requirements": "классовая особенность верный зверь или фамильяр",
+  "description": "Способности <a href=\"/bestiary/animalCompanion\" class=\"link\">верного зверя</a> или <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a> рассматриваются так, как если бы вы были более высокого уровня.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateWilderness",
+    "name": "Ultimate Wilderness",
+    "order": 100,
+    "abbreviation": "UW"
+  }
+}

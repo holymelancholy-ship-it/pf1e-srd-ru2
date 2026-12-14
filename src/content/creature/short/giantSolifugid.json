@@ -1,0 +1,32 @@
+{
+  "id": 1451,
+  "alias": "giantSolifugid",
+  "name": "Гигантская сольпуга",
+  "engName": "Giant solifugid",
+  "cr": 1,
+  "description": "Это существо рыжевато-коричневого цвета похоже на десятиногого паука. Громадные челюсти медленно сжимаются под глазами-бусинками.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>.",
+  "names": "Гигантская сольпуга;Паук-верблюд;Ветряной скорпион;Солнечный паук",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

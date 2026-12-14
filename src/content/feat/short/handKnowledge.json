@@ -1,0 +1,24 @@
+{
+  "id": 822,
+  "name": "Знание руки",
+  "alias": "handKnowledge",
+  "requirements": "<a href=\"/feat/countenancedCarbuncle\" class=\"link\">Поддерживаемый карбункул</a>",
+  "description": "Углубите связь с карбункулом.",
+  "parentFeatId": 819,
+  "types": [
+    {
+      "name": "Карбункул",
+      "alias": "carbuncle"
+    },
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

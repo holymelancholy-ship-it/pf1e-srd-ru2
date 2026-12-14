@@ -1,0 +1,17 @@
+{
+  "alias": "corrosive",
+  "name": "Коррозийное",
+  "engName": "Corrosive",
+  "aura": "Среднее разрушение",
+  "cl": 10,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "По приказу это оружие становится скользким от кислоты, которая наносит дополнительно <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов кислотного урона при успешном попадании. Кислота не повреждает владельца. Эффект сохраняется до следующего приказа.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/acidArrow\" class=\"link\">Кислотная Стрела</a>",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

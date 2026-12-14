@@ -1,0 +1,32 @@
+{
+  "id": 2627,
+  "alias": "therizinosaurus",
+  "name": "Теризинозавр",
+  "engName": "Therizinosaurus",
+  "cr": 10,
+  "description": "Этот пернатый двуногий ящер выглядит несколько комично, если не считать диковинных когтей размером с меч.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральное гигантское <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Теризинозавр",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

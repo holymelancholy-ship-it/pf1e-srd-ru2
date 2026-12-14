@@ -1,0 +1,29 @@
+{
+  "alias": "improvedPreciseShot",
+  "name": "Прицельная стрельба+",
+  "engName": null,
+  "description": "От выстрела не защищает укрытие и плохая видимость",
+  "requirements": "Прицельная стрельба, Лвк 19, БМА +11",
+  "fullDescription": "При стрельбе вам не мешает частичное укрытие и плохая видимость.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 19, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>, <a href=\"/feat/preciseShot\" class=\"link\">Прицельная стрельба</a>, БМА +11.",
+  "benefit": "Совершая дистанционные атаки, вы игнорируете модификатор к КБ от любого укрытия, кроме полного, и вероятность промаха за плохую видимость, пока цедь видна хотя бы немного.",
+  "normal": "См. правила по эффектам укрытия и плохой видимости.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Прицельная стрельба",
+    "alias": "preciseShot"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

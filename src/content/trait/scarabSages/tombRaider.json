@@ -1,0 +1,24 @@
+{
+  "alias": "tombRaider",
+  "name": "Расхититель гробниц",
+  "engName": "Tomb Raider",
+  "benefit": "Большую часть жизни вы провели, исследуя древние гробницы и катакомбы Мудрецов скарабея. Вы получаете бонус черты +1 на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a> и <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (подземелья). Один из этих навыков (на ваш выбор) становится классовым для вас.",
+  "prerequisites": "",
+  "type": {
+    "name": "Мудрецы скарабея",
+    "alias": "scarabSages",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

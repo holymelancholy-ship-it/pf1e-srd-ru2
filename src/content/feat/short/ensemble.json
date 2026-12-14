@@ -1,0 +1,20 @@
+{
+  "id": 382,
+  "name": "Ансамбль",
+  "alias": "ensemble",
+  "requirements": "<a href=\"/skill/perform\" class=\"link\">Исполнение</a> 5 рангов",
+  "description": "Соседние исполнители могут помочь вам выполнить проверки",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

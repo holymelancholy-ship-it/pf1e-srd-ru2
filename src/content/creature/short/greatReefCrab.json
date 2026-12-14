@@ -1,0 +1,32 @@
+{
+  "id": 535,
+  "alias": "greatReefCrab",
+  "name": "Большой рифовый краб",
+  "engName": "Great reef crab",
+  "cr": 10,
+  "description": "Этот краб угрожающе размахивает огромными клешнями.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральный гигантский вредитель (подводный).",
+  "names": "Большой рифовый краб",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

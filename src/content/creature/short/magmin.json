@@ -1,0 +1,37 @@
+{
+  "id": 1792,
+  "alias": "magmin",
+  "name": "Магмин",
+  "engName": "Magmin",
+  "cr": 3,
+  "description": "Этот низкорослый гуманоид, созданный из огня и магмы, излучает сильный жар, от которого воздух вокруг него мерцает.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичныое нейтральное небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=elemental\" class=\"link\">элементаль</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>)",
+  "names": "Магмин",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

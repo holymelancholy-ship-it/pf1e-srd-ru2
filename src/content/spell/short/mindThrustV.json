@@ -1,0 +1,29 @@
+{
+  "name": "Удар разума V",
+  "alias": "mindThrustV",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Ментально нанесите <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> единиц урона за уровень (максимум <a href=\"/dice?notation=15d8&roll\" class=\"link\">15d8</a>) и цель обессилена или утомлена на 1 раунд.",
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

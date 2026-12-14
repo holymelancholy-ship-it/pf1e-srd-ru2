@@ -1,0 +1,34 @@
+{
+  "alias": "ropeDart",
+  "name": "Дротик На Веревке",
+  "engName": "Rope Dart",
+  "type": "К",
+  "cost": 1,
+  "damageS": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "damageM": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "20",
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": "блокирующее, отвлекающее, монашеское",
+  "description": "Это обманчиво сложное оружие представляет собой не более чем 12-футовую веревку, прикрепленную к 6-дюймовому коническому металлическому шипу. Подобно метеоритному молоту, его можно вращать с огромной скоростью, а затем нацеливать и пронзать противников на дистанции.\nКак только оно нанесет удар, владелец может быстро достать оружие, потянув за веревку, как свободное действие.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

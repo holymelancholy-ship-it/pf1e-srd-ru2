@@ -1,0 +1,24 @@
+{
+  "id": 682,
+  "name": "Парное Сбивание С Ног",
+  "alias": "tandemTrip",
+  "requirements": "",
+  "description": "Когда вы совершаете сбивание с ног против противника, которому угрожает любой союзник, сделайте бросок дважды и получите более высокий результат",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

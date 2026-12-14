@@ -1,0 +1,20 @@
+{
+  "id": 292,
+  "name": "Практикующий Тактик",
+  "alias": "practicedTactician",
+  "requirements": "Классовая способность Тактик",
+  "description": "Используйте способность тактик один дополнительный раз в день",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

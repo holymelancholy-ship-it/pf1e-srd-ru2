@@ -1,0 +1,20 @@
+{
+  "id": 254,
+  "name": "Героическое Неповиновение",
+  "alias": "heroicDefiance",
+  "requirements": "<a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, базовый спасбросок Стойкости +8",
+  "description": "Один раз в день откладывать наступление вредного состояния на 1 раунд",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

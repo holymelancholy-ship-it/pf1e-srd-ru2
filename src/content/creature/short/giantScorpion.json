@@ -1,0 +1,32 @@
+{
+  "id": 696,
+  "alias": "giantScorpion",
+  "name": "Гигантский скорпион",
+  "engName": "Giant scorpion",
+  "cr": 3,
+  "description": "Огромный шестнадцатифутовый скорпион ползёт вперёд, выставив клешни и подняв вверх хвост с ядовитым жалом.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный крупный вредитель.",
+  "names": "Гигантский скорпион",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

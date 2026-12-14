@@ -1,0 +1,128 @@
+{
+  "alias": "dancingLantern",
+  "name": "Танцующий фонарь",
+  "engName": "Dancing Lantern",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (фонарь)",
+  "description": "Вы можете оживить фонарь и приказать ему следовать за вами. Фонарь плавает на уровне плеч и остается в пределах 5 футов от вас, независимо от того, насколько быстро вы двигаетесь. Фонарь не может переносить груз. Фонарь освещает свою обычную область, даже если в нем нет масла. Для заклинаний или эффектов, нацеленных на него, фонарь всегда действует так, как если бы он находился в вашем распоряжении, даже если он не находится непосредственно у вас. Танцующий фонарь можно сделать постоянным при помощи заклинания постоянство.",
+  "shortDescription": "Оживляет фонарь, который следует за вами.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "",
+  "area": "",
+  "effect": "оживляет один фонарь",
+  "duration": "1 час/уровень (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "огонь,свет",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "fire",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "wuXingFire",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 747,
+  "name": "Злобный Топот",
+  "alias": "viciousStomp",
+  "requirements": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "description": "Когда противник падает в состояние распластан, это провоцирует внеочередную атаку от вас",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

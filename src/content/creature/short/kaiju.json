@@ -1,0 +1,25 @@
+{
+  "id": 1750,
+  "alias": "kaiju",
+  "name": "Кайдзю",
+  "engName": "Kaiju",
+  "cr": null,
+  "description": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Кайдзю",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": null,
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": [
+    1751
+  ]
+}

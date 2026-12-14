@@ -1,0 +1,32 @@
+{
+  "id": 1194,
+  "alias": "giantBumblebee",
+  "name": "Гигантский шмель",
+  "engName": "Giant Bumblebee",
+  "cr": 2,
+  "description": "Яркие желтые и черные отметины и шерстистые волосы покрывают эту огромную пчелу. Ее жало размером с лезвие кинжала.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный средний вредитель.",
+  "names": "Гигантский шмель",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

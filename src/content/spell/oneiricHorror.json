@@ -1,0 +1,87 @@
+{
+  "alias": "oneiricHorror",
+  "name": "Онейрический ужас",
+  "engName": "Oneiric Horror",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы заставляете субъекта поверить в то, что на него нападает существо из его кошмаров. Каждый раунд субъект совершает действие полной атаки против существа. Летающее существо все еще может попытаться выполнить проверку <a href=\"/skill/fly\" class=\"link\">Полёта</a>, чтобы парить. Каждый раунд в свой ход после полной атаки против воображаемого существа, субъект может пройти новое испытание, чтобы закончить эффект. Субъект утомлен в течение 1 минуты после окончания заклинания.",
+  "shortDescription": "Отвлеките и утомите цель существом из его кошмаров.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно живое существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/уровень (П)",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "фантазм,разум",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 248,
+  "name": "Ужасная Бойня",
+  "alias": "dreadfulCarnage",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/furiousFocus\" class=\"link\">Яростный Фокус</a>, БМА +11",
+  "description": "Совершите свободную проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, когда вы сбиваете врага с ног",
+  "parentFeatId": 247,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "broomOfAnimatedAttack",
+  "name": "Буйная метла",
+  "engName": "Broom of animated attack",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

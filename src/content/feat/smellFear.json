@@ -1,0 +1,35 @@
+{
+  "alias": "smellFear",
+  "name": "Запах Страха",
+  "engName": "Smell fear",
+  "description": "+4 к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a> для определения напуганных существ",
+  "requirements": "<a href=\"/feat/keenScent\" class=\"link\">Острый Нюх</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/orc\" class=\"link\">орк</a>",
+  "fullDescription": "Вы можете уловить на ветру кислый запах страха.",
+  "prerequisites": "<a href=\"/feat/keenScent\" class=\"link\">Острый Нюх</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/orc\" class=\"link\">орк</a>.",
+  "benefit": "Вы получаете бонус +4 к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы обнаружить Потрясенных, Испуганых, Паникующих существ, используя нюх. Вы можете заменить свой навык <a href=\"/skill/perception\" class=\"link\">Внимания</a> вместо <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>, если у субъекта есть одно из предыдущих условий или он пытается каким-то образом скрыть свой страх.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Острый Нюх",
+    "alias": "keenScent"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

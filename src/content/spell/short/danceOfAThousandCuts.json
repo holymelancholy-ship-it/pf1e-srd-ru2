@@ -1,0 +1,34 @@
+{
+  "name": "Танец Тысячи Порезов",
+  "alias": "danceOfAThousandCuts",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Получите +1 боевой бонус/3 УЗ плюс преимущества <a href=\"/spell/haste\" class=\"link\">ускорения</a>.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

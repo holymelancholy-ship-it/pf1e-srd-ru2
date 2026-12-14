@@ -1,0 +1,109 @@
+{
+  "alias": "riverOfWind",
+  "name": "Река Ветра",
+  "engName": "River of Wind",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Призывая силу бури, вы направляете поток сильных ветров туда, куда вам угодно. Это заклинание создает линию ветра диаметром 5 футов - направление ветра находится вне вашего местоположения, когда вы читаете заклинание, и остается постоянным в этом направлении в течение продолжительности заклинания. Существа, пойманные в Реку Ветра, получают <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> несмертельного урона и подвержены опрокидыванию. Успешное испытание Стойкости вдвое уменьшает урон и предотвращает попадание в него.\nСущество, которое начинает свой ход полностью или частично в реке ветра, должно пройти проверку Стойкости или быть оттолкнутым на 20 футов в направлении потока ветра, получить <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> несмертельного урона и быть сбитым с ног - успешное испытание Стойкости означает, что существо просто получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> несмертельного урона. Существа, находящиеся под влиянием <a href=\"https://pathfinder.family/spell/freedomOfMovement\" class=\"link\">свободы движений</a>, и существа с воздушным подтипом не подвержены влиянию реки ветра.",
+  "shortDescription": "Создает ветер, который наносит несмертельный урон.",
+  "shortDescriptionComponents": "",
+  "range": "120 футов",
+  "target": "",
+  "area": "120-футовая линия",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Стойкость частично",
+  "spellResistance": 1,
+  "subSchool": "воздух",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воздуха",
+      "alias": "air",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа дерева",
+      "alias": "wuXingWood",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

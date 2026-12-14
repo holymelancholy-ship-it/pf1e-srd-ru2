@@ -1,0 +1,138 @@
+{
+  "alias": "dragonBreath",
+  "name": "Дыхание дракона",
+  "engName": "Dragon's Breath",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (a dragon scale)",
+  "description": "Вы выдыхаете волну энергии. Существа в пораженной области получают 1d6 пунктов стихийного урона за уровень заклинателя (максимум 12d6). Успешное испытание Реакции нменьшает урон наполовину. Эффект заклинания и тип энергии зависят от типа используемой драконьей чешуи:\n<span class=\"textSubheader\">Черный дракон:</span> 60-футовая линия кислоты.\n<span class=\"textSubheader\">Синий или бронзовый дракон:</span> 60-футовая линия электричества.\n<span class=\"textSubheader\">Зеленый дракон:</span> 30-футовый конус кислоты.\n<span class=\"textSubheader\">Золотой или красный дракон:</span> 30-футовый конус огня.\n<span class=\"textSubheader\">Серебряный или белый дракон:</span> 30-футовый конус холода.\n<span class=\"textSubheader\">Латунный дракон:</span> 60-футовая линия огня.\n<span class=\"textSubheader\">Медный дракон:</span> 60-футовая линия кислоты.\nКогда вы применяете это заклинание, оно приобретает соответствующий тип.",
+  "shortDescription": "Дает вам дыхания дракона.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов или 60 футов",
+  "target": "",
+  "area": "взрыв в форме конуса или линия",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Реакции 1/2 урона",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воздуха",
+      "alias": "air",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "earth",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "fire",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "water",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "wuXingEarth",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "wuXingFire",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "wuXingWater",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,17 @@
+{
+  "alias": "etherealness",
+  "name": "Эфирный",
+  "engName": "Etherealness",
+  "aura": "Сильное превращение",
+  "cl": 13,
+  "bonusPrice": null,
+  "moneyPrice": 49000,
+  "description": "Это свойство позволяет носящему доспех один раз в день, произнеся волшебное слово, становиться эфирным (как под действием заклинания <a href=\"/spell/etherealJaunt\" class=\"link\">эфирная прогулка</a>). Персонаж может оставаться эфирным столько, сколько пожелает, но, вернувшись в материальное состояние, уже не сможет в тот же день принять эфирную форму еще раз.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/etherealJaunt\" class=\"link\">эфирная прогулка</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "alias": "nightmareVapor",
+  "name": "Кошмарный пар",
+  "engName": "Nightmare vapor",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 20",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "1 пункт урона <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> и замешательство на 1 раунд",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": 1800,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Дыхание",
+      "alias": "inhaled"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

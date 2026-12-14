@@ -1,0 +1,19 @@
+{
+  "alias": "doorSpikes",
+  "name": "Дверной штырь",
+  "engName": "Door spikes",
+  "cr": 3,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 25,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "4 костяных штыря (атака в ближнем бою +10, <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>+2 каждый; 1 цель).",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

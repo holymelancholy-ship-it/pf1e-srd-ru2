@@ -1,0 +1,28 @@
+{
+  "alias": "dice",
+  "name": "Кубик",
+  "engName": "Dice",
+  "equipmentSubType": null,
+  "cost": 0.1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Кости бывают разных форм, но наиболее распространены кубики.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

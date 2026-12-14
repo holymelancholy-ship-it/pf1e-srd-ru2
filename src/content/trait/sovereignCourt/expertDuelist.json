@@ -1,0 +1,24 @@
+{
+  "alias": "expertDuelist",
+  "name": "Искусный дуэлянт",
+  "engName": "Expert Duelist",
+  "benefit": "В юности вы часами совершенствовали искусство дуэли, сосредотачиваясь на победе над единичным противником. Вы получаете бонус (штрих) +1 к КБ пока находитесь рядом со всего одним противником. Этот бонус (штрих) не учитывается против касательных атак, или когда вы лишены своего бонуса <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>.",
+  "prerequisites": "",
+  "type": {
+    "name": "Суверенный двор",
+    "alias": "sovereignCourt",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

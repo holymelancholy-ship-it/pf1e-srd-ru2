@@ -1,0 +1,20 @@
+{
+  "id": 83,
+  "name": "Ношение средней брони",
+  "alias": "armorProficiencyMedium",
+  "requirements": "Ношение легкой брони",
+  "description": "Вы не получаете штрафов к атакам в средней броне",
+  "parentFeatId": 82,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

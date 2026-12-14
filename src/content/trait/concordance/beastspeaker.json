@@ -1,0 +1,24 @@
+{
+  "alias": "beastspeaker",
+  "name": "Говорящий со зверьми",
+  "engName": "Beastspeaker",
+  "benefit": "Вы общаетесь со связанными со стихиями существами также легко, как и с обычными животными. Вы получаете бонус (штрих) +1 на проверки понимания животных. Когда вы используете понимание животных для влияния на волшебного зверя с воздушным, огненным, земляным или водным подтипом, на вас не накладывается обычный штраф -4 за влияние на волшебного зверя.",
+  "prerequisites": "",
+  "type": {
+    "name": "Гармония",
+    "alias": "concordance",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

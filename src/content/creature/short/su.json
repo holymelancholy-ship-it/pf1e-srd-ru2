@@ -1,0 +1,34 @@
+{
+  "id": 2677,
+  "alias": "su",
+  "name": "Су",
+  "engName": "Su",
+  "cr": 8,
+  "description": "У этого истощённого четвероногого рот, полный неровных зубов, и скопление лысых, хныкающих отпрысков, цепляющихся за спину.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Су",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

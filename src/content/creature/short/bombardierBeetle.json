@@ -1,0 +1,34 @@
+{
+  "id": 492,
+  "alias": "bombardierBeetle",
+  "name": "Жук-бомбардир",
+  "engName": "Bombardier beetle",
+  "cr": 2,
+  "description": "Этот блестящий жук угрожающе поднимает огромные жвала, готовясь защищать территорию от нарушителей.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный средний вредитель.",
+  "names": "Жук-бомбардир",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1110
+  ]
+}

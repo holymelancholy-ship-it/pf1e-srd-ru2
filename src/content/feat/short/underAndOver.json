@@ -1,0 +1,20 @@
+{
+  "id": 330,
+  "name": "Руки Прочь",
+  "alias": "underAndOver",
+  "requirements": "<a href=\"/feat/agileManeuvers\" class=\"link\">Ловкий Маневр</a>, размер небольшой или меньше",
+  "description": "Неудачный захват против вас заставляет атакующего падать ничком",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

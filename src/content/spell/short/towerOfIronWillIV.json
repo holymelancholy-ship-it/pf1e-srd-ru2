@@ -1,0 +1,29 @@
+{
+  "name": "Башня стальной воли IV",
+  "alias": "towerOfIronWillIV",
+  "shortDescriptionComponents": "",
+  "shortDescription": "В качестве прерывающего действия дайте существам в радиусе 10 футов УкМ против экстрасенсорной магии и воздействующих на разум эффектов на 4 раунда.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": 666,
+  "alias": "spectre",
+  "name": "Призрак",
+  "engName": "Spectre",
+  "cr": 7,
+  "description": "Густой туман принимает очертания полупрозрачной фигуры, чьё искажённое гневом лицо напоминает страшную маску.",
+  "exp": 3200,
+  "fullCreatureType": "Принципиальная злая средняя нежить (бестелесный).",
+  "names": "Призрак",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    925
+  ]
+}

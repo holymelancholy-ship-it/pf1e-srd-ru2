@@ -1,0 +1,20 @@
+{
+  "id": 60,
+  "name": "Легкая поступь+",
+  "alias": "acrobaticSteps",
+  "requirements": "Легкая поступь, Лвк 15",
+  "description": "При движении вы игнорируете до 20 футов пересеченной местности",
+  "parentFeatId": 59,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

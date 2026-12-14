@@ -1,0 +1,29 @@
+{
+  "name": "Огонь Мести",
+  "alias": "fireOfVengeance",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Атакованное существо получает <a href=\"/dice?notation=3d8&roll\" class=\"link\">3d8</a> урона.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 4
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

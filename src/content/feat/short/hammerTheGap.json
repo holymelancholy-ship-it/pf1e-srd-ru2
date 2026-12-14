@@ -1,0 +1,20 @@
+{
+  "id": 713,
+  "name": "Пробивать Брешь",
+  "alias": "hammerTheGap",
+  "requirements": "БМА 6.",
+  "description": "При полной атаке каждый удар по одному и тому же противнику наносит дополнительный урон",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

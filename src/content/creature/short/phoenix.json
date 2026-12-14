@@ -1,0 +1,37 @@
+{
+  "id": 751,
+  "alias": "phoenix",
+  "name": "Феникс",
+  "engName": "Phoenix",
+  "cr": 15,
+  "description": "Эта огромная птица будто бы создана из живого пламени. Она расправляет крылья и издаёт мелодичный крик, взмывая ввысь.",
+  "exp": 51200,
+  "fullCreatureType": "Нейтральный добрый гигантский волшебный зверь (огненный).",
+  "names": "Феникс",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,24 @@
+{
+  "id": 660,
+  "name": "Скоординированная Атака С Разбега",
+  "alias": "coordinatedCharge",
+  "requirements": "У вас есть как минимум две другие командные черты, БМА +10.",
+  "description": "Вы можете атаковать с разбега врага вместе с союзником",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

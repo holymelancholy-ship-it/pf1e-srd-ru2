@@ -1,0 +1,32 @@
+{
+  "alias": "mountedShield",
+  "name": "Конный Щит",
+  "engName": "Mounted shield",
+  "description": "Примените бонус щита к КБ скакуна",
+  "requirements": "<a href=\"/feat/mountedCombat\" class=\"link\">Бой Верхом</a>, <a href=\"/feat/shieldFocus\" class=\"link\">Уверенное Владение Щитом</a>",
+  "fullDescription": "Ваша защитная тактика защищает и вас, и вашего коня.",
+  "prerequisites": "<a href=\"/feat/mountedCombat\" class=\"link\">Бой Верхом</a>, <a href=\"/feat/shieldFocus\" class=\"link\">Уверенное владение щитом</a>.",
+  "benefit": "Вы можете добавить свой базовый бонус щита (включая бонус от черты <a href=\"/feat/shieldFocus\" class=\"link\">Уверенное владение щитом</a>, но не включая бонусы улучшения) к КБ вашего оседланного животного. Кроме того, вы можете добавить этот бонус, когда делаете проверку <a href=\"/skill/ride\" class=\"link\">Верховой Езды</a>, чтобы отменить удар по вашему животному, используя черту <a href=\"/feat/mountedCombat\" class=\"link\">Бой Верхом</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

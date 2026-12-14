@@ -1,0 +1,17 @@
+{
+  "alias": "frost",
+  "name": "Ледяное",
+  "engName": "Frost",
+  "aura": "Среднее разрушение",
+  "cl": 8,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "По произнесении волшебного слова <dfn>ледяное</dfn> оружие окутывается инеем, наносящим дополнительно <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона холодом при попадании. Владельцу этот холод не причиняет вреда. Эффект продолжается, пока не будет сказано второе волшебное слово.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/iceStorm\" class=\"link\">ледяная буря</a> или <a href=\"/spell/chillMetal\" class=\"link\">ледяной металл</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

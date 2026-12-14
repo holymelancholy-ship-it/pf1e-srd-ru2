@@ -1,0 +1,108 @@
+{
+  "alias": "wavesOfEcstasy",
+  "name": "Волны Экстаза",
+  "engName": "Waves Of Ecstasy",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы излучаете волны сильного удовольствия, которые заставляют все цели в пределах дистанции колебаться. Затронутые существа получают шок на 1 раунд и ошеломлены до конца длительности заклинания. Существо, которое проходит испытание, является ошеломлено на 1 раунд и может нормально действовать после этого.",
+  "shortDescription": "Удовольствие шокирует и ошеломляет существ.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов",
+  "target": null,
+  "area": "взрыв в форме конуса",
+  "effect": null,
+  "duration": "1 раунд/1 УЗ; см. текст",
+  "savingThrow": "Воля частично (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "принуждение,эмоция,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 6
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 7
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 7
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

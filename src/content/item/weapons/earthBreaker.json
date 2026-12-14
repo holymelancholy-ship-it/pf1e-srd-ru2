@@ -1,0 +1,37 @@
+{
+  "alias": "earthBreaker",
+  "name": "Камнелом",
+  "engName": "Earth breaker",
+  "type": "Д",
+  "cost": 40,
+  "damageS": "1d10",
+  "damageM": "2d6",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 14,
+  "special": null,
+  "description": "Неочищенный металл головы этого массивного молота заканчивается множественными тупыми шипами, которые помогают сконцентрировать силу мощного удара вниз в меньшую, более сфокусированную область, позволяя ему с большей легкостью пробивать броню. Из-за огромных размеров и веса своей головы молот плохо сбалансирован, и для его правильного подъема и управления требуются две руки.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

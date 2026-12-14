@@ -1,0 +1,10 @@
+{
+  "alias": "strix",
+  "name": "Стрикс",
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  }
+}

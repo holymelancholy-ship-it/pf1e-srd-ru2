@@ -1,0 +1,74 @@
+{
+  "name": "Облик феи II",
+  "alias": "feyFormII",
+  "shortDescriptionComponents": null,
+  "shortDescription": "Превращает вас в фею маленького или крупного размера.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 5
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 6
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 5
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 5
+    }
+  ],
+  "book": {
+    "alias": "ultimateWilderness",
+    "name": "Ultimate Wilderness",
+    "order": 100,
+    "abbreviation": "UW"
+  }
+}

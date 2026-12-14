@@ -1,0 +1,32 @@
+{
+  "id": 2621,
+  "alias": "dimorphodon",
+  "name": "Диморфодон",
+  "engName": "Dimorphodon",
+  "cr": 1,
+  "description": "Голова этой красочной красно-фиолетовой летающей рептилии чрезвычайно велика, а её челюсти усеяны крошечными острыми зубами.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Диморфодон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

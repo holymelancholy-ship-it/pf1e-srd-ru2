@@ -1,0 +1,20 @@
+{
+  "id": 172,
+  "name": "Длительное заклинание",
+  "alias": "extendSpell",
+  "requirements": null,
+  "description": "Длительность заклинания удваивается",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

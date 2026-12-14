@@ -1,0 +1,82 @@
+{
+  "alias": "objectPossessionGreater",
+  "name": "Одержимость предмета, высшая",
+  "engName": "Object Possession, Greater",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание действует как <a href=\"/spell/objectPossession\" class=\"link\">одержимость предмета</a>, за исключением случаев, указанных выше. Одержимый оживший объект имеет несколько элементов конструкции, соответствующих его размеру (до 5 ЭК для гигантских объектов). Ваш серебряный шнур простирается до среднего диапазона (100 футов + 10 футов/уровень).\nВы можете попытаться завладеть конструкцией вместо оставленного без присмотра объекта в качестве вашего первого одержимого этим заклинанием. Если вы это сделаете, это заклинание действует как <a href=\"/spell/controlConstruct\" class=\"link\">контроль конструкции</a>, за исключением случаев, указанных выше.",
+  "shortDescription": "Спроецируйте свою душу в более мощный объект, а также вы можете подвергать одержимости конструкции.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "оставленный без присмотра гигантский или более мелкий объект (минимум маленький) или конструкция",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/уровень (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

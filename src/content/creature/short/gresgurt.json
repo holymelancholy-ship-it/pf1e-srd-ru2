@@ -1,0 +1,32 @@
+{
+  "id": 910,
+  "alias": "gresgurt",
+  "name": "Гресгурт",
+  "engName": "Gresgurt",
+  "cr": 0.5,
+  "description": "",
+  "exp": 200,
+  "fullCreatureType": "<a href=\"/race/goblin\" class=\"link\">Гоблин</a>, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 1. Нейтральный злой небольшой гуманоид (гоблиноид).",
+  "names": "Гресгурт",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

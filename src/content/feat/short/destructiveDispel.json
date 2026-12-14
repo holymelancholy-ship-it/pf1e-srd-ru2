@@ -1,0 +1,20 @@
+{
+  "id": 577,
+  "name": "Разрушительное Рассеивание",
+  "alias": "destructiveDispel",
+  "requirements": "Способность разыгрывать <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a> или <a href=\"/spell/dispelMagicGreater\" class=\"link\">высшее рассеивание магии</a>, УЗ 11.",
+  "description": "При успешном рассеивании противник должен пройти испытание или будет оглушен",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

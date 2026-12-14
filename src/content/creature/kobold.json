@@ -1,0 +1,164 @@
+{
+  "id": 525,
+  "isUnique": false,
+  "alias": "kobold",
+  "name": "Кобольд",
+  "engName": "Kobold",
+  "description": "У этого небольшого ящероподобного гуманоида длинный хвост, чешуйчатая кожа и пасть, полная мелких зубов.",
+  "names": "Кобольд",
+  "rootPageDescription": null,
+  "cr": 0.25,
+  "exp": 100,
+  "fullCreatureType": "<a href=\"/race/kobold\" class=\"link\">Кобольд</a>, <a href=\"/npc/warrior\" class=\"link\">боец</a> 1. Принципиальный злой небольшой гуманоид (рептилоид).",
+  "initiative": 1,
+  "senses": "ночное зрение 60 футов",
+  "perception": 5,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 9,
+  "dexterity": 13,
+  "constitution": 10,
+  "intelligence": 10,
+  "wisdom": 9,
+  "charisma": 8,
+  "maxAcDexterity": null,
+  "acNatural": 1,
+  "acArmor": 2,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 5,
+  "hitPointsDescription": "<a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a>",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 2,
+  "reflex": 1,
+  "will": -1,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": "светочувствительность",
+  "speed": "30 футов",
+  "meleeAttacks": "копьё +1 (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>-1)",
+  "rangedAttacks": "праща +3 (<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>-1)",
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 1,
+  "combatManeuverBonus": -1,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 10,
+  "combatManeuverDefenseComment": null,
+  "feats": "<a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/perception\" class=\"link\">Внимание</a>)",
+  "skills": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> +5, <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (капканщик) +6, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> +5",
+  "skillsRacialModifiers": "+2 к <a href=\"/skill/perception\" class=\"link\">Вниманию</a>, +2 к <a href=\"/skill/profession\" class=\"link\">Профессии</a> (рудокоп), +2 к <a href=\"/skill/craft\" class=\"link\">Ремеслу</a> (капканщик)",
+  "languages": "драконий",
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": "пройдоха",
+  "environment": "подземелья (пещеры) с умеренным климатом или дремучие леса",
+  "organization": "одиночка, группа (2-4), гнездо (5-30 и столько же не участвующих в бою, 1 сержант 3 уровня на 20 взрослых и 1 лидер 4-6 уровня) или племя (31-300 и 35% не участвующих в бою, 1 сержант 3 уровня на 20 взрослых, 2 лейтенанта 4 уровня, 1 лидер 6-8 уровня и 5-16 <a href=\"/bestiary/beast/direRat\" class=\"link\">свирепых крыс</a>)",
+  "treasure": "снаряжение ПВ (кожаный доспех, копьё, праща, другие сокровища)",
+  "specialAbilities": "<p class=\"indent\"><b>Пройдоха (Экс):</b> для кобольдов навыки <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (капканщик) и <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> всегда классовые.</p>",
+  "fullDescription": "<p class=\"indent\">Кобольды предпочитают тьму и поэтому обитают в огромных норах под землёй или в тёмных уголках леса, скрытых от солнечных лучей. Из-за внешнего сходства кобольды провозглашают себя наследниками драконов, призванными править землями, простёршимися под крыльями их огромных богоподобных родичей, но самим драконам эти настырные существа в общем и целом не нужны.</p>\n<p class=\"indent\">Сами кобольды прекрасно знают о своей слабости, хоть вслух и заявляют о священных правах и предназначении. Если у кобольдов есть возможность получить преимущество в бою, они обязательно ей воспользуются: будучи существами трусливыми, но хитроумными, они предпочтут устроить засаду, предать, спрятаться в норе, отгородившись от противника множеством грубых, но затейливых ловушек, или в крайнем случае с гиканьем и криками навалиться на него всей толпой.</p>\n<p class=\"indent\">Окраска шкур кобольдов может соответствовать оттенку чешуи любого из цветных драконов, причём даже у кобольдов, вылупившихся из яиц одной кладки, цвета могут отличаться. Самый распространённый - красный, но белые, зелёные, синие и чёрные кобольды тоже не редкость. </p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Небольшой",
+    "alias": "small"
+  },
+  "parent": null,
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Энга Кеквия",
+      "alias": "engaKeckvia"
+    },
+    {
+      "name": "Сессерак",
+      "alias": "sesserak"
+    },
+    {
+      "name": "Ночехвостка болтливая",
+      "alias": "nighttailTheGlib"
+    },
+    {
+      "name": "Чургри, жрица Вапулы",
+      "alias": "churgriOfVapula"
+    },
+    {
+      "name": "Роагаз",
+      "alias": "roaghaz"
+    },
+    {
+      "name": "Кобольд-лучник",
+      "alias": "koboldArcher"
+    }
+  ]
+}

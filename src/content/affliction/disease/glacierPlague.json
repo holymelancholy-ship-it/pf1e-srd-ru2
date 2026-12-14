@@ -1,0 +1,35 @@
+{
+  "alias": "glacierPlague",
+  "name": "Ледниковая чума",
+  "engName": "Glacier plague",
+  "typeDescription": null,
+  "save": "Стойкость со СЛ 15",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "1d6 Лов и цель обессилена, ее скорость уменьшается наполовину и она неспособна говорить",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Контакт",
+      "alias": "contact"
+    },
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  }
+}

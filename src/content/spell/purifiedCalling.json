@@ -1,0 +1,63 @@
+{
+  "alias": "purifiedCalling",
+  "name": "Очищающий Призыв",
+  "engName": "Purified Calling",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (палочка благовоний)",
+  "description": "Ваш эйдолон восстанавливается до полного здоровья, когда вы вызываете его. После наложения этого заклинания вы должны немедленно начать ритуал призыва вашего эйдолона. После завершения ритуала ваш эйдолон появляется в полных хитпоинтах и без каких-либо повреждений или штрафов к его показателям способностей, независимо от его предыдущего состояния. Кроме того, любые временные негативные состояния, влияющие на ваш эйдолон, немедленно удаляются.\nЭто заклинание не влияет на постоянные условия и вытягивание характеристик.",
+  "shortDescription": "Вызванный Эйдолон полностью исцелен.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 минута",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "исцеление",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 4
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1787,
+  "alias": "yamaraj",
+  "name": "Ямарадж",
+  "engName": "Yamaraj",
+  "cr": 20,
+  "description": "Голова этого крылатого драконоподобного зверя увенчана длинными шипами. Его тело покрыто перьями в саже.",
+  "exp": 307200,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=psychopomp\" class=\"link\">психопомп</a>)",
+  "names": "Ямарадж",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

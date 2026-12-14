@@ -1,0 +1,156 @@
+{
+  "id": 426,
+  "isUnique": false,
+  "alias": "brassDragon",
+  "name": "Латунный дракон",
+  "engName": "Brass dragon",
+  "description": "Из затылка этого дракона растёт костяной гребень, переходящий на длинную шею и змеистое тело, покрытое латунной чешуёй.",
+  "names": "Латунный дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Хаотичный добрый дракон (огненный).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 3; <b>Размер:</b> маленький; <b>КЗ</b> <a href=\"/dice?notation=4d12&roll\" class=\"link\">4d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 60 футов, рытьё 30 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +3;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> линия, <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> урона огнём.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 11, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 16, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 10, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 11, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 10.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Пустыня.</p>\n<p class=\"indent\"><b>Климат:</b> Тропический.</p>\n<p class=\"indent\"><b>Среда обитания:</b> тёплые пустыни.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Движение песка (Пс):</b> по достижении молодого возраста латунный дракон может передвигать песок, чтобы раскапывать руины или прятать сокровища. Действие этой способности аналогично заклинанию <a href=\"/spell/moveEarth\" class=\"link\">движение грунта</a>, но применяется только в отношении песка. Эта способность эквивалентна заклинанию 5 круга, а УЗ для неё равен КЗ дракона.</p>\n<p class=\"indent\"><b>Огненная аура (Св):</b> пожилого латунного дракона окружает сильный жар. Существа в пределах 5 футов получают <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона огнём в начале хода дракона. Аура древнего дракона увеличивается в радиусе до 10 футов, а аура великого змея наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона. Латунный дракон может приостановить или возобновить действие ауры в любой момент в качестве свободного действия.</p>\n<p class=\"indent\"><b>Песчаная буря (Св):</b> по достижении древнего возраста латунный дракон может раз в день в качестве действия полного хода создать песчаную бурю радиусом в 1 милю, продолжающуюся 1 минуту за возрастную категорию дракона. Действие этой способности аналогично обычной песчаной буре, за исключением того, что она сопровождается штормовым ветром.</p>\n<p class=\"indent\"><b>Призыв джинна (Пс):</b> по достижении возраста великого змея латунный дракон может раз в день призвать одного <a href=\"/bestiary/beast/vizier\" class=\"link\">джинна-визиря</a> (аналогично заклинанию призыв чудовища). Эта способность эквивалентна заклинанию 9 круга.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Пс):</b> латунный дракон получает следующие псевдозаклинания, которые может неограниченно использовать по достижении указанного возраста: очень молодой - <a href=\"/spell/speakWithAnimals\" class=\"link\">разговор с животными</a>; юный - <a href=\"/spell/endureElements\" class=\"link\">защита от непогоды</a>; взрослый - <a href=\"/spell/suggestion\" class=\"link\">внушение</a>; пожилой - <a href=\"/spell/controlWinds\" class=\"link\">управление ветрами</a>; древний - <a href=\"/spell/controlWeather\" class=\"link\">управление погодой</a>; великий змей - <a href=\"/spell/whirlwind\" class=\"link\">вихрь</a>.</p>\n<p class=\"indent\"><b>Пустынный ветер (Св):</b> по достижении юного возраста латунный дракон может создать порыв пустынного ветра. Действие этой способности аналогично заклинанию <a href=\"/spell/gustOfWind\" class=\"link\">порыв ветра</a>, но любое существо на её пути должно пройти испытание Стойкости (СЛ такая же, как у губительного дыхания дракона) или быть ослеплённым песком на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда.</p>\n<p class=\"indent\"><b>Усыпляющее дыхание (Св):</b> вместо линии огня латунный дракон может выдохнуть конус усыпляющего газа. Существа, оказавшиеся в конусе, должны пройти испытание Воли или заснуть на <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов плюс 1 раунд за возрастную категорию дракона.</p>\n<div class=\"tableBlock\"><table class=\"commonTable\"><thead><tr><td>Возрастная категория</td><td>Особые способности</td><td>УЗ*</td></tr></thead><tbody><tr><td>Змеёныш</td><td>Огненный подтип, усыпляющее дыхание</td><td>-</td></tr><tr><td>Очень молодой</td><td><a href=\"/spell/speakWithAnimals\" class=\"link\">Разговор с животными</a></td><td>-</td></tr><tr><td>Молодой</td><td>Движение песка</td><td>1</td></tr><tr><td>Юный</td><td><a href=\"/spell/endureElements\" class=\"link\">Защита от непогоды</a>, пустынный ветер</td><td>3</td></tr><tr><td>Подросток</td><td>СУ 5/магия, устойчивость к магии</td><td>5</td></tr><tr><td>Взрослый</td><td><a href=\"/spell/suggestion\" class=\"link\">Внушение</a>, пугающее присутствие</td><td>7</td></tr><tr><td>Зрелый</td><td>СУ 10/магия</td><td>9</td></tr><tr><td>Пожилой</td><td>Огненная аура, <a href=\"/spell/controlWinds\" class=\"link\">управление ветрами</a></td><td>11</td></tr><tr><td>Старый</td><td>СУ 15/магия</td><td>13</td></tr><tr><td>Древний</td><td>Песчаная буря, <a href=\"/spell/controlWeather\" class=\"link\">управление погодой</a></td><td>15</td></tr><tr><td>Змей</td><td>СУ 20/магия</td><td>17</td></tr><tr><td>Великий змей</td><td>Вихрь, призыв джинна</td><td>19</td></tr></tbody></table></div>",
+  "cr": 3,
+  "exp": 800,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Металлический Дракон",
+    "alias": "metallicDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой латунный дракон",
+      "alias": "brassDragonYoung"
+    },
+    {
+      "name": "Взрослый латунный дракон",
+      "alias": "brassDragonAdult"
+    },
+    {
+      "name": "Древний латунный дракон",
+      "alias": "brassDragonAncient"
+    }
+  ]
+}

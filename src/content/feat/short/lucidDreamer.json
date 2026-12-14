@@ -1,0 +1,20 @@
+{
+  "id": 766,
+  "name": "Осознанный сновидец",
+  "alias": "lucidDreamer",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, 3 пункта <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (планы)",
+  "description": "Получите больший контроль во время сна",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

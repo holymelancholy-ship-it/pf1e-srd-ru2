@@ -1,0 +1,28 @@
+{
+  "alias": "drill",
+  "name": "Дрель",
+  "engName": "Drill",
+  "equipmentSubType": null,
+  "cost": 0.5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Сверло может создать отверстие диаметром 1 дюйм в камне, дереве или металле в качестве стандартного действия. Твердые материалы быстрее изнашиваются или ломаются. Чтобы услышать звук бурения, требуется проверка <a href=\"/skill/perception\" class=\"link\">Внимания</a> СЛ 15.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

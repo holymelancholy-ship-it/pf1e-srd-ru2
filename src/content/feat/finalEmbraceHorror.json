@@ -1,0 +1,35 @@
+{
+  "alias": "finalEmbraceHorror",
+  "name": "Ужас Последнего Объятия",
+  "engName": "Final Embrace Horror",
+  "description": "Существа, которые получают от вас урон от сжатия, также потрясены",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/ability/intelligence\" class=\"link\">Инт</a> 3; <a href=\"/bestiary/beast/naga\" class=\"link\">нага</a>, змеелюд или существа, которые имеют специальную атаку сдавливание; <a href=\"/feat/finalEmbrace\" class=\"link\">Последнее Объятие</a>; БМА +6.",
+  "fullDescription": "Ваша сдавливающая атака стала более сильной и смертельной.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/ability/intelligence\" class=\"link\">Инт</a> 3; <a href=\"/bestiary/beast/naga\" class=\"link\">нага</a>, змеелюд или существа, которые имеют специальную атаку сдавливание; <a href=\"/feat/finalEmbrace\" class=\"link\">Последнее Объятие</a>; БМА +6.",
+  "benefit": "Существо, которое получает урон от вашей атаки сдавливанием, также потрясены до начала вашего следующего хода.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Последнее Объятие",
+    "alias": "finalEmbrace"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "alias": "oldSaltCurse",
+  "name": "Проклятие Старой соли",
+  "engName": "Old Salt's Curse",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (фляжка с морской водой)",
+  "description": "Вы накладываете на цель проклятие бурлящего моря, вызывая у нее постоянную дезориентацию. Каждый раз, когда цель находится на воде или в воде на расстоянии более мили от берега, она также ошеломлена морской болезнью. Это проклятие нельзя развеять, но <a href=\"/spell/removeCurse\" class=\"link\">снятие проклятия</a> или <a href=\"/spell/breakEnchantment\" class=\"link\">разрушение чар</a> может отменить его.",
+  "shortDescription": "Цель дезориентирована или, если в дали от суши, ошеломлена.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "постоянное",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "проклятье",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 5
+    }
+  ],
+  "races": [
+    {
+      "name": "Человек",
+      "alias": "human"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

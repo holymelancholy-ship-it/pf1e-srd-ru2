@@ -1,0 +1,28 @@
+{
+  "alias": "surgeonTools",
+  "name": "Хирургические Инструменты",
+  "engName": "Surgeon's Tools",
+  "equipmentSubType": null,
+  "cost": 20,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 5,
+  "weightSpecial": null,
+  "weightDescription": "*",
+  "craftDc": null,
+  "description": "При использовании вместе с набором лечащего врача инструменты хирурга повышают бонус набора до +3 ситуативного бонуса к проверкам <a href=\"/skill/heal\" class=\"link\">Лечения</a> для лечения ран или смертельных ран.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

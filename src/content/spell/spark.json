@@ -1,0 +1,133 @@
+{
+  "alias": "spark",
+  "name": "Искра",
+  "engName": "Spark",
+  "castingTime": "1 основное действие",
+  "components": "С или Ж",
+  "description": "Вы можете заставить загореться негорючий легковоспламеняющийся предмет. Это работает так, как если бы вы использовали кремень и сталь, за исключением того, что вы можете использовать искру в любую погоду, и для поджигания объекта требуется гораздо меньше времени.",
+  "shortDescription": "Поджигает легковоспламеняющиеся объекты.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один целый объект",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости отменяет (объект)",
+  "spellResistance": 1,
+  "subSchool": "огонь",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 0
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 0
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 0
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 0
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 0
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 0
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 0
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 0
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 0
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 0
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 0
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 0
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 0
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "fire",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "wuXingFire",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

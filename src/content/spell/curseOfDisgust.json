@@ -1,0 +1,98 @@
+{
+  "alias": "curseOfDisgust",
+  "name": "Проклятие Омерзения",
+  "engName": "Curse Of Disgust",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы помещаете проклятие на существо, заставляя его избегать определенного триггера, который является видом существа, предмета или состояния, обозначенного вами. Когда цель находится в пределах 30 футов от триггера и знает о триггере, она получает условие дезориентации и испытывает желание уйти. Успешное испытание Воли отменяет желание уйти, но состояние дезориентации сохраняется до тех пор, пока цель находится в пределах 30 футов от триггера и знает об этом. Примеры триггеров включают нищих, грязную одежду, болезнь, существ, королей, кровь, пауков, крыс, трупы и нечистоты.",
+  "shortDescription": "Цель дезориентируется при взгляде на обьект.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "постоянный",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,проклятие,эмоция,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

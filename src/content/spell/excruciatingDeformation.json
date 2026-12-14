@@ -1,0 +1,77 @@
+{
+  "alias": "excruciatingDeformation",
+  "name": "Мучительная деформация",
+  "engName": "Excruciating deformation",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Ваша атака касанием заставдяет противника мучительно деформироваться. Его конечности гнутся и искривляются, а тело корчится, меняя форму и очертания. Каждый раунд жертва страдает от мучительной боли, получая <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> несмертельного урона, 1 урон <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> и 1 урон <a href=\"/ability/constitution\" class=\"link\">Вын</a>, а её скорость уменьшается на 10 футов. Один раз за раунд в свой ход в качестве свободного действия противник может совершить испытание Стойкости, чтобы отменить действие заклинания на 1 раунд.",
+  "shortDescription": "Цель получает урон <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> и <a href=\"/ability/constitution\" class=\"link\">Вын</a>.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Стойкости ослабляет (см. ниже)",
+  "spellResistance": 1,
+  "subSchool": "полиморфизм,зло‚боль",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

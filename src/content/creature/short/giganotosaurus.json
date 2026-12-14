@@ -1,0 +1,32 @@
+{
+  "id": 2614,
+  "alias": "giganotosaurus",
+  "name": "Гиганотозавр",
+  "engName": "Giganotosaurus",
+  "cr": 13,
+  "description": "У этого двуногого динозавра большая голова и похожие на расщелину челюсти, полные крупных острых зубов.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральное колоссальное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Гиганотозавр",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

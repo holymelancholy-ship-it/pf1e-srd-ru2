@@ -1,0 +1,82 @@
+{
+  "alias": "rayOfEnfeeblement",
+  "name": "Ослабляющий луч",
+  "engName": "Ray of Enfeeblement",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "С вашей руки срывается яркий луч; вам надо попасть им в цель, совершив дистанционную атаку касанием. В случае успеха цель получает штраф к Силе, равный 1d6+1 за 2 УЗ (максимум 1d6+5). Значение Силы не может упасть от этого ниже 1; успешное испытание Стойкости уменьшает штраф вдвое. Подобные штрафы не складываются, применяется только наиболее высокий из имеющихся.",
+  "shortDescription": "Испускает луч, дающий штраф к Силе, равный 1d6 +1/2 УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "",
+  "area": "",
+  "effect": "луч",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Стойкости 1/2 урона",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

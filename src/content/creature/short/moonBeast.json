@@ -1,0 +1,37 @@
+{
+  "id": 1342,
+  "alias": "moonBeast",
+  "name": "Лунный Зверь",
+  "engName": "Moon-beast",
+  "cr": 11,
+  "description": "Это существо имеет бледный лягушачий вид, с когтистыми руками, без глаз, с широким ртом и мордой, оканчивающейся розовыми щупальцами.",
+  "exp": 12800,
+  "fullCreatureType": "Хаотичная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Лунный Зверь",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

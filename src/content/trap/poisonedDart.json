@@ -1,0 +1,19 @@
+{
+  "alias": "poisonedDart",
+  "name": "Ядовитый дротик",
+  "engName": "Poisoned dart",
+  "cr": 1,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "нет",
+  "effect": "дистанционная атака +10 (<a href=\"/dice?notation=d3&roll\" class=\"link\">d3</a> урона + масло зеленокровки).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

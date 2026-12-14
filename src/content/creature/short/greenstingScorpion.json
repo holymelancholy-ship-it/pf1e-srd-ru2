@@ -1,0 +1,32 @@
+{
+  "id": 1472,
+  "alias": "greenstingScorpion",
+  "name": "Зеленохвостый скорпион",
+  "engName": "Greensting scorpion",
+  "cr": 0.25,
+  "description": "Хотя его клешни кажутся слишком маленькими, чтобы причинить вред чему-либо большему, чем насекомое, жало этого скорпиона по-прежнему кажется опасным.",
+  "exp": 100,
+  "fullCreatureType": "Нейтральный маленький вредитель.",
+  "names": "Зеленохвостый скорпион",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

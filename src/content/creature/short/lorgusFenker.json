@@ -1,0 +1,37 @@
+{
+  "id": 925,
+  "alias": "lorgusFenker",
+  "name": "Лоргус Фенкер",
+  "engName": "Lorgus Fenker",
+  "cr": 7,
+  "description": "",
+  "exp": 3200,
+  "fullCreatureType": "Принципиальная злая средняя нежить (бестелесный).",
+  "names": "Лоргус Фенкер",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

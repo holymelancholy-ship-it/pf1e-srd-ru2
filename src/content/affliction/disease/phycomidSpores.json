@@ -1,0 +1,35 @@
+{
+  "alias": "phycomidSpores",
+  "name": "Споры фикомида",
+  "engName": "Phycomid Spores",
+  "typeDescription": null,
+  "save": "Стойкости СЛ 15",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": null,
+  "description": "Любое существо, которому <a href=\"/bestiary/beast/phycomid\" class=\"link\">фикомид</a> нанёс урон кислотными шариками (или съевшее даже маленький кусочек этого гриба), подвергается воздействию его спор. В живом существе споры быстро прорастают. Это эффект болезни, но развивается он гораздо быстрее большинства болезней, приближаясь по скорости к отравлению. Как и яд, споры через некоторое время «выдыхаются». Существо, погибшее от заражения спорами фикомида, через <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда взрывается, и из него вылезает полностью сформировавшийся <a href=\"/bestiary/beast/phycomid\" class=\"link\">фикомид</a>.",
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    },
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  }
+}

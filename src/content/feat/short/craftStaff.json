@@ -1,0 +1,20 @@
+{
+  "id": 166,
+  "name": "Создание посохов",
+  "alias": "craftStaff",
+  "requirements": "УЗ 11",
+  "description": "Позволяет создавать волшебные посохи",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

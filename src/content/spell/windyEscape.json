@@ -1,0 +1,103 @@
+{
+  "alias": "windyEscape",
+  "name": "Ветренный побег",
+  "engName": "Windy Escape",
+  "castingTime": "1 прерывающее действие",
+  "components": "С, Ж",
+  "description": "Вы реагируете на атаку тем, что на короткое время становитесь парообразным и нематериальным, позволяя атаке безвредно пройти сквозь вас. Вы получаете СУ 10/магия против этой атаки и невосприимчивы к любому яду, атакам исподтишка или критическому удару от этой атаки.\nВы не можете использовать ветреный побег против внеочередной атаки, которую вы спровоцировали, сотворяя заклинание, используя псевдозаклинание, или используя любую другую магическую способность, которая при сотворении вызывает внеочередную атаку.",
+  "shortDescription": "Вы на короткое время становитесь парообразным и иллюзорным, позволяя атаке безвредно пройти через вас.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "воздух",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": [
+    {
+      "name": "Сильф",
+      "alias": "sylph"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

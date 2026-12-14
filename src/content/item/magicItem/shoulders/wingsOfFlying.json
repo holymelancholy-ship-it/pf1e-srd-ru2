@@ -1,0 +1,19 @@
+{
+  "alias": "wingsOfFlying",
+  "name": "Чудесные крылья",
+  "engName": "Wings of flying",
+  "slot": {
+    "name": "Плечи",
+    "alias": "shoulders"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

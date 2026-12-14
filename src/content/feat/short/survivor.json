@@ -1,0 +1,20 @@
+{
+  "id": 473,
+  "name": "Живучий",
+  "alias": "survivor",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, <a href=\"/feat/diehard\" class=\"link\">Крепкий орешек</a>. ",
+  "description": "Когды вы при смерти, вы стабилизируетесь легче",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

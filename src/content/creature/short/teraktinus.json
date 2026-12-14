@@ -1,0 +1,37 @@
+{
+  "id": 1004,
+  "alias": "teraktinus",
+  "name": "Терактинус",
+  "engName": "Teraktinus",
+  "cr": 10,
+  "description": "",
+  "exp": 9600,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/stoneGiant\" class=\"link\">каменный великан</a>, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 2. Хаотичный злой крупный гуманоид (великан).",
+  "names": "Терактинус",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

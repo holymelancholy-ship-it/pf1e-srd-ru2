@@ -1,0 +1,32 @@
+{
+  "id": 1151,
+  "alias": "giantBotfly",
+  "name": "Гигантский овод",
+  "engName": "Giant Botfly",
+  "cr": 0.333,
+  "description": "Это насекомое длиной в фут в серо-черную полоску выглядит как нечто среднее между пчелой и мухой, с огромной головой и выпуклыми глазами.",
+  "exp": 135,
+  "fullCreatureType": "Нейтральный маленький вредитель.",
+  "names": "Гигантский овод",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  },
+  "childs": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "figurineOfWondrousPowerSerpentineOwl",
+  "name": "Чудесная статуэтка, серпентиновая сова",
+  "engName": "Figurine of wondrous power, serpentine owl",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 149,
+  "name": "Подвижность",
+  "alias": "mobility",
+  "requirements": "Уворот",
+  "description": "+4 КБ от внеочердных атак при перемещении",
+  "parentFeatId": 148,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

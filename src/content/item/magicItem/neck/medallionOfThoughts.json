@@ -1,0 +1,19 @@
+{
+  "alias": "medallionOfThoughts",
+  "name": "Медальон чтения мыслей",
+  "engName": "Medallion of thoughts",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 877,
+  "alias": "wanderer",
+  "name": "Странник",
+  "engName": "Wanderer",
+  "cr": 2,
+  "description": "Странники - это кочевники, побирающиеся по просёлочным дорогам и задворкам поселений. Ходят слухи, что они не только вещи крадут, но и людей. Они чинят ножи и котелки, а также устраивают экзотические представления, что не по душе степенным жителям.",
+  "exp": 600,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/bard\" class=\"link\">бард</a> 1/<a href=\"/class/rogue\" class=\"link\">плут</a> 2. Нейтральный средний гуманоид.",
+  "names": "Странник",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

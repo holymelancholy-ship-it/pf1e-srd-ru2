@@ -1,0 +1,41 @@
+{
+  "id": 397,
+  "alias": "nabasu",
+  "name": "Набасу",
+  "engName": "Nabasu",
+  "cr": 8,
+  "description": "Рот этой чешуйчатой жилистой бестии полон острых клыков, а из её спины растут два огромных кожистых крыла.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичное злое среднее потустороннее существо (демон, злой, местный, хаотичный).",
+  "names": "Набасу",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

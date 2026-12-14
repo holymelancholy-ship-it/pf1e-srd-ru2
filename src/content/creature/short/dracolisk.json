@@ -1,0 +1,32 @@
+{
+  "id": 662,
+  "alias": "dracolisk",
+  "name": "Драколиск",
+  "engName": "Dracolisk",
+  "cr": 7,
+  "description": "Этот шестиногий дракон взмахивает крыльями и наклоняет голову с ужасными светящимися глазами.",
+  "exp": 3200,
+  "fullCreatureType": "Полудракон (чёрный) - василиск. Нейтральный средний дракон.",
+  "names": "Драколиск",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

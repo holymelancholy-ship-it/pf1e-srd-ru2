@@ -1,0 +1,32 @@
+{
+  "alias": "perfectStrike",
+  "name": "Превосходный Удар",
+  "engName": "Perfect strike",
+  "description": "Сделайте бросок дважды для атак монашеским оружием и выберите лучший",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +8",
+  "fullDescription": "При использовании оружия монаха ваши атаки могут быть чрезвычайно точными.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер кулачного боя</a>, БМА +8.",
+  "benefit": "Вы должны заявить, что используете эту черту, прежде чем делать бросок атаки (таким образом, неудачный бросок атаки тратит попытку). Для атаки вы должны использовать одно из следующих видов оружия: кама, нунчаки, боевой посох, сай и сянгам. Вы можете сделать бросок атаки дважды и получить более высокий результат. Если один из этих бросков является критическим, другой бросок используется как ваш бросок подтверждения (по вашему выбору, если они оба являются критическими). Вы можете пытаться совершить подобную атаку один раз в день за каждые четыре уровня, которых вы достигли (но смотрите Примечание), и не чаще, чем один раз за раунд.",
+  "normal": "",
+  "special": "<a href=\"/class/archetype/monk/weaponAdept\" class=\"link\">Адепт оружия</a> или <a href=\"/class/archetype/monk/zenArcher\" class=\"link\">дзен-лучник</a> получают <a href=\"/feat/perfectStrike\" class=\"link\">Превосходный Удар</a> в качестве дополнительной черты на 1-м уровне, даже если он не отвечает предварительным условиям. <a href=\"/class/monk\" class=\"link\">Монах</a> может совершать <a href=\"/feat/perfectStrike\" class=\"link\">Превосходный Удар</a> несколько раз в день, равную уровню монаха, плюс еще один раз в день на каждые четыре уровня, которые он имеет в других классах, кроме монаха.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

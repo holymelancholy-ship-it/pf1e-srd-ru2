@@ -1,0 +1,32 @@
+{
+  "alias": "secondChance",
+  "name": "Второй Шанс",
+  "engName": "Second chance",
+  "description": "Обменять последующие атаки, чтобы перебросить первую атаку, которой промахнулись",
+  "requirements": "<a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, БМА +6",
+  "fullDescription": "Второй шанс на попадание для первого удара в связке.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>, БМА +6.",
+  "benefit": "Когда вы совершаете полную атаку, если первая атака оказалась неудачной, вы можете отказаться от любых других атак до конца своего хода, чтобы перебросить эту атаку с максимальным базовым бонусом атаки.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

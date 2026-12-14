@@ -1,0 +1,37 @@
+{
+  "id": 1502,
+  "alias": "valkyrie",
+  "name": "Валькирия",
+  "engName": "Valkyrie",
+  "cr": 12,
+  "description": "Окруженная молниями, эта впечатляющая женщина-воин носит сверкающий золотой нагрудник и вооружена сверкающим копьем.",
+  "exp": 19200,
+  "fullCreatureType": "Хаотичное нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Валькирия",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

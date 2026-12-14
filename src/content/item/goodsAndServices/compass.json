@@ -1,0 +1,28 @@
+{
+  "alias": "compass",
+  "name": "Компас",
+  "engName": "Compass",
+  "equipmentSubType": null,
+  "cost": 10,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 0.5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Обычный компас, который указывает на магнитный северный полюс, дает его пользователю +2 ситуативный бонус на проверки <a href=\"/skill/survival\" class=\"link\">Выживания</a>, сделанные, чтобы не заблудится. Он также может быть использован для предоставления того же бонуса на проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (подземелье), сделанные для навигации под землей.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

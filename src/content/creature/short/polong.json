@@ -1,0 +1,37 @@
+{
+  "id": 1828,
+  "alias": "polong",
+  "name": "Полонг",
+  "engName": "Polong",
+  "cr": 8,
+  "description": "Это багровое призрачное существо истекает кровью, его скелетное лицо искажено злобой.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=incorporeal\" class=\"link\">бестелесный</a>)",
+  "names": "Полонг",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

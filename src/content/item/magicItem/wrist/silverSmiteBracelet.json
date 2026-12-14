@@ -1,0 +1,19 @@
+{
+  "alias": "silverSmiteBracelet",
+  "name": "Серебряный Браслет Праведности",
+  "engName": "Silver smite bracelet",
+  "slot": {
+    "name": "Предплечья",
+    "alias": "wrist"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

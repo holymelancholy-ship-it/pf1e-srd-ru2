@@ -1,0 +1,67 @@
+{
+  "alias": "sickeningEntanglement",
+  "name": "Дезориентирующее опутывание",
+  "engName": "Sickening Entanglement",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Это заклинание действует как <a href=\"/spell/entangle\" class=\"link\">опутывание</a>, за исключением того, что растения покрыты раздражающим соком, вызывающим болезненную зудящую сыпь на существах, которые к ним прикасаются. Любое существо, которое входит в область действия заклинания или заканчивает там свой ход, должно преуспеть в испытании Стойкости, иначе оно дезориентировано до тех пор, пока остается в области и <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда после этого. Это эффект яда.",
+  "shortDescription": "Растения, покрытые дезориентирующим соком, опутывают всех в области радиусом 40 футов.",
+  "shortDescriptionComponents": null,
+  "range": "дальняя (400 футов + 40 футов/1 УЗ)",
+  "target": null,
+  "area": "растения в облаке радиусом 40 футов",
+  "effect": null,
+  "duration": "1 мин/(УЗ (П)",
+  "savingThrow": "Реакции частично и Стойкости отменяет; см. текст",
+  "spellResistance": 0,
+  "subSchool": "яд",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

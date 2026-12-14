@@ -1,0 +1,29 @@
+{
+  "alias": "greaterWeaponSpecialization",
+  "name": "Привычное оружие+",
+  "engName": null,
+  "description": "+2 к урону одним видом оружия",
+  "requirements": "Привычное оружие, 12 уровень воина",
+  "fullDescription": "Выберите вид оружия (включая безоружный удар и захват), для которого у вас уже есть черта <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное оружие</a>. Вы наносите дополнительный урон, когда пользуетесь этим оружием.",
+  "prerequisites": "Обращение с (выбранным) оружием, <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное (выбранное) оружие</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение (выбранным) оружием</a>, 12 уровень <a href=\"/class/fighter\" class=\"link\">воина</a>.",
+  "benefit": "Вы получаете +2 ко всем проверкам урона, который наносите выбранным оружием. Этот бонус складывается с другими бонусами к урону, включая полученный от черты <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное оружие</a>.",
+  "normal": "",
+  "special": "Эту черту можно взять несколько раз. Ее эффекты не складываются. Каждый раз, когда вы берете эту черту, она применяется к новому виду оружия.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Привычное оружие",
+    "alias": "weaponSpecialization"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

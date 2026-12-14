@@ -1,0 +1,37 @@
+{
+  "id": 2414,
+  "alias": "sabosan",
+  "name": "Сабосан",
+  "engName": "Sabosan",
+  "cr": 5,
+  "description": "У этого похожего на летучую мышь гуманоида худощавое, мускулистое тело, покрытое мехом, и два больших кожистых крыла.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>.",
+  "names": "Сабосан",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

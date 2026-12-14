@@ -1,0 +1,43 @@
+{
+  "id": 1266,
+  "alias": "megafauna",
+  "name": "Мегафауна",
+  "engName": "Megafauna",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Мегафауна",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    2629,
+    2631,
+    2630,
+    2615,
+    2617,
+    2618,
+    2628,
+    2616,
+    1267,
+    1426,
+    1427,
+    1428,
+    1797,
+    1798,
+    1796,
+    1799
+  ]
+}

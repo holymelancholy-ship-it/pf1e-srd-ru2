@@ -1,0 +1,20 @@
+{
+  "id": 328,
+  "name": "Конный Боец",
+  "alias": "mountedSkirmisher",
+  "requirements": "14 пунктов в навыке <a href=\"/skill/ride\" class=\"link\">Верховая езда</a>, <a href=\"/feat/trickRiding\" class=\"link\">Трюковая езда</a>",
+  "description": "Совершите полную атаку, если скакун движется со своей скоростью или меньше",
+  "parentFeatId": 327,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "alias": "disguiseKit",
+  "name": "Гримерный Набор",
+  "engName": "Disguise kit",
+  "equipmentSubType": null,
+  "cost": 50,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 8,
+  "weightSpecial": null,
+  "weightDescription": "*",
+  "craftDc": null,
+  "description": "В этом наборе содержится все необходимое для изменения внешности. Он дает +2 (ситуативный) к проверкам <a href=\"/skill/disguise\" class=\"link\">Маскировки</a>, и его хватает на 10 применений.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

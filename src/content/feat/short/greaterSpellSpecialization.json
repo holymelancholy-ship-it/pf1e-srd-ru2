@@ -1,0 +1,20 @@
+{
+  "id": 443,
+  "name": "Привычное заклинание+",
+  "alias": "greaterSpellSpecialization",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/spellFocus\" class=\"link\">Любимая школа магии</a>, <a href=\"/feat/spellSpecialization\" class=\"link\">Привычное заклинание</a>, способность творить заклинания 5 круга ",
+  "description": "Принесите заклинание в жертву, чтобы сотворить привычное заклинание",
+  "parentFeatId": 442,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

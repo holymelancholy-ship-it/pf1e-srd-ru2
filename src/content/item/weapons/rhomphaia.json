@@ -1,0 +1,37 @@
+{
+  "alias": "rhomphaia",
+  "name": "Ромфея",
+  "engName": "Rhomphaia",
+  "type": "К или Р",
+  "cost": 15,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 10,
+  "special": "упираемое, хрупкое, длинное",
+  "description": "Это оружие бронзового века - древнее древковое оружие, состоящее из длинного однолезвийного клинка, прикрепленного к прочному посоху, иногда слегка изогнутому. Он служит как рубящим, так и колющим оружием.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

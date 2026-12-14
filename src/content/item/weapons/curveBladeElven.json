@@ -1,0 +1,37 @@
+{
+  "alias": "curveBladeElven",
+  "name": "Эльфийская сабля",
+  "engName": "Curve blade, elven",
+  "type": "Р",
+  "cost": 80,
+  "damageS": "1d8",
+  "damageM": "1d10",
+  "criticalRoll": "18-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 7,
+  "special": null,
+  "description": "Внешне это исключительно редкое оружие напоминает длинный тонкий скимитар из очень прочного и гибкого металла, который дает +2 (ситуативный) к вашему ЗБМ, если враг предпринимает маневр разрушения, пытаясь сломать этот клинок.\nЕсли у вас есть черта Фехтование, атакуя эльфийской саблей подходящего размера, вы можете использовать модификатор Ловкости вместо модификатора Силы, хотя это оружие не является одноручным.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

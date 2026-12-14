@@ -1,0 +1,72 @@
+{
+  "alias": "teleportObject",
+  "name": "Телепортация предмета",
+  "engName": "Teleport Object",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Это заклинание работает также, как телепортация, но перемещает предмет, а не вас. Существ и магические эффекты телепортировать таким образом нельзя. При желании предмет вместо этого можно отправить на Эфирный план. В этом случае место, с которого он был туда отправлен, остается слабо магическим, пока предмет не вернут назад. Удачное применение рассеивания магии на эту точку возвращает предмет обратно.",
+  "shortDescription": "Аналог телепортации, но действует на предмет.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один предмет (которого коснулись) весом до 50 фунтов/1 УЗ и объемом до 3 куб. футов/1 УЗ",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": "телепортация",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

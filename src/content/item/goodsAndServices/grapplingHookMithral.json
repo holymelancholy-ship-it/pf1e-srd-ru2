@@ -1,0 +1,30 @@
+{
+  "alias": "grapplingHookMithral",
+  "name": "Крюк-кошка, мифральный",
+  "engName": "Grappling Hook, mithral",
+  "equipmentSubType": null,
+  "cost": 2001,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 2,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": null,
+  "type": {
+    "name": "Походное снаряжение",
+    "alias": "adventuringGear",
+    "description": "<dfn>Наборы:</dfn> Этот раздел включает в себя несколько комплектов предварительно выбранного снаряжения для каждого класса персонажа или для конкретных целей приключения (скалолазание, спелеология и т. д.). Ведущие могут использовать эти комплекты, чтобы быстро заполнить снаряжение неигровых персонажей. Игроки могут использовать их для быстрого оснащения новых персонажей или для обозначения снаряжения для когорт, последователей, миньонов и наемников. В указанную цену включена небольшая скидка на покупку этих товаров группой. Израсходованные, уничтоженные или утерянные предметы в наборе требуют полной стоимости замены."
+  },
+  "parents": [
+    "Крюк-кошка"
+  ],
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

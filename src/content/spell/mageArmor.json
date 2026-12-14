@@ -1,0 +1,97 @@
+{
+  "alias": "mageArmor",
+  "name": "Магический доспех",
+  "engName": "Mage Armor",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (кусок дубленой кожи)",
+  "description": "Невидимое, но осязаемое поле силы окружает защищенное этим заклинанием существо, давая ему +4 (броня) к КБ. В отличие от обычной брони, магический доспех не дает штрафов за доспехи и вероятности провала мистического заклинания, а также не влияет на скорость. Поскольку магический доспех является силовым, бестелесные существа не могут бить сквозь него, как сквозь обычный доспех.",
+  "shortDescription": "Дает +4 (броня) к КБ.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 час/1 УЗ (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 0,
+  "subSchool": "созидание,сила",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

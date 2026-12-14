@@ -1,0 +1,153 @@
+{
+  "id": 2696,
+  "isUnique": false,
+  "alias": "vortexDragon",
+  "name": "Вихревой дракон",
+  "engName": "Vortex Dragon",
+  "description": "Этот дракон крутится и перемещается с почти неуловимой скоростью. Его рога, гребни на шее и крылья излучают свечение, подобное звёздному свету.",
+  "names": "Вихревой дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Базовые параметры:</b> КО 6; размер небольшой; КЗ <a href=\"/dice?notation=7d12&roll\" class=\"link\">7d12</a>; Скорость 60 футов; естественная броня +6; губительное дыхание конус, <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> урона огнём; Сил 13, Лвк 16, Вын 13, Инт 14, Мдр 13, Хар 14</p>\n<p class=\"indent\"><b>Галактический эмиссар (Galactic Emissary) (Св)</b>: по достижении молодого возраста вихревой дракон вдвое сокращает время любого полёта средь звёзд. Кроме того, он невосприимчив к любому эффекту, препятствующему путешествиям на другие планы. <b>Затягивающее дыхание (Collapsing Breath) (Св)</b>: по достижении древнего возраста вихревой дракон может вместо конуса огня засосать в свою пасть одну цель. Если цель проваливает испытание Реакции (СЛ такая же, как у губительного дыхания), она оказывается проглоченной и получает <a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a> дробящего урона в раунд. Существо может проехать себе путь наружу, нанеся 30 урона одноручным или полуторным колющим или режущим оружием. КБ внутренностей вихревого дракона равна 26. <b>Инопланетное присутствие (Alien Presence) (Св)</b>: инопланетное присутствие вихревого дракона искривляет пространство. Для провалившего испытания существа все остальные считаются под эффектом <i><a href=\"/spell/blur\" class=\"link\">расплывчатости</a></i> (или <i><a href=\"/spell/displacement\" class=\"link\">марева</a></i>, если у цели 4 или меньше КЗ) в течение <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> раундов. <b>Проворный (Agile) (Экс)</b>: вихревые драконы обладают хорошей маневренностью в полёте, независимо от возраста и размера. <b>Фрагментированный удар (Fragmented Strike) (Св)</b>: по достижении взрослого возраста вихревой дракон может кусать через разлом в пространстве. Это позволяет ему атаковать цель укусом в любом месте в радиусе его инопланетного присутствия, пока дракон может видеть это существо. Это не относится к внеочередным атакам.</p>\n<table class=\"table\"><thead><tr><th>Возрастная категория</th><th>Особые способности</th><th>УЗ</th></tr></thead><tbody><tr><td>Змеёныш</td><td>Невосприимчивость к огню, проворный</td><td>–</td></tr><tr><td>Очень молодой</td><td><i><a href=\"/spell/prognostication\" class=\"link\">Оценка риска</a></i></td><td>–</td></tr><tr><td>Молодой</td><td>Галактический эмиссар</td><td>1</td></tr><tr><td>Юный</td><td>Инопланетное присутствие, <i><a href=\"/spell/entropicShield\" class=\"link\">щит энтропии</a></i></td><td>3</td></tr><tr><td>Подросток</td><td>СУ 5/магия, УкМ</td><td>5</td></tr><tr><td>Взрослый</td><td>Фрагментированный удар</td><td>7</td></tr><tr><td>Зрелый</td><td>СУ 10/магия</td><td>9</td></tr><tr><td>Пожилой</td><td><i><a href=\"/spell/dimensionDoor\" class=\"link\">Дверь в пространстве</a></i></td><td>11</td></tr><tr><td>Старый</td><td>СУ 15/магия</td><td>13</td></tr><tr><td>Древний</td><td><i><a href=\"/spell/teleportGreater\" class=\"link\">Высшая телепортация</a></i>, затягивающее дыхание</td><td>15</td></tr><tr><td>Змей</td><td>СУ 20/магия</td><td>17</td></tr><tr><td>Великий змей</td><td><i><a href=\"/spell/interplanetaryTeleport\" class=\"link\">Межпланетная телепортация</a></i></td><td>19</td></tr></tbody></table>",
+  "cr": 6,
+  "exp": 2400,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": "<p class=\"indent\">Вихревые драконы — бесспорные мастера путешествий по галактикам, служащие посланниками и наблюдателями для величайших космических драконов и богоподобных сущностей в Великом Запределье.</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Небольшой",
+    "alias": "small"
+  },
+  "parent": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Взрослый вихревой дракон",
+      "alias": "vortexDragonAdult"
+    },
+    {
+      "name": "Древний вихревой дракон",
+      "alias": "vortexDragonAncient"
+    },
+    {
+      "name": "Молодой вихревой дракон",
+      "alias": "vortexDragonYoung"
+    }
+  ]
+}

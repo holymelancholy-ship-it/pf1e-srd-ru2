@@ -1,0 +1,35 @@
+{
+  "id": 744,
+  "alias": "weasel",
+  "name": "Ласка",
+  "engName": "Weasel",
+  "cr": 0.5,
+  "description": "Ласки - хищные животные, которые, живя рядом с фермами, обычно нападают на курятники или домашних питомцев. ",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное маленькое животное.",
+  "names": "Ласка",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2711,
+    2712
+  ]
+}

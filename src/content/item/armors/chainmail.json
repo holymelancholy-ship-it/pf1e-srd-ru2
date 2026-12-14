@@ -1,0 +1,24 @@
+{
+  "alias": "chainmail",
+  "name": "Кольчуга",
+  "engName": "Chainmail",
+  "armorBonus": 6,
+  "maxDexBonus": 2,
+  "armorCheckPenalty": -5,
+  "cost": 150,
+  "arcaneSpellFailureChance": 30,
+  "speed30": 20,
+  "speed20": 15,
+  "weight": 40,
+  "description": "В отличие от легкой кольчужной рубахи, полноценная кольчуга защищает не только торс, но и конечности бойца. Несколько соединенных между собой частей обеспечивают дополнительную защиту важных участков. В комплект входят латные рукавицы.",
+  "type": {
+    "name": "Средняя броня",
+    "alias": "mediumArmor"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

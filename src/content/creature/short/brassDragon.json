@@ -1,0 +1,45 @@
+{
+  "id": 426,
+  "alias": "brassDragon",
+  "name": "Латунный дракон",
+  "engName": "Brass dragon",
+  "cr": 3,
+  "description": "Из затылка этого дракона растёт костяной гребень, переходящий на длинную шею и змеистое тело, покрытое латунной чешуёй.",
+  "exp": 800,
+  "fullCreatureType": null,
+  "names": "Латунный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    427,
+    428,
+    429
+  ]
+}

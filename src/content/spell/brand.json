@@ -1,0 +1,63 @@
+{
+  "alias": "brand",
+  "name": "Метка",
+  "engName": "Brand",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Метка выгравирует на существе несмываемую руну или слово не более 6 символов, нанося 1 пункт урона. Метка может быть размещена на любой открытой части существа, обычно на голове или предплечье. Метку можно спрятать за одежду или удалить, соскребая ее (нанося <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона), хотя метка возвращается, если повреждение исцелено.",
+  "shortDescription": "Создает постоянную метку на целевом существе.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 день/1 УЗ",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 0
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

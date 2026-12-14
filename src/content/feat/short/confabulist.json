@@ -1,0 +1,20 @@
+{
+  "id": 815,
+  "name": "Конфабулист",
+  "alias": "confabulist",
+  "requirements": "<a href=\"/skill/bluff\" class=\"link\">Блеф</a> 9 пунктов, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 9 пунктов",
+  "description": "Следом за неудачной ложью приведите другую ложь.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

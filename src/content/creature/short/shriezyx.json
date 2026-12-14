@@ -1,0 +1,34 @@
+{
+  "id": 1144,
+  "alias": "shriezyx",
+  "name": "Шризикс",
+  "engName": "Shriezyx",
+  "cr": 4,
+  "description": "Громадное восьминогое чудовище жадно смотрит своими тремя глазами-бусинками, а из зияющей пасти сочится зелёный яд.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Шризикс",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": [
+    1974
+  ]
+}

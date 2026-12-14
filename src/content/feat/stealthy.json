@@ -1,0 +1,26 @@
+{
+  "alias": "stealthy",
+  "name": "Проныра",
+  "engName": null,
+  "description": "+2 к проверкам Изворотливости и Скрытности",
+  "requirements": null,
+  "fullDescription": "Вы умеете избегать нежелательного внимания и выкручиваться из неприятностей.",
+  "prerequisites": "",
+  "benefit": "Вы получаете модификатор +2 к проверкам <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a> и <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>.\nЕсли у вас 10 или более пунктов в одном из этих навыков, бонус к нему уведичивается до +4.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

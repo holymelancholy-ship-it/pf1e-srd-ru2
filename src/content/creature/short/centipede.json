@@ -1,0 +1,35 @@
+{
+  "id": 598,
+  "alias": "centipede",
+  "name": "Многоножка",
+  "engName": "Centipede",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    602,
+    599,
+    600,
+    601,
+    603,
+    604,
+    605,
+    606
+  ]
+}

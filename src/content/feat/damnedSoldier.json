@@ -1,0 +1,35 @@
+{
+  "alias": "damnedSoldier",
+  "name": "Проклятый солдат",
+  "engName": "Damned Soldier",
+  "description": "Вы можете выбрать дар стража или возвышенный дар.",
+  "requirements": "<a href=\"/feat/fiendishObedience\" class=\"link\">Бестиальное послушание</a>",
+  "fullDescription": "Ваши любимые дары отражают ваши военные пристрастия.",
+  "prerequisites": "<a href=\"/feat/fiendishObedience\" class=\"link\">Бестиальное послушание</a>.",
+  "benefit": "Когда вы получаете дары посредством черты <a href=\"/feat/fiendishObedience\" class=\"link\">Бестиальное послушание</a>, вы можете выбрать дар стража или дар возвышенного, но как только вы выберете этот дар, его нельзя будет изменить. Вы получаете нечестивый бонус +1 к броскам урона от любимого оружия вашего бога.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Бестиальное послушание",
+    "alias": "fiendishObedience"
+  },
+  "book": {
+    "alias": "bookOfTheDamned",
+    "name": "Book of the Damned",
+    "order": 0,
+    "abbreviation": "BOTD"
+  },
+  "helpers": [
+    {
+      "name": "Татьяна Попова",
+      "alias": "https://vk.com/id320864519",
+      "isMain": true
+    }
+  ]
+}

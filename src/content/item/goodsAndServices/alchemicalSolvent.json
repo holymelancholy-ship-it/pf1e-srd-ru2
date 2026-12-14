@@ -1,0 +1,28 @@
+{
+  "alias": "alchemicalSolvent",
+  "name": "Алхимический Растворитель (пузырек)",
+  "engName": "Alchemical Solvent",
+  "equipmentSubType": null,
+  "cost": 20,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 0.5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": 20,
+  "description": "Этот пузырящийся фиолетовый гель создан для растворения любого клея. Каждый флакон может покрывать один 5-футовый квадрат. Он уничтожает обычный клей (например, смолу, древесный сок или клей) за один раунд, но занимает <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> + 1 раунд, чтобы справиться с более мощными клеями (паучий клей, паутина и т. д.). Он не влияет на полностью волшебные клеи, включая <a href=\"/magicItem/sovereignGlue\" class=\"link\">абсолтный клей</a>.",
+  "type": {
+    "name": "Алхимические Инструменты",
+    "alias": "alchemicalTools",
+    "description": "Алхимические инструменты - это предметы, которые могут оказаться чрезвычайно полезными в самых разных ситуациях, включая сражения, исследования подземелий или создание других алхимических предметов. Все эти инструменты может изготовить персонаж с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

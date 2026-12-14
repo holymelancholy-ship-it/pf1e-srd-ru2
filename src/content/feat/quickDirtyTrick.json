@@ -1,0 +1,32 @@
+{
+  "alias": "quickDirtyTrick",
+  "name": "Быстрый Грязный Трюк",
+  "engName": "Quick Dirty Trick",
+  "description": "Можете выполнить грязный трюк вместо одной из ваших рукопашных атак",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedDirtyTrick\" class=\"link\">Грязный Трюк+</a>, БМА +6.",
+  "fullDescription": "Вы можете совершить трюк и провести атаку до того, как ваш противник станет мудрее.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedDirtyTrick\" class=\"link\">Грязный Трюк+</a>, БМА +6.",
+  "benefit": "В свой ход вы можете использовать один боевой маневр Грязный Трюк вместо одной из ваших рукопашных атак. Вы должны выбрать рукопашную атаку с самым высоким базовым бонусом атаки, чтобы совершить боевой маневр Грязный Трюк.",
+  "normal": "Боевой маневр Грязный Трюк - основное действие.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

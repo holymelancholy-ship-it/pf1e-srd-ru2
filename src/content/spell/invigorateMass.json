@@ -1,0 +1,78 @@
+{
+  "alias": "invigorateMass",
+  "name": "Бодрость, Массовая",
+  "engName": "Invigorate, Mass",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Это заклинание прогоняет чувство усталости. Пока действует заклинание, цели не получают штрафов от состояний усталость или истощение. Однако, эффект бодрости - всего лишь иллюзия, а не замена настоящего отдыха или передышки. Когда заклинание заканчивается, субъекты получают <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов несмертельного урона вместе с возвращением в исходное состояние. Существо может находиться под воздействием только одного заклинания бодрости за раз; если оно наложено на это существо второй раз, первый эффект немедленно завершается.",
+  "shortDescription": "Временно снимает усталость или истощение нескольких существ.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существа которых коснулись, до одного/уровень",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./1 УЗ (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "фикция",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "alias": "chainShirt",
+  "name": "Кольчужная рубаха",
+  "engName": "Chain shirt",
+  "armorBonus": 4,
+  "maxDexBonus": 4,
+  "armorCheckPenalty": -2,
+  "cost": 100,
+  "arcaneSpellFailureChance": 20,
+  "speed30": 30,
+  "speed20": 20,
+  "weight": 25,
+  "description": "Эта рубаха из тысяч переплетенных друг с другом металлических колец защищает только торс.",
+  "type": {
+    "name": "Легкая броня",
+    "alias": "lightArmor"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

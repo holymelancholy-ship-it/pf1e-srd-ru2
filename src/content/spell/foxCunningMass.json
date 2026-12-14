@@ -1,0 +1,87 @@
+{
+  "alias": "foxCunningMass",
+  "name": "Лисья хитрость, массовая",
+  "engName": "Fox's Cunning, Mass",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (шерсть или помет лисицы)",
+  "description": "Несколько существ становятся умнее, получая бонус +4 (усиление) к Интеллекту, что обычным образом влияет на использование навыков и другие связанные с Интеллектом параметры. Волшебник (и другие заклинатели, опирающиеся на Интеллект) не получает благодаря лисьей хитрости новых чар, но СЛ испытаний против его чар увеличивается. Это заклинание не дает дополнительных пунктов навыков.",
+  "shortDescription": "+4 к Инт на 1 мин./УЗ на 1 цель/уровень.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо/1 УЗ; все в пределах 30 футов друг от друга",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 6
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

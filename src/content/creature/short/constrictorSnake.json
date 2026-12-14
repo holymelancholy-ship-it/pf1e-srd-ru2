@@ -1,0 +1,34 @@
+{
+  "id": 500,
+  "alias": "constrictorSnake",
+  "name": "Удав",
+  "engName": "Constrictor snake",
+  "cr": 2,
+  "description": "Мускулистое тело этой крупной змеи покрыто тусклой зелёной чешуёй с бурыми полосами.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Удав",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    818
+  ]
+}

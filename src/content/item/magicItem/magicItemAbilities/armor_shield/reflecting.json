@@ -1,0 +1,17 @@
+{
+  "alias": "reflecting",
+  "name": "Зеркальный",
+  "engName": "Reflecting",
+  "aura": "Сильное преграждение",
+  "cl": 14,
+  "bonusPrice": 5,
+  "moneyPrice": null,
+  "description": "Этот щит выглядит как хорошо отполированное зеркало. Его поверхность идеально отражает свет. Один раз в день он позволяет перенаправить заклинание обратно на заклинателя, как при помощи заклинания <a href=\"/spell/spellTurning\" class=\"link\">отражение заклинаний</a>.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/spellTurning\" class=\"link\">отражение заклинаний</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

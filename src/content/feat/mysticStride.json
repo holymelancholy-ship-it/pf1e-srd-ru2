@@ -1,0 +1,32 @@
+{
+  "alias": "mysticStride",
+  "name": "Мистический Шаг",
+  "engName": "Mystic Stride",
+  "description": "Двигайтесь на полной скорости даже сквозь волшебные заросли",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая Поступь</a>, классовая черта в лесу как дома",
+  "fullDescription": "Зачарованная растительность не препятствует вашему пути.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Ловкость</a> 15, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая Поступь</a>, классовая черта в лесу как дома.",
+  "benefit": "Вы можете двигаться с полной скоростью даже через шипы, колючки и заросшие области, которые заколдованы или магически манипулируются, чтобы препятствовать движению, даже если эти области обеспечивают состояние опутывания.",
+  "normal": "В лесу как дома не применяется к магически созданным или заколдованным зарослям и колючкам.",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "name": "Рассеивание магии, высшее",
+  "alias": "dispelMagicGreater",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Отменяет действие нескольких заклинаний или эффектов.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 6
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 6
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 6
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 6
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 6
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 5
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 6
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 6
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 6
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 5
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

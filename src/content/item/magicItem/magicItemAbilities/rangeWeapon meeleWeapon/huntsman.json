@@ -1,0 +1,17 @@
+{
+  "alias": "huntsman",
+  "name": "Охотничье",
+  "engName": "Huntsman",
+  "aura": "Среднее прорицание",
+  "cl": 7,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Оружие охотника помогает его владельцу найти и захватить добычу. Когда оружие держится в руке, владелец получает бонус улучшения при проверках <a href=\"/skill/survival\" class=\"link\">Выживания</a>, сделанных для отслеживания любого существа, которое оружие повредило за прошедший день. Оно наносит +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона существам, которых владелец отследил с помощью <a href=\"/skill/survival\" class=\"link\">Выживания</a> в прошедший день.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/detectAnimalsOrPlants\" class=\"link\">Обнаружение Животных И Растений</a>",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

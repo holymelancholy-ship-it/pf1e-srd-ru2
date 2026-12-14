@@ -1,0 +1,36 @@
+{
+  "id": 1571,
+  "alias": "magmaOoze",
+  "name": "Магматическая жижа",
+  "engName": "Magma ooze",
+  "cr": 7,
+  "description": "Эта бурлящая масса пузырящейся расплавленной породы вспенивается и движется сама по себе.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>).",
+  "names": "Магматическая жижа",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1572,
+    1573,
+    1574
+  ]
+}

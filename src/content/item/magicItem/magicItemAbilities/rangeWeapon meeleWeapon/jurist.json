@@ -1,0 +1,17 @@
+{
+  "alias": "jurist",
+  "name": "Справедливое",
+  "engName": "Jurist",
+  "aura": "Среднее превращение",
+  "cl": 4,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Когда владелец <a href=\"/class/inquisitor\" class=\"link\">инквизитор</a> использует свою способность класса Приговор, это оружие дает бонус улучшения на все проверки <a href=\"/skill/perception\" class=\"link\">Внимание</a> и ЗБМ. Бонус равен +1 в первом раунде его приговора и увеличивается на +1 в каждом раунде, максимум до +3 в третьем и последующих раундах.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/owlWisdom\" class=\"link\">Совиная Мудрость</a>",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

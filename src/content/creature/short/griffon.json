@@ -1,0 +1,32 @@
+{
+  "id": 385,
+  "alias": "griffon",
+  "name": "Грифон",
+  "engName": "Griffon",
+  "cr": 4,
+  "description": "Это величественное создание обладает телом льва, а передние лапы, крылья и голова у него орлиные.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный крупный волшебный зверь.",
+  "names": "Грифон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

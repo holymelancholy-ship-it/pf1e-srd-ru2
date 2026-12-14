@@ -1,0 +1,16 @@
+{
+  "alias": "philosopherStone",
+  "name": "Философский камень",
+  "engName": "Philosopher's stone",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

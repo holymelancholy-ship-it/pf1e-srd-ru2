@@ -1,0 +1,32 @@
+{
+  "alias": "rewardOfGrace",
+  "name": "Награда Благодать",
+  "engName": "Reward Of Grace",
+  "description": "С каждым использование возложения рук получите +1 священный бонус к броскам атаки",
+  "requirements": "Классовая черта Возложение Рук",
+  "fullDescription": "Когда вы возлагаете руки, божественная энергия струится через вас, давая вам благодать.",
+  "prerequisites": "Классовая черта Возложение Рук.",
+  "benefit": "Каждый раз, когда вы используете свою способность возложение рук, вы получаете +1 священный бонус на все броски атаки в течение 1 раунда.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

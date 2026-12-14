@@ -1,0 +1,29 @@
+{
+  "name": "Хохочущий череп ",
+  "alias": "cacklingSkull",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Наделяет череп возможностью разговаривать при определенных условиях, слушатели - потрясены.",
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "alias": "mummyRot",
+  "name": "Фараонова чума",
+  "engName": "Mummy rot",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 16",
+  "onset": "1 минута",
+  "frequency": "1/день",
+  "effect": "1d6 урона Выносливости и 1d6 урона Харизме",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "фараонову чуму можно вылечить, только успешно применив и снятие проклятия, и исцеление от болезней в пределах одной минуты",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Проклятие",
+    "alias": "curse"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Болезнь",
+      "alias": "disease"
+    },
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

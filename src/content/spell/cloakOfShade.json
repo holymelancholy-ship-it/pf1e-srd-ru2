@@ -1,0 +1,68 @@
+{
+  "alias": "cloakOfShade",
+  "name": "Плащ Тени",
+  "engName": "Cloak of Shade",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (лист от тенистого дерева)",
+  "description": "Это заклинание обеспечивает субъекту некоторую степень защиты от вредного воздействия солнца. Скрытый субъект воспринимает тепло окружающей среды из-за воздействия солнца на один уровень меньше: Невыносимая жара считается сильной жарой, а сильная просто жарой. Плащ тени также уменьшает любые штрафы от солнечного света на 1. Однако заклинание не устраняет воздействия прямого солнечного света на существ, уязвимых к солнечному свету. Плащ тени не влияет на тепло окружающей среды от других источников, кроме солнца.",
+  "shortDescription": "Уменьшает воздействие солнца и тепла.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно существо за 1 УЗ",
+  "area": "",
+  "effect": "",
+  "duration": "1 час/1 УЗ (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

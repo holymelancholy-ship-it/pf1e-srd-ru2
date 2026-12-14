@@ -1,0 +1,103 @@
+{
+  "alias": "touchOfSlime",
+  "name": "Касание Слизи",
+  "engName": "Touch Of Slime",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (капля кислоты и черный стеклянный шар)",
+  "description": "Вы создаете покрытие из слизи на руке. Когда вы совершаете успешную рукопашную атаку касанием слизи, она освобождает вас и прилипает к цели, и в этот момент он действует как <a href=\"/dungeons\" class=\"link\">зеленая слизь</a>, нанося <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> пунктов урона <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> за раунд. Все, что уничтожает зеленую слизь (соскоб, замерзание, сжигание, резка, солнечный свет или <a href=\"/spell/removeDisease\" class=\"link\">исцеление от болезней</a>), уничтожает эту слизь. Если слизь убивает существо, она поглощает тело и умирает. Слизь не может быть перенесена на существо, отличное от исходной цели, и умирает, если отделена от исходной цели.",
+  "shortDescription": "Касание заражает цель зеленой слизью.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "живое существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкость отменяет",
+  "spellResistance": 1,
+  "subSchool": "созидание,болезнь",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

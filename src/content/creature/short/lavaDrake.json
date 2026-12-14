@@ -1,0 +1,37 @@
+{
+  "id": 1397,
+  "alias": "lavaDrake",
+  "name": "Лавовый дрейк",
+  "engName": "Lava drake",
+  "cr": 9,
+  "description": "Этот мускулистый двуногий дракон покрыт чешуёй из толстого вулканического камня.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>).",
+  "names": "Лавовый дрейк",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

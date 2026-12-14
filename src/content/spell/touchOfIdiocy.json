@@ -1,0 +1,92 @@
+{
+  "alias": "touchOfIdiocy",
+  "name": "Отупляющее касание",
+  "engName": "Touch of Idiocy",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Одним прикосновением вы снижаете умственные способности существа. Предприняв успешную атаку касанием в ближнем бою, вы налагаете штраф -1d6 на Интеллект, Мудрость и Харизму существа. Значение характеристик при этом не может упасть ниже 1.\nВ результате ваша жертва может потерять способность применять все или некоторые заклинания, если ключевая характеристика упала ниже минимума, необходимого для применения чар определенного круга.",
+  "shortDescription": "Дает штраф -1d6 к Инт, Мдр и Хар.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно живое существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

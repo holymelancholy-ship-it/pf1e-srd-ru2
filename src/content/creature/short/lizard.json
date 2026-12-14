@@ -1,0 +1,38 @@
+{
+  "id": 747,
+  "alias": "lizard",
+  "name": "Ящерица",
+  "engName": "Lizard",
+  "cr": 0.167,
+  "description": "Ящерицы населяют регионы с умеренным или тропическим климатом. При встрече с хищником ящерица стремится сбежать и спрятаться.",
+  "exp": 65,
+  "fullCreatureType": "Нейтральное маленькое животное.",
+  "names": "Ящерица",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    748,
+    749,
+    750,
+    805,
+    1207
+  ]
+}

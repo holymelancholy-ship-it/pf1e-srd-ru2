@@ -1,0 +1,32 @@
+{
+  "id": 1974,
+  "alias": "advancedShriezyx",
+  "name": "Усиленный шризикс",
+  "engName": "Advanced Shriezyx",
+  "cr": 5,
+  "description": "Громадное восьминогое чудовище жадно смотрит своими тремя глазами-бусинками, а из зияющей пасти сочится зелёный яд.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>",
+  "names": "Усиленный шризикс",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

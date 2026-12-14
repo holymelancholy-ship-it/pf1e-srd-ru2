@@ -1,0 +1,32 @@
+{
+  "id": 812,
+  "alias": "goblinGhoul",
+  "name": "Гоблин-вурдалак",
+  "engName": "Goblin ghoul",
+  "cr": 2,
+  "description": "",
+  "exp": 600,
+  "fullCreatureType": "Хаотичная злая небольшая нежить.",
+  "names": "Гоблин-вурдалак",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

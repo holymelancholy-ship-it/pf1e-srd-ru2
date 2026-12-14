@@ -1,0 +1,32 @@
+{
+  "id": 2103,
+  "alias": "fleshdregSwarm",
+  "name": "Стая полуплотей",
+  "engName": "Fleshdreg Swarm",
+  "cr": 2,
+  "description": "Сотни комков корчащейся плоти снабжены хвостовыми отростками, что позволяет им собираться в единый рой с сотнями зубов и когтей.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральная злая маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=swarm\" class=\"link\">стая</a>).",
+  "names": "Стая полуплотей",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

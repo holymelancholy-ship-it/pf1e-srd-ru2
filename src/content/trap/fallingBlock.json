@@ -1,0 +1,19 @@
+{
+  "alias": "fallingBlock",
+  "name": "Падающий блок",
+  "engName": "Falling block",
+  "cr": 5,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "атака в ближнем бою +15 (<a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a>); несколько целей (все существа в квадрате 10х10 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

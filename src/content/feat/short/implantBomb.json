@@ -1,0 +1,20 @@
+{
+  "id": 404,
+  "name": "Вживленная Бомба",
+  "alias": "implantBomb",
+  "requirements": "<a href=\"/skill/heal\" class=\"link\">Лечение</a> 5 рангов, открытие алхимика Отсроченная бомба",
+  "description": "Вживите бомбу в несопротивляющееся или беспомощное существо",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

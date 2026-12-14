@@ -1,0 +1,32 @@
+{
+  "id": 643,
+  "alias": "scarletSpider",
+  "name": "Алый паук",
+  "engName": "Scarlet spider",
+  "cr": 0.25,
+  "description": "У этого ярко-красного паука восемь ловких чёрных ног, на которых он может двигаться с удивительной для своего размера скоростью.",
+  "exp": 100,
+  "fullCreatureType": "Нейтральный маленький вредитель.",
+  "names": "Алый паук",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

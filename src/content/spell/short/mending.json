@@ -1,0 +1,127 @@
+{
+  "name": "Починка",
+  "alias": "mending",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Устраняет мелкие поломки.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Адепт",
+      "alias": "adept",
+      "level": 0
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 0
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 0
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 0
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 0
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 0
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 0
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 0
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 0
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 0
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 0
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 0
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 0
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 0
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 0
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 0
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 0
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 0
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 0
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

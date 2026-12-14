@@ -1,0 +1,37 @@
+{
+  "alias": "halberd",
+  "name": "Алебарда",
+  "engName": "Halberd",
+  "type": "К/Р",
+  "cost": 10,
+  "damageS": "1d8",
+  "damageM": "1d10",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 12,
+  "special": "упираемое, сбивающее",
+  "description": "Алебарда - тяжелое пятифутовое копье с дополнительным лезвием-топориком.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

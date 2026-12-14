@@ -1,0 +1,29 @@
+{
+  "alias": "pinpointTargeting",
+  "name": "Тщательное прицеливание",
+  "engName": null,
+  "description": "От выстрела не защищают доспехи и щиты",
+  "requirements": "Прицельная стрельба+, БМА +16",
+  "fullDescription": "Вы умеете находить слабые места в доспехе противника.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 19, <a href=\"/feat/improvedPreciseShot\" class=\"link\">Прицельная стрельба+</a>, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>, <a href=\"/feat/preciseShot\" class=\"link\">Прицельная стрельба</a>, БМА +16.",
+  "benefit": "Вы совершаете одну дистанционную атаку в качестве основного действия. Ее цель не получает никаких модификаторов к КБ за броню, естественную броню или щит. Если вы в этот раунд перемещаетесь, то не можете пользоваться преимуществом этой черты.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Прицельная стрельба+",
+    "alias": "improvedPreciseShot"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

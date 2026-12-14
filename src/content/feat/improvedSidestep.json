@@ -1,0 +1,35 @@
+{
+  "alias": "improvedSidestep",
+  "name": "Шаг В Сторону+",
+  "engName": "Improved sidestep",
+  "description": "<a href=\"/feat/sidestep\" class=\"link\">Шаг В Сторону</a> с возможностью сделать 5-футовый шаг в следующем ходе",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/sidestep\" class=\"link\">Шаг В Сторону</a>",
+  "fullDescription": "Вы способны обходить рукопашные атаки противника, не ставя под угрозу свою Подвижность.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, <a href=\"/feat/sidestep\" class=\"link\">Шаг В Сторону</a>.",
+  "benefit": "После обхода пропущенной атаки противника с помощью <a href=\"/feat/sidestep\" class=\"link\">Шага В Сторону</a> вы все равно можете сделать 5 футовый шаг во время вашего следующего хода, или вы можете перейти на полную скорость, если вы предпримете какое-либо действие, чтобы двигаться во время вашего следующего хода.",
+  "normal": "Если вы используете <a href=\"/feat/sidestep\" class=\"link\">Шаг В Сторону</a>, вы не сможете сделать 5-футовый шаг во время следующего хода.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Шаг В Сторону",
+    "alias": "sidestep"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

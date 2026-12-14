@@ -1,0 +1,20 @@
+{
+  "id": 515,
+  "name": "Боевой Медик",
+  "alias": "combatMedic",
+  "requirements": "<a href=\"/skill/heal\" class=\"link\">Лечение</a> 5 рангов.",
+  "description": "Можете взять 10 и не провоцировать внеочередные атаки при использовании <a href=\"/skill/heal\" class=\"link\">Лечения</a>.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

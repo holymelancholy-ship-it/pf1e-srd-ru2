@@ -1,0 +1,20 @@
+{
+  "id": 349,
+  "name": "Союзник Заклинатель",
+  "alias": "alliedSpellcaster",
+  "requirements": "1 уровень заклинателя",
+  "description": "+2 бону к проверкам уровня для преодоления УкМ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1156,
+  "alias": "lesserCeustodaemon",
+  "name": "Низший кейстодаймон",
+  "engName": "Lesser Ceustodaemon",
+  "cr": 5,
+  "description": "Этот даймон среднего размера похож на рогатую лягушку с широкой зубастой пастью.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное злое среднее потустороннее существо (даймон, злой, экстрапланарный).",
+  "names": "Низший кейстодаймон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

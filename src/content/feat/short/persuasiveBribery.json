@@ -1,0 +1,20 @@
+{
+  "id": 802,
+  "name": "Убедительный подкуп",
+  "alias": "persuasiveBribery",
+  "requirements": "<a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>",
+  "description": "Давайте взятки эффективно и не оскорбляя других.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

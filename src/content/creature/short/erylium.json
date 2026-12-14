@@ -1,0 +1,37 @@
+{
+  "id": 964,
+  "alias": "erylium",
+  "name": "Эрилиум",
+  "engName": "Erylium",
+  "cr": 4,
+  "description": "",
+  "exp": 1200,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/beast/quasit\" class=\"link\">квазит</a>, <a href=\"/class/witch\" class=\"link\">ведьма</a> 3. Хаотичное злое маленькое потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Эрилиум",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

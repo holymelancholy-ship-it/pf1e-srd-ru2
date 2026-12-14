@@ -1,0 +1,32 @@
+{
+  "id": 2622,
+  "alias": "diplodocus",
+  "name": "Диплодок",
+  "engName": "Diplodocus",
+  "cr": 12,
+  "description": "Это огромное четвероногое животное с длинной шеей двигается со сверхъестественной грацией, держа длинный хлыстообразный хвост ровно позади себя.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральное колоссальное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Диплодок",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

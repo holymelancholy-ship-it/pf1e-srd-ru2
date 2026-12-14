@@ -1,0 +1,28 @@
+{
+  "alias": "cart",
+  "name": "Двуколка",
+  "engName": "Cart",
+  "equipmentSubType": "Наземный",
+  "cost": 15,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": 0.01,
+  "weight": 200,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Двухколесная повозка, запряженная одной лошадью (или другим тягловым животным). Двуколка продается со всей необходимой упряжью.",
+  "type": {
+    "name": "Транспорт",
+    "alias": "transport",
+    "description": "Транспортные средства можно купить или нанять для проезда. Ниже приводится ряд транспортных средств, как обычных, так и экзотических, которые можно купить или взять напрокат. В таблице транспорт отсортирован по наземному и морскому транспорту и включают затраты на покупку этих транспортных средств или аренду."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

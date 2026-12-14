@@ -1,0 +1,20 @@
+{
+  "id": 506,
+  "name": "Маневры С Сетью",
+  "alias": "netManeuvering",
+  "requirements": "<a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение С Экзотическим Оружием</a> (сеть), <a href=\"/feat/netAdept\" class=\"link\">Адепт Сети</a>, БМА +3.",
+  "description": "Можете использовать сеть для сбивания с ног или разоружения",
+  "parentFeatId": 504,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

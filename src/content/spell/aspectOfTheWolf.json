@@ -1,0 +1,68 @@
+{
+  "alias": "aspectOfTheWolf",
+  "name": "Аспект волка",
+  "engName": "Aspect of the Wolf",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Когда вы используете это заклинание, вы получаете аспект волка, включая некоторые его физические характеристики. Ваша внешность приобретает более грубые черты, уши удлиняются, и у вас появляются острые клыки и мех. Вы получаете +4 (усиление) к <a href=\"/ability/strength\" class=\"link\">Силе</a> и <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>, способность нюх, +2 (усиление) к сбиванию с ног, и можете делать этот боевой маневр в качестве быстрого действия при успешной атаке. Сбивание с ног таким способом не провоцирует внеочередную атаку.",
+  "shortDescription": "+4 к <a href=\"/ability/strength\" class=\"link\">Сил</a> и <a href=\"/ability/dexterity\" class=\"link\">Лвк</a>, +2 бонус к сбиванию с ног.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "полиморф",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 767,
+  "name": "Изучение на расстоянии",
+  "alias": "rangedStudy",
+  "requirements": "<a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a> с выбранным оружием, классовая особенность Изученный Бой",
+  "description": "Выберите оружие дальнего боя и используйте Изученный Бой с этим оружием.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  }
+}

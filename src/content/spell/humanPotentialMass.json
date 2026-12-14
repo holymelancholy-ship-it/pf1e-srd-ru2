@@ -1,0 +1,82 @@
+{
+  "alias": "humanPotentialMass",
+  "name": "Человеческий потенциал, массовый",
+  "engName": "Human Potential, Mass",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (человеческий волос)",
+  "description": "Цели разделяют огромный потенциал человечества, как поощрял Ароден. Каждая цель выбирает одну характеристику и получает бонус зачарования +2 к этой характеристике. Каждая цель может выбрать свою характеристику, которая будет усилена этим заклинанием. Этот бонус влияет на навыки и умения, зависящие от данной характеристики, но не влияет на количество дополнительных заклинаний в день или количество рангов навыков.",
+  "shortDescription": "Предоставьте целям +2 к характеристике.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо/УЗ; все в пределах 30 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "arcaneAnthology",
+    "name": "Arcane Anthology",
+    "order": 1000,
+    "abbreviation": "AA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

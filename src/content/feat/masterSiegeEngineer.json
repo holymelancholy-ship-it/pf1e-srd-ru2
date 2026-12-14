@@ -1,0 +1,35 @@
+{
+  "alias": "masterSiegeEngineer",
+  "name": "Мастер-Осадный Инженер",
+  "engName": "Master Siege Engineer",
+  "description": "Экипаж может заряжать осадную машину как сопутствующее действие",
+  "requirements": "<a href=\"/feat/siegeEngineer\" class=\"link\">Осадный Инженер</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (инженерное дело) 10 рангов.",
+  "fullDescription": "Вы значительно быстрее заряжаете осадную машину, а также лучше стреляете.",
+  "prerequisites": "<a href=\"/feat/siegeEngineer\" class=\"link\">Осадный Инженер</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (инженерное дело) 10 рангов.",
+  "benefit": "Если вы возглавляете экипаж осадного оружия, ваш экипаж может использовать сопутствующие действия для зарядки осадного оружия. Когда вы проводите действия по наведению осадного оружия, вы и ваша команда можете использовать сопутствующие действия вместо действия полного хода для прицеливания из осадного оружия.",
+  "normal": "Действие полного хода требуется для зарядки и прицеливания осадных орудий.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Осадный Инженер",
+    "alias": "siegeEngineer"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2384,
+  "alias": "shikigami",
+  "name": "Шикигами",
+  "engName": "Shikigami",
+  "cr": 2,
+  "description": "Эта маленькая, грубо вырезанная статуя человека в мантии украшена светящимися рунами, пересекающими её поверхность.",
+  "exp": 600,
+  "fullCreatureType": "Принципиальное нейтральное маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=kami\" class=\"link\">ками</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>).",
+  "names": "Шикигами",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

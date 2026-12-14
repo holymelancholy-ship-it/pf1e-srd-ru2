@@ -1,0 +1,20 @@
+{
+  "id": 770,
+  "name": "Обескураживающая демонстрация",
+  "alias": "dishearteningDisplay",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация силы</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a>, БМА +6, владение выбранным оружием",
+  "description": "Используйте <a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрацию силы</a>, чтобы усилить эффект страха.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  }
+}

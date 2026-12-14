@@ -1,0 +1,20 @@
+{
+  "id": 521,
+  "name": "Яростная Жестокость",
+  "alias": "ragingBrutality",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, классовая черта Ярость, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, БМА +12.",
+  "description": "Добавьте бонус <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> к броскам урона",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

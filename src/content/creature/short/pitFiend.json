@@ -1,0 +1,37 @@
+{
+  "id": 470,
+  "alias": "pitFiend",
+  "name": "Исчадие ада",
+  "engName": "Pit fiend",
+  "cr": 20,
+  "description": "Пара гигантских опалённых крыльев и горящие, словно угли, глаза делают этого внушительного дьявола воистину ужасающим.",
+  "exp": 307200,
+  "fullCreatureType": "Принципиальное злое крупное потустороннее существо (дьявол, злой, принципиальный, экстрапланарный).",
+  "names": "Исчадие ада",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

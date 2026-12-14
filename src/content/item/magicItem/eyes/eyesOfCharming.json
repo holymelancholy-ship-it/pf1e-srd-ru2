@@ -1,0 +1,19 @@
+{
+  "alias": "eyesOfCharming",
+  "name": "Глаза обольстителя",
+  "engName": "Eyes of charming",
+  "slot": {
+    "name": "Глаза",
+    "alias": "eyes"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

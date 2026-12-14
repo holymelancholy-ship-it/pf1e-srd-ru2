@@ -1,0 +1,97 @@
+{
+  "alias": "scaleSpikesGreater",
+  "name": "Шипы на чешуе, высшие",
+  "engName": "Scale Spikes, Greater",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (немного чертополоха)",
+  "description": "На чешуе цели этого заклинания вырастают острые шипы. Эти шипы работают как <a href=\"/armors?menu=alphabet_Ш&scroll=armorSpikes\" class=\"link\">шипы на доспехах</a> +1 за каждые 4 уровня заклинателя (максимум +5). Этот бонус не позволяет шипам обходить снижение урона, кроме магии. Считается, что цель умеет обращаться с шипами на чешуе.",
+  "shortDescription": "На чешуе цели вырастают острые шипы +1/4 УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо/УЗ, которое является рептилией, имеет тип дракон или имеет подтип рептилия, а также имеет бонус естественной брони не менее +1",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/УЗ",
+  "savingThrow": "Стойкости отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "monsterCodex",
+    "name": "Monster Codex",
+    "order": 100,
+    "abbreviation": "MC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

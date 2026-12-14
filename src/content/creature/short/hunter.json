@@ -1,0 +1,32 @@
+{
+  "id": 872,
+  "alias": "hunter",
+  "name": "Охотник",
+  "engName": "Trapper",
+  "cr": 3,
+  "description": "Блуждающие по лесам охотники отлавливают животных, на которых могут без опаски охотиться, но куда больше они известны тем, что именно они являются своеобразным сердцем торговли мехами. Ничего не подозревающие обитатели леса с лёгкостью попадаются в их смертоносные и эффективные ловушки.",
+  "exp": 800,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 4. Нейтральный средний гуманоид.",
+  "names": "Охотник",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

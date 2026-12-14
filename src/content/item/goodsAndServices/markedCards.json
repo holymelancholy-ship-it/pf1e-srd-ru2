@@ -1,0 +1,30 @@
+{
+  "alias": "markedCards",
+  "name": "Крапленые Карты",
+  "engName": "Marked Cards",
+  "equipmentSubType": null,
+  "cost": 1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Согнутые, цветные или поцарапанные карты с маркировкой позволяют информированному пользователю узнать, что находится на лицевой стороне карты, просмотрев отметку на обратной стороне. Чтобы понять, что карты крапленые, требуется проверка <a href=\"/skill/perception\" class=\"link\">Внимания</a> со СЛ 25 или <a href=\"/skill/profession\" class=\"link\">Профессии</a> (игрок) со СЛ 20. Цена указана за обычную колоду из бумаги.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": [
+    "Карты"
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

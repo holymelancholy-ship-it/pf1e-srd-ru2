@@ -1,0 +1,32 @@
+{
+  "id": 2105,
+  "alias": "skvader",
+  "name": "Сквадер",
+  "engName": "Skvader",
+  "cr": 0.5,
+  "description": "У этого маленького существа лапы зайца, а крылья и хвост глухаря.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральный маленький <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Сквадер",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

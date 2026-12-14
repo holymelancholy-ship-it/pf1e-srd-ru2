@@ -1,0 +1,32 @@
+{
+  "id": 1645,
+  "alias": "thunderBehemoth",
+  "name": "Громовой Бегемот",
+  "engName": "Thunder Behemoth",
+  "cr": 18,
+  "description": "У этого огромного зверя каменные бронированные пластины на теле. Устрашающую голову венчают замысловатые рога.",
+  "exp": 153600,
+  "fullCreatureType": "Нейтральный колоссальный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=behemoth\" class=\"link\">бегемот</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>)",
+  "names": "Громовой Бегемот",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

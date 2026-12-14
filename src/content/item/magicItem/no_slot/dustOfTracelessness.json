@@ -1,0 +1,16 @@
+{
+  "alias": "dustOfTracelessness",
+  "name": "Пыль сокрытия следов",
+  "engName": "Dust of tracelessness",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

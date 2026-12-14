@@ -1,0 +1,34 @@
+{
+  "name": "Оживить растения",
+  "alias": "animatePlants",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Оживляет растения и заставляет их сражаться на вашей стороне.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 7
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 7
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

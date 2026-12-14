@@ -1,0 +1,19 @@
+{
+  "alias": "bootsOfDancing",
+  "name": "Сапоги-самоплясы",
+  "engName": "Boots of dancing",
+  "slot": {
+    "name": "Ноги",
+    "alias": "feet"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

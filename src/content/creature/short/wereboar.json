@@ -1,0 +1,32 @@
+{
+  "id": 1424,
+  "alias": "wereboar",
+  "name": "Вепрь-оборотень",
+  "engName": "Wereboar",
+  "cr": 2,
+  "description": "Это пузатое существо имеет тело человека и голову обезумевшего кабана. Большие клыки торчат из его верхней челюсти.",
+  "exp": 600,
+  "fullCreatureType": null,
+  "names": "Вепрь-оборотень",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

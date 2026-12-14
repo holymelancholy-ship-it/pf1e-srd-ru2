@@ -1,0 +1,26 @@
+{
+  "alias": "persuasive",
+  "name": "Убедительность",
+  "engName": null,
+  "description": "+2 к проверкам Дипломатии и Запугивания",
+  "requirements": null,
+  "fullDescription": "Вы умеете действовать добрым и недобрым словом.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +2 к проверкам <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>. Если у вас 10 или более пунктов в одном из этих навыков, бонус к нему увеличивается до +4.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

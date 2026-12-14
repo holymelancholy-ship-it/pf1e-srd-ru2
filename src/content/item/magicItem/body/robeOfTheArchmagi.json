@@ -1,0 +1,19 @@
+{
+  "alias": "robeOfTheArchmagi",
+  "name": "Мантия архимага",
+  "engName": "Robe of the archmagi",
+  "slot": {
+    "name": "Одежда",
+    "alias": "body"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

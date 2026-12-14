@@ -1,0 +1,73 @@
+{
+  "alias": "furyOfTheSun",
+  "name": "Ярость солнца",
+  "engName": "Fury of the Sun",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы проклинаете цель заклинания, обрекая её на невыносимую жару. При провале испытания Стойкости цель немедленно подвергается воздействию сильной жары, получая <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона, и страдает от теплового удара (<a href=\"/conditions?scroll=fatigued\" class=\"link\">утомление</a>). Цель должна каждые 10 минут проходить испытание Стойкости, как обычно при сильной жаре (СЛ 15). Поскольку жар исходит изнутри, цель не может избежать его, используя обычные методы защиты от жары, такие как проверка <a href=\"/skill/survival\" class=\"link\">Выживания</a> или поиск тени.",
+  "shortDescription": "Прокляните цель внутренним тепловым ударом.",
+  "shortDescriptionComponents": null,
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/уровень",
+  "savingThrow": "Стойкость отменяет",
+  "spellResistance": 1,
+  "subSchool": "проклятие, огонь",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    }
+  ],
+  "races": [
+    {
+      "name": "Африт",
+      "alias": "ifrit"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Екатерина Прокудина",
+      "alias": "https://vk.com/prokudina_ekaterina",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 306,
+  "alias": "shark",
+  "name": "Акула",
+  "engName": "Shark",
+  "cr": 2,
+  "description": "Эта синяя акула взрезает водную гладь плавником, вращая глазами и широко распахнув полные острейших зубов челюсти.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное крупное животное (подводный).",
+  "names": "Акула",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    307,
+    2633,
+    308,
+    309,
+    311,
+    1681,
+    1689
+  ]
+}

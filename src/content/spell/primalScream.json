@@ -1,0 +1,68 @@
+{
+  "alias": "primalScream",
+  "name": "Первобытный Крик",
+  "engName": "Primal Scream",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы издаете могучий вопль из глубины своей души, бодрящий себя и рассеивающий эффекты очарования и паралича. Он действует как <a href=\"/spell/breakEnchantment\" class=\"link\">разрушение чар</a>, за исключением того, что он действует только на вас и только освобождает вас от эффектов очарования и паралича. Если проверен уровень заклинателя, чтобы сломать вражеский эффект успешно, вы озвучиваете свой крик, и заклинание получает эффект как обычно; если нет, это заклинание не работает. Вы можете разыграть это заклинание, даже если парализованы или неспособны говорить из-за эффекта очарования, но не в области <a href=\"/spell/silence\" class=\"link\">тишины</a>, если вы не можете говорить по причинам, отличным от очарования или паралича (например, если вам заткнули рот), или если его используют в среде, где говорить невозможно.",
+  "shortDescription": "Освободи себя от очарования и паралича.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": "вы",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": "разум,звук",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

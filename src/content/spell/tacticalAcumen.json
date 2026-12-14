@@ -1,0 +1,118 @@
+{
+  "alias": "tacticalAcumen",
+  "name": "Тактическая Проницательность",
+  "engName": "Tactical Acumen",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (небольшой кусок карты)",
+  "description": "Тактическая проницательность дает вам и вашим союзникам мастерство в тактике боя. Всякий раз, когда вы получаете бонус на броски атаки или КБ из-за позиции на поле битвы, такой как взятие в тиски, на возвышении или укрытии, вы получаете дополнительный +1 интуитивный бонус. Этот бонус увеличивается на +1 за каждые пять уровней заклинателя выше 5-го, которыми вы обладаете (максимум +4).",
+  "shortDescription": "Вы получаете дополнительно +1 к броскам атаки или к КБ из-за позиционирования на поле боя.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов",
+  "target": null,
+  "area": "заклинатель и все его союзники в радиусе 30 футов, с центром на заклинателе",
+  "effect": null,
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": "Воля отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "принуждения,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

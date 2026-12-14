@@ -1,0 +1,37 @@
+{
+  "id": 1461,
+  "alias": "triton",
+  "name": "Тритон",
+  "engName": "Triton",
+  "cr": 2,
+  "description": "Этот чешуйчатый гуманоид с плавниками имеет спортивное телосложение и сине-зеленую окраску. Его ноги заканчиваются широкими ластами, а не ступнями.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное доброе среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=water\" class=\"link\">водяной</a>).",
+  "names": "Тритон",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

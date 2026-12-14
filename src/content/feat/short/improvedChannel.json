@@ -1,0 +1,20 @@
+{
+  "id": 18,
+  "name": "Великая божественная сила",
+  "alias": "improvedChannel",
+  "requirements": "Классовая особенность,позволяющая проводить энергию",
+  "description": "+2 к СЛ испытаний против проводимой вами энергии",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

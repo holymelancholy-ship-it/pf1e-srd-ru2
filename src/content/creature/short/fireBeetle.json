@@ -1,0 +1,35 @@
+{
+  "id": 494,
+  "alias": "fireBeetle",
+  "name": "Жук-светляк",
+  "engName": "Fire beetle",
+  "cr": 0.333,
+  "description": "Этот жук размером с кошку примечателен двумя светящимися жёлто-зелёными пятнами, которые выделяются на коричневом панцире.",
+  "exp": 135,
+  "fullCreatureType": "Нейтральный небольшой вредитель.",
+  "names": "Жук-светляк",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    495,
+    496
+  ]
+}

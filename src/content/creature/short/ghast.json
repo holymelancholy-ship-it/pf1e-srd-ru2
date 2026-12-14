@@ -1,0 +1,39 @@
+{
+  "id": 738,
+  "alias": "ghast",
+  "name": "Вурдалак",
+  "engName": "Ghast",
+  "cr": 2,
+  "description": "У этого гуманоидного существа длинные и острые зубы, а его плотно обтянутое мертвенно-бледной кожей тело выглядит крайне истощённым.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичная злая средняя нежить.",
+  "names": "Вурдалак",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    920
+  ]
+}

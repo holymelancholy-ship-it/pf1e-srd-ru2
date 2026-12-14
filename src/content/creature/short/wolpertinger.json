@@ -1,0 +1,32 @@
+{
+  "id": 2106,
+  "alias": "wolpertinger",
+  "name": "Вольпертингер",
+  "engName": "Wolpertinger",
+  "cr": 1,
+  "description": "Это существо похоже на большого зайца с длинными клыками, птичьими крыльями и парой ветвистых рогов.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный маленький <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Вольпертингер",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

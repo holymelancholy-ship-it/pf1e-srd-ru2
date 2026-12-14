@@ -1,0 +1,26 @@
+{
+  "alias": "craftRod",
+  "name": "Создание скипетров",
+  "engName": null,
+  "description": "Позволяет создавать волшебные скипетры",
+  "requirements": "УЗ 9",
+  "fullDescription": "Вы умеете создавать <a href=\"/magicItems/rods\" class=\"link\">волшебные скипетры</a>.",
+  "prerequisites": "УЗ 9.",
+  "benefit": "Вы умеете создавать <a href=\"/magicItems/rods\" class=\"link\">волшебные скипетры</a>. Работа занимает 1 день за каждые 1 000 зм цены предмета, для нее требуются материалы, стоящие половину от этой цены. Подробности смотрите в <a href=\"/magicItems/magicItemCreation\" class=\"link\">правилах создания волшебных предметов</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

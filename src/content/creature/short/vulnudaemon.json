@@ -1,0 +1,37 @@
+{
+  "id": 1649,
+  "alias": "vulnudaemon",
+  "name": "Вулнудаймон",
+  "engName": "Vulnudaemon",
+  "cr": 4,
+  "description": "Окровавленный, полный зубов рот, который выглядит почти как ужасная рана, открывается на шее этого бледного, похожего на ребёнка ужаса.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное злое небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=daemon\" class=\"link\">даймон</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>)",
+  "names": "Вулнудаймон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

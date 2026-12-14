@@ -1,0 +1,32 @@
+{
+  "alias": "sapAdept",
+  "name": "Адепт Гири",
+  "engName": "Sap Adept",
+  "description": "Получите дополнительный урон от несмертельных атак",
+  "requirements": "Атака исподтишка +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>.",
+  "fullDescription": "Вы просто знаете, куда поразить вашего врага.",
+  "prerequisites": "Атака исподтишка +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>.",
+  "benefit": "Всякий раз, когда вы используете дробящее оружие для нанесения несмертельного урона атакой исподтишка, вы получаете бонус на бросок урона, равный количеству бросков костей атаки исподтишка, которые вы бросили.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1215,
+  "alias": "aghash",
+  "name": "Агаш",
+  "engName": "Aghash",
+  "cr": 4,
+  "description": "У этого закутанного в лохмотья и сгорбившегося, стоя на козлиных ногах, существа невыразительное лицо, за исключением большого глаза, окруженного клыками.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное злое среднее потустороннее существо (див, злой, экстрапланарный).",
+  "names": "Агаш",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

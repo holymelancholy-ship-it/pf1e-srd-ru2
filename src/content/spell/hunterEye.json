@@ -1,0 +1,78 @@
+{
+  "alias": "hunterEye",
+  "name": "Глаз Охотника",
+  "engName": "Hunter's Eye",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Оттачивая свои воспринимающие способности и настраивая их против запутывающих эффектов, глаз охотника значительно улучшает ваши чувства против целевого существа. Вы получаете способность воспринимать цель, когда она невидима или незаметна, как будто вы используете заклинание <a href=\"https://pathfinder.family/spell/seeInvisibility\" class=\"link\">увидеть невидимое</a>, и получаете бонус +20 к компетенции на проверку <a href=\"https://pathfinder.family/skill/perception\" class=\"link\">Внимания</a>, чтобы найти цель. Вы игнорируете сокрытие, обеспечиваемое дымом или туманом, размытием, смещением, невидимостью и подобными эффектами, влияющими на цель, но не обеспечиваемое плохой видимостью и темнотой. Это заклинание не дает никаких преимуществ вашим союзникам и не дает никаких преимуществ против других существ, кроме конкретной цели.",
+  "shortDescription": "+20 при проверке <a href=\"https://pathfinder.family/skill/perception\" class=\"link\">Внимания</a>, чтобы найти цель.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

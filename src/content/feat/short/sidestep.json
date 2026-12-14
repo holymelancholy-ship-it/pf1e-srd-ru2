@@ -1,0 +1,20 @@
+{
+  "id": 309,
+  "name": "Шаг В Сторону",
+  "alias": "sidestep",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>",
+  "description": "Сделайте 5-футовый шаг сразу после промаха соперника",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

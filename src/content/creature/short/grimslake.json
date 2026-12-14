@@ -1,0 +1,31 @@
+{
+  "id": 2717,
+  "alias": "grimslake",
+  "name": "Гримслейк",
+  "engName": "Grimslake",
+  "cr": 6,
+  "description": "У этого похожего на личинку существа длинный хвост, покрытый устрашающими крючковатыми присосками.",
+  "exp": 2400,
+  "fullCreatureType": "ХЗ Крупная аберрация (экстрапланарная).",
+  "names": "Гримслейк",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

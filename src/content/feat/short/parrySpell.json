@@ -1,0 +1,20 @@
+{
+  "id": 287,
+  "name": "Отраженное Заклинание",
+  "alias": "parrySpell",
+  "requirements": "15 пунктов в навыке <a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a>, <a href=\"/feat/improvedCounterspell\" class=\"link\">Мастер Контрзаклинаний</a>",
+  "description": "Отражайте обратно в заклинателя заклинание, против которого успешно применили контрзаклинание",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

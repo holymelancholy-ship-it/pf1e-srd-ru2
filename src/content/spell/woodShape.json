@@ -1,0 +1,67 @@
+{
+  "alias": "woodShape",
+  "name": "Преображение дерева",
+  "engName": "Wood Shape",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Это заклинание позволяет вам придать имеющемуся куску дерева любую нужную вам форму. Таким образом можно делать примитивные двери, ящики и т. д., но не сложные предметы. Если у предмета есть какие-то подвижные части, то с вероятностью 30% он просто не будет работать.",
+  "shortDescription": "Меняет форму деревянного предмета.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один кусок дерева, которого коснулись, размером не более 10 куб. футов + 1 куб. фут/1 УЗ",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

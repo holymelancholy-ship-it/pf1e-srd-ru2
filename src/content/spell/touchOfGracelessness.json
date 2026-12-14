@@ -1,0 +1,93 @@
+{
+  "alias": "touchOfGracelessness",
+  "name": "Прикосновение Изящества",
+  "engName": "Touch of Gracelessness",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "С одним касанием вы превращаете существо в неуклюжего клоуна.\nЦель получает штраф к <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>, равный <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> + 1 за два уровня заклинателя (максимум <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> + 5). Это наказание не может снизить показатель <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> цели ниже 1.\nКроме того, если объект движется более чем в два раза быстрее, он падает. Если субъект летит, его маневренность уменьшается на один шаг (идеальная маневренность становится хорошей, хорошая становится средней и т. д.).\nУспешное испытание Стойкости вдвое снижает штраф к <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и сводит на нет вероятность падения или снижения маневренности.",
+  "shortDescription": "Субъект теряет <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> + 1 <a href=\"/ability/dexterity\" class=\"link\">Ловкость</a>/2 УЗ и может упасть.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Стойкость частично",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

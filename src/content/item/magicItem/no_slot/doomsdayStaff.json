@@ -1,0 +1,16 @@
+{
+  "alias": "doomsdayStaff",
+  "name": "Посох Судного дня",
+  "engName": "Doomsday Staff",
+  "slot": null,
+  "type": {
+    "name": "Посох",
+    "alias": "stave"
+  },
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  }
+}

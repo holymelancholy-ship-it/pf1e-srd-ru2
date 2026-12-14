@@ -1,0 +1,39 @@
+{
+  "id": 1243,
+  "alias": "dullahan",
+  "name": "Дуллахан",
+  "engName": "Dullahan",
+  "cr": 7,
+  "description": "Этот мрачный безголовый всадник, одетый в рваные черные одежды и потускневшие доспехи, окружен аурой угрозы.",
+  "exp": 3200,
+  "fullCreatureType": "Принципиальная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>.",
+  "names": "Дуллахан",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    2427
+  ]
+}

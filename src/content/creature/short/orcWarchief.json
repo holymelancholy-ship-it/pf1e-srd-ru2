@@ -1,0 +1,37 @@
+{
+  "id": 1091,
+  "alias": "orcWarchief",
+  "name": "Вождь орков",
+  "engName": "Orc warchief",
+  "cr": 2,
+  "description": "Власть орочьих вожаков держится на грубой силе. Многие из них - кровожадные дикари, способные, не моргнув глазом, выдержать удар, который свалил бы огра. Наиболее могущественные вожди собирают под своими знамёнами полчища орков, грабя и разоряя всё вокруг.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичный злой средний гуманоид.",
+  "names": "Вождь орков",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "starter",
+    "name": "Starter",
+    "order": 30,
+    "abbreviation": "S"
+  },
+  "childs": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "staffOfHeavenAndEart",
+  "name": "Посох ветра и земли",
+  "engName": "Staff of heaven and eart",
+  "slot": null,
+  "type": {
+    "name": "Посох",
+    "alias": "stave"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "alias": "octopus",
+  "name": "Осьминог",
+  "engName": "Octopus",
+  "equipmentSubType": "Животные И Фамильяры",
+  "cost": 25,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 2,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти хитрые животные могут использоваться водными заклинателями как фамильяры. Если их содержат в качестве домашних животных, их необходимо держать в воде, поскольку они не могут выжить без нее.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

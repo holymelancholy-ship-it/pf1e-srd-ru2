@@ -1,0 +1,24 @@
+{
+  "alias": "hellknightPlate",
+  "name": "Доспех Рыцаря Преисподней",
+  "engName": "Hellknight plate",
+  "armorBonus": 9,
+  "maxDexBonus": 1,
+  "armorCheckPenalty": -5,
+  "cost": 2000,
+  "arcaneSpellFailureChance": 35,
+  "speed30": 20,
+  "speed20": 15,
+  "weight": 50,
+  "description": "Эти характерные доспехи - особый вид искусно сделанного полного латного доспеха. Когда такой доспех надет на персонажа с уровнями в престиж-классе <a href=\"/class/prestige/hellknight\" class=\"link\">Рыцаря Преисподней</a>, он даёт дополнительные эффекты.",
+  "type": {
+    "name": "Тяжелая броня",
+    "alias": "heavyArmor"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

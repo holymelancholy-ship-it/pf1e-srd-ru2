@@ -1,0 +1,152 @@
+{
+  "id": 733,
+  "isUnique": false,
+  "alias": "wight",
+  "name": "Умертвие",
+  "engName": "Wight",
+  "description": "Гнилая плоть этого ходячего мертвеца местами свисает, обнажая кости, а его глазницы светятся красным.",
+  "names": "Умертвие",
+  "rootPageDescription": null,
+  "cr": 3,
+  "exp": 800,
+  "fullCreatureType": "Принципиальная злая средняя нежить.",
+  "initiative": 1,
+  "senses": "ночное зрение 60 футов",
+  "perception": 11,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 12,
+  "dexterity": 12,
+  "constitution": null,
+  "intelligence": 11,
+  "wisdom": 13,
+  "charisma": 15,
+  "maxAcDexterity": null,
+  "acNatural": 4,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 26,
+  "hitPointsDescription": "<a href=\"/dice?notation=4d8&roll\" class=\"link\">4d8</a>+8",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 3,
+  "reflex": 2,
+  "will": 5,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": "особенности нежити",
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": "уязвимость к воскрешению",
+  "speed": "30 футов",
+  "meleeAttacks": "крушащий удар +4 (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1 и вытягивание жизни)",
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": "вытягивание жизни (1 уровень, СЛ 14), создание отродья",
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 3,
+  "combatManeuverBonus": 4,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 15,
+  "combatManeuverDefenseComment": null,
+  "feats": "<a href=\"/feat/blindFight\" class=\"link\">Бой вслепую</a>, <a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/perception\" class=\"link\">Внимание</a>)",
+  "skills": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> +11, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> +9, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (религия) +7, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> +16",
+  "skillsRacialModifiers": "+8 к <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>",
+  "languages": "всеобщий",
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": "любая",
+  "organization": "одиночка, пара, группа (3-6) или толпа (7-12)",
+  "treasure": "обычные",
+  "specialAbilities": "<p class=\"indent\"><b>Создание отродья (Св):</b> гуманоидные существа, убитые умертвием, через <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда сами становятся умертвиями. Созданные отродья слабее обычных умертвий: они получают штраф -2 ко всем проверкам и броскам <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a> и -2 ПЗ за каждую КЗ. Отродья находятся под полным контролем создавшего их умертвия до момента его смерти, после чего теряют все штрафы, становясь полноценными умертвиями и обретая свободу воли. Отродья не сохраняют способностей, которыми владели при жизни.</p>\n<p class=\"indent\"><b>Уязвимость к воскрешению (Св):</b> <a href=\"/spell/raiseDead\" class=\"link\">возвращение к жизни</a> или аналогичное заклинание способно уничтожить умертвие (успешное испытание Воли отменяет эффект). Заклинание, применяемое таким образом, не требует реагентов.</p>",
+  "fullDescription": "<p class=\"indent\">Умертвия - гуманоиды, ставшие нежитью из-за некромантии, насильственной смерти или переполнявшей их злобы. В ряде случаев умертвие получается, когда злой дух навсегда вселяется в труп (обычно это павший воин). Облик этих существ искажается практически до неузнаваемости: лицо и тело перекошены смертью и злобой, во взгляде горит ненависть, а зубы напоминают звериные клыки. Можно сказать, что умертвие, будучи ожившим трупом, способным вытягивать энергию живых, является промежуточным звеном между упырем и призраком.</p>\n<p class=\"indent\">Им не нужно дышать, поэтому они могут встретиться и под водой. Плавают умертвия плоховато, если только при жизни они не были подводными существами вроде водных эльфов или мерфолков, поэтому они предпочитают пещеры с низкими сводами, ограничивающими передвижения пловцов.</p>\n<p class=\"indent\">Описанное умертвие - типичный представитель своего вида, но порой оно может создать отродье из необычных гуманоидов, порождая умертвий с особыми способностями.</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Средний",
+    "alias": "medium"
+  },
+  "parent": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Курганное умертвие",
+      "alias": "cairnWight"
+    },
+    {
+      "name": "Морозное умертвие",
+      "alias": "frostWight"
+    },
+    {
+      "name": "Огромное умертвие",
+      "alias": "bruteWight"
+    }
+  ]
+}

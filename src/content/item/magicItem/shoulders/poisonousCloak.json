@@ -1,0 +1,19 @@
+{
+  "alias": "poisonousCloak",
+  "name": "Отравленный плащ",
+  "engName": "Poisonous cloak",
+  "slot": {
+    "name": "Плечи",
+    "alias": "shoulders"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": 1244,
+  "alias": "iceElemental",
+  "name": "Элементаль льда",
+  "engName": "Ice Elemental",
+  "cr": null,
+  "description": "От талии это ледяное существо является гуманоидным, но под его телом находится змеиный скользящий хвост.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Элементаль льда",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1245,
+    1246,
+    1247,
+    1248,
+    1249,
+    1250
+  ]
+}

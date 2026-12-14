@@ -1,0 +1,117 @@
+{
+  "alias": "winterFeathers",
+  "name": "Зимние перья",
+  "engName": "Winter Feathers",
+  "castingTime": "1 основное действие ",
+  "components": "С, Ж",
+  "description": "Перья цели утолщаются и взлохмачиваются, чтобы защититься от зимнего холода. Цель не страдает от нахождения в холодной окружающей среде и может комфортно существовать при температурах до -50 градусов по Фаренгейту без необходимости проходить испытания Стойкости. Снаряжение существа также защищено. Это заклинание не обеспечивает никакой защиты от повреждений от холода и не защищает от других опасностей окружающей среды, связанных с холодной погодой (таких как скольжение по льду, слепота из-за снега и т. д.).\nКогда вы читаете это заклинание, у цели перья могут стать белыми на время, предоставляя ей +4 бонус обстоятельств на проверки <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>, чтобы спрятаться во льду и снегу.",
+  "shortDescription": "Пернатая цель не страдает от нахождения в холодной окружающей среде.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "пернатое существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "24 часа",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": [
+    {
+      "name": "Тэнгу",
+      "alias": "tengu"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

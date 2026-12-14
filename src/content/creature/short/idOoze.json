@@ -1,0 +1,32 @@
+{
+  "id": 689,
+  "alias": "idOoze",
+  "name": "Ид-жижа",
+  "engName": "Id ooze",
+  "cr": 6,
+  "description": "Наверное, это самая странная разновидность жижи, поскольку это существо обладает зачатками разума.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральная средняя жижа.",
+  "names": "Ид-жижа",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

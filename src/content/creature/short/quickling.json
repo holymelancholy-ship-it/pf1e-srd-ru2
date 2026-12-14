@@ -1,0 +1,37 @@
+{
+  "id": 1439,
+  "alias": "quickling",
+  "name": "Квиклинг",
+  "engName": "Quickling",
+  "cr": 3,
+  "description": "Это существо напоминает невысокого худощавого эльфа в тусклой одежде и со злой ухмылкой. В мгновение ока существо исчезает из поля зрения.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичная злая небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>.",
+  "names": "Квиклинг",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

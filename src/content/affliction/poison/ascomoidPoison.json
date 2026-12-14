@@ -1,0 +1,31 @@
+{
+  "alias": "ascomoidPoison",
+  "name": "Яд аскомоида",
+  "engName": "Ascomoid Poison",
+  "typeDescription": null,
+  "save": "Стойкости СЛ 16",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/strength\" class=\"link\">Силе</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания",
+  "cost": null,
+  "description": "<a href=\"/bestiary/beast/ascomoid\" class=\"link\">Аскомоид</a> может выпустить струю смертоносных спор на дистанцию до 30 футов. При ударе о твёрдую поверхность, такую как стена или существо, струя превращается в облако спор радиусом 10 футов. Это облако существует 1 раунд, после чего рассеивается. Любое существо, попавшее в облако спор, должно совершить испытание Стойкости со СЛ 16. При провале жертву мучает <a href=\"/conditions?scroll=nauseated\" class=\"link\">тошнота</a>, пока она не покинет облако. Также при провале жертва подвергается действию яда аскомоида.",
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Дыхание",
+      "alias": "inhaled"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  }
+}

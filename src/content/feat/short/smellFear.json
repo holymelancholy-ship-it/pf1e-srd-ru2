@@ -1,0 +1,20 @@
+{
+  "id": 273,
+  "name": "Запах Страха",
+  "alias": "smellFear",
+  "requirements": "<a href=\"/feat/keenScent\" class=\"link\">Острый Нюх</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/orc\" class=\"link\">орк</a>",
+  "description": "+4 к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a> для определения напуганных существ",
+  "parentFeatId": 272,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": 302,
+  "alias": "azata",
+  "name": "Азата",
+  "engName": "Azata",
+  "cr": null,
+  "description": "Азаты - народ небожителей, обитающий на плане под названием Элизиум, где превыше всего ценится стремление к добру и свободе.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Азата",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": null,
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2678,
+    2675,
+    303,
+    304,
+    305,
+    854,
+    1174
+  ]
+}

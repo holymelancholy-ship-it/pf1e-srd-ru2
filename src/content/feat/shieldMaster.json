@@ -1,0 +1,29 @@
+{
+  "alias": "shieldMaster",
+  "name": "Мастер щита",
+  "engName": null,
+  "description": "Нет штрафов за бой парным оружием при атаке щитом",
+  "requirements": "Таран щитом, БМА +11",
+  "fullDescription": "Вы великолепно деретесь щитом.",
+  "prerequisites": "<a href=\"/feat/improvedShieldBash\" class=\"link\">Удар щитом+</a>, <a href=\"/feat/shieldProficiency\" class=\"link\">Обращение со щитом</a>, <a href=\"/feat/shieldSlam\" class=\"link\">Таран щитом</a>, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное оружие</a>, БМА +11.",
+  "benefit": "Вы не получаете никаких штрафов на атаки щитом, если у вас в другой руке оружие. Вы добавляете свой бонус усиления от щита к атакам щитом и урону, как если бы это был бонус усиления оружия.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Таран щитом",
+    "alias": "shieldSlam"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

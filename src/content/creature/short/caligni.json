@@ -1,0 +1,34 @@
+{
+  "id": 2682,
+  "alias": "caligni",
+  "name": "Тёмный народ, Калиньи",
+  "engName": "Caligni",
+  "cr": 0.5,
+  "description": "Под рваными лохмотьями белая как мел кожа этой худощавой фигуры темнеет до обугленных оттенков на конечностях.",
+  "exp": 200,
+  "fullCreatureType": "Хаотичный нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (тёмного народа).",
+  "names": "Тёмный народ, Калиньи",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

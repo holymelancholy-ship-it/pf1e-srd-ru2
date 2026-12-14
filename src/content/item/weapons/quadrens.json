@@ -1,0 +1,37 @@
+{
+  "alias": "quadrens",
+  "name": "Квадренс",
+  "engName": "Quadrens",
+  "type": "К",
+  "cost": 8,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": "постановочное",
+  "description": "Квадренс похож на прочный кинжал, но с четырьмя шипами, в виде квадрата вместо лезвия. Когда вы наносите критический удар квадренсом, образовавшаяся зияющая рана причиняет 1 очко кровотечения. Помимо пробивания шкуры и брони, шипы также могут использоваться для захвата лезвий противников и выбивания их из рук.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

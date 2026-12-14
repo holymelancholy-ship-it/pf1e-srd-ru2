@@ -1,0 +1,35 @@
+{
+  "alias": "twinThundersFlurry",
+  "name": "Шквал Громов-Близнецов",
+  "engName": "Twin Thunders Flurry",
+  "description": "Сбейте с ног гиганта до огромного размера и нанесите +2 урона против гигантов",
+  "requirements": "<a href=\"/race/dwarf\" class=\"link\">Дварф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>, умение народа Умение Защищаться; <a href=\"/feat/improvedTwoWeaponFighting\" class=\"link\">Парное Оружие+</a> и <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>, или классовая черта Град Ударов; <a href=\"/feat/twinThunders\" class=\"link\">Громы-Близнецы</a>; <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> для обоих орудий в руках; БМА +6.",
+  "fullDescription": "Ваши двойные дробящие удары особенно смертельны, когда вы сражаетесь с гигантами.",
+  "prerequisites": "<a href=\"/race/dwarf\" class=\"link\">Дварф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>, умение народа Умение Защищаться; <a href=\"/feat/improvedTwoWeaponFighting\" class=\"link\">Парное Оружие+</a> и <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>, или классовая черта Град Ударов; <a href=\"/feat/twinThunders\" class=\"link\">Громы-Близнецы</a>; <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> для обоих орудий в руках; БМА +6.",
+  "benefit": "Вы можете сбить с ног существо с подтипом великан до Огромного размера, и вы получаете +2 бонус к броскам урона против существ с подтипом великан. Кроме того, каждый раз, когда вы поражаете существо подтипа великан своим оружием в неосновной руке, после того как вы ударили это существо своим основным оружием, вы можете нанести дополнительный урон от оружия, получаемого от <a href=\"/feat/twinThunders\" class=\"link\">Громы-Близнецы</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Громы-Близнецы",
+    "alias": "twinThunders"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

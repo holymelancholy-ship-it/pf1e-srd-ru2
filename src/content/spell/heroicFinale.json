@@ -1,0 +1,63 @@
+{
+  "alias": "heroicFinale",
+  "name": "Героический Финал",
+  "engName": "Heroic Finale",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Для использования этого заклинания у вас должна быть функция класса Выступление Барда.\nВы внезапно прерываете исполнение, одно существо в пределах диапазона, на которое влияют ваши действия бардов, может сделать сопутствующее действие или основное действие по их выбору.",
+  "shortDescription": "Субъект, в пределах досягаемости вашего выступления, может сделать ход.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

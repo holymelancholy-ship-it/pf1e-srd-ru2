@@ -1,0 +1,31 @@
+{
+  "alias": "graypox",
+  "name": "Серая оспа",
+  "engName": "Graypox",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 14",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона <a href=\"/ability/strength\" class=\"link\">Силе</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

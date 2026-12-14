@@ -1,0 +1,32 @@
+{
+  "id": 2893,
+  "alias": "yamasoth",
+  "name": "Ямасот",
+  "engName": "Yamasoth",
+  "cr": 24,
+  "description": "Вокруг огромного туловища извиваются покрытые крючками щупальца, а посередине разверзлась пасть, в которой зловеще поблескивает красный глаз.",
+  "exp": 1228800,
+  "fullCreatureType": "Хаотичное злое гигантское <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=qlippoth\" class=\"link\">клипот</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=chaotic\" class=\"link\">хаотичный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Ямасот",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  },
+  "childs": null
+}

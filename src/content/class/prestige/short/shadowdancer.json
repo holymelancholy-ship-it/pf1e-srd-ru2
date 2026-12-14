@@ -1,0 +1,11 @@
+{
+  "alias": "shadowdancer",
+  "name": "Танцор теней",
+  "description": "Таинственный авантюрист, жизнь которого проходит по обе стороны от границы, разделяющей реальность и мир теней.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 810,
+  "alias": "giantHermitCrab",
+  "name": "Гигантский краб-отшельник",
+  "engName": "Giant hermit crab",
+  "cr": 5,
+  "description": "",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральный средний вредитель (подводный).",
+  "names": "Гигантский краб-отшельник",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

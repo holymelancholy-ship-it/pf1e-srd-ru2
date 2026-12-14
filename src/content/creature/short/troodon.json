@@ -1,0 +1,32 @@
+{
+  "id": 2626,
+  "alias": "troodon",
+  "name": "Троодон",
+  "engName": "Troodon",
+  "cr": 1,
+  "description": "Яркие пытливые глаза этого маленького динозавра с тонкой шеей, кажется, ничего не упускают.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Троодон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

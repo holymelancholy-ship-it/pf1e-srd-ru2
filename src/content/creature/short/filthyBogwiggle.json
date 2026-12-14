@@ -1,0 +1,37 @@
+{
+  "id": 2233,
+  "alias": "filthyBogwiggle",
+  "name": "Заразный богвигл",
+  "engName": "Filthy Bogwiggle",
+  "cr": 1,
+  "description": "Эта серо-зелёная тварь похожа на головастика-переростка, который так и не превратился в лягушку. По бокам головы таращатся два больших выпуклых глаза, а из огромной пасти торчат острые клыки. Бородавчатая кожа вся испещрена шрамами, от пасти до снабжённого плавниками хвоста.",
+  "exp": 400,
+  "fullCreatureType": "Хаотичная нейтральная небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Заразный богвигл;Жабопёс",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "shatteredStarCurseOfTheLadyLight",
+    "name": "Shattered Star - Curse of the Lady's Light",
+    "order": 1000,
+    "abbreviation": "SSCLL"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "leafSinger",
+  "name": "Громкоголосый Певец",
+  "engName": "Leaf singer",
+  "description": "Получите преимущества от Выступления Барда в лесах и против фей",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, классовая способность Выступление Барда, <a href=\"/race/elf\" class=\"link\">эльф</a> или <a href=\"/race/halfElf\" class=\"link\">полуэльф</a>",
+  "fullDescription": "Ваши песни рассказывают о путях и загадках ваших людей.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, классовая способность Выступление Барда, <a href=\"/race/elf\" class=\"link\">эльф</a> или <a href=\"/race/halfElf\" class=\"link\">полуэльф</a>.",
+  "benefit": "Когда вы используете выступление барда со звуковыми компонентами в лесу, диапазон или область выбранного вами исполнения удваивается. Кроме того, СЛ для испытаний против вашего выступления барда увеличивается на +2 для существ типа фея, независимо от того, где происходит выступление.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

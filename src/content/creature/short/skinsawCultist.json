@@ -1,0 +1,32 @@
+{
+  "id": 809,
+  "alias": "skinsawCultist",
+  "name": "Культист живодера",
+  "engName": "Skinsaw cultist",
+  "cr": 2,
+  "description": null,
+  "exp": 600,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/cleric\" class=\"link\">жрец</a> 1 /<a href=\"/class/rogue\" class=\"link\">плут</a> 2. Нейтральный злой средний гуманоид (человек).",
+  "names": "Культист живодера",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

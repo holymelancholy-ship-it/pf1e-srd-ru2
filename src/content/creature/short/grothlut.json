@@ -1,0 +1,32 @@
+{
+  "id": 2573,
+  "alias": "grothlut",
+  "name": "Гротлут",
+  "engName": "Grothlut",
+  "cr": 3,
+  "description": "Это бледное и блестящее от влаги, похожее на слизняка существо бессмысленно смотрит, а с его слюнявых губ срывается гудящий стон.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Гротлут",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

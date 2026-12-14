@@ -1,0 +1,16 @@
+{
+  "alias": "metamagicRodMerciful",
+  "name": "Метаскипетр Милосердных Заклинаний, средний",
+  "engName": "Metamagic Rod, Merciful",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": 1683,
+  "alias": "mantis",
+  "name": "Богомол",
+  "engName": "Mantis",
+  "cr": null,
+  "description": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Богомол",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    329,
+    1684
+  ]
+}

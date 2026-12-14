@@ -1,0 +1,32 @@
+{
+  "id": 518,
+  "alias": "giantSquid",
+  "name": "Гигантский кальмар",
+  "engName": "Giant squid",
+  "cr": 9,
+  "description": "Каждый глаз этого огромного кальмара не меньше щита, а его щупальца извиваются и  мельтешат так быстро, что голова идёт кругом.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральное огромное животное (подводный).",
+  "names": "Гигантский кальмар",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

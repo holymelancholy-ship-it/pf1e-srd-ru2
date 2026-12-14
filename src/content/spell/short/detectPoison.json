@@ -1,0 +1,114 @@
+{
+  "name": "Обнаружение ядов",
+  "alias": "detectPoison",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Позволяет обнаружить яд в одном существе или предмете.",
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 0
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 0
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 0
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 0
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 0
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 0
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 0
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 0
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 0
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 0
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 0
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 0
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 0
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 0
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 0
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

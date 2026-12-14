@@ -1,0 +1,19 @@
+{
+  "alias": "robeOfScintillatingColors",
+  "name": "Переливчатая мантия",
+  "engName": "Robe of scintillating colors",
+  "slot": {
+    "name": "Одежда",
+    "alias": "body"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

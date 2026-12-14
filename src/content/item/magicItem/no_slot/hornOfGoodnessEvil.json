@@ -1,0 +1,16 @@
+{
+  "alias": "hornOfGoodnessEvil",
+  "name": "Горн добра и зла",
+  "engName": "Horn of goodness/evil",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

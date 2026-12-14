@@ -1,0 +1,37 @@
+{
+  "id": 1930,
+  "alias": "fensterTheBlight",
+  "name": "Чумной Фенстер",
+  "engName": "Fenster the Blight",
+  "cr": 2,
+  "description": "Мужчина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> (<a href=\"/class/archetype/fighter/unarmedFighter\" class=\"link\">безоружный воин</a>) 2 / <a href=\"/class/rogue\" class=\"link\">плут</a> 1.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичный нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a>.",
+  "names": "Чумной Фенстер",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

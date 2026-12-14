@@ -1,0 +1,35 @@
+{
+  "alias": "tigerClaws",
+  "name": "Когти Тигра",
+  "engName": "Tiger Claws",
+  "description": "Сделайте одиночную атаку двумя руками и объедините результаты",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/tigerStyle\" class=\"link\">Стиль Тигра</a>, БМА +6 или <a href=\"/class/monk\" class=\"link\">монах</a> 5-го уровня.",
+  "fullDescription": "Вы можете пожертвовать несколькими атаками, чтобы нанести один сокрушительный удар.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/tigerStyle\" class=\"link\">Стиль Тигра</a>, БМА +6 или <a href=\"/class/monk\" class=\"link\">монах</a> 5-го уровня.",
+  "benefit": "Пока вы используете черту <a href=\"/feat/tigerStyle\" class=\"link\">Стиль Тигра</a> и у вас свободны обе руки, вы можете использовать действие полного хода, чтобы нанести одинарный удар без оружия обеими руками. Используйте свой самый высокий базовый бонус атаки, бросая урон безоружного удара для каждой руки отдельно и умножая урон от обеих, если вы наносите критический удар. Если вы используете <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a> в сочетании с этой атакой, увеличьте бонус <a href=\"/ability/strength\" class=\"link\">Силы</a> к одному из бросков урона на половину дополнительного бонуса <a href=\"/ability/strength\" class=\"link\">Силы</a>. Если вы попали, вы можете попытаться выполнить маневр таран с бонусом +2 к проверке боевого маневра. Эта попытка тарана не вызывает внеочередной атаки у вашего противника, но вы не можете двигаться с этим противником, если ваш таран успешен.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стиль Тигра",
+    "alias": "tigerStyle"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

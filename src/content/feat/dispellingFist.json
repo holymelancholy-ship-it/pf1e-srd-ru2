@@ -1,0 +1,32 @@
+{
+  "alias": "dispellingFist",
+  "name": "Рассеивающий Кулак",
+  "engName": "Dispelling Fist",
+  "description": "Может использовать <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a> быстрым действием после атаки",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +11, умение использовать заклинание <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>, УЗ 7-й.",
+  "fullDescription": "Сосредоточив внимание на знании магии и заклинаний, отрицающих ее силу, вы используете свои голые руки, чтобы вырывать магическую защиту у врага.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +11, умение использовать заклинание <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>, УЗ 7-й.",
+  "benefit": "Если у вас подготовлено <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a> или вы можете разыграть его спонтанно, вы можете разыграть его как быстрое действие после удара противника безоружным ударом. Рассматривайте это как целенаправленное рассеивание против противника, которого вы ударили.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

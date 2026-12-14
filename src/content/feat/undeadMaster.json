@@ -1,0 +1,32 @@
+{
+  "alias": "undeadMaster",
+  "name": "Мастер Нежити",
+  "engName": "Undead Master",
+  "description": "Оживляйте и управляйте большим количеством нежити",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/necromancy\" class=\"link\">Некромантия</a>), способность использовать <a href=\"/spell/animateDead\" class=\"link\">оживить мертвецов</a> или <a href=\"/spell/commandUndead\" class=\"link\">управление нежитью</a>",
+  "fullDescription": "Вы можете собрать огромные армии нежити, чтобы те служили вам.",
+  "prerequisites": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/necromancy\" class=\"link\">Некромантия</a>), способность использовать <a href=\"/spell/animateDead\" class=\"link\">оживить мертвецов</a> или <a href=\"/spell/commandUndead\" class=\"link\">управление нежитью</a>.",
+  "benefit": "Когда вы разыгрываете <a href=\"/spell/animateDead\" class=\"link\">оживить мертвецов</a> или используете черту <a href=\"/feat/commandUndead\" class=\"link\">Подчинение Нежити</a>, считается, что вы на четыре уровня выше, когда определяете количество Костей Здоровья, которое вы оживляете. Когда вы разыгрываете <a href=\"/spell/commandUndead\" class=\"link\">управление нежитью</a>, ваша продолжительность увеличивается вдвое.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

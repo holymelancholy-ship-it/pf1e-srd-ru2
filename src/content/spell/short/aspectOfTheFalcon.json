@@ -1,0 +1,39 @@
+{
+  "name": "Аспект Сокола",
+  "alias": "aspectOfTheFalcon",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Дает бонусы на <a href=\"/skill/perception\" class=\"link\">Внимание</a> и дальние атаки.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

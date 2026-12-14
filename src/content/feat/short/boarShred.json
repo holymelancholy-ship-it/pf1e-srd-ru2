@@ -1,0 +1,20 @@
+{
+  "id": 545,
+  "name": "Кромсающий Кабан",
+  "alias": "boarShred",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/boarFerocity\" class=\"link\">Свирепость Кабана</a>, <a href=\"/feat/boarStyle\" class=\"link\">Стиль Кабана</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 9 рангов.",
+  "description": "Атаки без оружия вызывают кровотечение",
+  "parentFeatId": 544,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

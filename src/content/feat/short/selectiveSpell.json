@@ -1,0 +1,20 @@
+{
+  "id": 346,
+  "name": "Избирательное Заклинание",
+  "alias": "selectiveSpell",
+  "requirements": "10 пунктов в навыке <a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a>",
+  "description": "Исключение целей из заклинания с эффектом на область",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

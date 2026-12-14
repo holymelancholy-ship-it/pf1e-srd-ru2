@@ -1,0 +1,20 @@
+{
+  "id": 124,
+  "name": "Разрушение++",
+  "alias": "greaterSunder",
+  "requirements": "Разрушение+, БМА +6",
+  "description": "Лишний урон от разрушения приходится по врагу",
+  "parentFeatId": 123,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

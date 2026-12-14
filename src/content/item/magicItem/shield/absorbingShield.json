@@ -1,0 +1,19 @@
+{
+  "alias": "absorbingShield",
+  "name": "Поглощающий щит",
+  "engName": "Absorbing shield",
+  "slot": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "type": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

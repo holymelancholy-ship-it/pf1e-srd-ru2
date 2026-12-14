@@ -1,0 +1,30 @@
+{
+  "alias": "aleGallon",
+  "name": "Эль (галлон)",
+  "engName": "Ale (gallon)",
+  "equipmentSubType": null,
+  "cost": 0.2,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 8,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": null,
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": [
+    "Эль (кружка)"
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

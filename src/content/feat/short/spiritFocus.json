@@ -1,0 +1,20 @@
+{
+  "id": 798,
+  "name": "Любимый дух",
+  "alias": "spiritFocus",
+  "requirements": "Классовая особенность Бонус духа",
+  "description": "Ваш бонус духа выше на 1.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "legendaryMediums",
+    "name": "Legendary mediums",
+    "order": 1000,
+    "abbreviation": "LM"
+  }
+}

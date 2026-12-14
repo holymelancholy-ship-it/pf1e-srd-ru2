@@ -1,0 +1,37 @@
+{
+  "alias": "greatsword",
+  "name": "Двуручный меч",
+  "engName": "Greatsword",
+  "type": "Р",
+  "cost": 50,
+  "damageS": "1d10",
+  "damageM": "2d6",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 8,
+  "special": null,
+  "description": "Эти громадные тяжелые мечи достигают 5 футов в длину. У двуручного меча может быть затупленное нижнее лезвие, за которое можно схватиться.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

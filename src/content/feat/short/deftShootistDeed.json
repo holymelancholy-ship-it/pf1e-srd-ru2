@@ -1,0 +1,20 @@
+{
+  "id": 593,
+  "name": "Подвиг Ловкого Стрелка",
+  "alias": "deftShootistDeed",
+  "requirements": "Классовая черта Выдержка или черта <a href=\"/feat/amateurGunslinger\" class=\"link\">Стрелок-Любитель</a>, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>.",
+  "description": "Не провоцируете внеочередные атаки при использовании огнестрельного оружия",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта выдержки",
+      "alias": "grit"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

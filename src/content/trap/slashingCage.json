@@ -1,0 +1,19 @@
+{
+  "alias": "slashingCage",
+  "name": "Рубильная ловушка",
+  "engName": "Slashing cage",
+  "cr": 4,
+  "type": "магическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "автоматически",
+  "effect": "решётки падают, закрывая цель в 5-футовой области между ними (успешное испытание Реакции со СЛ 15 позволяет отпрыгнуть на соседнюю 5-футовую клетку во время опускания решёток); через 1 раунд обе статуи начинают размахивать глефами в течение 2 раундов; 2 глефы +8 (<a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a>+4/xЗ); падение на 10 футов через 2 раунда (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона, падение, испытание Реакции со СЛ 20 отменяет).",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

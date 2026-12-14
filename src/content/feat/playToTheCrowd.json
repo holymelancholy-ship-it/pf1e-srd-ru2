@@ -1,0 +1,35 @@
+{
+  "alias": "playToTheCrowd",
+  "name": "Игра на публику",
+  "engName": "Play to the Crowd",
+  "description": "Изучите предубеждения, чтобы облегчить <a href=\"/skill/diplomacy\" class=\"link\">Дипломатию</a>.",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> 19, <a href=\"/feat/ironcladLogic\" class=\"link\">Железная логика</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> 5 пунктов, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 5 пунктов",
+  "fullDescription": "Вы можете узнать интересы других и использовать эту информацию для усиления своей риторики.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> 19, <a href=\"/feat/ironcladLogic\" class=\"link\">Железная логика</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> 5 пунктов, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 5 пунктов.",
+  "benefit": "Когда вы используете <a href=\"/skill/diplomacy\" class=\"link\">Дипломатию</a>, чтобы изменить отношение персонажа, вы можете сначала пройти проверку <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> против него, чтобы определить, находится ли персонаж под влиянием очарований, <a href=\"/feat/senseAssumptions\" class=\"link\">Почувствовать убеждения</a> или определить предубеждения для словесной дуэли. При успехе проверки <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> вы получаете бонус +2 на проверку <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>, а если вы хотите узнать предубеждения для словесной дуэли, то узнаёте ещё одно предубеждение по вашему выбору. Вы не ухудшаете отношение персонажа ведущего, если проваливаете проверку <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> на 5 или более.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Железная логика",
+    "alias": "ironcladLogic"
+  },
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 0,
+    "abbreviation": "UI"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

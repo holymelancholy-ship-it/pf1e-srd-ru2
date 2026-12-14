@@ -1,0 +1,37 @@
+{
+  "alias": "triPointDoubleEdgedSword",
+  "name": "Трехточечный Двусторонний Меч",
+  "engName": "Tri-Point Double-Edged Sword",
+  "type": "К",
+  "cost": 12,
+  "damageS": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "damageM": "<a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 14,
+  "special": "длинное",
+  "description": "Над головой этого 5-футового древка возвышаются три длинных загнутых назад лезвия, напоминающих цветущий лотос. Необычно крупная голова предназначена для нанесения сильных ударов и нанесения множественных ран, которые открываются далеко друг от друга.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

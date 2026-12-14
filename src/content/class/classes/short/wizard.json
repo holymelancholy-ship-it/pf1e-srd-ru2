@@ -1,0 +1,11 @@
+{
+  "alias": "wizard",
+  "name": "Волшебник",
+  "description": "Заклинатель, непрестанно изучающий магию, обретая на этом пути могущество.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "elixirOfShadewalking",
+  "name": "Эликсир Хождения По Теням",
+  "engName": "Elixir of Shadewalking",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

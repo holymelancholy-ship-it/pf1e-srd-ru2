@@ -1,0 +1,37 @@
+{
+  "id": 800,
+  "alias": "silvanshee",
+  "name": "Сильванши",
+  "engName": "Silvanshee",
+  "cr": 2,
+  "description": "Эта черная кошка имеет серые полосы, фиолетовые глаза и необычное белое пламя на груди.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное доброе маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=agathion\" class=\"link\">агафион</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=good\" class=\"link\">добрый</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Сильванши",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

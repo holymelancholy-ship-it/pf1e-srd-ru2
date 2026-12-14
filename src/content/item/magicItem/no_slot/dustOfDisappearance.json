@@ -1,0 +1,16 @@
+{
+  "alias": "dustOfDisappearance",
+  "name": "Порошок невидимости",
+  "engName": "Dust of disappearance",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

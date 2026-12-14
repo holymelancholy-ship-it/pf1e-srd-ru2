@@ -1,0 +1,20 @@
+{
+  "id": 301,
+  "name": "Второй Шанс",
+  "alias": "secondChance",
+  "requirements": "<a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, БМА +6",
+  "description": "Обменять последующие атаки, чтобы перебросить первую атаку, которой промахнулись",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

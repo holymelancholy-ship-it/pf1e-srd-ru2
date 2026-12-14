@@ -1,0 +1,35 @@
+{
+  "alias": "chillbaneFever",
+  "name": "Лихорадка убийственной простуды",
+  "engName": "Chillbane fever",
+  "typeDescription": null,
+  "save": "Стойкость со СЛ 17",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "1d4 урона Выносливости и цель дезориентированна и утомлена",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Дыхание",
+      "alias": "inhaled"
+    },
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  }
+}

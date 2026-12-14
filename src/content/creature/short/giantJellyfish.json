@@ -1,0 +1,32 @@
+{
+  "id": 1261,
+  "alias": "giantJellyfish",
+  "name": "Гигантская Медуза",
+  "engName": "Giant Jellyfish",
+  "cr": 7,
+  "description": "Купол этой огромной янтарной медузы такой же большой, как телега. Зловещие щупальца болтаются и корчатся внизу.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральный крупный вредитель (водный).",
+  "names": "Гигантская Медуза",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

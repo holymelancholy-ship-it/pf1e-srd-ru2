@@ -1,0 +1,20 @@
+{
+  "id": 663,
+  "name": "Неуловимое Перенаправление",
+  "alias": "elusiveRedirection",
+  "requirements": "Классовая черта Неуловимая Цель, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/class/archetype/monk/flowingMonk\" class=\"link\">плавный монах</a> 12-го уровня.",
+  "description": "Когда вы успешно избегаете повреждений, потратьте 1 пункт ци, чтобы перенаправить атаку обратно на противника",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

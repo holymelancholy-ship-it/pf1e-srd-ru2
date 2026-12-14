@@ -1,0 +1,20 @@
+{
+  "id": 42,
+  "name": "Разоружение++",
+  "alias": "greaterDisarm",
+  "requirements": "Разоружение+, БМА +6",
+  "description": "Выбив оружие у противника, вы отбрасываете его далеко в сторону",
+  "parentFeatId": 41,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

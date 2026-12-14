@@ -1,0 +1,37 @@
+{
+  "id": 1455,
+  "alias": "thoqqua",
+  "name": "Токва",
+  "engName": "Thoqqua",
+  "cr": 2,
+  "description": "Толстое змеиное тело этого существа защищено плотными роговыми пластинами. Видимая дымка тепла поднимается от раскаленной чешуи.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=elemental\" class=\"link\">элементаль</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>).",
+  "names": "Токва",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

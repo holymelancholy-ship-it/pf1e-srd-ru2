@@ -1,0 +1,20 @@
+{
+  "id": 864,
+  "name": "Руки Лекаря",
+  "alias": "healersHands",
+  "requirements": "1 пункт в Знании (планы) и 1 пункт в Лечении.",
+  "description": "Ваши усилия в лечении подкрепляются позитивной энергией.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Проводящая",
+      "alias": "conduit"
+    }
+  ],
+  "book": {
+    "alias": "planarAdventures",
+    "name": "Planar Adventures",
+    "order": 100,
+    "abbreviation": "PA"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "planarWildShape",
+  "name": "Планарный Природный Облик",
+  "engName": "Planar Wild Shape",
+  "description": "Можете добавить <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">шаблон</a> Небожитель или Бестия к вашему природному облику",
+  "requirements": "классовая черта Природный Облик, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (планы) 5 рангов.",
+  "fullDescription": "Вы можете наполнить свой природный облик чужеродной силой.",
+  "prerequisites": "классовая черта Природный Облик, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (планы) 5 рангов.",
+  "benefit": "Когда вы используете природный облик, чтобы принять форму животного, вы можете потратить дополнительное ежедневное использование своей классовой черты Природный Облик, чтобы добавить <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">шаблон</a> Небожитель или Бестия к вашей форме животного. (Добрые <a href=\"/class/druid\" class=\"link\">друиды</a> должны использовать <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">шаблон Небожитель</a>, в то время как злые <a href=\"/class/druid\" class=\"link\">друиды</a> должны использовать <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">шаблон Бестия</a>.) Если ваша форма имеет <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">шаблон Небожитель</a> и вы получаете угрозу критического попадания по злому существу, используя естественное оружие своей формы, вы получаете бонус +2 на бросок атаки, чтобы подтвердить критический удар. Тот же бонус применяется, если ваша форма имеет <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">шаблон Бестия</a> и вы получаете угрозу критического попадания по доброму существу.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

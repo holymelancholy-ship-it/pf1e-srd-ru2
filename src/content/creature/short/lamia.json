@@ -1,0 +1,42 @@
+{
+  "id": 547,
+  "alias": "lamia",
+  "name": "Ламия",
+  "engName": "Lamia",
+  "cr": 6,
+  "description": "Это существо с головой и торсом привлекательной женщины на теле льва. Её глаза и клыки выглядят совсем как кошачьи.",
+  "exp": 2400,
+  "fullCreatureType": "Хаотичное злое крупное гуманоидное чудовище.",
+  "names": "Ламия",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1017,
+    1016,
+    867,
+    1015
+  ]
+}

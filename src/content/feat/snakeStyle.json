@@ -1,0 +1,36 @@
+{
+  "alias": "snakeStyle",
+  "name": "Стиль Змеи",
+  "engName": "Snake Style",
+  "description": "Получите +2 к проверкам <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> и наносите колющий урон атаками без оружия",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 1 ранга, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 3 ранга.",
+  "fullDescription": "Вы наблюдаете за каждым движением своего врага, а затем пробиваете его защиту.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 1 ранга, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 3 ранга.",
+  "benefit": "Вы получаете бонус +2 к проверкам <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> и можете наносить колющий урон своими невооруженными ударами. При использовании черты Стиль Змеи, когда противник выбирает вас целью в ближнем или дальнем бою, вы можете потратить прерывающее действие, чтобы сделать проверку <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>. Вы можете использовать результат в качестве своего КБ или КБ касания против этой атаки. Вы должны быть осведомлены о нападении и не застигнуты врасплох.",
+  "normal": "Черта <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a> наносит дробящий урон.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

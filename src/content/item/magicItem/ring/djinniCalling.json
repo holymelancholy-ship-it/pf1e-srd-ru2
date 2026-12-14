@@ -1,0 +1,19 @@
+{
+  "alias": "djinniCalling",
+  "name": "Кольцо вызова <a href=\"/bestiary/beast/djinni\" class=\"link\">джинна</a>",
+  "engName": "Djinni calling",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 820,
+  "alias": "harpyMonk",
+  "name": "Гарпия-монахиня",
+  "engName": "Harpy monk",
+  "cr": 7,
+  "description": null,
+  "exp": 3200,
+  "fullCreatureType": "<a href=\"/bestiary/beast/harpy\" class=\"link\">Гарпия</a>, <a href=\"/class/monk\" class=\"link\">монах</a> 6. Принципиальное злое среднее гуманоидное чудовище.",
+  "names": "Гарпия-монахиня",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

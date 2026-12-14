@@ -1,0 +1,24 @@
+{
+  "id": 607,
+  "name": "Мастерская Демонстрация",
+  "alias": "masterfulDisplay",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>, любые две черты выступления.",
+  "description": "Получите преимущества двух черт выступления",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта выступления",
+      "alias": "performance"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

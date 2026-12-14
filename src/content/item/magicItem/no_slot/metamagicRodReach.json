@@ -1,0 +1,16 @@
+{
+  "alias": "metamagicRodReach",
+  "name": "Метаскипетр Дальних Заклинаний, средний",
+  "engName": "Metamagic Rod, Reach",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

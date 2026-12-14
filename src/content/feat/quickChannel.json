@@ -1,0 +1,32 @@
+{
+  "alias": "quickChannel",
+  "name": "Быстрая Божественная Сила",
+  "engName": "Quick Channel",
+  "description": "Божественная сила быстрее, если тратить больше использований",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (религия) 5 рангов, классовая черта Божественная Сила",
+  "fullDescription": "Ваши божественные энергии сверкают ослепительно и быстро.",
+  "prerequisites": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (религия) 5 рангов, классовая черта Божественная Сила.",
+  "benefit": "Вы можете использовать божественную силу как сопутствующее действие, тратя 2 ежедневных использования этой способности.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

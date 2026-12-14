@@ -1,0 +1,37 @@
+{
+  "id": 1325,
+  "alias": "pukwudgie",
+  "name": "Пакваджи",
+  "engName": "Pukwudgie",
+  "cr": 7,
+  "description": "Слияние изможденного человека и дикобраза - это зловещее существо пахнет смертью и разложением.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное злое небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>).",
+  "names": "Пакваджи",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,39 @@
+{
+  "id": 1009,
+  "alias": "taigaGiant",
+  "name": "Таёжный великан",
+  "engName": "Taiga giant",
+  "cr": 12,
+  "description": "У этого мускулистого великана тёмно-серая кожа и огненно-рыжие волосы. Его нижняя челюсть покрыта острыми клыками, и он вооружен огромным примитивным копьём.",
+  "exp": 19200,
+  "fullCreatureType": "Хаотичный нейтральный огромный гуманоид (великан).",
+  "names": "Таёжный великан",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1010
+  ]
+}

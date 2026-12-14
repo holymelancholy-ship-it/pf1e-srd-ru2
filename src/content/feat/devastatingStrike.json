@@ -1,0 +1,32 @@
+{
+  "alias": "devastatingStrike",
+  "name": "Разрушительный Удар",
+  "engName": "Devastating Strike",
+  "description": "Наносите дополнительный урон при использовании бонуса <a href=\"/feat/vitalStrike\" class=\"link\">Жестокого Удара</a>",
+  "requirements": "<a href=\"/feat/vitalStrike\" class=\"link\">Жестокий Удар</a>, БМА +9.",
+  "fullDescription": "Бросив все свои силы и решительность против врага, вы наносите удар, который невозможно игнорировать.",
+  "prerequisites": "<a href=\"/feat/vitalStrike\" class=\"link\">Жестокий Удар</a>, БМА +9.",
+  "benefit": "Каждый раз, когда вы используете <a href=\"/feat/vitalStrike\" class=\"link\">Жестокий Удар</a>, <a href=\"/feat/improvedVitalStrike\" class=\"link\">Жестокий Удар+</a> или <a href=\"/feat/greaterVitalStrike\" class=\"link\">Жестокий Удар++</a>, вы получаете +2 бонус на каждый дополнительный бросок кубика урона от оружия, который дают эти черты (максимум +6). Этот бонусный урон умножается при критическом попадании.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

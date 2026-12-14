@@ -1,0 +1,32 @@
+{
+  "id": 900,
+  "alias": "ved",
+  "name": "Вед",
+  "engName": "Ved",
+  "cr": 5,
+  "description": "Уродливая голова этого волосатого гуманоида выглядит слишком большой для его тела. Он носит бугорчатую примитивную дубину.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтрально злой большой гуманоид (великан)",
+  "names": "Вед",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": null
+}

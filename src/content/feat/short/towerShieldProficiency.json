@@ -1,0 +1,20 @@
+{
+  "id": 90,
+  "name": "Обращение с башенным щитом",
+  "alias": "towerShieldProficiency",
+  "requirements": "Обращение со щитом",
+  "description": "Нет штрафов к атакам при использовании башенного щита",
+  "parentFeatId": 89,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

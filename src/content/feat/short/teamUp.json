@@ -1,0 +1,20 @@
+{
+  "id": 250,
+  "name": "В Команде",
+  "alias": "teamUp",
+  "requirements": "<a href=\"/feat/gangUp\" class=\"link\">В банде</a>, БМА +6",
+  "description": "Помощь союзнику как сопутствующее действие с двумя соседними союзниками",
+  "parentFeatId": 249,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

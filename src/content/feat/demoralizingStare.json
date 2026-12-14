@@ -1,0 +1,36 @@
+{
+  "alias": "demoralizingStare",
+  "name": "Деморализующий взгляд",
+  "engName": "Demoralizing Stare",
+  "description": "Болезненный взгляд вызывает потрясение",
+  "requirements": "<a href=\"/class/mesmerist\" class=\"link\">Гипнотизёр</a> 9 уровня, классовая способность Болезненный взгляд",
+  "fullDescription": "Твой болезненный взгляд вселяет страх в твоих врагов.",
+  "prerequisites": "<a href=\"/class/mesmerist\" class=\"link\">Гипнотизёр</a> 9 уровня, классовая способность Болезненный взгляд",
+  "benefit": "Когда вы активируете свой болезненный взгляд, цель должна преуспеть в испытании Воли (СЛ = 10 + 1/2 вашего уровня <a href=\"/class/mesmerist\" class=\"link\">гипнотизёра</a> + ваш модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>) или становится потрясенной в течение 1 раунда. Это не может привести к тому, что цель испугается, даже если цель уже потрясена.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта взгляда",
+      "alias": "stare"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 0,
+    "abbreviation": "OA"
+  },
+  "helpers": [
+    {
+      "name": "Андрей Игнатьев",
+      "alias": "https://vk.com/id236176443",
+      "isMain": true
+    }
+  ]
+}

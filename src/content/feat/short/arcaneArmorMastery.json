@@ -1,0 +1,20 @@
+{
+  "id": 79,
+  "name": "Мистический доспех+",
+  "alias": "arcaneArmorMastery",
+  "requirements": "Мистический доспех, Ношение средней брони,УЗ 7",
+  "description": "Вероятность провала заклинания из-за надетых доспехов уменьшается на 20%",
+  "parentFeatId": 78,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

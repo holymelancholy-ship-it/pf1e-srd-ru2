@@ -1,0 +1,16 @@
+{
+  "alias": "crystalBallWithSeeInvisibility",
+  "name": "Хрустальный шар, увидеть невидимое",
+  "engName": "Crystal ball with see invisibility",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "alchemicalInfernoTrap",
+  "name": "Алхимическое пламя",
+  "engName": "Alchemical inferno trap",
+  "cr": 3,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "алхимическое пламя (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона огнём в первом раунде, <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона огнём в каждом следующем раунде в течение 10 раундов; испытание Реакции со СЛ 15 уменьшает урон вдвое); несколько целей (все существа в коридоре).",
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

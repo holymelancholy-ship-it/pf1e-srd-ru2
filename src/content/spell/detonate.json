@@ -1,0 +1,144 @@
+{
+  "alias": "detonate",
+  "name": "Взорваться",
+  "engName": "Detonate",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (два флакона; один, содержащий кислоту, и один, содержащий щелочной раствор, общей стоимостью 50 зм)",
+  "description": "Вы наполняете себя мощным потоком стихийной энергии. Через один раунд после завершения заклинания энергия взрывается из вашего тела.\nКогда это заклинание создает стихийный взрыв, выберите одну из следующих стихий: кислота, холод, электричество или огонь. Взрыв наносит <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> пунктов урона этой стихии за уровень заклинателя (максимум <a href=\"/dice?notation=10d8&roll\" class=\"link\">10d8</a>) всем существам и бесхозным объектам в пределах 15 футов, и половину этого урона - целям дальше 15 футов, но в пределах 30 футов. Вы автоматически получаете половину урона от взрыва без испытания, но любые эффекты устойчивости к стихии или невосприимчивости к стихии, которые у вас есть, могут предотвратить или уменьшить этот урон от переполнения, вызванный взрывом.",
+  "shortDescription": "Наносит 1d8/уровень стихийного урона всем существам в радиусе 15 футов.",
+  "shortDescriptionComponents": "Р",
+  "range": "30 футов",
+  "target": "",
+  "area": "облако радиусом 30 футов с центром на вас",
+  "effect": "",
+  "duration": "1 раунд, затем мгновенное",
+  "savingThrow": "Реакции 1/2 урона",
+  "spellResistance": 1,
+  "subSchool": "кислота,холод,электричество,огонь",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воздуха",
+      "alias": "air",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "earth",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "fire",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "water",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "wuXingEarth",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "wuXingFire",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "wuXingWater",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

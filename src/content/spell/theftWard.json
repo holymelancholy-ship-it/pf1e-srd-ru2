@@ -1,0 +1,107 @@
+{
+  "alias": "theftWard",
+  "name": "Защита от воровства",
+  "engName": "Theft Ward",
+  "castingTime": "1 основное действие ",
+  "components": "С, Ж",
+  "description": "Вы защищаете от кражи единственный находящийся в вашем распоряжении объект. Вы получаете бонус +10 к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы заметить, что кто-то пытается украсть у вас объект.",
+  "shortDescription": "Защитите предмет от кражи.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один объект",
+  "area": null,
+  "effect": null,
+  "duration": "1 день",
+  "savingThrow": "Воли отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": [
+    {
+      "name": "Тэнгу",
+      "alias": "tengu"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

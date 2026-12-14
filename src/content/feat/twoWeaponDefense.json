@@ -1,0 +1,29 @@
+{
+  "alias": "twoWeaponDefense",
+  "name": "Парное парирование",
+  "engName": null,
+  "description": "Вы получаете +1 (щит) к КБ, когда деретесь парным оружием",
+  "requirements": "Парное оружие",
+  "fullDescription": "Вы умеете защищаться, сражаясь парным оружием.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное оружие</a>.",
+  "benefit": "Если у вас в руках двустороннее оружие или два предмета оружия (и это не естественное оружие и не кулаки), вы получаете +1 (щит) к КБ. Если вы уходите в защиту или в глухую оборону, этот модификатор увеличивается до +2.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Парное оружие",
+    "alias": "twoWeaponFighting"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

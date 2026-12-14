@@ -1,0 +1,19 @@
+{
+  "alias": "theShieldOfTheSun",
+  "name": "Щит Солнца",
+  "engName": "The Shield of the Sun",
+  "slot": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

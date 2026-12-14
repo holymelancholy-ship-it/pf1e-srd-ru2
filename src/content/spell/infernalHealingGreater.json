@@ -1,0 +1,103 @@
+{
+  "alias": "infernalHealingGreater",
+  "name": "Адское Исцеление, Высшее",
+  "engName": "Infernal Healing, Greater",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р (1 капля крови дьявола или 1 порция нечестивой воды)",
+  "description": "Смазав раненое существо кровью дьявола или нечестивой водой, вы даёте ему быстрое исцеление 4. Эта способность не может исцелить урон, нанесённый серебряным оружием, оружием с добрым мировоззрением или заклинаниями и эффектами с дескриптором «добро». На время действия заклинания цель определяется как злой <a href=\"/class/cleric\" class=\"link\">жрец</a> и может ощущать злую магию, однако на постоянное мировоззрение цели это заклинание не влияет.",
+  "shortDescription": "Существо получает быстрое исцеление 4 от крови дьявола",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо, которого коснулись",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "исцеление,зло",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

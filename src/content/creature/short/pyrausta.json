@@ -1,0 +1,39 @@
+{
+  "id": 1508,
+  "alias": "pyrausta",
+  "name": "Пираста",
+  "engName": "Pyrausta",
+  "cr": 0.25,
+  "description": "Прозрачные крылья и большие глаза этого крохотного дракона напоминают глаза богомола. Его фигура ярко светится внутренним огнём.",
+  "exp": 100,
+  "fullCreatureType": "Хаотичный нейтральный миниатюрный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>).",
+  "names": "Пираста",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": [
+    1509
+  ]
+}

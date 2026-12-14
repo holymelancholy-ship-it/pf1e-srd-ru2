@@ -1,0 +1,32 @@
+{
+  "alias": "spiderStep",
+  "name": "Шаг Паука",
+  "engName": "Spider step",
+  "description": "Ходите по стенам или потолку на половину расстояния замедленного падения",
+  "requirements": "6 пунктов в навыке <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a>, 6 пунктов в навыке <a href=\"/skill/climb\" class=\"link\">Лазание</a>, 6 уровень <a href=\"/class/monk\" class=\"link\">монаха</a>",
+  "fullDescription": "Ваше физическое мастерство дает вам невозможный шаг.",
+  "prerequisites": "6 пунктов в навыке <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a>, 6 пунктов в навыке <a href=\"/skill/climb\" class=\"link\">Лазание</a>, 6 уровень <a href=\"/class/monk\" class=\"link\">монаха</a>.",
+  "benefit": "В качестве движения, вы можете перемещаться на половину вашего расстояния медленного падения (максимум 50 футов) по стене или потолку или по веревкам, ветвям или даже воде, или другим поверхностям, которые не могут выдержать ваш вес. Вы должны достичь твердой ровной поверхности к концу своего хода, иначе вы упадете.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

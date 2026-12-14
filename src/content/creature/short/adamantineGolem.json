@@ -1,0 +1,32 @@
+{
+  "id": 1534,
+  "alias": "adamantineGolem",
+  "name": "Адамантиновый голем",
+  "engName": "Adamantine golem",
+  "cr": 19,
+  "description": "Эта огромная конструкция из чёрного металла полностью состоит из шипов и доспехов, за исключением нескольких печных труб, похожих на кузницы, которые горят на её макушке и спине.",
+  "exp": 204800,
+  "fullCreatureType": "Нейтральная огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Адамантиновый голем",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

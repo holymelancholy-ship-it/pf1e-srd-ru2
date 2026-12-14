@@ -1,0 +1,34 @@
+{
+  "id": 1395,
+  "alias": "giantDragonfly",
+  "name": "Гигантская стрекоза",
+  "engName": "Giant Dragonfly",
+  "cr": 4,
+  "description": "Эта сверкающая синяя стрекоза размером с лошадь достаточно велика, чтобы унести мелкий домашний скот или людей.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>.",
+  "names": "Гигантская стрекоза",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1396
+  ]
+}

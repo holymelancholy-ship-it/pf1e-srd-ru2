@@ -1,0 +1,31 @@
+{
+  "alias": "voidDeath",
+  "name": "Пустотная смерть",
+  "engName": "Void Death",
+  "typeDescription": null,
+  "save": "Стойкости СЛ 12",
+  "onset": "1 час",
+  "frequency": "1/день",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> и <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/constitution\" class=\"link\">Вын</a>; заражённое существо через <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> часа после смерти превращается в <a href=\"/bestiary/beast/voidZombie\" class=\"link\">пустотного зомби</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  }
+}

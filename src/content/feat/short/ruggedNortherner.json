@@ -1,0 +1,20 @@
+{
+  "id": 474,
+  "name": "Закалённый северянин",
+  "alias": "ruggedNortherner",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/skill/survival\" class=\"link\">Выживание</a> 1.",
+  "description": "Уменьшены эффекты обморожения, переохлаждения и сильного холода",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

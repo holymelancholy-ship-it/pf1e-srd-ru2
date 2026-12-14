@@ -1,0 +1,26 @@
+{
+  "alias": "brewPotion",
+  "name": "Создание зелий",
+  "engName": null,
+  "description": "Позволяет создавать волшебные зелья",
+  "requirements": "УЗ 3",
+  "fullDescription": "Вы можете создавать <a href=\"/magicItems/potions\" class=\"link\">волшебные зелья</a>.",
+  "prerequisites": "УЗ 3.",
+  "benefit": "Вы можете создавать <a href=\"/magicItems/potions\" class=\"link\">зелья</a>, вкладывая в них известные вам заклинания до 3 круга включительно, целью которых может быть одно или несколько существ или предметов. Приготовление <a href=\"/magicItems/potions\" class=\"link\">зелья</a> занимает 2 часа, если его цена 250 зм или меньше; в прочих случаях оно требует 1 день за каждые 1 000 зм цены. При создании <a href=\"/magicItems/potions\" class=\"link\">зелья</a> вы выбираете его УЗ, который должен быть достаточным для сотворения заклинания и не может быть выше вашего собственного УЗ. При приготовлении <a href=\"/magicItems/potions\" class=\"link\">зелья</a> вы расходуете компоненты на сумму, составляющую половину от его цены. Подробности смотрите в <a href=\"/magicItems/magicItemCreation\" class=\"link\">правилах создания волшебных предметов</a>.\nПри создании <a href=\"/magicItems/potions\" class=\"link\">зелья</a> вы выбираете все параметры, которые обычно выбираются при сотворении заклинания. Целью заклинания становится тот, кто выпивает зелье.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

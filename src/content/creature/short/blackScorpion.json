@@ -1,0 +1,32 @@
+{
+  "id": 1476,
+  "alias": "blackScorpion",
+  "name": "Чёрный скорпион",
+  "engName": "Black scorpion",
+  "cr": 15,
+  "description": "Панцирь этого возвышающегося скорпиона чёрный, как уголь, а его когти равны длине человеческого тела.",
+  "exp": 51200,
+  "fullCreatureType": "Нейтральный колоссальный вредитель",
+  "names": "Чёрный скорпион",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "shapingFocus",
+  "name": "Формирование Фокуса",
+  "engName": "Shaping Focus",
+  "description": "Считайте другие уровни классов уровнями <a href=\"/class/druid\" class=\"link\">друида</a> для дикой формы",
+  "requirements": "Классовая черта Природный Облик, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (природа) 5 рангов",
+  "fullDescription": "Твои способности изменять форму превосходят твои увлечения друидической верой.",
+  "prerequisites": "Классовая черта Природный Облик, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (природа) 5 рангов.",
+  "benefit": "Если вы мультиклассовый <a href=\"/class/druid\" class=\"link\">друид</a>, ваша способность природный облик рассчитывается так, как если бы ваш уровень <a href=\"/class/druid\" class=\"link\">друида</a> был на четыре выше, до максимального уровня, равного уровню вашего персонажа.",
+  "normal": "",
+  "special": "Это черта не действует, если вы не мультиклассовый <a href=\"/class/druid\" class=\"link\">друид</a>.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

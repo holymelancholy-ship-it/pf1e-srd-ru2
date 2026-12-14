@@ -1,0 +1,37 @@
+{
+  "alias": "klar",
+  "name": "Клар",
+  "engName": "Klar",
+  "type": "Р",
+  "cost": 12,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 6,
+  "special": "",
+  "description": "Традиционное оружие шоанти представляет собой короткий клинок, привязанный к черепу рогатой рептилии. Атака кларом считается атакой шипованным щитом.\nВы можете атаковать противника с помощью клара, используя его как неосновное воинское рубящее оружие. Для определения штрафов к броскам атаки считайте клар легким оружием. Если вы используете клар для проведения атаки, то вы теряете его бонус к КБ до своего следующего действия (обычно до следующего раунда). Сегменты меча и щита клара можно улучшать отдельно. Бонус улучшения щита не улучшает эффективность клинка.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

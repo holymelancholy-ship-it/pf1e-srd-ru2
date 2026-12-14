@@ -1,0 +1,37 @@
+{
+  "id": 1836,
+  "alias": "jotundTroll",
+  "name": "Йотунский тролль",
+  "engName": "Jotund troll",
+  "cr": 15,
+  "description": "Этот огромный зеленокожий зверь использует ветку дерева вместо дубины и носит девять голов, каждая из которых заполнена торчащими зубами и клыками.",
+  "exp": 51200,
+  "fullCreatureType": "Хаотичный злой огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=giant\" class=\"link\">великан</a>)",
+  "names": "Йотунский тролль",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": 948,
+  "alias": "zuvuzeg",
+  "name": "Зувузе",
+  "engName": "Zuvuzeg",
+  "cr": 14,
+  "description": "",
+  "exp": 38400,
+  "fullCreatureType": "Хаотичное злое огромное потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Зувузе",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

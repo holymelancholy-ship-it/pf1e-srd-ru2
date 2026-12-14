@@ -1,0 +1,24 @@
+{
+  "alias": "observant",
+  "name": "Наблюдатель",
+  "engName": "Observant",
+  "benefit": "Вы всегда уделяете внимание окружению и людям, которых встречаете. Выберите <a href=\"/skill/perception\" class=\"link\">Внимание</a> или <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a>; вы получаете бонус (штрих) +1 на проверки выбранного навыка, и он становится для вас классовым.",
+  "prerequisites": "",
+  "type": {
+    "name": "Великая ложа",
+    "alias": "grandLodge",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

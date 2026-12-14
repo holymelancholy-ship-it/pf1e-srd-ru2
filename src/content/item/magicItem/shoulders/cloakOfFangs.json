@@ -1,0 +1,19 @@
+{
+  "alias": "cloakOfFangs",
+  "name": "Плащ клыков",
+  "engName": "Cloak of fangs",
+  "slot": {
+    "name": "Плечи",
+    "alias": "shoulders"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  }
+}

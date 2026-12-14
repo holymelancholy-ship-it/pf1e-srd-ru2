@@ -1,0 +1,20 @@
+{
+  "id": 702,
+  "name": "Пространственный Ученый",
+  "alias": "dimensionalSavant",
+  "requirements": "<a href=\"/feat/dimensionalAgility\" class=\"link\">Пространственная Ловкость</a>, <a href=\"/feat/dimensionalAssault\" class=\"link\">Пространственное Нападение</a>, <a href=\"/feat/dimensionalDervish\" class=\"link\">Пространственный Дервиш</a>, Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>, БМА +9.",
+  "description": "Обеспечьте фланкирование со всех квадратов, с которых вы атакуете, используя <a href=\"/feat/dimensionalDervish\" class=\"link\">Пространственный дервиш</a>",
+  "parentFeatId": 700,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

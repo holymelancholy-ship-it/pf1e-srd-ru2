@@ -1,0 +1,20 @@
+{
+  "id": 773,
+  "name": "Стойка Крагодана",
+  "alias": "kraggodanStance",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/feat/armorProficiencyHeavy\" class=\"link\">ношение тяжелой брони</a> и <a href=\"/feat/shieldProficiency\" class=\"link\">Обращение со щитом</a>",
+  "description": "Увеличьте КБ тяжелой брони и щита на 1 пока вы стоите",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "elementalMasterHandbook",
+    "name": "Elemental Master's Handbook",
+    "order": 1000,
+    "abbreviation": "EMH"
+  }
+}

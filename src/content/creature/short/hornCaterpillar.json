@@ -1,0 +1,32 @@
+{
+  "id": 1921,
+  "alias": "hornCaterpillar",
+  "name": "Рогатая гусеница",
+  "engName": "Horn Caterpillar",
+  "cr": 1,
+  "description": "Тёмно-красные щетинки этой чудовищной гусеницы источают густой, опасный на вид яд.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>",
+  "names": "Рогатая гусеница",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

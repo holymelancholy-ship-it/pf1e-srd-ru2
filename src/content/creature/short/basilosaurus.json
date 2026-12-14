@@ -1,0 +1,32 @@
+{
+  "id": 1798,
+  "alias": "basilosaurus",
+  "name": "Базилозавр",
+  "engName": "Basilosaurus",
+  "cr": 12,
+  "description": "У этого огромного первобытного кита гладкое тело, которое больше похоже на змею, чем на млекопитающее, а челюсти заполнены острыми зубами.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральное гигантское <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Базилозавр",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

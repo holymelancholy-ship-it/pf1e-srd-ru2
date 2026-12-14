@@ -1,0 +1,63 @@
+{
+  "alias": "savingFinale",
+  "name": "Спасительный Финал",
+  "engName": "Saving Finale",
+  "castingTime": "1 прерывающее действие",
+  "components": "С, Ж",
+  "description": "Для использования этого заклинания у вас должна быть функция класса Выступление Барда.\nВы внезапно прерываете свое бардовское исполнение, когда существо в радиусе действия, затронутом вашим бардовским исполнением, не выполнит испытание, позволяя субъекту немедленно перебросить неудачное испытание.",
+  "shortDescription": "Субъект перебрасывает неуспешное испытание.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенно",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "разум",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

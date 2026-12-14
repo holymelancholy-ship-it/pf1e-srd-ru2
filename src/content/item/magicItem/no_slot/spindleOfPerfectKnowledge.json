@@ -1,0 +1,16 @@
+{
+  "alias": "spindleOfPerfectKnowledge",
+  "name": "Кристалл Совершенного Знания",
+  "engName": "Spindle of Perfect Knowledge",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

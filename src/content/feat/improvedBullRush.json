@@ -1,0 +1,29 @@
+{
+  "alias": "improvedBullRush",
+  "name": "Таран+",
+  "engName": null,
+  "description": "+2 к попыткам тарана, не провоцируете внеочередных атак",
+  "requirements": "Сокрушительный удар",
+  "fullDescription": "Вы умеете отталкивать противников.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный удар</a>, БМА +1.",
+  "benefit": "Вы не провоцируете внеочередные атаки, тараня противников. Вы получаете +2 к проверкам маневра тарана и +2 к ЗБМ против чужих попыток таранить вас.",
+  "normal": "При попытке тарана вы провоцируете внеочередные атаки.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Сокрушительный удар",
+    "alias": "powerAttack"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

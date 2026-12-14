@@ -1,0 +1,34 @@
+{
+  "id": 695,
+  "alias": "scorpion",
+  "name": "Скорпион",
+  "engName": "Scorpion",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    696,
+    1472,
+    1473,
+    1474,
+    1475,
+    1476,
+    1477
+  ]
+}

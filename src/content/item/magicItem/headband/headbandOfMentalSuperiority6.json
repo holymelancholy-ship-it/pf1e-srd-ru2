@@ -1,0 +1,19 @@
+{
+  "alias": "headbandOfMentalSuperiority6",
+  "name": "Тиара гениальности +6",
+  "engName": "Headband of mental superiority +6",
+  "slot": {
+    "name": "Лоб",
+    "alias": "headband"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": 1084,
+  "alias": "lunarNaga",
+  "name": "Лунная нага",
+  "engName": "Lunar naga",
+  "cr": 6,
+  "description": "Ярко-белые волосы обрамляют прекрасное лицо этой женщины со змеиным телом, а её черная чешуя гипнотически сверкает.",
+  "exp": 2400,
+  "fullCreatureType": "Хаотичная нейтральная крупная аберрация.",
+  "names": "Лунная нага",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1085
+  ]
+}

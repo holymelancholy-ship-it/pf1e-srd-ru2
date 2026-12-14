@@ -1,0 +1,41 @@
+{
+  "id": 733,
+  "alias": "wight",
+  "name": "Умертвие",
+  "engName": "Wight",
+  "cr": 3,
+  "description": "Гнилая плоть этого ходячего мертвеца местами свисает, обнажая кости, а его глазницы светятся красным.",
+  "exp": 800,
+  "fullCreatureType": "Принципиальная злая средняя нежить.",
+  "names": "Умертвие",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    734,
+    735,
+    736
+  ]
+}

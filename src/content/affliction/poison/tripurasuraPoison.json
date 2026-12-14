@@ -1,0 +1,31 @@
+{
+  "alias": "tripurasuraPoison",
+  "name": "Яд Трипурасуры",
+  "engName": "Tripurasura Poison",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 12",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": null,
+  "description": "",
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  }
+}

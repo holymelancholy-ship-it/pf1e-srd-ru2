@@ -1,0 +1,32 @@
+{
+  "id": 1873,
+  "alias": "kuwa",
+  "name": "Кува",
+  "engName": "Kuwa",
+  "cr": 4,
+  "description": "У этого златокожей бестии есть рога, клыки и выпученные глаза. В четырёхпалых когтях он сжимает шипастую дубину.",
+  "exp": 1200,
+  "fullCreatureType": "Принципиальное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=oni\" class=\"link\">они</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>)",
+  "names": "Кува",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

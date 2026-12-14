@@ -1,0 +1,68 @@
+{
+  "alias": "capeOfWasps",
+  "name": "Плащ из ос",
+  "engName": "Cape Of Wasps",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы вызываете <a href=\"/bestiary/beast/waspSwarm\" class=\"link\">рой ос</a>, который заполняет ваше пространство (до 5 футов на 5 футов), но не атакует вас. Густое облако паразитов дает вам частично укрытие от дальних атак. Любое существо, которое делает успешную рукопашную атаку против вас, получает <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов урона роя и яда от <a href=\"/bestiary/beast/waspSwarm\" class=\"link\">роя ос</a>, но не зависит от способности роя отвлекать. В качестве свободного действия на вашем ходу вы можете заставить рой крепко держаться за вас, давая вам скорость полета 20 футов (и плохую маневренность); при использовании роя для полета он не обеспечивает укрытия или повреждения существ, поражающих вас. Вы можете вернуть рой в защитную форму в качестве свободного действия в вашем ходу.",
+  "shortDescription": "Рой ос защищает или несет вас.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": "вы",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": "призывание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

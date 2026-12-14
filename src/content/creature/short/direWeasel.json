@@ -1,0 +1,26 @@
+{
+  "id": 2711,
+  "alias": "direWeasel",
+  "name": "Свирепая ласка",
+  "engName": "Dire Weasel",
+  "cr": 3,
+  "description": "Этот хищник размером с медведя длинный и низкорослый. Его мягкий мех и умное выражение лица контрастируют с блестящими клыками.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Свирепая ласка",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

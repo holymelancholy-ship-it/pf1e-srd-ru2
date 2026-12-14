@@ -1,0 +1,20 @@
+{
+  "id": 284,
+  "name": "Отбивая Щитом",
+  "alias": "missileShield",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/shieldFocus\" class=\"link\">Уверенное Владение Щитом</a>",
+  "description": "Отражайте одну дальнюю атаку за раунд щитом",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

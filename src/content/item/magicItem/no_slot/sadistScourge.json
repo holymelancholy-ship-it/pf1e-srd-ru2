@@ -1,0 +1,16 @@
+{
+  "alias": "sadistScourge",
+  "name": "Плеть садиста",
+  "engName": "Sadist's scourge",
+  "slot": null,
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "alias": "stealBreath",
+  "name": "Украсть дыхание",
+  "engName": "Steal Breath",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы вытягиваете дыхание из легких существа, нанося урон и оставляя его неспособным говорить, использовать губительное дыхание или произносить заклинания со словесным компонентом. Если цель проваливает испытание, она получает <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов повреждения и не может говорить, использовать губительное дыхание или что-либо еще, требующее дыхания, и видимая полоса кружащегося воздуха покидает рот цели и входит в ваш рот. Если во время действия цель выйдет за пределы диапазона или линии действия к вам, заклинание немедленно завершится. Это заклинание не действует на существ, которым не нужно дышать воздухом.",
+  "shortDescription": "Вы вытягиваете дыхание из легких существа, нанося урон и оставляя его неспособным говорить.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд; см. текст",
+  "savingThrow": "Стойкости отменяет; см. текст",
+  "spellResistance": 1,
+  "subSchool": "воздух",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": [
+    {
+      "name": "Кошколюд",
+      "alias": "catfolk"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

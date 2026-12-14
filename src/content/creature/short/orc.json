@@ -1,0 +1,39 @@
+{
+  "id": 633,
+  "alias": "orc",
+  "name": "Орк",
+  "engName": "Orc",
+  "cr": 0.333,
+  "description": "Этот дикарь напоминает озверевшего и одичалого человека с серо-зелёной кожей и копной грязных чёрных волос.",
+  "exp": 135,
+  "fullCreatureType": "<a href=\"/race/orc\" class=\"link\">Орк</a>, <a href=\"/npc/warrior\" class=\"link\">боец</a> 1. Хаотичный злой средний гуманоид.",
+  "names": "Орк",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1091
+  ]
+}

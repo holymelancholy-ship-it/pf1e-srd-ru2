@@ -1,0 +1,32 @@
+{
+  "id": 692,
+  "alias": "bloodySkeleton",
+  "name": "Окровавленный скелет",
+  "engName": "Bloody skeleton",
+  "cr": 1,
+  "description": "Окровавленный скелет покрыт слоем крови, несущей негативную энергию. Кровь позволяет скелету восстанавливаться и исцеляться.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральная злая средняя нежить.",
+  "names": "Окровавленный скелет",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

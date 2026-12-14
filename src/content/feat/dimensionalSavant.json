@@ -1,0 +1,35 @@
+{
+  "alias": "dimensionalSavant",
+  "name": "Пространственный Ученый",
+  "engName": "Dimensional Savant",
+  "description": "Обеспечьте фланкирование со всех квадратов, с которых вы атакуете, используя <a href=\"/feat/dimensionalDervish\" class=\"link\">Пространственный дервиш</a>",
+  "requirements": "<a href=\"/feat/dimensionalAgility\" class=\"link\">Пространственная Ловкость</a>, <a href=\"/feat/dimensionalAssault\" class=\"link\">Пространственное Нападение</a>, <a href=\"/feat/dimensionalDervish\" class=\"link\">Пространственный Дервиш</a>, Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>, БМА +9.",
+  "fullDescription": "Вы сталкиваетесь с реальностью так быстро, что невозможно точно сказать, где вы находитесь в данный момент.",
+  "prerequisites": "<a href=\"/feat/dimensionalAgility\" class=\"link\">Пространственная Ловкость</a>, <a href=\"/feat/dimensionalAssault\" class=\"link\">Пространственное Нападение</a>, <a href=\"/feat/dimensionalDervish\" class=\"link\">Пространственный Дервиш</a>, Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>, БМА +9.",
+  "benefit": "При использовании черты <a href=\"/feat/dimensionalDervish\" class=\"link\">Пространственный Дервиш</a>, вы получаете взятие в тиски со всех квадратов, с которых атакуете. Взятие в тиски начинается с момента вашей атаки до начала вашего следующего хода. Вы можете считать эффективного партнера для взять в тиски как себя, так и нескольких ваших союзников при использовании этой черты.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Пространственный Дервиш",
+    "alias": "dimensionalDervish"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

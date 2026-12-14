@@ -1,0 +1,32 @@
+{
+  "id": 532,
+  "alias": "coconutCrab",
+  "name": "Кокосовый краб",
+  "engName": "Coconut crab",
+  "cr": 0.5,
+  "description": "Этот краб угрожающе размахивает огромными клешнями.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральный небольшой вредитель (подводный).",
+  "names": "Кокосовый краб",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

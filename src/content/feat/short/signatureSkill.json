@@ -1,0 +1,20 @@
+{
+  "id": 865,
+  "name": "Фирменный Навык",
+  "alias": "signatureSkill",
+  "requirements": "5 пунктов в выбранном навыке",
+  "description": "Ваше владение определённым навыком легендарно и вы способны его использовать так, как другим не дано.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "pathfinderUnchained",
+    "name": "Pathfinder Unchained",
+    "order": 1000,
+    "abbreviation": "PU"
+  }
+}

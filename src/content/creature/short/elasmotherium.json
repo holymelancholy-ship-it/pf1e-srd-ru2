@@ -1,0 +1,32 @@
+{
+  "id": 2617,
+  "alias": "elasmotherium",
+  "name": "Эласмотерий",
+  "engName": "Elasmotherium",
+  "cr": 9,
+  "description": "У этого неуклюжего четвероногого похожего на носорога зверя толстая шкура и один огромный рог, торчащий из макушки.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Эласмотерий",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

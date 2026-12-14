@@ -1,0 +1,156 @@
+{
+  "id": 438,
+  "isUnique": false,
+  "alias": "whiteDragon",
+  "name": "Белый дракон",
+  "engName": "White dragon",
+  "description": "Чешуя этого дракона имеет цвет белого инея, а рога на его голове соединяются между собой тонкой перепонкой.",
+  "names": "Белый дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Хаотичный злой дракон (холодный).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 2; <b>Размер:</b> маленький; <b>КЗ</b> <a href=\"/dice?notation=3d12&roll\" class=\"link\">3d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 30 футов, плавание 60 футов, рытьё 30 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +2;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> конус, <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> урона холодом.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 11, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 16, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 6, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 9, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 6.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Горы.</p>\n<p class=\"indent\"><b>Климат:</b> Холодный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> холодные горы.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Вьюга (Св):</b> по достижении древнего возраста белый дракон может в качестве основного действия своим губительным дыханием создать вокруг вьюгу. Эта способность на 1 минуту создаёт сильный снегопад в радиусе 50 футов вокруг дракона. Снег замедляет перемещение (одна клетка считается за четыре) и ограничивает видимость, как туман.</p>\n<p class=\"indent\"><b>Замораживающий туман (Пс):</b> по достижении пожилого возраста белый дракон может применять эту способность три раза в день. Действие этой способности аналогично заклинанию <a href=\"/spell/acidFog\" class=\"link\">кислотный туман</a>, но наносит урон холодом. Все поверхности, вступившие в контакт с туманом, покрываются скользким льдом, эффект аналогичен заклинанию масло. Дракон невосприимчив к эффекту масла благодаря способности ледолаз. Эта способность эквивалентна заклинанию 6 круга.</p>\n<p class=\"indent\"><b>Ледолаз (Экс):</b> эффект этой способности аналогичен заклинанию <a href=\"/spell/spiderClimb\" class=\"link\">паучьи лапы</a>, но поверхность, по которой передвигается дракон, должна быть покрыта льдом. Дракон может перемещаться по ледяным поверхностям без штрафа и не совершает проверок <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, если бежит или совершает атаку с разбега на льду.</p>\n<p class=\"indent\"><b>Ледяная темница (Пс):</b> по достижении возраста великого змея белый дракон может один раз в день, совершив основное действие, погрузить существо в лёд. Эффект аналогичен заклинанию <a href=\"/spell/imprisonment\" class=\"link\">заключение</a>, но применяется только в отношении целей, касающихся ледяной поверхности. УЗ для этой способности равен КЗ дракона. Пленённые подобным образом цели могут быть освобождены заклинанием свобода или путём раскалывания льда (твёрдость 0, прочность 360). СЛ испытания зависит от <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> дракона.</p>\n<p class=\"indent\"><b>Преображение льда (Св):</b> по достижении молодого возраста белый дракон получает способность придавать льду и снегу различные формы. Эффект аналогичен заклинанию <a href=\"/spell/stoneShape\" class=\"link\">преображение камня</a>, но применяется только в отношении льда и снега. УЗ для этой способности равен КЗ дракона.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Пс):</b> белый дракон получает следующие псевдозаклинания, которые может неограниченно использовать по достижении указанного возраста: юный - <a href=\"/spell/fogCloud\" class=\"link\">облако тумана</a>; подросток - <a href=\"/spell/gustOfWind\" class=\"link\">порыв ветра</a>; древний - <a href=\"/spell/wallOfIce\" class=\"link\">стена льда</a>; великий змей - <a href=\"/spell/controlWeather\" class=\"link\">управление погодой</a>.</p>\n<p class=\"indent\"><b>Снежное зрение (Экс):</b> по достижении очень молодого возраста белый дракон учится прекрасно видеть в условиях снегопада и не получает штрафов к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a>.</p>\n<p class=\"indent\"><b>Холодная аура (Св):</b> взрослого белого дракона окружает сильный холод. Существа в пределах 5 футов получают <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона холодом в начале хода дракона. Аура пожилого дракона увеличивается в радиусе до 10 футов, а аура древнего дракона наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона.</p>\n<div class=\"tableBlock\"><table class=\"commonTable\"><thead><tr><td>Возрастная категория</td><td>Особые способности</td><td>УЗ</td></tr></thead><tbody><tr><td>Змеёныш</td><td>Ледолаз, холодный подтип</td><td>-</td></tr><tr><td>Очень молодой</td><td>Снежное зрение</td><td>-</td></tr><tr><td>Молодой</td><td>Преображение льда</td><td>1</td></tr><tr><td>Юный</td><td><a href=\"/spell/fogCloud\" class=\"link\">Облако тумана</a></td><td>3</td></tr><tr><td>Подросток</td><td><a href=\"/spell/gustOfWind\" class=\"link\">Порыв ветра</a>, СУ 5/магия, устойчивость к магии</td><td>5</td></tr><tr><td>Взрослый</td><td>Пугающее присутствие, холодная аура</td><td>7</td></tr><tr><td>Зрелый</td><td>СУ 10/магия</td><td>9</td></tr><tr><td>Пожилой</td><td>Замораживающий туман</td><td>11</td></tr><tr><td>Старый</td><td>СУ 15/магия</td><td>13</td></tr><tr><td>Древний</td><td>Вьюга, <a href=\"/spell/wallOfIce\" class=\"link\">стена льда</a></td><td>15</td></tr><tr><td>Змей</td><td>СУ 20/магия</td><td>17</td></tr><tr><td>Великий змей</td><td>Ледяная темница, <a href=\"/spell/controlWeather\" class=\"link\">управление погодой</a></td><td>19</td></tr></tbody></table></div>",
+  "cr": 2,
+  "exp": 600,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Цветной Дракон",
+    "alias": "chromaticDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой белый дракон",
+      "alias": "whiteDragonYoung"
+    },
+    {
+      "name": "Взрослый белый дракон",
+      "alias": "whiteDragonAdult"
+    },
+    {
+      "name": "Древний белый дракон",
+      "alias": "whiteDragonAncient"
+    }
+  ]
+}

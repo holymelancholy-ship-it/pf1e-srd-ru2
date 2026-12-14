@@ -1,0 +1,37 @@
+{
+  "id": 1007,
+  "alias": "mokmurian",
+  "name": "Мокмуриан",
+  "engName": "Mokmurian",
+  "cr": 15,
+  "description": "",
+  "exp": 51200,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/stoneGiant\" class=\"link\">каменный великан</a>, <a href=\"/class/wizard\" class=\"link\">волшебник</a> (школа <a href=\"/spell/school/transmutation\" class=\"link\">превращения</a>) 11. Хаотичный злой крупный гуманоид (великан).",
+  "names": "Мокмуриан",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

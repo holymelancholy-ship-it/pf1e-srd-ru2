@@ -1,0 +1,155 @@
+{
+  "id": 867,
+  "isUnique": false,
+  "alias": "lamiaMatriarch",
+  "name": "Ламия-матриарх",
+  "engName": "Lamia matriarch",
+  "description": "С виду это прекрасная человеческая женщина, но ниже пояса у неё тело огромной змеи.",
+  "names": "Ламия-матриарх",
+  "rootPageDescription": null,
+  "cr": 8,
+  "exp": 4800,
+  "fullCreatureType": "Хаотичное злое крупное гуманоидное чудовище (перевёртыш).",
+  "initiative": 4,
+  "senses": "ночное зрение 60 футов, сумеречное зрение",
+  "perception": 3,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 20,
+  "dexterity": 19,
+  "constitution": 17,
+  "intelligence": 16,
+  "wisdom": 16,
+  "charisma": 21,
+  "maxAcDexterity": null,
+  "acNatural": 8,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 102,
+  "hitPointsDescription": "<a href=\"/dice?notation=12d10&roll\" class=\"link\">12d10</a>+36",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 7,
+  "reflex": 12,
+  "will": 11,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": "воздействующие на разум эффекты",
+  "resist": null,
+  "spellResist": 19,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": "40 футов, лазание 40 футов, плавание 40 футов",
+  "meleeAttacks": "+1 скимитары +14/+14/+9/+9/+4 (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>+6/15-20 и потеря 1 <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> при первом попадании за раунд) или атака касанием +16 (потеря <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>)",
+  "rangedAttacks": null,
+  "space": "10 футов",
+  "reach": "5 футов",
+  "specialAttacks": "потеря мудрости",
+  "spellLikeAbilities": "<p class=\"indent\"><b>Псевдозаклинания (УЗ 12; концентрация +17):</b></p>\n<ul>\n    <li>Неограниченно - <a href=\"/spell/charmMonster\" class=\"link\">приворот (чудовище)</a> (СЛ 19), <a href=\"/spell/ventriloquism\" class=\"link\">чревовещание</a> (СЛ 16).</li>\n    <li>3/день - <a href=\"/spell/suggestion\" class=\"link\">внушение</a> (СЛ 18), <a href=\"/spell/deepSlumber\" class=\"link\">глубокий сон</a> (СЛ 18), <a href=\"/spell/mirrorImage\" class=\"link\">зеркальное отражение</a>, <a href=\"/spell/majorImage\" class=\"link\">полноценный образ</a> (СЛ 18), <a href=\"/spell/dream\" class=\"link\">сновидение</a>.</li>\n</ul>",
+  "spellsPrepared": null,
+  "spellsKnown": "<p class=\"indent\"><b>Известные заклинания (УЗ 6; концентрация +11):</b></p>\n<ul>\n    <li>3 (4/день) - <a href=\"/spell/haste\" class=\"link\">ускорение</a>.</li>\n    <li>2 (6/день) - <a href=\"/spell/invisibility\" class=\"link\">невидимость</a>, <a href=\"/spell/deathKnell\" class=\"link\">погребальный звон</a> (СЛ 17).</li>\n    <li>1 (8/день) - <a href=\"/spell/magicMissile\" class=\"link\">волшебная стрела</a>, <a href=\"/spell/cureLightWounds\" class=\"link\">исцеление лёгких ранений</a>, <a href=\"/spell/mageArmor\" class=\"link\">магический доспех</a>, <a href=\"/spell/divineFavor\" class=\"link\">милость божества</a>.</li>\n    <li>0 (неограниченно) - <a href=\"/spell/mageHand\" class=\"link\">магическая рука</a>, <a href=\"/spell/prestidigitation\" class=\"link\">мелкие фокусы</a>, <a href=\"/spell/detectMagic\" class=\"link\">обнаружение магии</a>, <a href=\"/spell/dancingLights\" class=\"link\">пляшущие огоньки</a>, <a href=\"/spell/mending\" class=\"link\">починка</a>, <a href=\"/spell/ghostSound\" class=\"link\">призрачный звук</a> (СЛ 15), <a href=\"/spell/daze\" class=\"link\">ступор</a> (СЛ 15).</li>\n</ul>",
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 12,
+  "combatManeuverBonus": 18,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 32,
+  "combatManeuverDefenseComment": "нельзя сбить с ног",
+  "feats": "<a href=\"/feat/extendSpell\" class=\"link\">Длительное заклинание</a>, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное оружие</a>, <a href=\"/feat/improvedTwoWeaponFighting\" class=\"link\">Парное оружие+</a>, <a href=\"/feat/doubleSlice\" class=\"link\">Сила двух рук</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a> (скимитар), <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный критический удар</a> (скимитар)",
+  "skills": "<a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> +8 (+12 при прыжках), <a href=\"/skill/bluff\" class=\"link\">Блеф</a> +21, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> +11, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> +20, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) +15, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (одно любое) +15, <a href=\"/skill/useMagicDevice\" class=\"link\">Использование магических устройств</a> +21, <a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a> +15, <a href=\"/skill/climb\" class=\"link\">Лазание</a> +13, <a href=\"/skill/disguise\" class=\"link\">Маскировка</a> +11, <a href=\"/skill/swim\" class=\"link\">Плавание</a> +13",
+  "skillsRacialModifiers": "+4 к <a href=\"/skill/acrobatics\" class=\"link\">Акробатике</a>, +4 к <a href=\"/skill/bluff\" class=\"link\">Блеф</a>у, +4 к <a href=\"/skill/useMagicDevice\" class=\"link\">Использованию магических устройств</a>",
+  "languages": "всеобщий, демонический, драконий",
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": "смена формы (определённая форма среднего гуманоида, <a href=\"/spell/alterSelf\" class=\"link\">иной облик</a>), уменьшенное оружие",
+  "environment": "любая суша",
+  "organization": "одиночка, пара или культ (3-6)",
+  "treasure": "удвоенные (два +1 скимитара, другие сокровища)",
+  "specialAbilities": "<p class=\"indent\"><b>Заклинания:</b> ламия-матриарх сотворяет заклинания как <a href=\"/class/sorcerer\" class=\"link\">чародей</a> 6 уровня и может сотворять как заклинания из списка заклинаний <a href=\"/class/cleric\" class=\"link\">жреца</a>, так и те, что обычно доступны <a href=\"/class/sorcerer\" class=\"link\">чародею</a>. Для ламии-матриарха заклинания <a href=\"/class/cleric\" class=\"link\">жреца</a> считаются мистическими.</p>\n<p class=\"indent\"><b>Потеря мудрости (Св):</b> каждый раз, когда ламия-матриарх успешно проводит атаку касанием в ближнем бою, противник теряет <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>. Каждый раз, когда ламия-матриарх попадает в первый раз за раунд оружием ближнего боя, противник также теряет 1 <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a>. Испытание Воли со СЛ 21 отменяет эффект. В отличие от других схожих атак, когда противник теряет <a href=\"/ability/wisdom\" class=\"link\">Мудрость</a>, это не исцеляет ламию-матриарха. СЛ испытания зависит от <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> ламии-матриарха.</p>",
+  "fullDescription": "<p class=\"indent\">Королевы народа, охваченного горечью и хищническим инстинктом, ламии-матриархи организуют всевозможные гнусные заговоры в надежде разрушить звериное проклятие, поразившее их народ. Они с потрясающей легкостью перемещаются от красноречивых соблазнительниц до дервишей, поражая со всей смертоносной точностью гадюк. Быстро вожделея, порабощая и балуясь, ламии-матриархи наслаждаются кровавыми пирами, жестокими свиданиями и кровавыми развлечениями, забавляясь до тех пор, пока их игрушки не сломаются или пока они не устанут и не двинутся дальше.</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Крупный (длинный)",
+    "alias": "largeLong"
+  },
+  "parent": {
+    "name": "Ламия",
+    "alias": "lamia"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Занеша",
+      "alias": "xanesha"
+    },
+    {
+      "name": "Лукреция",
+      "alias": "lucrecia"
+    }
+  ]
+}

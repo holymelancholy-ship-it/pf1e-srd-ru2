@@ -1,0 +1,19 @@
+{
+  "alias": "riggedRopeBridge",
+  "name": "Верёвочный мост с ловушкой",
+  "engName": "Rigged rope bridge",
+  "cr": 4,
+  "type": "механическая",
+  "dcPerception": 15,
+  "dcDisableDevice": 15,
+  "trigger": "давление или вручную",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "падение в воду с высоты в 80 футов (<a href=\"/dice?notation=2d3&roll\" class=\"link\">2d3</a> несмертельного и <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> смертельного урона); несколько целей (все существа на верёвочном мосту); испытание Реакции (СЛ 13) для избегания падения.",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

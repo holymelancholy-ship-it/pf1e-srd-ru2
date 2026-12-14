@@ -1,0 +1,78 @@
+{
+  "alias": "eagleEye",
+  "name": "Орлиный Глаз",
+  "engName": "Eagle Eye",
+  "castingTime": "1 минута",
+  "components": "С, Ж, СФ",
+  "description": "Орлиный глаз создает магический сенсор прямо над вами. Датчик может появиться в любом месте над вами, на максимальной высоте, равной дальности заклинания. Из этого обзора вы можете видеть, как будто вы сами смотрите с высоты, вращая свою точку обзора на 360 градусов.\nВы воспринимаете с помощью ваших обычных зрительных чувств. Заклинатель, использующий Орлиный Глаз, может легко видеть на значительном расстоянии. Заклинание не проникает ни в какую твердую поверхность, хотя на него не влияют листва и тому подобное.",
+  "shortDescription": "Создает магический сенсор высоко над вами.",
+  "shortDescriptionComponents": "",
+  "range": "дальняя (400 футов + 40 футов/1 УЗ)",
+  "target": "",
+  "area": "",
+  "effect": "волшебный датчик",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

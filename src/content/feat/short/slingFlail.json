@@ -1,0 +1,20 @@
+{
+  "id": 690,
+  "name": "Праща-Цеп",
+  "alias": "slingFlail",
+  "requirements": "<a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> (праща), БМА +1.",
+  "description": "Выполняйте рукопашные атаки с помощью пращи",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

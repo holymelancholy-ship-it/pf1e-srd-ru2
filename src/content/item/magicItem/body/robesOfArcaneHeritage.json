@@ -1,0 +1,19 @@
+{
+  "alias": "robesOfArcaneHeritage",
+  "name": "Одежда Волшебного Наследия",
+  "engName": "Robes of arcane heritage",
+  "slot": {
+    "name": "Одежда",
+    "alias": "body"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

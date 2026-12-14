@@ -1,0 +1,32 @@
+{
+  "alias": "enforcer",
+  "name": "Страхолюдина",
+  "engName": "Enforcer",
+  "description": "Деморализуйте противника как свободное дейтсвие, когда наносите несмертельный урон",
+  "requirements": "1 пункт в <a href=\"/skill/intimidate\" class=\"link\">Запугивании</a>",
+  "fullDescription": "Вы умеете вызывать страх у тех, на кого напали. ",
+  "prerequisites": "1 пункт в <a href=\"/skill/intimidate\" class=\"link\">Запугивании</a>",
+  "benefit": "Всякий раз, когда вы наносите несмертельный урон оружием ближнего боя, вы можете сделать проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы деморализовать вашу цель как свободное действие. Если вы успешны, цель Потрясена на количество раундов, равное нанесенному урону. Если ваша атака была критическим ударом, ваша цель Испугана в течение 1 раунда успешной проверкой <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, а также Потрясена в течение ряда раундов, равных нанесенному урону.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

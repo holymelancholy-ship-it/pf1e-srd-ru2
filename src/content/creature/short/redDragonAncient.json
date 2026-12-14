@@ -1,0 +1,41 @@
+{
+  "id": 449,
+  "alias": "redDragonAncient",
+  "name": "Древний красный дракон",
+  "engName": "Ancient red dragon",
+  "cr": 19,
+  "description": "Голова этого могучего дракона увенчана острыми зазубренными рогами, а всё его тело покрыто толстой чешуёй цвета раскалённой лавы.",
+  "exp": 204800,
+  "fullCreatureType": "Хаотичный злой гигантский дракон (огненный).",
+  "names": "Древний красный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

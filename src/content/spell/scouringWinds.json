@@ -1,0 +1,86 @@
+{
+  "alias": "scouringWinds",
+  "name": "Чистый Ветер",
+  "engName": "Scouring Winds",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание порождает бурю из жгучего песка, которая блокирует все видение. Вы можете перемещать шторм до 30 футов каждый раунд как действие перемещения.\nЛюбое существо в области получает <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> очков колющего урона каждый раунд. Область считается ураганом.\nЕсли существо с устойчивостью к магии успешно сопротивляется этому заклинанию, оно не подвержено влиянию ветра и песка, но все еще не может видеть внутри области заклинания.",
+  "shortDescription": "Ветры блокируют видение и наносят <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> урона.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "песчаная буря в радиусе 20 футов, высотой 20 футов",
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "воздух,земля",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 7
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа дерева",
+      "alias": "wuXingWood",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

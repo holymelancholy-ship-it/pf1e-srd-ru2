@@ -1,0 +1,20 @@
+{
+  "id": 456,
+  "name": "Невероятная Бдительность",
+  "alias": "uncannyAlertness",
+  "requirements": "<a href=\"/feat/alertness\" class=\"link\">Бдительность</a>",
+  "description": "+1 на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a> и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> и +2 бонус на испытания против эффектов сна и обольщения",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

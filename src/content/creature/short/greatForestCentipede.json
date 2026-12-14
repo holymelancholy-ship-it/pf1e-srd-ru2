@@ -1,0 +1,32 @@
+{
+  "id": 604,
+  "alias": "greatForestCentipede",
+  "name": "Большая лесная многоножка",
+  "engName": "Great forest centipede",
+  "cr": 6,
+  "description": "Длинное сегментированное туловище этой отвратительной твари извивается и подёргивается, когда она поводит ядовитыми жвалами в поисках добычи.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный гигантский вредитель.",
+  "names": "Большая лесная многоножка",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,128 @@
+{
+  "alias": "paragonSurge",
+  "name": "Всплеск совершенства",
+  "engName": "Paragon Surge",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы наполняетесь силой предков, временно воплощая все силы одновременно как <a href=\"/race/elf\" class=\"link\">эльфийского</a>, так и <a href=\"/race/human\" class=\"link\">человеческого</a> рода, и превращаясь в образец обеих рас, в нечто большее, чем просто <a href=\"/race/elf\" class=\"link\">эльф</a> или <a href=\"/race/human\" class=\"link\">человек</a>. В отличие от большинства эффектов полиморфа, ваша основная форма не меняется, поэтому вы сохраняете все экстраординарные и сверхъестественные способности вашей полуэльфийской формы, а также все свое снаряжение.\nНа время действия заклинания вы получаете бонус улучшения +2 к <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и <a href=\"/ability/intelligence\" class=\"link\">Интеллекту</a>, и вы считаетесь, как если бы вы обладали какой-либо одной чертой, выбранной при произнесении этого заклинания, предварительным условиям которой вы соответствуете. Каждый день, когда вы сотворяете это заклинание в первый раз, вы должны выбрать черту и сделать все связанные с ней выборы. Как только этот выбор сделан, он устанавливается на этот день, и дополнительные использования этого заклинания должны принимать точно такие же решения.",
+  "shortDescription": "Вы получаете +2 к <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> и <a href=\"/ability/intelligence\" class=\"link\">Инт</a> и одну черту.",
+  "shortDescriptionComponents": "",
+  "range": "на себя (только <a href=\"/race/halfElf\" class=\"link\">полуэльф</a>)",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 У3",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "полиморф",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": [
+    {
+      "name": "Полуэльф",
+      "alias": "halfElf"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

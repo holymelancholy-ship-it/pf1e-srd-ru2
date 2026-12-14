@@ -1,0 +1,32 @@
+{
+  "alias": "strongComeback",
+  "name": "Сильное Возвращение",
+  "engName": "Strong Comeback",
+  "description": "Добавьте бонус +2 на все перебросы",
+  "requirements": "",
+  "fullDescription": "Вы быстро учитесь на прошлых ошибках.",
+  "prerequisites": "",
+  "benefit": "Всякий раз, когда вам разрешено повторно выполнить проверку способности или проверку навыка, или проверку испытания, вы получаете +2 ситуативный бонус за повторную проверку.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

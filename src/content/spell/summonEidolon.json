@@ -1,0 +1,63 @@
+{
+  "alias": "summonEidolon",
+  "name": "Призыв Эйдолона",
+  "engName": "Summon Eidolon",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р (серебряная монета)",
+  "description": "Вы открываете разрыв между измерениями, который вызывает вашего эйдолона.\nРассматривайте это так, как если бы вы обычно вызывали своего эйдолона, за исключением того, что он остается с вами только на время действия этого заклинания. При вызове таким способом ваш эйдолон не может касаться любого существа, защищенного <a href=\"https://pathfinder.family/spell/protectionFromEvil\" class=\"link\">защитой от зла</a> или подобным эффектом, и ваш эйдолон может быть возвращен на свой домашний план <a href=\"https://pathfinder.family/spell/dispelMagic\" class=\"link\">рассеиванием магии</a>.\nЕсли вы разыгрываете это заклинание, когда ваш эйдолон уже находится на вашем плане, это заклинание не действует. Это заклинание позволяет вам призвать вашего эйдолона, даже если он был возвращен на свой домашний план из-за повреждений.",
+  "shortDescription": "Мгновенно вызывает вашего эйдолона на время действия заклинания.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один эйдолон",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "вызов",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 2
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

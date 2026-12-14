@@ -1,0 +1,20 @@
+{
+  "id": 852,
+  "name": "Грация фехтовальщика",
+  "alias": "fencingGrace",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Ловкость</a> 13, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a> (rapier), <a href=\"/feat/weaponFinesse\" class=\"link\">Фехтование</a>",
+  "description": "Ваш лихой стиль и текучие, словно вода, движения рапиры позволяет использовать ловкость, а не грубую силу, чтобы сразить врагов.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

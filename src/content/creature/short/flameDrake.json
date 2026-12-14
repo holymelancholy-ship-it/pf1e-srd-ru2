@@ -1,0 +1,39 @@
+{
+  "id": 865,
+  "alias": "flameDrake",
+  "name": "Огненный Дрейк",
+  "engName": "Flame Drake",
+  "cr": 5,
+  "description": "Это яростное создание очень похоже на дракона, покрытого красно-жёлтой чешуёй, но лап у него только две.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичный злой крупный дракон (огненный).",
+  "names": "Огненный Дрейк",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1054
+  ]
+}

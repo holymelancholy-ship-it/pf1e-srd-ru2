@@ -1,0 +1,27 @@
+{
+  "id": 893,
+  "alias": "boreal",
+  "name": "Арктическое существо",
+  "engName": "Boreal",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": null,
+  "creatureType": null,
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": [
+    894,
+    895,
+    896
+  ]
+}

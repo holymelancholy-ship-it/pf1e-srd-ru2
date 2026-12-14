@@ -67,7 +67,7 @@ const typeMap = {
         <h1 class="school-name">
           {fm.name}
           {book && (
-            <a href={``${import.meta.env.BASE_URL}books/${book.slug}/``} class="school-book-link" title={book.name_ru || book.abbr}>
+            <a href={`${import.meta.env.BASE_URL}books/${book.slug}/`} class="school-book-link" title={book.name_ru || book.abbr}>
               {book.abbr}
             </a>
           )}

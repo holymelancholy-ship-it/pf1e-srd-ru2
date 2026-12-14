@@ -1,0 +1,24 @@
+{
+  "id": 356,
+  "name": "Стена Щитов",
+  "alias": "shieldWall",
+  "requirements": "<a href=\"/feat/shieldProficiency\" class=\"link\">Обращение Со Щитом</a>",
+  "description": "Увеличьте ваш бонус щита к КБ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

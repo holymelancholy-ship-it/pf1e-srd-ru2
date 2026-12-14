@@ -1,0 +1,26 @@
+{
+  "alias": "deceitful",
+  "name": "Обманщик",
+  "engName": null,
+  "description": "+ 2 к проверкам Блефа и Маскировки",
+  "requirements": null,
+  "fullDescription": "Вы умеете обманывать людей как словом, так и внешностью.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +2 к проверкам <a href=\"/skill/bluff\" class=\"link\">Блефа</a> и <a href=\"/skill/disguise\" class=\"link\">Маскировки</a>. Если у вас 10 или больше пунктов в одном из этих навыков, бонус к нему увеличивается до +4.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

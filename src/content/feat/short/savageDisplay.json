@@ -1,0 +1,24 @@
+{
+  "id": 605,
+  "name": "Дикая Демонстрация",
+  "alias": "savageDisplay",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>.",
+  "description": "Получите +2 к проверкам <a href=\"/skill/perform\" class=\"link\">Исполнения</a> и +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> к броскам урона",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта выступления",
+      "alias": "performance"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

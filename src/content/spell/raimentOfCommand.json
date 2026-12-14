@@ -1,0 +1,72 @@
+{
+  "alias": "raimentOfCommand",
+  "name": "Облачение власти",
+  "engName": "Raiment of command",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы облечены иллюзией власти. Остальные считают, что у вас есть авторитет высокопоставленного чиновника, религиозного деятеля или более могучего воина. Эта иллюзия даёт вам бонус +5 ко всем проверкам <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>. Если вы пытаетесь выдать себя за конкретную авторитетную персону, с которой встречались лично, вы получаете бонус +10 (мастерство) к проверке <a href=\"/skill/disguise\" class=\"link\">Маскировки</a> и любой проверке <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, связанной с исполнением роли этого представителя власти.\nКроме того, другим неудобно выступать против вас. Существа с <a href=\"/ability/intelligence\" class=\"link\">Интеллектом</a> 3 или выше получают штраф -2 на все встречные проверки, совершённые против вас, такие как проверки <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>, сделанные, чтобы определить, блефуете ли вы, или проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a>, сделанные, чтобы заметить вас, когда вы используете <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> (они не хотят спрашивать, что вы здесь забыли).",
+  "shortDescription": "Вы становитесь для окружающих авторитетной персоной.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 час/1 У3",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

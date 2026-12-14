@@ -1,0 +1,32 @@
+{
+  "id": 741,
+  "alias": "raven",
+  "name": "Ворон",
+  "engName": "Raven",
+  "cr": 0.167,
+  "description": "Ворон - всеядный падальщик, в рацион которого, помимо непосредственно падали, входят насекомые, объедки, ягоды и даже мелкие животные. ",
+  "exp": 65,
+  "fullCreatureType": "Нейтральное маленькое животное.",
+  "names": "Ворон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

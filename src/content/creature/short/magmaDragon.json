@@ -1,0 +1,45 @@
+{
+  "id": 1381,
+  "alias": "magmaDragon",
+  "name": "Магматический дракон",
+  "engName": "Magma dragon",
+  "cr": 4,
+  "description": "Между угольно-чёрной чешуей этого дракона протекают светящиеся струйки лавы, а в перепонках крыльев видны пылающие жаром вены.",
+  "exp": 1200,
+  "fullCreatureType": null,
+  "names": "Магматический дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1382,
+    1383,
+    1384
+  ]
+}

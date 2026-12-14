@@ -1,0 +1,19 @@
+{
+  "alias": "harm",
+  "name": "Повреждение",
+  "engName": "Harm",
+  "cr": 14,
+  "type": "магическая",
+  "dcPerception": 31,
+  "dcDisableDevice": 31,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "нет",
+  "effect": "аналогично заклинанию <a href=\"/spell/harm\" class=\"link\">повреждение</a>, атака касанием в ближнем бою +6, 130 урона, испытание Воли (СЛ 19) 1/2 урона, не уменьшает ПЗ ниже 1.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

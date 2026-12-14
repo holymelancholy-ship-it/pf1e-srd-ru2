@@ -1,0 +1,43 @@
+{
+  "id": 314,
+  "alias": "planetar",
+  "name": "Планетар",
+  "engName": "Planetar",
+  "cr": 16,
+  "description": "У этого высокого и мускулистого гуманоидного существа две пары крыльев с сияющим белым оперением, а его изумрудного цвета кожа начисто лишена волос.",
+  "exp": 76800,
+  "fullCreatureType": "Нейтральное доброе крупное потустороннее существо (ангел, добрый, экстрапланарный)",
+  "names": "Планетар",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1051
+  ]
+}

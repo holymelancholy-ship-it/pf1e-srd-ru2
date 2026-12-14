@@ -1,0 +1,92 @@
+{
+  "alias": "seeming",
+  "name": "Личины",
+  "engName": "Seeming",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание работает как изменение облика, но вы также можете менять и внешность других существ. После смерти они обретают свой обычный вид. Если вы заколдовываете тех, кто на это не согласен, они могут пройти испытание Воли или применить УкМ, чтобы сохранить прежний вид.",
+  "shortDescription": "Меняет внешность одного существа/2 УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо за 2 УЗ, все в пределах 30 футов друг от друга",
+  "area": "",
+  "effect": "",
+  "duration": "12 часов (П)",
+  "savingThrow": "Воли отменяет или Воли разоблачает (при взаимодействии)",
+  "spellResistance": 1,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 5
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

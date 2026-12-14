@@ -1,0 +1,16 @@
+{
+  "alias": "metamagicMaximizeGreater",
+  "name": "Метаскипетр максимизированных заклинаний, великий",
+  "engName": "Metamagic, Maximize, greater",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": 1484,
+  "alias": "axeBeak",
+  "name": "Топороклюв",
+  "engName": "Axe beak",
+  "cr": 2,
+  "description": "Эта толстая, нелепая птица стоит на двух длинных когтистых ногах, но её клюв в форме топора выглядит наиболее свирепым.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Топороклюв",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1485,
+    1486
+  ]
+}

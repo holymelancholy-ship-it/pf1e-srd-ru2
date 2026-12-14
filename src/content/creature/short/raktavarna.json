@@ -1,0 +1,37 @@
+{
+  "id": 1814,
+  "alias": "raktavarna",
+  "name": "Рактаварна",
+  "engName": "Raktavarna",
+  "cr": 2,
+  "description": "То, что на первый взгляд кажется украшенным драгоценностями лезвием, мерцает и корчится, превращаясь в отвратительного красноглазого змея.",
+  "exp": 600,
+  "fullCreatureType": "Принципиальное злое маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=rakshasa\" class=\"link\">ракшаса</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>)",
+  "names": "Рактаварна",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

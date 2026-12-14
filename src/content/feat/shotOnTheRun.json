@@ -1,0 +1,29 @@
+{
+  "alias": "shotOnTheRun",
+  "name": "Выстрел на бегу",
+  "engName": null,
+  "description": "Дистанционная атака в любой момент перемещения",
+  "requirements": "Стрельба вблизи, Подвижность, Лвк 13, БМА +4",
+  "fullDescription": "Вы можете переместиться, выстрелить из дистанционного оружия и снова переместиться до того, как враг успеет отреагировать.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>, БМА +4.",
+  "benefit": "В качестве действия полного хода вы можете переместиться со своей полной скоростью и предпринять дистанционную атаку в любой момент во время движения.",
+  "normal": "Вы не можете двигаться и до, и после атаки дистанционным оружием.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стрельба вблизи",
+    "alias": "pointBlankShot"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

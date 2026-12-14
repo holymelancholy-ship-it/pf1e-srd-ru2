@@ -1,0 +1,32 @@
+{
+  "alias": "greaterMercy",
+  "name": "Избавление+",
+  "engName": "Greater Mercy",
+  "description": "Возложение рук лечит дополнительные хиты, если цель не нуждается в милосердии",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, классовая черта Возложение Рук, классовая черта Избавление",
+  "fullDescription": "Ваш удар милосердия обладает невероятными оздоровительными свойствами.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 13, классовая черта Возложение Рук, классовая черта Избавление.",
+  "benefit": "Когда вы используете свою способность Возложение Рук, и у цели этой способности нет условий, которые ваше Избавление могло бы удалить, вместо этого она дополнительно лечит +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

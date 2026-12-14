@@ -1,0 +1,20 @@
+{
+  "id": 65,
+  "name": "Любимая школа магии+",
+  "alias": "greaterSpellFocus",
+  "requirements": "Любимая школа магии",
+  "description": "+1 к сложности испытаний против чар одной школы",
+  "parentFeatId": 64,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

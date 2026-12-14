@@ -1,0 +1,93 @@
+{
+  "alias": "adoration",
+  "name": "Поклонение",
+  "engName": "Adoration",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Целью этого заклинания является предмет обожания теми, кого оно пытается затронуть с помощью <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> или во время постановочного боя. Если цель вне боя, она получает +2 бонус боевого духа на все проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>, которые она делает, чтобы повлиять на существ. Если существо участвует в постановочном бою, цель получает +2 бонус боевого духа на всех проверках постановочного боя.",
+  "shortDescription": "Вы получаете бонус на проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и постановочные бои.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воля отменяет (безвредно)",
+  "spellResistance": 1,
+  "subSchool": "эмоция,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

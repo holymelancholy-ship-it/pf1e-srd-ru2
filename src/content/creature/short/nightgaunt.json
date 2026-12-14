@@ -1,0 +1,34 @@
+{
+  "id": 2668,
+  "alias": "nightgaunt",
+  "name": "Ночной доходяга",
+  "engName": "Nightgaunt",
+  "cr": 4,
+  "description": "У этого долговязого чернокожего гуманоида крылья, как у летучей мыши, рога и длинный цепкий хвост, но нет лица.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичное нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a> (экстрапланарный).",
+  "names": "Ночной доходяга",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "domainStrike",
+  "name": "Удар Сферы",
+  "engName": "Domain Strike",
+  "description": "Используйте силу <a href=\"/god/domain\" class=\"link\">сферы</a> через невооруженный удар",
+  "requirements": "Классовая черта <a href=\"/god/domain\" class=\"link\">Сфера</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "fullDescription": "Вы обрушиваете божественную силу на своего врага как часть своего безоружного удара.",
+  "prerequisites": "Классовая черта <a href=\"/god/domain\" class=\"link\">Сфера</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "benefit": "Когда вы получаете эту черту, выберите одну предоставленную <a href=\"/god/domain\" class=\"link\">сферой</a> силу, которую вы можете использовать, чтобы воздействовать не более чем на одного противника. Если вы наносите успешный удар без оружия противнику, в дополнение к урону от удара вы можете использовать быстрое действие, чтобы доставить эффекты выбранной предоставленной <a href=\"/god/domain\" class=\"link\">сферой</a> силы этому противнику. Это не провоцирует внеочередные атаки.",
+  "normal": "",
+  "special": "Вы можете взять эту черту несколько раз. Каждый раз, когда вы берете ее, вы применяете ее к другой подходящей <a href=\"/god/domain\" class=\"link\">сфере</a>.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

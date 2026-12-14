@@ -1,0 +1,20 @@
+{
+  "id": 175,
+  "name": "Обширное заклинание",
+  "alias": "widenSpell",
+  "requirements": null,
+  "description": "Область заклинания удваивается",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

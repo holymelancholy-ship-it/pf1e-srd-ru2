@@ -1,0 +1,24 @@
+{
+  "alias": "librarian",
+  "name": "Библиотекарь",
+  "engName": "Librarian",
+  "benefit": "Вы мастер в хранении и обращении с книгами и легко находите в них необходимую информацию. Вы получаете бонус (штрих) +1 к проверкам <a href=\"/skill/linguistics\" class=\"link\">Языкознания</a> и <a href=\"/skill/profession\" class=\"link\">Профессии</a> (библиотекарь), и один из этих навыков (на ваш выбор) становится для вас классовым. Раз в день при получении бонуса за прочтение книги вы можете увеличить этот бонус на 1.",
+  "prerequisites": "",
+  "type": {
+    "name": "Темный архив",
+    "alias": "darkArchive",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

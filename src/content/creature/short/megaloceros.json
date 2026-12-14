@@ -1,0 +1,32 @@
+{
+  "id": 1267,
+  "alias": "megaloceros",
+  "name": "Мегалоцерос",
+  "engName": "Megaloceros",
+  "cr": 4,
+  "description": "Впереди стоит массивный и величественный лось, которому стоящий в полный рост человек едва достаёт лишь до плеча, а его рога простираются более чем на десять футов в поперечнике.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Мегалоцерос;Великий лось;Королевский олень",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

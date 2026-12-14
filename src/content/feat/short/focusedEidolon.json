@@ -1,0 +1,20 @@
+{
+  "id": 398,
+  "name": "Концентрирующий Эйдолон",
+  "alias": "focusedEidolon",
+  "requirements": "Классовая черта Защита Союзника",
+  "description": "Получите +4 на проверки концентрации пока находитесь рядом с <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1211,
+  "alias": "jungleMosquito",
+  "name": "Комар из джунглей",
+  "engName": "Jungle mosquito",
+  "cr": 8,
+  "description": "Под яростно бьющимися крыльями этого массивного комара свисает раздутый красный живот.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный крупный вредитель.",
+  "names": "Комар из джунглей",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

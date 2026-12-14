@@ -1,0 +1,36 @@
+{
+  "id": 1777,
+  "alias": "kyton",
+  "name": "Кайтон",
+  "engName": "Kyton",
+  "cr": null,
+  "description": "Отвратительно жестокие и в равной степени ужасные на вид, кайтоны - злые бестии, которые питаются страхом и страданиями смертных с помощью болезненных сверхъестественных средств.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Кайтон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    2851,
+    1778,
+    516,
+    1779,
+    2588,
+    1780
+  ]
+}

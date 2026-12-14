@@ -1,0 +1,94 @@
+{
+  "alias": "firefall",
+  "name": "Огнепад",
+  "engName": "Firefall",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (один источник огня)",
+  "description": "Из обычного огонь превращается в гейзер ослепительно яркого жидкого пламени. В заклинании используется один источник огня, который немедленно гаснет. Пожар, превышающий 20-футовый куб, гасится лишь частично. Магический огонь не гаснет, но существо подтипа огня, используемого в качестве источника, получает 1 очко урона за уровень заклинателя (без испытания).\nПылающий огненный дождь заполняет полусферический взрыв радиусом 60 футов. Все существа и объекты в этой области получают <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> пунктов урона от огня и загораются.\nСущества, которые делают успешные проверки Реакции, получают половину урона и не загораются. Существа в пределах 120 футов от исходного источника огня ослеплены на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> + 1 раундов (Воли отменяет).",
+  "shortDescription": "Вызывает взрыв огня, наносящий <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> урона от огня.",
+  "shortDescriptionComponents": "",
+  "range": "дальняя (400 футов + 40 футов/1 УЗ)",
+  "target": "один источник огня, до 20-футового куба",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет и Реакции отменяет; см. текст",
+  "spellResistance": 0,
+  "subSchool": "огонь",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "fire",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа огня",
+      "alias": "wuXingFire",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

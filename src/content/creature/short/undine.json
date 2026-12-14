@@ -1,0 +1,37 @@
+{
+  "id": 1465,
+  "alias": "undine",
+  "name": "Ундина",
+  "engName": "Undine",
+  "cr": 0.5,
+  "description": "Этот голубоволосый человек с синей кожей двигается с плавной грацией. Его уши напоминают плавники, а руки и ноги перепончатые.",
+  "exp": 200,
+  "fullCreatureType": "<a href=\"/race/undine\" class=\"link\">Ундина</a> <a href=\"/class/cleric\" class=\"link\">жрец</a> 1. Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>).",
+  "names": "Ундина",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

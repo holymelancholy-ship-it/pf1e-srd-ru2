@@ -1,0 +1,28 @@
+{
+  "alias": "banquet",
+  "name": "Пир (на человека)",
+  "engName": "Banquet",
+  "equipmentSubType": null,
+  "cost": 10,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Пир включает в себя несколько блюд, хорошие напитки и слуг, которые приносят еду и забирают пустые тарелки. Цена указана за пир в ресторане (хотя некоторых владельцев ресторанов можно нанять для проведения пира в частном месте). Указанна цена за человека.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

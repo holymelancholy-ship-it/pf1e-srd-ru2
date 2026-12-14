@@ -1,0 +1,35 @@
+{
+  "id": 1175,
+  "alias": "snappingTurtle",
+  "name": "Каймановая черепаха",
+  "engName": "Snapping Turtle",
+  "cr": 0.333,
+  "description": "Тело этой рептилии покрыто толстым панцирем, из под которой торчат только хвост, лапы и голова с мощными челюстями.",
+  "exp": 135,
+  "fullCreatureType": "Нейтральное маленькое животное.",
+  "names": "Каймановая черепаха",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    879,
+    1065
+  ]
+}

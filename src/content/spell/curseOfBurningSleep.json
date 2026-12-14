@@ -1,0 +1,77 @@
+{
+  "alias": "curseOfBurningSleep",
+  "name": "Проклятие горящего сна",
+  "engName": "Curse of Burning Sleep",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (перо и капля масла)",
+  "description": "Вы накладываете на цель проклятие, которое срабатывает через 1 час после ее следующего засыпания. Когда проклятие срабатывает, существо вспыхивает пламенем, получая <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> единиц огненного урона за каждые 2 уровня заклинателя (максимум <a href=\"/dice?notation=8d6&roll\" class=\"link\">8d6</a>). Кроме того, оно загорается, получая <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> единиц огненного урона в раунд в конце своего хода, пока существо не умрет или не будет погашено как обычно. Если цель все еще спит, огненный урон от этого заклинания пробуждает ее.\nТолько одно из таких заклинаний может быть наложено на существо в любой момент времени. Заклинание не действует на существ, которые не спят.",
+  "shortDescription": "Существо загорается в следующий раз, когда спит в течение часа.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "постоянная до срабатывания (см. текст)",
+  "savingThrow": "Воли отменяет (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "проклятье,огонь",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

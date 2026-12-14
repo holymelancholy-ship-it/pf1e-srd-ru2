@@ -1,0 +1,70 @@
+{
+  "alias": "liveoak",
+  "name": "Сторожевой дуб",
+  "engName": "Liveoak",
+  "castingTime": "10 минут",
+  "components": "С, Ж",
+  "description": "Это заклинание превращает неповрежденный дуб огромного размера в охранника.\nВы можете поддерживать только одно заклинание сторожевой дуб единовременно; пока оно работает, вы не можете применить еще одно.\nПри сотворении заклинания вы должны выбрать слова для активации (максимум одно слово за УЗ); если произнести эту фразу, дуб тут же превращается в древня.\nЕсли рассеять заклинание, дерево немедленно пускает корни там, где остановилось. Если вы сами прекращаете действие заклинания, дерево старается вернуться на то место, где росло раньше.",
+  "shortDescription": "Превращает дуб в древня-охранника.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно дерево (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 день/1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 6
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 6
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа дерева",
+      "alias": "wuXingWood",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 678,
+  "name": "Раскалывающеесе Оружие",
+  "alias": "splinteringWeapon",
+  "requirements": "БМА +1, обращение с оружием, оружие из примитивного материала.",
+  "description": "Сломайте оружие, чтобы нанести кровотечение",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

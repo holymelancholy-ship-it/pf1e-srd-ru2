@@ -1,0 +1,35 @@
+{
+  "id": 694,
+  "alias": "skeletalChampion",
+  "name": "Скелет-воитель",
+  "engName": "Skeletal champion",
+  "cr": 2,
+  "description": "Скелет, облачённый в доспехи, заносит оружие, принимая боевую стойку. Его пустые глазницы излучают холодный синий свет.",
+  "exp": 600,
+  "fullCreatureType": "Скелет <a href=\"/race/human\" class=\"link\">человека</a> - воитель, <a href=\"/npc/warrior\" class=\"link\">боец</a> 1. Нейтральная злая средняя нежить.",
+  "names": "Скелет-воитель",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1112,
+    1117
+  ]
+}

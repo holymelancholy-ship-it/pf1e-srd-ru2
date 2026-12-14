@@ -1,0 +1,32 @@
+{
+  "alias": "goUnnoticed",
+  "name": "Остаться Незамеченным",
+  "engName": "Go unnoticed",
+  "description": "Совершите проверку <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> против застигнутых врасплох противников в первом раунде боя",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, небольшой или меньше размер",
+  "fullDescription": "Ваш маленький размер позволяет быстро скрыться из виду.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, размер небольшой или меньше.",
+  "benefit": "Во время первого раунда боя считается, что противники, Застигнутые врасплох еще не заметили вас в целях проверки навыка <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>, что позволяет вам сделать проверку <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> в этом раунде, чтобы скрыться от них.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

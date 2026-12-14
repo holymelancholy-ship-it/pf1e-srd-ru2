@@ -1,0 +1,62 @@
+{
+  "alias": "telempathicProjection",
+  "name": "Телемпатическая проекция",
+  "engName": "Telempathic Projection",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы изменяете настроение цели, изменяя ее отношение к себе или другому существу, которое вы указываете, на один шаг - в положительную или отрицательную сторону (см. <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a>). Вместо этого вы можете использовать это заклинание, чтобы помочь проверке <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, <a href=\"/skill/perform\" class=\"link\">Исполнения</a> или <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> своей собственной или союзника, предоставляя этой проверке +5 бонус проницательности против цели вашей телемпатической проекции без испытания. В этом случае срок действия заклинания истекает сразу после завершения проверки навыка.",
+  "shortDescription": "Измените отношение цели или дайте бонусы тем, кто взаимодействует с целью.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ",
+  "savingThrow": "Воли отменяет; см. текст",
+  "spellResistance": 1,
+  "subSchool": "принуждение,эмоции,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 152,
+  "name": "Стремительность+",
+  "alias": "lightningStance",
+  "requirements": "Стремительность, Лвк 17, БМА +11",
+  "description": "Когда вы движетесь, противник атакует вас с вероятностью промаха 50%",
+  "parentFeatId": 151,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

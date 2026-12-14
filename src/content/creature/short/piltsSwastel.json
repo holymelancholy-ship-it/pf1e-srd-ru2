@@ -1,0 +1,32 @@
+{
+  "id": 1701,
+  "alias": "piltsSwastel",
+  "name": "Пилтс Свастель",
+  "engName": "Pilts Swastel",
+  "cr": 10,
+  "description": null,
+  "exp": 9600,
+  "fullCreatureType": "Мужчина <a href=\"/race/human\" class=\"link\">человек</a> <a href=\"/class/bard\" class=\"link\">бард</a> 11. Хаотичный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>)",
+  "names": "Пилтс Свастель",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

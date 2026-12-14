@@ -1,0 +1,35 @@
+{
+  "alias": "improvedRendingFury",
+  "name": "Раздирающий Гнев+",
+  "engName": "Improved Rending Fury",
+  "description": "Нанесите дополнительный урон при успешном раздирании",
+  "requirements": "<a href=\"/feat/rendingFury\" class=\"link\">Раздирающий Гнев</a>, БМА +9, особая атака <a href=\"/bestiary/appendix/universalMonsterRules\" class=\"link\">Раздирание</a>.",
+  "fullDescription": "Оттачивая остроту своих когтей, вы - живой ураган раздирающего гнева.",
+  "prerequisites": "<a href=\"/feat/rendingFury\" class=\"link\">Раздирающий Гнев</a>, БМА +9, особая атака <a href=\"/bestiary/appendix/universalMonsterRules\" class=\"link\">Раздирание</a>.",
+  "benefit": "Всякий раз, когда вы успешно раздираете противника, вы наносите дополнительные <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона. Этот урон не увеличивается при критическом попадании.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Раздирающий Гнев",
+    "alias": "rendingFury"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

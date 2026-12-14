@@ -1,0 +1,46 @@
+{
+  "id": 454,
+  "alias": "blackDragon",
+  "name": "Чёрный дракон",
+  "engName": "Black dragon",
+  "cr": 3,
+  "description": "Из усеянной клыками пасти этого рогатого чёрного дракона сочится пузырящаяся зелёная кислота.",
+  "exp": 800,
+  "fullCreatureType": null,
+  "names": "Чёрный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    457,
+    2759,
+    455,
+    456
+  ]
+}

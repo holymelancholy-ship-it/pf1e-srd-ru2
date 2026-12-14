@@ -1,0 +1,37 @@
+{
+  "id": 1630,
+  "alias": "ancientSovereignDragon",
+  "name": "Древний верховный дракон",
+  "engName": "Ancient Sovereign Dragon",
+  "cr": 20,
+  "description": "Этот величественный дракон покрыт великолепной золотой чешуей, а голову венчают рога подобно короне.",
+  "exp": 307200,
+  "fullCreatureType": "Нейтральный гигантский <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a>",
+  "names": "Древний верховный дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

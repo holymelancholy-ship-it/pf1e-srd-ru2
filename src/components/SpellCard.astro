@@ -20,7 +20,7 @@ export interface Props {
 }
 
 const {
-  name, name_en, school, subschool, descriptors, levels,
+  title, title_en, school, subschool, descriptors, circle,
   components, casting_time, range, target, duration,
   saving_throw, spell_resistance, source, translator
 } = Astro.props;
@@ -32,8 +32,8 @@ const levelEntries = Object.entries(levels || {});
 <div class="spell-card">
   <div class="spell-header">
     <div>
-      <h3 class="spell-name">{name}</h3>
-      {name_en && <div class="spell-name-en">{name_en}</div>}
+      <h3 class="spell-name">{title}</h3>
+      {title_en && <div class="spell-name-en">{title_en}</div>}
     </div>
     <div class="spell-school" style={`background: ${schoolColor}`}>
       {school}

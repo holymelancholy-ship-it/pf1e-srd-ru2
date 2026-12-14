@@ -1,0 +1,20 @@
+{
+  "id": 530,
+  "name": "Натиск Джанна",
+  "alias": "janniRush",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/janniStyle\" class=\"link\">Стиль Джанна</a>, <a href=\"/feat/janniTempest\" class=\"link\">Бушующий Джани</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 8 рангов, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 8 рангов.",
+  "description": "Всегда считайте, что вы разбежались для прыжков и наносите двойной урон при прыжке.",
+  "parentFeatId": 529,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

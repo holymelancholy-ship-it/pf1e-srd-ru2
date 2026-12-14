@@ -1,0 +1,32 @@
+{
+  "alias": "powerfulShape",
+  "name": "Мощная Форма",
+  "engName": "Powerful Shape",
+  "description": "Находясь в дикой форме, вас рассматривают как на одну категорию больше",
+  "requirements": "Классовая черта Природный Облик, <a href=\"/class/druid\" class=\"link\">друид</a> 8-го уровня",
+  "fullDescription": "Ваш природный облик могучий и мускулистый.",
+  "prerequisites": "Классовая черта Природный Облик, <a href=\"/class/druid\" class=\"link\">друид</a> 8-го уровня.",
+  "benefit": "Находясь в природном облике, относитесь к своему размеру как к категории, которая больше для расчета МБМ, ЗБМ, грузоподъемности и любых специальных атак на основе размера, которые вы используете или применяются против вас (таких как захват, проглотить целиком и затаптывание).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

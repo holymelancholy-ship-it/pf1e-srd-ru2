@@ -1,0 +1,39 @@
+{
+  "id": 757,
+  "alias": "cyclops",
+  "name": "Циклоп",
+  "engName": "Cyclops",
+  "cr": 5,
+  "description": "На лице этого девятифутового великана красуется огромный глаз, чуть ниже которого расположен ужасающих размеров рот",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральный злой крупный гуманоид (великан).",
+  "names": "Циклоп",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1659
+  ]
+}

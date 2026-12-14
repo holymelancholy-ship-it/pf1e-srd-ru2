@@ -1,0 +1,71 @@
+{
+  "alias": "atlatl",
+  "name": "Атлатль",
+  "engName": "Atlatl",
+  "type": "К",
+  "cost": 2,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "50",
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": null,
+  "description": "Это оружие каменного века представляет собой тонкий кусок дерева или рога, используемый в качестве рычага для метания специально подогнанного дротика. Атлатль дает дротику гораздо большую дальность, но его нужно заряжать как стрелковое оружие. Ваш модификатор <a href=\"/ability/strength\" class=\"link\">Силы</a> применяется к броскам урона, когда вы используете атлатль, так же, как и для метательного оружия. Вы можете стрелять, но не заряжать атлатль одной рукой. Зарядка атлатла - это сопутствующее действие, требующее двух рук и провоцирующее внеочередную атака. Черта <a href=\"/feat/rapidReload_v2\" class=\"link\">Быстрая Перезарядка</a> может быть взята для атлатля, что позволяет запускать дротик как свободное действие.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": [
+    {
+      "alias": "atlatlDart",
+      "name": "Дротик Для Атлатля",
+      "engName": "Atlatl Dart",
+      "type": null,
+      "cost": 1,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 2,
+      "special": null,
+      "description": "Дротик для атлатля эквивалентен пилуму, за исключением оперения. Если дротик без атлатля, трактуйте его как пилум.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Атлатль"
+      ],
+      "book": {
+        "alias": "ultimateCombat",
+        "name": "Ultimate Combat",
+        "order": 4,
+        "abbreviation": "UC"
+      },
+      "childs": null
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Создание Демиплана, Великое",
+  "alias": "createDemiplaneGreater",
+  "shortDescriptionComponents": "Ф",
+  "shortDescription": "Как <a href=\"/spell/createDemiplane\" class=\"link\">создание демиплана</a>, но крупнее и с более плоскими чертами.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 9
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 9
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 9
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 9
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 9
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 9
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 9
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

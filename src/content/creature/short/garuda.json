@@ -1,0 +1,37 @@
+{
+  "id": 1720,
+  "alias": "garuda",
+  "name": "Гаруда",
+  "engName": "Garuda",
+  "cr": 9,
+  "description": "У этого крылатого существа когтистые руки и птичьи когти. Большие блестящие глаза и зазубренный клюв преобладают на птичьем лице.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичное доброе среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>)",
+  "names": "Гаруда",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

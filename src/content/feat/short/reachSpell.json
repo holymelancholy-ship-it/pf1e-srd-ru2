@@ -1,0 +1,20 @@
+{
+  "id": 345,
+  "name": "Дальнее Заклинание",
+  "alias": "reachSpell",
+  "requirements": "-",
+  "description": "Увеличить дальность заклинания до более высокой категории дальности",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

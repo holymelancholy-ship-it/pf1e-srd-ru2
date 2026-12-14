@@ -1,0 +1,34 @@
+{
+  "alias": "shuriken5",
+  "name": "Сюрикен (5)",
+  "engName": "Shuriken (5)",
+  "type": "К",
+  "cost": 1,
+  "damageS": "1",
+  "damageM": "1d2",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 0.5,
+  "special": "монашеское",
+  "description": "Небольшое метательное оружие, представляющее собой металлическую звездочку с заостренными лучами. Сюрикен нельзя использовать в ближнем бою. Несмотря на то, что сюрикены являются метательным оружием, каждый сюрикен считается боеприпасом с точки зрения подготовки к бою, создания искусно сделанных и иных специальных разновидностей сюрикенов и вероятности утери при промахе и попадании в цель.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

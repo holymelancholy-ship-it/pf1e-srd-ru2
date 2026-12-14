@@ -1,0 +1,40 @@
+{
+  "id": 508,
+  "alias": "xorn",
+  "name": "Зорн",
+  "engName": "Xorn",
+  "cr": 6,
+  "description": "Это приземистое существо симметрично. Оно треного, трёхруко и трёхглазо, а пасть у него лишь одна, зато огромная.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное среднее потустороннее существо (земляной, экстрапланарный).",
+  "names": "Зорн",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    509,
+    510
+  ]
+}

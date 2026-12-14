@@ -1,0 +1,32 @@
+{
+  "id": 1749,
+  "alias": "neverfar",
+  "name": "Неверфар",
+  "engName": "Neverfar",
+  "cr": null,
+  "description": null,
+  "exp": null,
+  "fullCreatureType": "Мужчина огнешкурый <a href=\"/bestiary/beast/cougar\" class=\"link\">кугуар</a>, верный зверь. Нейтральнее среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Неверфар",
+  "isUnique": true,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

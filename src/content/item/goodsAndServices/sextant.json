@@ -1,0 +1,28 @@
+{
+  "alias": "sextant",
+  "name": "Секстант",
+  "engName": "Sextant",
+  "equipmentSubType": null,
+  "cost": 500,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 2,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Секстант используется для определения вашей широты. Секстант дает бонус +4 (ситуативный) на проверки <a href=\"/skill/survival\" class=\"link\">Выживания</a>, сделанные для навигации на поверхности земли.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

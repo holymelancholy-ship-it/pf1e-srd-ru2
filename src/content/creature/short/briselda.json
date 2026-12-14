@@ -1,0 +1,32 @@
+{
+  "id": 999,
+  "alias": "briselda",
+  "name": "Бризельда",
+  "engName": "Briselda",
+  "cr": 6,
+  "description": "",
+  "exp": 2400,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/beast/annisHag\" class=\"link\">черная карга</a>. Хаотичное злое крупное гуманоидное чудовище.",
+  "names": "Бризельда",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 582,
+  "alias": "owlbear",
+  "name": "Медвесыч",
+  "engName": "Owlbear",
+  "cr": 4,
+  "description": "Покрытый смесью перьев и меха полумедведь-полусова явно зол: он угрожающе поднимает огромные медвежьи лапы.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный крупный волшебный зверь.",
+  "names": "Медвесыч",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

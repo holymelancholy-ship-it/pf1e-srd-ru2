@@ -1,0 +1,24 @@
+{
+  "alias": "aSureThing",
+  "name": "Наверняка",
+  "engName": "A Sure Thing",
+  "benefit": "Раз в день вы получаете бонус (штрих) +2 на одну атаку против злого существа. Если существо оказалось не злым, то эта способность потрачена впустую.",
+  "prerequisites": "",
+  "type": {
+    "name": "Серебряный поход",
+    "alias": "silverCrusade",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

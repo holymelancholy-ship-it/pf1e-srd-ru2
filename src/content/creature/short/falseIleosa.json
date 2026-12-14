@@ -1,0 +1,32 @@
+{
+  "id": 2764,
+  "alias": "falseIleosa",
+  "name": "Ложная Илеоса",
+  "engName": "False Ileosa",
+  "cr": 9,
+  "description": "Женщина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/spell/simulacrum\" class=\"link\">симулякр</a>, <a href=\"/npc/aristocrat\" class=\"link\">аристократ</a> 1 / <a href=\"/class/bard\" class=\"link\">бард</a> 9.",
+  "exp": 6400,
+  "fullCreatureType": "Принципиальный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Ложная Илеоса",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

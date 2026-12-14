@@ -1,0 +1,78 @@
+{
+  "alias": "arrowOfLaw",
+  "name": "Стрела Закона",
+  "engName": "Arrow Of Law",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ (святой символ)",
+  "description": "Вы стреляете мерцающей стрелой чистого порядка из вашего священного символа в любую цель в радиусе действия в качестве атаки дальнего касания. Хаос, пораженный Стрелой Закона, получает <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> пунктов урона за два уровня заклинателя (максимум <a href=\"/dice?notation=5d8&roll\" class=\"link\">5d8</a>). Хаотическое Потустороннее Существо вместо этого получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона за уровень заклинателя (максимум <a href=\"/dice?notation=10d6&roll\" class=\"link\">10d6</a>) и ступор на 1 раунд. Успешное испытание Воли уменьшает урон наполовину и сводит на нет эффект ошеломления.\nЭто заклинание наносит только половину урона существам, которые не являются ни хаотическими, ни принципиальными, и не имеет эффекта ступора. Стрела не влияет на принципиальных существ.",
+  "shortDescription": "Повреждение и возможно ступор хаотических существ.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "стреловидный снаряд принципиальной энергии",
+  "duration": "мгновенное (1 раунд); см. текст",
+  "savingThrow": "Воля частично (см. текст);",
+  "spellResistance": 1,
+  "subSchool": "принципиальность",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

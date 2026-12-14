@@ -1,0 +1,92 @@
+{
+  "alias": "infuseSelf",
+  "name": "Подстроить себя",
+  "engName": "Infuse self",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (часть существа, форму которого вы планируете принять)",
+  "description": "Когда вы произносите это заклинание, вы принимаете форму местного потустороннего существа из следующего списка: <a href=\"/race/aasimar\" class=\"link\">аасимар</a>, <a href=\"/race/aphorite\" class=\"link\">афорит</a>, <a href=\"/race/duskwalker\" class=\"link\">сумеречный странник</a>, <a href=\"/race/fetchling\" class=\"link\">фетчлинг</a>, <a href=\"/race/ganzi\" class=\"link\">ганзи</a>, <a href=\"/race/ifrit\" class=\"link\">африт</a>, <a href=\"/race/oread\" class=\"link\">ореад</a>, <a href=\"/race/shabti\" class=\"link\">шабти</a>, <a href=\"/race/suli\" class=\"link\">сули</a>, <a href=\"/race/sylph\" class=\"link\">сильф</a>, <a href=\"/race/tiefling\" class=\"link\">тифлинг</a> или <a href=\"/race/undine\" class=\"link\">ундина</a>. Вы получаете бонус размера +2 к одному показателю физических способностей по вашему выбору. Если народ имеет сопротивление одному или нескольким типам энергии, вы получаете устойчивость 5 к одному из этих типов по вашему выбору. Если народ получает бонус народа к испытаниям или навыкам, вы получаете эти бонусы. Если у народа есть ночное зрение или <a href=\"/bestiary/appendix/universalMonsterRules?scroll=lowLightVision\" class=\"link\">сумеречное зрение</a>, вы получаете эти способности.",
+  "shortDescription": "Туман закрывает обзор другим и расширяет дальность действия ваших заклинаний.",
+  "shortDescriptionComponents": null,
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/УЗ (П)",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": "полиморфизм",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "planarAdventures",
+    "name": "Planar Adventures",
+    "order": 100,
+    "abbreviation": "PA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

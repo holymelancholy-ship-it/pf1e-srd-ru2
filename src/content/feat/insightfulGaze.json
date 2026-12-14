@@ -1,0 +1,32 @@
+{
+  "alias": "insightfulGaze",
+  "name": "Проницательный Взгляд",
+  "engName": "Insightful Gaze",
+  "description": "Когда используете <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a>, бросьте дважды и возьмите лучший результат",
+  "requirements": "Классовая черта Непреклонный Взор, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 5 рангов",
+  "fullDescription": "В ваших личных взаимодействиях вы замечаете то, чего не делают другие. Сложно проскользнуть мимо тебя.",
+  "prerequisites": "Классовая черта Непреклонный Взор, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 5 рангов.",
+  "benefit": "Всякий раз, когда вы делаете проверку <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>, чтобы противостоять чьей-либо проверке <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, вы можете бросить два кубика и получить более высокий результат.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1077,
+  "alias": "giantFly",
+  "name": "Гигантская муха",
+  "engName": "Giant fly",
+  "cr": 1,
+  "description": "У этой огромной мухи, ощетинившейся грубыми волосками, подергиваются лапы перед тем, как она взлетает на жужжащих крыльях.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный средний вредитель.",
+  "names": "Гигантская муха",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

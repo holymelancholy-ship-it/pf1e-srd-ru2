@@ -1,0 +1,20 @@
+{
+  "id": 389,
+  "name": "Дополнительные Эволюция",
+  "alias": "extraEvolution",
+  "requirements": "Классовая черта <a href=\"/bestiary/eidolon\" class=\"link\">Эйдолон</a>",
+  "description": "<a href=\"/bestiary/eidolon\" class=\"link\">Эйдолон</a> добавляет 1 очко к пулу эволюций",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 497,
+  "name": "Эрмейская кровь",
+  "alias": "hermeanBlood",
+  "requirements": "можно взять только на 1 уровне.",
+  "description": "2 выбранных навыка становятся классовыми для вас",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

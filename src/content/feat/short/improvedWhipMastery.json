@@ -1,0 +1,20 @@
+{
+  "id": 584,
+  "name": "Мастер Кнута+",
+  "alias": "improvedWhipMastery",
+  "requirements": "<a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> (кнут), <a href=\"/feat/whipMastery\" class=\"link\">Мастер Кнута</a>, БМА +5.",
+  "description": "Угрожайте кнутом и хватайте маленькие предметы",
+  "parentFeatId": 583,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

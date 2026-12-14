@@ -1,0 +1,31 @@
+{
+  "alias": "sassoneLeafResidue",
+  "name": "Вытяжка листьев сассона",
+  "engName": "Sassone leaf residue",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 16",
+  "onset": "1 минута",
+  "frequency": "1/минута на 6 минут",
+  "effect": null,
+  "initialEffect": "2d12 урона ПЗ",
+  "secondaryEffect": "1 пункт урона <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>",
+  "cure": "1 испытание",
+  "cost": 300,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Контакт",
+      "alias": "contact"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

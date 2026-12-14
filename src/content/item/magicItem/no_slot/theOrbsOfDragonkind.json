@@ -1,0 +1,16 @@
+{
+  "alias": "theOrbsOfDragonkind",
+  "name": "Глаза дракона",
+  "engName": "The orbs of dragonkind",
+  "slot": null,
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

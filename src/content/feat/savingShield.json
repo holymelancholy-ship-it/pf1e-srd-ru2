@@ -1,0 +1,32 @@
+{
+  "alias": "savingShield",
+  "name": "Спасительный Щит",
+  "engName": "Saving shield",
+  "description": "Дайте бонус щита соседнему союзнику",
+  "requirements": "<a href=\"/feat/shieldProficiency\" class=\"link\">Обращение Со Щитом</a>",
+  "fullDescription": "Вы отклоняете атаки, которые могут означать смерть вашего союзника. ",
+  "prerequisites": "<a href=\"/feat/shieldProficiency\" class=\"link\">Обращение со щитом</a>. ",
+  "benefit": "Всякий раз, когда соседний союзник является целью атаки, вы можете в качестве прерывающего действия предоставить этому соседнему союзнику бонус +2 щита к КБ. Вы должны иметь легкий щит, тяжелый щит или башенный щит, чтобы использовать эту черту.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

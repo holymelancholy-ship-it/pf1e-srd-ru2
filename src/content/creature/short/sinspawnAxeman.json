@@ -1,0 +1,32 @@
+{
+  "id": 834,
+  "alias": "sinspawnAxeman",
+  "name": "Исчадие греха с топором",
+  "engName": "Sinspawn axeman",
+  "cr": 7,
+  "description": null,
+  "exp": 3200,
+  "fullCreatureType": "<a href=\"/bestiary/beast/sinspawn\" class=\"link\">Исчадие греха</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 5. Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Исчадие греха с топором",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

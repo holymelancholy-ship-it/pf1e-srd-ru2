@@ -1,0 +1,17 @@
+{
+  "alias": "unrighteous",
+  "name": "Нечестивый",
+  "engName": "Unrighteous",
+  "aura": "Среднее превращение",
+  "cl": 10,
+  "bonusPrice": null,
+  "moneyPrice": 27000,
+  "description": "Эта броня часто разукрашена нечестивыми символами. Один раз в день владелец может вызывать эффект в соответствии с заклинанием <a href=\"/spell/righteousMight\" class=\"link\">Праведная Мощь</a>, продолжительностью 10 раундов. Нечестивая броня всегда направлена на зло (негативную энергию), для эффектов <a href=\"/spell/righteousMight\" class=\"link\">Праведная Мощь</a>. Нечестивая броня дарует один постоянный отрицательный уровень любому доброму существу, пытающемуся носить его. Отрицательный уровень сохраняется до тех пор, пока надета броня, и исчезает при его снятии. Этот отрицательный уровень не может быть преодолен никаким способом (в том числе заклинаниями <a href=\"/spell/restoration\" class=\"link\">восстановление</a>), пока надета броня.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/righteousMight\" class=\"link\">Праведная Мощь</a>",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

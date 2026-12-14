@@ -1,0 +1,113 @@
+{
+  "alias": "ablativeBarrier",
+  "name": "Абляционный Барьер",
+  "engName": "Ablative Barrier",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (кусок металла, вырезанный из щита)",
+  "description": "Невидимые слои чистой силы окружают и защищают цель, давая ей цели +2 бонус брони к КБ. Кроме того, первые 5 пунктов смертельного урона, получаемые целью от каждой атаки, преобразуются в несмертельный урон. Против атак, которые уже наносят несмертельный урон, цель получает СУ 5/-. Как только это заклинание преобразует 5 пунктов смертельного урона в несмертельный за уровень заклинателя (максимум 50), заклинание заканчивается.",
+  "shortDescription": "Окружает цель слоями силы.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/1 УЗ или пока не сработает",
+  "savingThrow": "Воля отменяет (безвредно)",
+  "spellResistance": 0,
+  "subSchool": "созидание,сила",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

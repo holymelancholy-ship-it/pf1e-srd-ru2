@@ -1,0 +1,19 @@
+{
+  "alias": "crownOfBlindness",
+  "name": "Корона Слепоты",
+  "engName": "Crown of Blindness",
+  "slot": {
+    "name": "Лоб",
+    "alias": "headband"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

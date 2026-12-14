@@ -1,0 +1,32 @@
+{
+  "alias": "channeledRevival",
+  "name": "Божественное Возрождение",
+  "engName": "Channeled Revival",
+  "description": "Можете расходовать божественную силу, чтобы использовать <a href=\"/spell/breathOfLife\" class=\"link\">дыхание жизни</a>",
+  "requirements": "божественная сила <a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a> (проведение позитивной энергии).",
+  "fullDescription": "Вы можете потратить большую часть своей божественной силы, чтобы обратить вспять смерть.",
+  "prerequisites": "божественная сила <a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a> (проведение позитивной энергии).",
+  "benefit": "Как действие полного хода, которое провоцирует внеочередные атаки, вы можете потратить три использования классовой черты божественная сила, чтобы восстановить мертвое существо к жизни, как если бы вы разыграли заклинание <a href=\"/spell/breathOfLife\" class=\"link\">дыхание жизни</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

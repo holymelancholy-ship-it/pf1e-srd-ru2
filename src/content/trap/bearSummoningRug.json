@@ -1,0 +1,19 @@
+{
+  "alias": "bearSummoningRug",
+  "name": "Ковёр призыва медведя",
+  "engName": "Bear summoning rug",
+  "cr": 5,
+  "type": "магическая",
+  "dcPerception": 29,
+  "dcDisableDevice": 29,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "нет",
+  "effect": "эффект заклинания (<a href=\"/spell/summonMonsterV\" class=\"link\">призыв чудовища V</a> (<a href=\"/bestiary/beast/grizzlyBear\" class=\"link\">медведь гризли</a> (бестия)‚ УЗ 9).",
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

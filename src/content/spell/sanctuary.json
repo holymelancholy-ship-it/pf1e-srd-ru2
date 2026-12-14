@@ -1,0 +1,82 @@
+{
+  "alias": "sanctuary",
+  "name": "Убежище",
+  "engName": "Sanctuary",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Любой противник, пытающийся напасть (в том числе при помощи заклинаний) на защищенное существо, должен пройти испытание Воли. При успехе убежище на него не действует; при провале он теряет текущее действие и не может далее нападать на это существо до конца действия заклинания. На тех, кто не нападает, убежище не влияет. Существо также не получает никакой защиты от заклинаний, действующих на область. Если оно само на кого-либо нападает, заклинание рассеивается, однако любые иные действия из убежища вполне допустимы.",
+  "shortDescription": "Не позволяет нападать ни вам, ни кому-то другому на вас.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,26 @@
+{
+  "alias": "dishearteningDisplay",
+  "name": "Обескураживающая демонстрация",
+  "engName": "Disheartening Display",
+  "description": "Используйте <a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрацию силы</a>, чтобы усилить эффект страха.",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация силы</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a>, БМА +6, владение выбранным оружием",
+  "fullDescription": "Ваша демонстрация мастерства еще больше деморализует других.",
+  "prerequisites": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация силы</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a>, БМА +6, владение выбранным оружием",
+  "benefit": "Когда вы успешно используете <a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрацию силы</a> против <a href=\"/conditions?scroll=shaken\" class=\"link\">потрясенных</a>, <a href=\"/conditions?scroll=frightened\" class=\"link\">испуганных</a> или <a href=\"/conditions?scroll=panicked\" class=\"link\">паникующих</a> противников, их эффект страх увеличивается на одну ступень. <a href=\"/conditions?scroll=panicked\" class=\"link\">Паникующее</a> существо, деморализованное этой чертой, <a href=\"/conditions?scroll=cowering\" class=\"link\">цепенеет</a>. После воздействия этой черты существо не может быть затронуто ей снова (вами или кем-либо еще) в течение 24 часов.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 0,
+    "abbreviation": "ACG"
+  },
+  "helpers": null
+}

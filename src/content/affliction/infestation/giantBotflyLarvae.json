@@ -1,0 +1,31 @@
+{
+  "alias": "giantBotflyLarvae",
+  "name": "Личинки гигантского овода",
+  "engName": "Giant botfly larvae",
+  "typeDescription": null,
+  "save": "Стойкости СЛ 10",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "1 урон <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> на личинку",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": null,
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Заражение",
+    "alias": "infestation"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  }
+}

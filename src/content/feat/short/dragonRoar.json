@@ -1,0 +1,20 @@
+{
+  "id": 535,
+  "name": "Рев Дракона",
+  "alias": "dragonRoar",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/dragonStyle\" class=\"link\">Стиль Дракона</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 8 рангов.",
+  "description": "Получите +1 к использованию <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> в день, и вы сможете издать сокрушительный рев",
+  "parentFeatId": 534,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

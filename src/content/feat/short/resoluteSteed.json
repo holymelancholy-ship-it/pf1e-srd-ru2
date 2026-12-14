@@ -1,0 +1,20 @@
+{
+  "id": 831,
+  "name": "Решительный конь",
+  "alias": "resoluteSteed",
+  "requirements": "<a href=\"/skill/handleAnimal\" class=\"link\">Дрессировка</a> 5 рангов",
+  "description": "Ваш скакун получает бонус против страха.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Техника охотника на вампиров",
+      "alias": "vampireHunterTechnique"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

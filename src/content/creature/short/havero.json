@@ -1,0 +1,34 @@
+{
+  "id": 1738,
+  "alias": "havero",
+  "name": "Хаверо",
+  "engName": "Havero",
+  "cr": 24,
+  "description": "Это существо, представляющее собой огромную массу плоти и клубок невероятно длинных щупалец, поражает воображение своей необъятностью.",
+  "exp": 1228800,
+  "fullCreatureType": "Нейтральная злая колоссальная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>",
+  "names": "Хаверо",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": [
+    1739
+  ]
+}

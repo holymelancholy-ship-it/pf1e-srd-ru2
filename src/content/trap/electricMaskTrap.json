@@ -1,0 +1,19 @@
+{
+  "alias": "electricMaskTrap",
+  "name": "Электрическая Маска",
+  "engName": "Electric Mask Trap",
+  "cr": 3,
+  "type": "магическая",
+  "dcPerception": 26,
+  "dcDisableDevice": 26,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "нет",
+  "effect": "эффект заклинания (<a href=\"/spell/alarm\" class=\"link\">сигнал тревоги</a> (звук), <a href=\"/spell/shockingGrasp\" class=\"link\">шоковое прикосновение</a>, атака касанием в ближнем бою +8 (<a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> урона электричеством)).",
+  "book": {
+    "alias": "masksOfTheLivingGod",
+    "name": "Masks of the Living God",
+    "order": 30,
+    "abbreviation": "MLG"
+  }
+}

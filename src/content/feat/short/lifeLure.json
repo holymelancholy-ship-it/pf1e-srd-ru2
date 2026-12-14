@@ -1,0 +1,20 @@
+{
+  "id": 411,
+  "name": "Приманка Для Нежити",
+  "alias": "lifeLure",
+  "requirements": "Классовая черта Божественная Сила",
+  "description": "Направляйте положительную энергию, чтобы очаровывать нежить",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

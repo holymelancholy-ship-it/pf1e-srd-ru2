@@ -1,0 +1,20 @@
+{
+  "id": 718,
+  "name": "Сковывающий Бросок",
+  "alias": "bindingThrow",
+  "requirements": "<a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/kiThrow\" class=\"link\">Бросок Ци</a>.",
+  "description": "После успешного <a href=\"/feat/kiThrow\" class=\"link\">Броска Ци</a> вы можете попытаться схватиться противника",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

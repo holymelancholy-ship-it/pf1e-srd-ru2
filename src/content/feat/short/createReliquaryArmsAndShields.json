@@ -1,0 +1,20 @@
+{
+  "id": 370,
+  "name": "Создать Реликвии Оружия И Щита",
+  "alias": "createReliquaryArmsAndShields",
+  "requirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание Волшебного Оружия И Доспехов</a>, способность накладывать <a href=\"/spell/hallow\" class=\"link\">посвящение добру</a> или <a href=\"/spell/unhallow\" class=\"link\">посвящение злу</a>",
+  "description": "Сделайте свой щит или оружие священным символом",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

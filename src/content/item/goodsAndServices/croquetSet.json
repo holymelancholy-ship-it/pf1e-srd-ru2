@@ -1,0 +1,28 @@
+{
+  "alias": "croquetSet",
+  "name": "Набор Для Крокета",
+  "engName": "Croquet Set",
+  "equipmentSubType": null,
+  "cost": 0.5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 10,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "В этот набор входят четыре деревянных молотка, девять деревянных калиток (ворот) и четыре деревянных шара.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

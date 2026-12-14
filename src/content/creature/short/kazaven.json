@@ -1,0 +1,32 @@
+{
+  "id": 1025,
+  "alias": "kazaven",
+  "name": "Азавен",
+  "engName": "Kazaven",
+  "cr": 15,
+  "description": "",
+  "exp": 51200,
+  "fullCreatureType": "Мужчина, ацланти, <a href=\"/bestiary/beast/lich\" class=\"link\">лич-человек</a>, <a href=\"/class/wizard\" class=\"link\">волшебник</a> (<a href=\"/spell/school/necromancy\" class=\"link\">школа некромантии</a>) 14. Хаотичная злая средняя нежить (изменённый гуманоид, человек).",
+  "names": "Азавен",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

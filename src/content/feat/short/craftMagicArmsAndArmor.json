@@ -1,0 +1,20 @@
+{
+  "id": 161,
+  "name": "Создание волшебного оружия и доспехов",
+  "alias": "craftMagicArmsAndArmor",
+  "requirements": "УЗ 5",
+  "description": "Позволяет создавать волшебные доспехи, щиты и оружие",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

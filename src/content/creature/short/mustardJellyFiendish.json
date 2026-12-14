@@ -1,0 +1,32 @@
+{
+  "id": 1023,
+  "alias": "mustardJellyFiendish",
+  "name": "Горчичное желе-бестия",
+  "engName": "Mustard jelly fiendish",
+  "cr": 14,
+  "description": "",
+  "exp": 38400,
+  "fullCreatureType": "<a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">Бестия</a>, особое горчичное желе. Хаотичная злая крупная жижа (экстрапланарный).",
+  "names": "Горчичное желе-бестия",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

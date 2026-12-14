@@ -1,0 +1,34 @@
+{
+  "id": 637,
+  "alias": "octopus",
+  "name": "Осьминог",
+  "engName": "Octopus",
+  "cr": 1,
+  "description": "Из бочкообразного тела этого большеглазого существа растут восемь щупалец, каждое из которых покрыто множеством присосок.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное небольшое животное (подводный).",
+  "names": "Осьминог",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    638
+  ]
+}

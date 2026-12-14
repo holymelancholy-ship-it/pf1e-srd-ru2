@@ -1,0 +1,29 @@
+{
+  "alias": "dazzlingDisplay",
+  "name": "Демонстрация силы",
+  "engName": null,
+  "description": "Вы запугиваете всех противников в радиусе 30 футов от вас",
+  "requirements": "Уверенное владение оружием",
+  "fullDescription": "Вы умеете запугивать врагов, демонстрируя свой навык обращения с оружием.",
+  "prerequisites": "<a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a>, обращение с (выбранным) оружием.",
+  "benefit": "Держа в руках оружие, для которого у вас взята черта <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a>, вы можете в качестве действия полного хода продемонстрировать свое искусство. Совершите проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> для деморализации всех видящих вас противников в радиусе 30 футов от вас.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Уверенное владение оружием",
+    "alias": "weaponFocus"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

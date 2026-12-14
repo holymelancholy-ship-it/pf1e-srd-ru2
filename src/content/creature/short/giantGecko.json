@@ -1,0 +1,34 @@
+{
+  "id": 805,
+  "alias": "giantGecko",
+  "name": "Гигантский геккон",
+  "engName": "Giant gecko",
+  "cr": 1,
+  "description": "У этой огромной ящерицы с гладкой чешуёй большие выпученные глаза, позволяющие замечать добычу издалека, растопыренные, мягкие лапы и зубастая пасть.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Гигантский геккон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    916
+  ]
+}

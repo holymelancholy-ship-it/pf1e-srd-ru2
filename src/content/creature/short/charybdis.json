@@ -1,0 +1,37 @@
+{
+  "id": 1351,
+  "alias": "charybdis",
+  "name": "Харибда",
+  "engName": "Charybdis",
+  "cr": 13,
+  "description": "Огромное колючее чудовище с покрытой хитином спиной и толстыми складками жира на брюхе жадно поднимается из центра водоворота.",
+  "exp": 25600,
+  "fullCreatureType": "Хаотичная нейтральная гигантская <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Харибда",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

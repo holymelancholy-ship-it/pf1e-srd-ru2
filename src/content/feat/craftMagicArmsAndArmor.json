@@ -1,0 +1,26 @@
+{
+  "alias": "craftMagicArmsAndArmor",
+  "name": "Создание волшебного оружия и доспехов",
+  "engName": null,
+  "description": "Позволяет создавать волшебные доспехи, щиты и оружие",
+  "requirements": "УЗ 5",
+  "fullDescription": "Вы можете создавать волшебные <a href=\"/magicItems/armor\" class=\"link\">доспехи</a>, <a href=\"/magicItems/armor\" class=\"link\">щиты</a> и <a href=\"/magicItems/weapons\" class=\"link\">оружие</a>.",
+  "prerequisites": "УЗ 5.",
+  "benefit": "Вы можете делать волшебными <a href=\"/magicItems/armor\" class=\"link\">доспехи</a>, <a href=\"/magicItems/armor\" class=\"link\">щиты</a> и <a href=\"/magicItems/weapons\" class=\"link\">оружие</a>.\nЗачаровывание предмета занимает 1 день за каждые 1 000 зм цены его волшебных свойств, и для него требуются материалы, стоящие половину от этой цены. Подробности смотрите в <a href=\"/magicItems/magicItemCreation\" class=\"link\">правилах создания волшебных предметов</a>. Базовый предмет должен быть искусно сделанным; его стоимость не включается в указанную выше цену.\nВы можете также починить сломанное волшебное оружие, доспех или щит, если вы способны создать аналогичные. Починка требует вдвое меньше материалов и вдвое меньше времени, чем создание.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

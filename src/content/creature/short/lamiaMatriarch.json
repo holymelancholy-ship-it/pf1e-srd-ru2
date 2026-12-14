@@ -1,0 +1,44 @@
+{
+  "id": 867,
+  "alias": "lamiaMatriarch",
+  "name": "Ламия-матриарх",
+  "engName": "Lamia matriarch",
+  "cr": 8,
+  "description": "С виду это прекрасная человеческая женщина, но ниже пояса у неё тело огромной змеи.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичное злое крупное гуманоидное чудовище (перевёртыш).",
+  "names": "Ламия-матриарх",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    976,
+    977
+  ]
+}

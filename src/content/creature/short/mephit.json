@@ -1,0 +1,37 @@
+{
+  "id": 585,
+  "alias": "mephit",
+  "name": "Мефит",
+  "engName": "Mephit",
+  "cr": null,
+  "description": "У этого небольшого гуманоидного существа тонкие кожистые крылья, на голове - маленькие рожки, а лицо озарено хитрой ухмылкой.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Мефит",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    586,
+    587,
+    588,
+    589,
+    590,
+    591,
+    592,
+    593,
+    594,
+    595
+  ]
+}

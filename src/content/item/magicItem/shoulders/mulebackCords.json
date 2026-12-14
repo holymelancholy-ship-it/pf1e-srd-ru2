@@ -1,0 +1,19 @@
+{
+  "alias": "mulebackCords",
+  "name": "Шнур Тяжеловеса",
+  "engName": "Muleback cords",
+  "slot": {
+    "name": "Плечи",
+    "alias": "shoulders"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

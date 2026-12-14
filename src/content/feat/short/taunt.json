@@ -1,0 +1,20 @@
+{
+  "id": 323,
+  "name": "Шпилька",
+  "alias": "taunt",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, размер небольшой или меньше",
+  "description": "Деморализуйте противников <a href=\"/skill/bluff\" class=\"link\">Блефом</a> вместо <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

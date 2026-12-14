@@ -1,0 +1,20 @@
+{
+  "id": 416,
+  "name": "Пронзающее Заклинание",
+  "alias": "piercingSpell",
+  "requirements": "-",
+  "description": "Затронутое заклинание рассматривает существа с УкМ как имеющие УкМ на 5 меньше",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

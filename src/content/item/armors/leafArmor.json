@@ -1,0 +1,24 @@
+{
+  "alias": "leafArmor",
+  "name": "Лиственная броня",
+  "engName": "Leaf armor",
+  "armorBonus": 3,
+  "maxDexBonus": 5,
+  "armorCheckPenalty": 0,
+  "cost": 500,
+  "arcaneSpellFailureChance": 15,
+  "speed30": 30,
+  "speed20": 20,
+  "weight": 20,
+  "description": "<a href=\"/race/elf\" class=\"link\">Эльфы</a>-<a href=\"/class/druid\" class=\"link\">друиды</a> обрабатывают алхимическими составами особые листья и создают из них броню для своих воинов. Лиственная броня всегда искусно сделанная.",
+  "type": {
+    "name": "Легкая броня",
+    "alias": "lightArmor"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

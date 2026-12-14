@@ -1,0 +1,26 @@
+{
+  "alias": "kraggodanStance",
+  "name": "Стойка Крагодана",
+  "engName": "Kraggodan's Stance",
+  "description": "Увеличьте КБ тяжелой брони и щита на 1 пока вы стоите",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/feat/armorProficiencyHeavy\" class=\"link\">ношение тяжелой брони</a> и <a href=\"/feat/shieldProficiency\" class=\"link\">Обращение со щитом</a>",
+  "fullDescription": "Вы узнали один из секретов защитников Крагодана и можете сделать свою броню и щит непреодолимым барьером.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Выносливость</a> 13, <a href=\"/feat/armorProficiencyHeavy\" class=\"link\">ношение тяжелой брони</a> и <a href=\"/feat/shieldProficiency\" class=\"link\">Обращение со щитом</a>",
+  "benefit": "В качестве сопутствующего действия, когда вы носите тяжелую броню и используете тяжелый или башенный щит, вы увеличиваете бонус к КБ, получаемый от брони и щита, на 1 каждый, до тех пор, пока вы не переместитесь или вас не переместят из текущей клетки. Вы должны быть в контакте с твёрдой почвой, чтобы получить это преимущество. Таким образом вы никогда не сможете увеличить бонус брони или щита к КБ более чем на 1 каждый.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "elementalMasterHandbook",
+    "name": "Elemental Master's Handbook",
+    "order": 0,
+    "abbreviation": "EMH"
+  },
+  "helpers": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 768,
+  "name": "Дополнительное френическое усиление",
+  "alias": "extraAmplification",
+  "requirements": "Классова особенность Френическое усиление",
+  "description": "Получите одно дополнительное френическое усиление.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

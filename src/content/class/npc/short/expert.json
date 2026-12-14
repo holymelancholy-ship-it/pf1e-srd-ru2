@@ -1,0 +1,11 @@
+{
+  "alias": "expert",
+  "name": "Умелец",
+  "description": "",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

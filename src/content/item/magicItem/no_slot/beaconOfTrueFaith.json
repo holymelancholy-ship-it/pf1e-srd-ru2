@@ -1,0 +1,16 @@
+{
+  "alias": "beaconOfTrueFaith",
+  "name": "Маяк Истинной Веры",
+  "engName": "Beacon of True Faith",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

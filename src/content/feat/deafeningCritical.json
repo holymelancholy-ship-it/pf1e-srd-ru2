@@ -1,0 +1,33 @@
+{
+  "alias": "deafeningCritical",
+  "name": "Критическое оглушение",
+  "engName": null,
+  "description": "Ваши критические удары оглушают противников",
+  "requirements": "Критическая точность, БМА +13",
+  "fullDescription": "Ваши критические удары лишают противников слуха.",
+  "prerequisites": "<a href=\"/feat/criticalFocus\" class=\"link\">Критическая точность</a>, БМА +13.",
+  "benefit": "Когда вы наносите противнику критический удар, он глохнет навсегда. Успешное испытание Стойкости сокращает время глухоты до одного раунда. Сложность этого испытания равна 10 + ваш БМА. Эта черта не действует на глухих существ.\nОт глухоты помогают заклинания <a href=\"/spell/heal\" class=\"link\">излечение</a>, <a href=\"/spell/regenerate\" class=\"link\">регенерация</a>, <a href=\"/spell/removeBlindnessDeafness\" class=\"link\">снятие глухоты</a> и подобные им средства.",
+  "normal": "",
+  "special": "Вы можете применить к каждому критическому удару эффекты только одной критической черты, если у вас нет черты <a href=\"/feat/criticalMastery\" class=\"link\">Мастер критических ударов</a>.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "parent": {
+    "name": "Критическая точность",
+    "alias": "criticalFocus"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

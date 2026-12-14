@@ -1,0 +1,62 @@
+{
+  "alias": "restorationGreater",
+  "name": "Восстановление, высшее",
+  "engName": "Restoration, Greater",
+  "castingTime": "З раунда",
+  "components": "С, Ж, Р (алмазная пыль стоимостью 5 000 зм)",
+  "description": "Высшее восстановление снимает все постоянные и временные отрицательные уровни. Оно также рассеивает все эффекты, дающие штрафы к характеристикам, избавляет от всего временного урона, нанесенного характеристикам, и восстанавливает потерянные пункты характеристик. Оно также снимает утомление, бессилие и все формы безумия, замешательства и тому подобных психических нарушений.",
+  "shortDescription": "Восстанавливает все потери уровней и характеристик.",
+  "shortDescriptionComponents": "Р",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "исцеление",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 7
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 7
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

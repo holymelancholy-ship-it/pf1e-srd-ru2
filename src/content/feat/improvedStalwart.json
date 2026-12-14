@@ -1,0 +1,35 @@
+{
+  "alias": "improvedStalwart",
+  "name": "Непоколебимый+",
+  "engName": "Improved Stalwart",
+  "description": "СУ, полученное от черты <a href=\"/feat/stalwart\" class=\"link\">Непоколебимый</a>, удваивается",
+  "requirements": "<a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, <a href=\"/feat/stalwart\" class=\"link\">Непоколебимый</a>, БМА +11.",
+  "fullDescription": "Вы можете атаковать, одновременно нанося ответные удары по атакующим.",
+  "prerequisites": "<a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, <a href=\"/feat/stalwart\" class=\"link\">Непоколебимый</a>, БМА +11.",
+  "benefit": "Удвойте СУ, которую вы получаете от черты <a href=\"/feat/stalwart\" class=\"link\">Непоколебимый</a>, до максимума СУ 10/-.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Непоколебимый",
+    "alias": "stalwart"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

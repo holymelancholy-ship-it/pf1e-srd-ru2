@@ -1,0 +1,77 @@
+{
+  "alias": "moltenOrb",
+  "name": "Расплавленная сфера",
+  "engName": "Molten Orb",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы создаете раскаленный шар размером с кулак из расплавленного металла, который сразу же бросаете как жидкостное оружие. Прямое попадание наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов огненного урона. Каждое существо в пределах 5 футов от места попадания шара получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов огненного урона от всплеска (Реакция 1/2 урона). Каждое из этих существ получает дополнительно <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона от огня в свой ход в течение следующих <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> раундов, если оно не охлаждается (водой, снегом или любым эффектом, наносящим 5 или более пунктов урона от холода).",
+  "shortDescription": "Жидкостное оружие из расплавленного металла наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона огнем плюс постоянный урон.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "дальняя атака",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "земля,огонь",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

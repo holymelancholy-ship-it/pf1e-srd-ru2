@@ -1,0 +1,20 @@
+{
+  "id": 69,
+  "name": "Захват+",
+  "alias": "improvedGrapple",
+  "requirements": "Мастер кулачного боя, Лвк 13",
+  "description": "+2 к попыткам захвата, не провоцирует внеочередную атаку",
+  "parentFeatId": 68,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

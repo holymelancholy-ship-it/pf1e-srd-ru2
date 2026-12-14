@@ -1,0 +1,32 @@
+{
+  "id": 859,
+  "alias": "giantVulture",
+  "name": "Гигантский гриф",
+  "engName": "Giant vulture",
+  "cr": 4,
+  "description": "В облике этого огромного падальщика куда больше привлекает внимание лысая голова и изогнутый клюв, нежели гигантский размах крыльев.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Гигантский гриф",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

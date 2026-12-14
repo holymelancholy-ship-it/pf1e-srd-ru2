@@ -1,0 +1,19 @@
+{
+  "alias": "lightningBoltGallery",
+  "name": "Зал молний",
+  "engName": "Lightning bolt gallery",
+  "cr": 17,
+  "type": "магическая",
+  "dcPerception": 29,
+  "dcDisableDevice": 29,
+  "trigger": "приближение (<a href=\"/spell/alarm\" class=\"link\">сигнал тревоги</a>)",
+  "duration": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов",
+  "reset": "нет",
+  "effect": "аналогично заклинанию повышенный <a href=\"/spell/lightningBolt\" class=\"link\">удар молнии</a>, <a href=\"/dice?notation=8d6&roll\" class=\"link\">8d6</a> урона от электричества, испытание Реакции (СЛ 16) 1/2 урона; несколько целей (все в помещении 60х60 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

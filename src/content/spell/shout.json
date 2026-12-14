@@ -1,0 +1,108 @@
+{
+  "alias": "shout",
+  "name": "Вопль",
+  "engName": "Shout",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы издаете истошный вопль, от которого существа глохнут, а предметы повреждаются. Существа в области действия глохнут на 2d6 раундов и получают 5d6 урона звуком. Успешно пройденное испытание отменяет глухоту и снижает урон вдвое. Любые незащищенные хрупкие предметы или кристаллические существа в области действия получают 1d6 урона звуком за единицу УЗ (максимум 15d6). Такие существа имеют право попытаться пройти испытание Стойкости, чтобы уменьшить урон вдвое, а если хрупкий предмет находится у существа, то оно может отменить урон, наносимый этому предмету, успешно пройдя испытание Реакции. Вопль не действует в зоне действия заклятия тишина.",
+  "shortDescription": "Оглушает всех в конусе и наносит 5d6 урона звуком.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов",
+  "target": null,
+  "area": "взрыв в форме конуса",
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости ослабляет или Реакции отменяет (предмет); см. текст",
+  "spellResistance": 1,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воздуха",
+      "alias": "air",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

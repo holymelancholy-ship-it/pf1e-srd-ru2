@@ -1,0 +1,32 @@
+{
+  "id": 1061,
+  "alias": "churgriOfVapula",
+  "name": "Чургри, жрица Вапулы",
+  "engName": "Churgri of Vapula",
+  "cr": 2,
+  "description": "",
+  "exp": 600,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/beast/kobold\" class=\"link\">кобольд</a>, <a href=\"/class/cleric\" class=\"link\">жрица</a> Вапулы 3. Принципиальный злой небольшой гуманоид (рептилоид).",
+  "names": "Чургри, жрица Вапулы",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

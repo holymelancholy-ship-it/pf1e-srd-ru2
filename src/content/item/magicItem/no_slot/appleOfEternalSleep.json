@@ -1,0 +1,16 @@
+{
+  "alias": "appleOfEternalSleep",
+  "name": "Яблоко Вечного Сна",
+  "engName": "Apple of eternal sleep",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

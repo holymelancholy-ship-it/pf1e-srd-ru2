@@ -1,0 +1,20 @@
+{
+  "id": 493,
+  "name": "Фейский подменыш",
+  "alias": "feyFoundling",
+  "requirements": "эту черту можно выбрать только на 1 уровне.",
+  "description": "Магическое лечение работает на вас лучше",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "alias": "beneficentTouch",
+  "name": "Благотворное касание",
+  "engName": "Beneficent Touch",
+  "benefit": "Раз в день при лечении (восстановлении урона по ПЗ) заклинанием или классовой способностью перебросьте все кубики с выпавшим значением 1. Вы должны принять новые результаты, даже если они тоже 1.",
+  "prerequisites": "",
+  "type": {
+    "name": "Серебряный поход",
+    "alias": "silverCrusade",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

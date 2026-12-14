@@ -1,0 +1,58 @@
+{
+  "alias": "oathOfPeace",
+  "name": "Обет Мира",
+  "engName": "Oath of Peace",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Умоляя ваше божество о помощи, вы даете временную клятву мира, давая вам превосходную защиту, но означает, что вы не можете атаковать в течение всей клятвы. Пока вы подвержены этому заклинанию, вы получаете +5 сакральный бонус к КБ и испытаниям, а также СУ 10/зло. Если вы совершаете прямую или косвенную атаку или демонстрируете какую-либо враждебность по отношению к какому-либо существу, заклинание немедленно заканчивается.",
+  "shortDescription": "Дает +5 КБ и СУ 10/зло, не может атаковать.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

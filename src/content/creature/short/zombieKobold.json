@@ -1,0 +1,32 @@
+{
+  "id": 882,
+  "alias": "zombieKobold",
+  "name": "Кобольд-зомби",
+  "engName": "Zombie kobold",
+  "cr": 0.5,
+  "description": "",
+  "exp": 200,
+  "fullCreatureType": "Нейтральная злая небольшая нежить.",
+  "names": "Кобольд-зомби",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "hollowLastHope",
+    "name": "Hollow's Last Hope",
+    "order": 30,
+    "abbreviation": "HLH"
+  },
+  "childs": null
+}

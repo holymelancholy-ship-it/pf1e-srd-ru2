@@ -1,0 +1,34 @@
+{
+  "alias": "lasso",
+  "name": "Лассо",
+  "engName": "Lasso",
+  "type": null,
+  "cost": 0.1,
+  "damageS": "",
+  "damageM": "",
+  "criticalRoll": "",
+  "criticalDamage": "",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 5,
+  "special": "см. текст",
+  "description": "Это метательное оружие представляет собой отрезок веревки с простым открытым узлом на одном конце, который позволяет вам запутывать врага, как если бы вы использовали сеть. Сложность произношения заклинания 10 + уровень разыгрываемого заклинания. Действием полного хода можно высвободится проверкой 15 Изворотливости. У лассо 2 очка жизни и КБ 10. Для его преодоления требуется проверка Силы СЛ 23. При удачном броске атаки лассо затягивается; чтобы использовать его снова, вы должны провести основное действие, сдвинув узел, чтобы увеличить петлю.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

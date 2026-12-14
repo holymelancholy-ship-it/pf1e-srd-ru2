@@ -1,0 +1,17 @@
+{
+  "alias": "vicious",
+  "name": "Свирепое",
+  "engName": "Vicious",
+  "aura": "Средняя некромантия",
+  "cl": 9,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Когда <dfn>свирепое</dfn> оружие попадает по противнику, оно искрится энергией, опасной и для противника, и для своего владельца. Эта энергия наносит дополнительные <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона противнику и <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона владельцу. <dfn>Свиреным</dfn> бывает только оружие ближнего боя.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/enervation\" class=\"link\">истощение</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

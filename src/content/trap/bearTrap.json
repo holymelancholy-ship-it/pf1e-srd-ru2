@@ -1,0 +1,19 @@
+{
+  "alias": "bearTrap",
+  "name": "Медвежья Ловушка",
+  "engName": "Bear trap",
+  "cr": 1,
+  "type": "механическая",
+  "dcPerception": 15,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "Ближняя атака +10, урон <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>+3, острые челюсти с помощью пружины ударяют по лодыжке существа и уменьшают базовую скорость существа вдвое (или держат существо неподвижным, если ловушка прикреплена к твердому объекту); существо может сбежать с помощью проверки СЛ 20 <a href=\"/skill/disableDevice\" class=\"link\">Механика</a>, проверки СЛ 22 <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливость</a> или СЛ 26 проверку <a href=\"/ability/strength\" class=\"link\">Силы</a>.",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2344,
+  "alias": "girtablilu",
+  "name": "Гиртаблилу",
+  "engName": "Girtablilu",
+  "cr": 8,
+  "description": "Из передней части этого чудовищно огромного скорпиона торчит тело вооружённой копьём женщины.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>.",
+  "names": "Гиртаблилу",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

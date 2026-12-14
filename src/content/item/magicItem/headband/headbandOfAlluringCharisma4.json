@@ -1,0 +1,19 @@
+{
+  "alias": "headbandOfAlluringCharisma4",
+  "name": "Тиара непревзойденной харизмы +4",
+  "engName": "Headband of alluring charisma +4",
+  "slot": {
+    "name": "Лоб",
+    "alias": "headband"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

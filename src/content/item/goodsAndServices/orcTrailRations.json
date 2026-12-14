@@ -1,0 +1,28 @@
+{
+  "alias": "orcTrailRations",
+  "name": "Орочий Сухой Паек",
+  "engName": "Orc Trail Rations",
+  "equipmentSubType": null,
+  "cost": 1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": "*",
+  "craftDc": null,
+  "description": "Типичный рацион орка состоит из холодного черного хлеба, тонких колбасок, твердых, как кожа, которые нужно медленно пережевывать, чтобы смягчить их, сушеного мяса неизвестного происхождения и острого перца. Если вы <a href=\"/race/orc\" class=\"link\">орк</a> или <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>, которые притаются только этими сухими пайками в течение как минимум 1 недели, вы добавляете +2 к СЛ попыток противостоять любым проверкам <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, которые вы делаете. Этот бонус действует до тех пор, пока вы не съедите что-нибудь, кроме сухого пайка, или не проведете целый день, не съев дневную порцию.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

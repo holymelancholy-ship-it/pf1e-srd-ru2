@@ -1,0 +1,20 @@
+{
+  "id": 427,
+  "name": "Сияющая Атака С Разбега",
+  "alias": "radiantCharge",
+  "requirements": "Классовая черта Возложение Рук",
+  "description": "Используйте возложение рук, чтобы нанести дополнительный урон, минуя сопротивления и иммунитет злых существ.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

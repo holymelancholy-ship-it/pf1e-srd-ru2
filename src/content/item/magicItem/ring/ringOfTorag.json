@@ -1,0 +1,19 @@
+{
+  "alias": "ringOfTorag",
+  "name": "Кольцо Торага",
+  "engName": "Ring of Torag",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "hollowLastHope",
+    "name": "Hollow's Last Hope",
+    "order": 30,
+    "abbreviation": "HLH"
+  }
+}

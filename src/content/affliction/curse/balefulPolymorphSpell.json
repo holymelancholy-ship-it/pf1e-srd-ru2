@@ -1,0 +1,31 @@
+{
+  "alias": "balefulPolymorphSpell",
+  "name": "Заклинание губительный полиморф",
+  "engName": "Baleful polymorph spell ",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 17 отменяет, испытание Воли со СЛ 17 ослабляет",
+  "onset": null,
+  "frequency": null,
+  "effect": "жертва превращается в ящерицу, см. описание заклинания <a href=\"/spell/balefulPolymorph\" class=\"link\">губительный полиморф</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": null,
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Проклятие",
+    "alias": "curse"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Заклинание",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

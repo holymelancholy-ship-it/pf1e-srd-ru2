@@ -1,0 +1,37 @@
+{
+  "id": 1831,
+  "alias": "sprite",
+  "name": "Спрайт",
+  "engName": "Sprite",
+  "cr": 0.333,
+  "description": "Это гибкое миниатюрное существо выглядит как гуманоид с тонкими крыльями мотылька и длинными тонкими ушами.",
+  "exp": 135,
+  "fullCreatureType": "Хаотичная нейтральная миниатюрная <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>",
+  "names": "Спрайт",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

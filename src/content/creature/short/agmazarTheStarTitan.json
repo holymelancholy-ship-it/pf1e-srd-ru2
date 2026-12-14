@@ -1,0 +1,32 @@
+{
+  "id": 1751,
+  "alias": "agmazarTheStarTitan",
+  "name": "Агмазар, Звёздный титан",
+  "engName": "Agmazar the Star Titan",
+  "cr": 26,
+  "description": "Каменные сегменты покрывают этого возвышающегося колосса, как пластины брони. Хотя он выглядит безжизненным, четыре его руки двигаются с гибкой грацией.",
+  "exp": 2457600,
+  "fullCreatureType": "Нейтральная злая колоссальная <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=cold\" class=\"link\">холодный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=kaiju\" class=\"link\">кайдзю</a>)",
+  "names": "Агмазар, Звёздный титан",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "mythicRealms",
+    "name": "Mythic Realms",
+    "order": 1000,
+    "abbreviation": "MR"
+  },
+  "childs": null
+}

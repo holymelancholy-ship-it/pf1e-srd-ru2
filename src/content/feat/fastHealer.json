@@ -1,0 +1,32 @@
+{
+  "alias": "fastHealer",
+  "name": "Быстрый Целитель",
+  "engName": "Fast healer",
+  "description": "Восстанавливает дополнительные очки жизни при исцелении",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>",
+  "fullDescription": "Вы получаете большую пользу от своего исцеления, будь то от заклинаний или естественного исцеления.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/feat/diehard\" class=\"link\">Крепкий орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>.",
+  "benefit": "Когда вы восстанавливаете очки жизни, отдыхая или используя магическое лечение, вы восстанавливаете дополнительные очки жизни, равные половине вашего модификатора <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> (минимум +1).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "alias": "greaterBullRush",
+  "name": "Таран++",
+  "engName": null,
+  "description": "Враги, которых вы тараните, провоцируют внеочередные атаки",
+  "requirements": "Таран+, БМА +6",
+  "fullDescription": "Когда вы тараните противника, он открывается для внеочередных атак.",
+  "prerequisites": "<a href=\"/feat/improvedBullRush\" class=\"link\">Таран+</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный удар</a>, БМА +6, <a href=\"/ability/strength\" class=\"link\">Сил</a> 13.",
+  "benefit": "Вы получаете +2 к проверкам маневра тарана. Этот бонус складывается с полученным от черты <a href=\"/feat/improvedBullRush\" class=\"link\">Таран+</a>. Когда протараненный противник отлетает, его передвижение открывает его для внеочередных атак ваших союзников (но не ваших атак).",
+  "normal": "Существа, отлетевшие при таране, не провоцируют внеочередных атак.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Таран+",
+    "alias": "improvedBullRush"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

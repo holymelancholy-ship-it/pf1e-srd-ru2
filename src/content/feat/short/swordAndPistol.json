@@ -1,0 +1,20 @@
+{
+  "id": 587,
+  "name": "Меч И Пистолет",
+  "alias": "swordAndPistol",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый Выстрел</a>, <a href=\"/feat/snapShot\" class=\"link\">Выстрела Навскидку</a>, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>, БМА +6.",
+  "description": "Дальние атаки не провоцируют внеочередные атаки",
+  "parentFeatId": 586,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

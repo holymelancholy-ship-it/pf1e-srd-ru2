@@ -1,0 +1,32 @@
+{
+  "alias": "pointBlankMaster",
+  "name": "Мастер стрельбы в упор",
+  "engName": "Point blank master",
+  "description": "Не провоцируйте внеочередные атаки, стреляя из одного оружия дальнего боя",
+  "requirements": "<a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное Оружие</a> (дальнее)",
+  "fullDescription": "Вы искусны в стрельбе из оружия дальнего боя в ближнем бою.",
+  "prerequisites": "<a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное оружие</a> дальнего боя.",
+  "benefit": "Выберите один тип оружия дальнего боя. Вы не провоцируете внеочередные атаки при стрельбе из выбранного оружия, когда вам угрожают.",
+  "normal": "Использование оружия дальнего боя под угрозой провоцирует внеочередной атаки.",
+  "special": "Начиная с 6-го уровня, <a href=\"/class/ranger\" class=\"link\">следопыт</a> с боевым стилем стрельбы из лука может выбрать <a href=\"/feat/pointBlankMaster\" class=\"link\">Мастер Стрельбы В Упор</a> в качестве черты боевого стиля, но он должен иметь <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение оружием</a> вместо <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное Оружие</a> в выбранном оружии.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

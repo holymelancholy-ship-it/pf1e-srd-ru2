@@ -1,0 +1,32 @@
+{
+  "alias": "nightmareFist",
+  "name": "Кошмарный Кулак",
+  "engName": "Nightmare Fist",
+  "description": "Сражаясь в магической тьме, вы наносите +2 урона",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 1 ранга, умение создавать магическую тьму.",
+  "fullDescription": "Вы еще более смертельны в магической тьме.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 1 ранга, умение создавать магическую тьму.",
+  "benefit": "Во время сражения в области магической тьмы вы получаете бонус +2 к броскам урона безоружных ударов или бонус +4 против противников, которые потрясены, испуганы или паникуют. Вы также получаете +2 бонус боевого духа на проверки <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

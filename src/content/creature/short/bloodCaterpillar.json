@@ -1,0 +1,32 @@
+{
+  "id": 1913,
+  "alias": "bloodCaterpillar",
+  "name": "Кровавая гусеница",
+  "engName": "Blood Caterpillar",
+  "cr": 4,
+  "description": "Эта огромная гусеница покрыта сотнями острых ядовитых щетинок.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>",
+  "names": "Кровавая гусеница",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

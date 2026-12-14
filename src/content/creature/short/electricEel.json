@@ -1,0 +1,32 @@
+{
+  "id": 732,
+  "alias": "electricEel",
+  "name": "Электрический угорь",
+  "engName": "Electric eel",
+  "cr": 2,
+  "description": "Эта шестифутовая похожая на змею рыба медленно плавает, периодически издавая телом странные трескучие щелчки.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное небольшое животное.",
+  "names": "Электрический угорь",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

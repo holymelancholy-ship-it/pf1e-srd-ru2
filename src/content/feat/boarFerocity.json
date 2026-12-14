@@ -1,0 +1,35 @@
+{
+  "alias": "boarFerocity",
+  "name": "Свирепость Кабана",
+  "engName": "Boar Ferocity",
+  "description": "Добавьте колющий урон невооруженным атакам и деморализуйте противников",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/boarStyle\" class=\"link\">Стиль Кабана</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 6 рангов.",
+  "fullDescription": "Ваши безоружные удары пугают ваших жертв.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/boarStyle\" class=\"link\">Стиль Кабана</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 6 рангов.",
+  "benefit": "Вы добавляете колющий урон к типам урона, которые вы можете наносить своими безоружными ударами. Кроме того, вы получаете бонус +2 на проверки <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы деморализовать противников. При использовании Стиля Кабана каждый раз, когда вы разрываете плоть противника, вы можете потратить свободное действие, чтобы сделать проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы деморализовать этого противника.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стиль Кабана",
+    "alias": "boarStyle"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "coneOfCold",
+  "name": "Конус холода",
+  "engName": "Cone of cold",
+  "cr": 11,
+  "type": "магическая",
+  "dcPerception": 30,
+  "dcDisableDevice": 30,
+  "trigger": "приближение (<a href=\"/spell/alarm\" class=\"link\">сигнал тревоги</a>)",
+  "duration": "",
+  "reset": "нет",
+  "effect": "аналогично заклинанию <a href=\"/spell/coneOfCold\" class=\"link\">конус холода</a>, <a href=\"/dice?notation=15d6&roll\" class=\"link\">15d6</a> урона холодом, испытание Реакции (СЛ 17) 1/2 урона; несколько целей (все в конусе 60 футов длиной).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

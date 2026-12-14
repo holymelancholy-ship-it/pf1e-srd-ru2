@@ -1,0 +1,20 @@
+{
+  "id": 119,
+  "name": "Бойня",
+  "alias": "cleave",
+  "requirements": "Сокрушительный удар",
+  "description": "Дополнительная атака после одной успешной",
+  "parentFeatId": 118,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

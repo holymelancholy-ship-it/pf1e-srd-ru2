@@ -1,0 +1,19 @@
+{
+  "alias": "coveredPitTrap",
+  "name": "Замаскированная яма, v2",
+  "engName": "Covered pit trap",
+  "cr": 2,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "автоматическая (6 раундов)",
+  "effect": "яма глубиной 10 футов (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона от падения); испытание Реакции со СЛ 20 для избежания урона.",
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

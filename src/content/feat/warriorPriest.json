@@ -1,0 +1,32 @@
+{
+  "alias": "warriorPriest",
+  "name": "Боевой Жрец",
+  "engName": "Warrior Priest",
+  "description": "+1 бонус на проверки инициативы и +2 бонус на проверки концентрации для заклинаний в защите",
+  "requirements": "Умение накладывать божественные заклинания, <a href=\"/god/domain\" class=\"link\">сферы</a> или таинства",
+  "fullDescription": "Ваша религия - это и щит, и оружие в бою.",
+  "prerequisites": "Умение накладывать божественные заклинания, <a href=\"/god/domain\" class=\"link\">сферы</a> или таинства.",
+  "benefit": "Вы получаете +1 бонус на проверки инициативы и +2 бонус на проверки концентрации, сделанные для разыгрывания заклинания или использования псевдозаклинания, когда разыгрываете защиту или во время захвата.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

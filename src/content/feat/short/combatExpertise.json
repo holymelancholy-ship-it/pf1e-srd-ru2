@@ -1,0 +1,20 @@
+{
+  "id": 39,
+  "name": "Защитная стойка",
+  "alias": "combatExpertise",
+  "requirements": "Инт 13",
+  "description": "Обмен точности атаки на более высокий КБ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

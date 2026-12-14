@@ -1,0 +1,68 @@
+{
+  "alias": "foolForbiddance",
+  "name": "Запрет Дурака",
+  "engName": "Fool's Forbiddance",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (кольцо ключей)",
+  "description": "Своими выходками и действиями вы создаете зону защиты, которая отрицательно влияет на всех врагов, которые осмеливаются в нее войти. Когда вражеское существо входит в область, оно должно сделать немедленный спасительный бросок Воли. Если оно терпит неудачу, существо находится в Замешательстве, пока оно находится в области и в течение 1 раунда после того, как оно уходит. Если испытание удается, существо находится в Ошеломлении до тех пор, пока оно находится в области, и в течение 1 раунда после того, как оно уходит.",
+  "shortDescription": "Сбивает с толку врагов, которые попадают в магическое излучение.",
+  "shortDescriptionComponents": "",
+  "range": "10 футов",
+  "target": "",
+  "area": "эманация радиусом 10 футов, с центром на вас",
+  "effect": "",
+  "duration": "концентрация",
+  "savingThrow": "Воли частично",
+  "spellResistance": 1,
+  "subSchool": "разум",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

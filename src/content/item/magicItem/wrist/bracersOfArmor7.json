@@ -1,0 +1,19 @@
+{
+  "alias": "bracersOfArmor7",
+  "name": "Наручи защиты +7",
+  "engName": "Bracers of armor +7",
+  "slot": {
+    "name": "Предплечья",
+    "alias": "wrist"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

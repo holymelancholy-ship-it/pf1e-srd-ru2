@@ -1,0 +1,88 @@
+{
+  "alias": "sift",
+  "name": "Просеять",
+  "engName": "Sift",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы исследуете область на расстоянии, как если бы вы искали мелкие детали с помощью навыка <a href=\"https://pathfinder.family/skill/perception\" class=\"link\">Внимание</a>. Сделайте проверку <a href=\"https://pathfinder.family/skill/perception\" class=\"link\">Внимания</a> со штрафом -5, измененным как обычно для условий. За расстояние штраф не применяется. Примените результат к СЛ для любых скрытых функций, таких как секретные двери, ловушки или скрытые сокровища. Вы должны быть в состоянии увидеть область, которую вы пытаетесь обыскать, и вы найдете только детали, которые могут быть восприняты с помощью зрения или касания. Просеять обнаруживает только объекты и особенности, а не реальных существ.",
+  "shortDescription": "Посмотрите на область, как будто обыскиваете ее.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов",
+  "target": "",
+  "area": "один 10-футов куб",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 0
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 0
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 0
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 0
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 0
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 0
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

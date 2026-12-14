@@ -1,0 +1,29 @@
+{
+  "alias": "snatchArrows",
+  "name": "Ловля стрел",
+  "engName": null,
+  "description": "Вы ловите один снаряд, выпущенный из дистанционного оружия, в раунд",
+  "requirements": "Отбивание стрел, Лвк 15",
+  "fullDescription": "Вы можете на лету ловить стрелы и другие снаряды, вьшущенные из дистанционного оружия.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер кулачного боя</a>, Отбивание стрел.",
+  "benefit": "Применяя черту <a href=\"/feat/snatchArrows\" class=\"link\">Ловля стрел</a>, вы можете не просто отбить летящий в вас снаряд, а схватить его. Ручное метательное оружие можно немедленно бросить назад в того, кто его кинул (даже если это не ваш ход), или оставить себе. Для применения этой черты вам нужна хотя бы одна свободная рука.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Отбивание стрел",
+    "alias": "deflectArrows"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

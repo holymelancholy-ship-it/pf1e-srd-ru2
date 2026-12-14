@@ -1,0 +1,34 @@
+{
+  "id": 1561,
+  "alias": "triniaSaborV1",
+  "name": "Триния Сабор, v1",
+  "engName": "Trinia Sabor, v1",
+  "cr": 4,
+  "description": "Триния всегда готова сказать комплимент или поддержать улыбкой, но её доброе сердце получило серьёзный удар, когда её обвиняют в убийстве короля Эодреда. Тем не менее, несмотря на её всё более циничный взгляд на жизнь, она сохраняет веру в своих друзей.",
+  "exp": 1200,
+  "fullCreatureType": "Женщина <a href=\"/race/human\" class=\"link\">человек</a> <a href=\"/class/bard\" class=\"link\">бард</a> 5. Хаотичный добрый средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Триния Сабор, v1",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": [
+    1562
+  ]
+}

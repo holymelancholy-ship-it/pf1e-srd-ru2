@@ -1,0 +1,37 @@
+{
+  "id": 1354,
+  "alias": "cryptThing",
+  "name": "Тварь из склепа",
+  "engName": "Crypt Thing",
+  "cr": 5,
+  "description": "Кусочки кожистой плоти цепляются за тело этой скелетообразной фигуры, а две пылинки огненного света горят глубоко в её глазницах.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>.",
+  "names": "Тварь из склепа",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

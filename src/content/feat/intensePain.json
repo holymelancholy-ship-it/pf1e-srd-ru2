@@ -1,0 +1,36 @@
+{
+  "alias": "intensePain",
+  "name": "Сильная боль",
+  "engName": "Intense Pain",
+  "description": "Болезненный взгляд наносит больше урона",
+  "requirements": "<a href=\"/class/mesmerist\" class=\"link\">Гипнотизёр</a> 7 уровня, классовая способность Болезненный взгляд",
+  "fullDescription": "Вы наносите дополнительный урон, когда используете свой болезненный взгляд.",
+  "prerequisites": "<a href=\"/class/mesmerist\" class=\"link\">Гипнотизёр</a> 7 уровня, классовая способность Болезненный взгляд",
+  "benefit": "Когда вы используете свой болезненный взгляд, чтобы увеличить свой собственный урон, вы наносите дополнительно <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона. Этот урон увеличивается до <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> на 12-м уровне <a href=\"/class/mesmerist\" class=\"link\">гипнотизёра</a> и до <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> на 18-м уровне <a href=\"/class/mesmerist\" class=\"link\">гипнотизёра</a>.\nКогда вы используете болезненный взгляд, чтобы увеличить урон союзника, цель болезненного взгляда получает 1 дополнительное очко урона за каждые 4 уровня <a href=\"/class/mesmerist\" class=\"link\">гипнотизёра</a>, которыми вы обладаете.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта взгляда",
+      "alias": "stare"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 0,
+    "abbreviation": "OA"
+  },
+  "helpers": [
+    {
+      "name": "Андрей Игнатьев",
+      "alias": "https://vk.com/id236176443",
+      "isMain": true
+    }
+  ]
+}

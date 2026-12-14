@@ -1,0 +1,34 @@
+{
+  "alias": "acid",
+  "name": "Кислота",
+  "engName": "Acid",
+  "type": "Кислота",
+  "cost": 10,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "Урон брызгами",
+  "description": "Вы можете использовать склянку с кислотой как жидкостное оружие. Бросок склянки - это дистанционная атака касанием; шаг дистанции равен 10 футам. Прямое попадание наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона от кислоты, а любое существо, оказавшееся в радиусе 5 футов от места попадания, получает 1 пункт урона от брызг кислоты. Сложность создания с помощью навыка <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) равна 15.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

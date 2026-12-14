@@ -1,0 +1,32 @@
+{
+  "id": 869,
+  "alias": "hijacker",
+  "name": "Налётчик",
+  "engName": "Hijacker",
+  "cr": 5,
+  "description": "Это дикие воины холмов и скал, взращённые яростью бури. С жутким боевым кличем спускаясь с гор, они несут смерть врагам и яростью ничем не уступают необузданной природе, что гонит их в низины за добычей.",
+  "exp": 1600,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/barbarian\" class=\"link\">варвар</a> 6. Хаотичный нейтральный средний гуманоид.",
+  "names": "Налётчик",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

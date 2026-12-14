@@ -1,0 +1,20 @@
+{
+  "id": 592,
+  "name": "Подвиг Рикошетящий Выстрел",
+  "alias": "ricochetShotDeed",
+  "requirements": "Классовая черта Выдержка или черта <a href=\"/feat/amateurGunslinger\" class=\"link\">Стрелок-Любитель</a>, <a href=\"/feat/blindFight\" class=\"link\">Бой Вслепую</a>.",
+  "description": "Ваши выстрелы рикошетят от стены или другой твердой поверхности",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта выдержки",
+      "alias": "grit"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

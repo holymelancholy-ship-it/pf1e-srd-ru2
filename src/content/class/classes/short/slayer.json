@@ -1,0 +1,11 @@
+{
+  "alias": "slayer",
+  "name": "Убийца",
+  "description": "Сочетая точные удары <a href=\"/class/rogue\" class=\"link\">плута</a> с особой подготовкой <a href=\"/class/ranger\" class=\"link\">следопыта</a>, убийца выслеживает своих врагов с безжалостной эффективностью.",
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 0,
+    "abbreviation": "ACG"
+  }
+}

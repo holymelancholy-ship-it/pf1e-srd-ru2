@@ -1,0 +1,41 @@
+{
+  "id": 761,
+  "alias": "ettercap",
+  "name": "Эттеркап",
+  "engName": "Ettercap",
+  "cr": 3,
+  "description": "Это уродливое фиолетовое существо ходит как человек, но голова у него паучья, а вместо ладоней - серповидные когти. ",
+  "exp": 800,
+  "fullCreatureType": "Нейтральная злая средняя аберрация.",
+  "names": "Эттеркап",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

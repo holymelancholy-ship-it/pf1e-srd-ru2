@@ -1,0 +1,41 @@
+{
+  "id": 611,
+  "alias": "mummy",
+  "name": "Мумия",
+  "engName": "Mummy",
+  "cr": 5,
+  "description": "Это человекоподобное существо, с ног до головы обёрнутое истлевшими полотняными лентами, медленно передвигается, шаркая ногами.",
+  "exp": 1600,
+  "fullCreatureType": "Принципиальная злая средняя нежить.",
+  "names": "Мумия",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    821,
+    2592,
+    822
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2634,
+  "alias": "giraffe",
+  "name": "Жираф",
+  "engName": "Giraffe",
+  "cr": 3,
+  "description": "У этого животного, покрытого пятнистым узором, непропорционально длинная шея, что позволяет ему возвышаться над другими животными.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Жираф",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

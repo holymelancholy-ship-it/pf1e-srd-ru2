@@ -1,0 +1,28 @@
+{
+  "alias": "stirge",
+  "name": "Кровосос",
+  "engName": "Stirge",
+  "equipmentSubType": "Животные И Фамильяры;Животные-Защитники И Охотники",
+  "cost": 20,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти маленькие звери якобы продаются для внутренней защиты богатым клиентам, но часто попадают в экзотическое кровавое занятие. Несмотря на распространенное заблуждение, что <a href=\"/bestiary/beast/stirge\" class=\"link\">кровососы</a> - неукротимые вредители, такие существа поддаются дрессировке, но их нужно ежедневно кормить свежей кровью, чтобы они не отказались от своих дрессировщиков. Более подробную информацию о <a href=\"/bestiary/beast/stirge\" class=\"link\">кровососах</a> можно найти на <a href=\"/bestiary/beast/stirge\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

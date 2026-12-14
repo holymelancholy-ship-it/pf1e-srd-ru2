@@ -1,0 +1,37 @@
+{
+  "id": 1256,
+  "alias": "grindylow",
+  "name": "Гриндилоу",
+  "engName": "Grindylow",
+  "cr": 0.5,
+  "description": "Это неприглядное существо с большой головой и многочисленными зубами напоминает гоблина от пояса и жирного осьминога внизу.",
+  "exp": 200,
+  "fullCreatureType": "Хаотичная злая небольшая аберрация (водный).",
+  "names": "Гриндилоу",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "sihedronMedallion",
+  "name": "Медальон семиконечной звезды",
+  "engName": "Sihedron medallion",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

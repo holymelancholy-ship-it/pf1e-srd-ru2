@@ -1,0 +1,39 @@
+{
+  "id": 1660,
+  "alias": "demilich",
+  "name": "Демилич",
+  "engName": "Demilich",
+  "cr": 14,
+  "description": "Сверкающие драгоценности инкрустированы в этот ухмыляющийся череп, парящий в воздухе в закручивающемся вихре пыли и мерцающей магии.",
+  "exp": 38400,
+  "fullCreatureType": "Нейтральная злая маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>",
+  "names": "Демилич",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    2756
+  ]
+}

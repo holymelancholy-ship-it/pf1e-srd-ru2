@@ -1,0 +1,32 @@
+{
+  "id": 953,
+  "alias": "mountainAurochs",
+  "name": "Горный тур",
+  "engName": "Mountain aurochs",
+  "cr": 4,
+  "description": "",
+  "exp": 1200,
+  "fullCreatureType": "Усиленный великанский <a href=\"/bestiary/beast/aurochs\" class=\"link\">тур</a>. Нейтральное огромный животное.",
+  "names": "Горный тур",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

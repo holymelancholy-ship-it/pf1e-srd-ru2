@@ -1,0 +1,20 @@
+{
+  "id": 842,
+  "name": "Проклятый ученик",
+  "alias": "damnedDisciple",
+  "requirements": "<a href=\"/feat/fiendishObedience\" class=\"link\">Бестиальное послушание</a>",
+  "description": "Вы можете выбрать дар евангелиста или возвышенный дар.",
+  "parentFeatId": 841,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "bookOfTheDamned",
+    "name": "Book of the Damned",
+    "order": 100,
+    "abbreviation": "BOTD"
+  }
+}

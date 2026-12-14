@@ -1,0 +1,37 @@
+{
+  "id": 1670,
+  "alias": "riftDrake",
+  "name": "Ущельный дрейк",
+  "engName": "Rift drake",
+  "cr": 9,
+  "description": "Рога торчат из клювовидной головы этого мускулистого дракона, а шипы покрывают его шкуру даже местами на крылатых лапах.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>).",
+  "names": "Ущельный дрейк",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

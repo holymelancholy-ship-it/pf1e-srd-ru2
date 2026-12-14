@@ -1,0 +1,113 @@
+{
+  "alias": "abundantAmmunition",
+  "name": "Обильные Боеприпасы",
+  "engName": "Abundant Ammunition",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (один предмет амуниции)",
+  "description": "При наложении на контейнер, такой как колчан или мешочек, содержащий немагические боеприпасы или сюрикены (включая искусно сделанные боеприпасы или сюрикены, но не из специальных материалов, не алхимически-усиленные или магически обработанные боеприпасы), в начале каждого раунда это заклинание заменяет любые боеприпасы, взятые из контейнера. Боеприпасы, взятые из контейнера, существуют всего раунд до исчезновения. Если после наложения этого заклинания вы накладываете заклинание, которое усиливает снаряды, такие как <a href=\"/spell/alignWeapon\" class=\"link\">настройка оружия</a> или <a href=\"/spell/magicWeaponGreater\" class=\"link\">высшее волшебное оружие</a>, на одном и том же контейнере, все снаряды этого контейнера затрагиваются этим заклинанием.",
+  "shortDescription": "Заменяет немагические боеприпасы каждый раунд.",
+  "shortDescriptionComponents": "",
+  "range": "",
+  "target": "один контейнер которого коснулись",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "призывание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

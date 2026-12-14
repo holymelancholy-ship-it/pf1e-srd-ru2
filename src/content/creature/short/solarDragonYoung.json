@@ -1,0 +1,35 @@
+{
+  "id": 2693,
+  "alias": "solarDragonYoung",
+  "name": "Молодой солнечный дракон",
+  "engName": "Young Solar Dragon",
+  "cr": 9,
+  "description": "Этот царственный дракон светится, как солнце. Его полированные крылья переливаются цветом пламени, а голову украшает корона из рогов.",
+  "exp": 6400,
+  "fullCreatureType": "Принципиальный нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (огонь).",
+  "names": "Молодой солнечный дракон",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

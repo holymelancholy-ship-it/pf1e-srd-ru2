@@ -1,0 +1,19 @@
+{
+  "alias": "helmOfUnderwaterAction",
+  "name": "Шлем подводных приключений",
+  "engName": "Helm of underwater action",
+  "slot": {
+    "name": "Голова",
+    "alias": "head"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

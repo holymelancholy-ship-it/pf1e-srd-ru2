@@ -1,0 +1,28 @@
+{
+  "alias": "lizard",
+  "name": "Ящерица",
+  "engName": "Lizard",
+  "equipmentSubType": "Животные-Защитники И Охотники",
+  "cost": 0.05,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 0.125,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Этих маленьких хладнокровных животных можно встретить во всех теплых регионах, и они часто бывают довольно красочными. Они едят насекомых, могут подниматься по стенам и висеть вверх ногами. Разновидности более умных <a href=\"/bestiary/beast/lizard\" class=\"link\">ящериц</a> часто выбирают волшебники как фамильяров. Более подробную информацию о <a href=\"/bestiary/beast/lizard\" class=\"link\">ящерицах</a> можно найти на <a href=\"/bestiary/beast/lizard\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

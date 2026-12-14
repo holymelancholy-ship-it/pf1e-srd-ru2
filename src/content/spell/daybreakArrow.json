@@ -1,0 +1,87 @@
+{
+  "alias": "daybreakArrow",
+  "name": "Стрела рассвета",
+  "engName": "Daybreak arrow",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы заставляете боеприпасы, включая сюрикены, излучать сияющую энергию. Существа, которые получают штраф при ярком свете, получают их на 1 раунд после урона такими боеприпасами. Нежить и существа, уязвимые к солнечному свету, получают дополнительные 1d6 очков урона от таких снарядов. Этот дополнительный урон и половина любого другого урона, который вы наносите пораженному снарядом существу, являются уроном от света при прохождении СУ. Такой снаряд проливает свет, как если бы он был солнечной палочкой в течение 1 раунда после того, как он выстрелен или брошен.",
+  "shortDescription": "Боеприпасы начинают излучать сияющую энергию.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "до 50 единиц боеприпасов, все они должны быть рядом в момент сотворения",
+  "area": "",
+  "effect": "",
+  "duration": "10 минут/уровень",
+  "savingThrow": "Стойкости отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": "свет",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,107 @@
+{
+  "alias": "refineImprovisedWeapon",
+  "name": "Улучшить импровизированное оружие",
+  "engName": "Refine Improvised Weapon",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы превращаете импровизированное оружие в эквивалентное простое или особое искуссно сделанное оружие. Этот эффект никоим образом не меняет форму или внешний вид оружия. Например, если это заклинание наложено на ножку стула, нож для масла или вилы, предметы функционируют как искуссно сделанная дубинка, искуссно сделанный кинжал или искуссно сделанный трезубец, соответственно, но предметы выглядят не иначе, чем до наложения заклинания.",
+  "shortDescription": "Превратите импровизированное оружие в простое или особое искуссно сделанное оружие.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно импровизированное оружие",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/УЗ (П)",
+  "savingThrow": "Воли отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

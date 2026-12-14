@@ -1,0 +1,39 @@
+{
+  "id": 1329,
+  "alias": "spriggan",
+  "name": "Спригган",
+  "engName": "Spriggan",
+  "cr": 3,
+  "description": "Струйки слюны текут из углов рта этого грязного и плохо пахнущего гуманоида, а его крупные заострённые уши дергаются при каждом звуке.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичный злой небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=gnome\" class=\"link\">гном</a>).",
+  "names": "Спригган",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1330
+  ]
+}

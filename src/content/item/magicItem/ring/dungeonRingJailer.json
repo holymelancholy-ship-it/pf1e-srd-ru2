@@ -1,0 +1,19 @@
+{
+  "alias": "dungeonRingJailer",
+  "name": "Кольцо Подземелья, тюремщика",
+  "engName": "Dungeon ring, jailer's",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

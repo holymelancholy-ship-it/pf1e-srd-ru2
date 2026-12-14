@@ -1,0 +1,32 @@
+{
+  "id": 1450,
+  "alias": "albinoCaveSolifugid",
+  "name": "Пещерная сольпуга-альбинос",
+  "engName": "Albino cave solifugid",
+  "cr": 4,
+  "description": "Передние лапы этого паукообразного существа заканчиваются огромными цепкими когтями. Во рту у него пара огромных вертикальных челюстей.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>.",
+  "names": "Пещерная сольпуга-альбинос",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

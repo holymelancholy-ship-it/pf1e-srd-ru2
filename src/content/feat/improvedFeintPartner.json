@@ -1,0 +1,39 @@
+{
+  "alias": "improvedFeintPartner",
+  "name": "Партнерский Финт+",
+  "engName": "Improved Feint Partner",
+  "description": "Когда союзник успешно совершает финт, вы получаете возможность атаковать противника",
+  "requirements": "<a href=\"/skill/bluff\" class=\"link\">Блеф</a> 1 ранг, <a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/feintPartner\" class=\"link\">Партнерский Финт</a>, БМА +6.",
+  "fullDescription": "Знание приемов ваших компаньонов позволяет вам еще больше использовать преимущества своих союзников.",
+  "prerequisites": "<a href=\"/skill/bluff\" class=\"link\">Блеф</a> 1 ранг, <a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/feintPartner\" class=\"link\">Партнерский Финт</a>, БМА +6.",
+  "benefit": "Всякий раз, когда союзник, у которого есть эта черта, успешно проводит финт против противника, этот противник провоцирует у вас внеочередную атаку.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": {
+    "name": "Партнерский Финт",
+    "alias": "feintPartner"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

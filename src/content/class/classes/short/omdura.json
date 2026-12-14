@@ -1,0 +1,11 @@
+{
+  "alias": "omdura",
+  "name": "Омдура",
+  "description": "Омдуры способны наделять окружающих той же божественной силой, которую они хранят в себе.",
+  "book": {
+    "alias": "niobe",
+    "name": "Niobe",
+    "order": 0,
+    "abbreviation": "N"
+  }
+}

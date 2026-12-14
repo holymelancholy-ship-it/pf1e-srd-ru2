@@ -1,0 +1,36 @@
+{
+  "alias": "kestrosDart10",
+  "name": "Дротик Для Кестроса (10)",
+  "engName": "Kestros Dart (10)",
+  "type": null,
+  "cost": 5,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 5,
+  "special": null,
+  "description": "Этот дротик, предназначенный для кестроса, состоит из тяжелого металлического наконечника длиной около 9 дюймов, прикрепленного к деревянному древку длиной около 12 дюймов, оперенному перьями для устойчивости. При использовании в качестве оружия ближнего боя - это легкое импровизированное оружие (штраф -4 на броски атаки) и наносит урон в виде колющего оружия своего размера (критический множитель x2). Дротики для кестроса поставляются в колчане, вмещающем 10 дротиков.",
+  "proficientCategory": {
+    "name": "Боеприпас",
+    "alias": "ammunition"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": [
+    "Кестрос"
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

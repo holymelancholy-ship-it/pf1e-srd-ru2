@@ -1,0 +1,20 @@
+{
+  "id": 74,
+  "name": "Кулак горгоны",
+  "alias": "gorgonsFist",
+  "requirements": "Стиль скорпиона, БМА +6",
+  "description": "Ошеломляете противника, у которого снижена скорость",
+  "parentFeatId": 73,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

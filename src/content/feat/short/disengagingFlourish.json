@@ -1,0 +1,20 @@
+{
+  "id": 667,
+  "name": "Преуспеть В Выходе Из Боя",
+  "alias": "disengagingFlourish",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/disengagingFeint\" class=\"link\">Финт Выхода Из Боя</a>, <a href=\"/feat/improvedFeint\" class=\"link\">Финт+</a>.",
+  "description": "После успешного финта ваш стартовый квадрат не считается угрожаемым",
+  "parentFeatId": 666,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

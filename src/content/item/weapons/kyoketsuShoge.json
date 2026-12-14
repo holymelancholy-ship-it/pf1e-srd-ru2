@@ -1,0 +1,37 @@
+{
+  "alias": "kyoketsuShoge",
+  "name": "Кёкэцу сёгэ",
+  "engName": "Kyoketsu Shoge",
+  "type": "Д, Р, или К",
+  "cost": 6,
+  "damageS": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "damageM": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "20",
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "разоружающее, захват, монашеское, длинное",
+  "description": "Это оружие состоит из обоюдоострого клинка длиной в фут, с другим изогнутым лезвием с крючками, торчащим сбоку, как шпора петуха. Лезвие натянуто на большой железный обруч с веревкой длиной 10 футов. Клинок можно использовать как оружие ближнего боя или метательное, как кинжал, в то время как веревку и обруч можно обвивать и бросать в противников как дробящее длинное оружие.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

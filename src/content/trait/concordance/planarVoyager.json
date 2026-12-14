@@ -1,0 +1,24 @@
+{
+  "alias": "planarVoyager",
+  "name": "Межпланарный путешественник",
+  "engName": "Planar Voyager",
+  "benefit": "Ваш опыт межпланарных путешествий дает вам преимущество в сражениях за пределами материального плана. Вы получаете бонус (штрих) +1 к проверкам инициативы и испытаниям, когда вы не находитесь на материальном плане.",
+  "prerequisites": "",
+  "type": {
+    "name": "Гармония",
+    "alias": "concordance",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

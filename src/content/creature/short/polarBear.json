@@ -1,0 +1,32 @@
+{
+  "id": 579,
+  "alias": "polarBear",
+  "name": "Белый медведь",
+  "engName": "Polar Bear",
+  "cr": 5,
+  "description": "Этот большой медведь полностью белый, за исключением маленьких чёрных глаз и чёрных губ, скрывающих огромные блестящие зубы.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Белый медведь",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

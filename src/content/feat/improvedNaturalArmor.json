@@ -1,0 +1,26 @@
+{
+  "alias": "improvedNaturalArmor",
+  "name": "Естественная броня+",
+  "engName": null,
+  "description": "У существа очень прочная шкура.",
+  "requirements": "Естественная броня, Вын 13.",
+  "fullDescription": "У существа очень прочная шкура.",
+  "prerequisites": "Естественная броня, Вын 13.",
+  "benefit": "Бонус естественной брони существа увеличивается на 1.",
+  "normal": "",
+  "special": "Эту черту можно брать несколько раз. Каждый раз увеличивайте бонус естественной брони на 1.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 0,
+    "abbreviation": "B1"
+  },
+  "helpers": null
+}

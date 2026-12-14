@@ -1,0 +1,20 @@
+{
+  "id": 98,
+  "name": "Парное оружие+",
+  "alias": "improvedTwoWeaponFighting",
+  "requirements": "Парное оружие, Лвк 17, БМА +6",
+  "description": "Вы способны дважды атаковать неведущей рукой",
+  "parentFeatId": 97,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

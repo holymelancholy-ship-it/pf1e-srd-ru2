@@ -1,0 +1,72 @@
+{
+  "alias": "guardianOfFaith",
+  "name": "Хранитель веры",
+  "engName": "Guardian of Faith",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (пергамент с написанным на нем священным текстом)",
+  "description": "Цель получает выгоду от <a href=\"/spell/shieldOfFaith\" class=\"link\">щита веры</a> и вашего выбора <a href=\"/spell/protectionFromChaos\" class=\"link\">защиты от хаоса</a>, <a href=\"/spell/protectionFromEvil\" class=\"link\">защиты от зла</a>, <a href=\"/spell/protectionFromGood\" class=\"link\">защиты от добра</a> или <a href=\"/spell/protectionFromLaw\" class=\"link\">защиты от принципиальности</a>. В качестве сопутствующего действия цель может передать это заклинание союзнику, которого коснулась, который становится новой целью заклинания.\nДескриптор мировоззрения этого заклинания совпадает с дескриптором мировоззрения защитного заклинания, которое вы выбрали при его использовании. Например, предоставление цели <a href=\"/spell/protectionFromEvil\" class=\"link\">защиты от зла</a> дает этому заклинанию дескриптор добро.",
+  "shortDescription": "Цель защищена <a href=\"/spell/shieldOfFaith\" class=\"link\">щитом веры</a> и защитным заклинанием и может передавать эффекты другому существу.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один союзник",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 0,
+  "subSchool": "см. текст",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

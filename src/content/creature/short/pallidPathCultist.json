@@ -1,0 +1,32 @@
+{
+  "id": 2533,
+  "alias": "pallidPathCultist",
+  "name": "Культист Бледной Тропы",
+  "engName": "Pallid Path Cultist",
+  "cr": 6,
+  "description": "<a href=\"/bestiary/beast/skulk\" class=\"link\">Скрытник</a>, <a href=\"/class/cleric\" class=\"link\">жрец</a> <a href=\"/god?menu=type_qlippothLords&scroll=yamasoth\" class=\"link\">Ямасота</a> 3 / <a href=\"/class/rogue\" class=\"link\">плут</a> 2.",
+  "exp": 2400,
+  "fullCreatureType": "Хаотичный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (скрытник).",
+  "names": "Культист Бледной Тропы",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  },
+  "childs": null
+}

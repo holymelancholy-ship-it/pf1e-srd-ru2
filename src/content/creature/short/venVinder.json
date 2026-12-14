@@ -1,0 +1,32 @@
+{
+  "id": 958,
+  "alias": "venVinder",
+  "name": "Вен Виндер",
+  "engName": "Ven Vinder",
+  "cr": 2,
+  "description": "",
+  "exp": 600,
+  "fullCreatureType": "Мужчина, зрелый, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/npc/commoner\" class=\"link\">простолюдин</a> 7. Принципиальный нейтральный средний гуманоид (человек).",
+  "names": "Вен Виндер",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,63 @@
+{
+  "alias": "deafeningSongBolt",
+  "name": "Оглушительный Поющий Болт",
+  "engName": "Deafening Song Bolt",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Три ноты, которые вы поете или исполняете, становятся осязаемыми вспышками тайной энергии, пронзительно пронизывающими поле битвы. Каждый удар требует дальней атаки касанием, чтобы нанести <a href=\"/dice?notation=3d10&roll\" class=\"link\">3d10</a> пунктов звукового урона, оглушая цель на <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов. Болты могут быть выпущены по одной или нескольким целям, но все должны быть запущены одновременно.",
+  "shortDescription": "Взрыв песни наносит <a href=\"/dice?notation=3d10&roll\" class=\"link\">3d10</a> урона и оглушает цели.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "до 3 существ, ни одно из которых не может быть на расстоянии далее 30 футов",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

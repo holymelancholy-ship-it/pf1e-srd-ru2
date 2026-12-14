@@ -1,0 +1,32 @@
+{
+  "id": 895,
+  "alias": "borealManticore",
+  "name": "Мантикора, арктическая",
+  "engName": "Boreal manticore",
+  "cr": 6,
+  "description": "Это существо с белым мехом имеет грубую человеческую голову, тело льва и крылья дракона. Его хвост заканчивается длинными острыми шипами, покрытыми льдом.",
+  "exp": 2400,
+  "fullCreatureType": "Принципиальный злой большой волшебный зверь (холод).",
+  "names": "Мантикора, арктическая",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": null
+}

@@ -1,0 +1,24 @@
+{
+  "id": 58,
+  "name": "Мастер критических ударов",
+  "alias": "criticalMastery",
+  "requirements": "Любые две критических черты, 14 уровень воина",
+  "description": "Ваши критические удары дают два эффекта сразу",
+  "parentFeatId": 49,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

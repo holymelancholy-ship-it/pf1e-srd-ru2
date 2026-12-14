@@ -1,0 +1,24 @@
+{
+  "id": 50,
+  "name": "Критическая дезориентация",
+  "alias": "sickeningCritical",
+  "requirements": "Критическая точность, БМА +11",
+  "description": "Ваши критические удары дезориентируют противников",
+  "parentFeatId": 49,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

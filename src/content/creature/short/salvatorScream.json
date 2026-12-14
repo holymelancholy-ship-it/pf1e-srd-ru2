@@ -1,0 +1,32 @@
+{
+  "id": 1702,
+  "alias": "salvatorScream",
+  "name": "Сальватор Крик",
+  "engName": "Salvator Scream",
+  "cr": 4,
+  "description": null,
+  "exp": 1200,
+  "fullCreatureType": "Мужчина <a href=\"/race/human\" class=\"link\">человек</a> <a href=\"/class/expert\" class=\"link\">умелец</a> 6. Принципиальный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>)",
+  "names": "Сальватор Крик",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

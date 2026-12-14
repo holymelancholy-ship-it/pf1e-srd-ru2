@@ -1,0 +1,32 @@
+{
+  "id": 2340,
+  "alias": "feyGiantToad",
+  "name": "Фейская гигантская жаба",
+  "engName": "Fey Giant Toad",
+  "cr": 3,
+  "description": "В этой огромной жабе мало что обычного: начиная от изящных крыльев, да ярко-фиолетовой с розовым кожи и заканчивая яркими сияющими глазами.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичная нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>.",
+  "names": "Фейская гигантская жаба",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

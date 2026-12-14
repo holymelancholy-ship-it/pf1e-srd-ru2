@@ -1,0 +1,29 @@
+{
+  "alias": "greaterOverrun",
+  "name": "Вторжение++",
+  "engName": null,
+  "description": "Враги, к которым вы вторгаетесь, провоцируют внеочередные атаки",
+  "requirements": "Вторжение+, БМА +6",
+  "fullDescription": "Под вашим натиском трудно устоять.",
+  "prerequisites": "<a href=\"Вторжение+\" class=\"link\">Вторжение+</a>‚ <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный удар</a>, БМА +6, <a href=\"/ability/strength\" class=\"link\">Сил</a> 13.",
+  "benefit": "Вы получаете +2 ко всем проверкам вторжения на клетку противника. Этот модификатор складывается с полученным от <a href=\"Вторжение+\" class=\"link\">Вторжения+</a>. Противники, которые оказались распластаны в результате вашего вторжения, также провоцируют внеочередные атаки.",
+  "normal": "Противники, которые оказались распластаны в результате вашего вторжения, не провоцируют внеочередных атак.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Вторжение+",
+    "alias": "improvedOverrun"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

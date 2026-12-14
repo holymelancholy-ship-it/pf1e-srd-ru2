@@ -1,0 +1,19 @@
+{
+  "alias": "mantleOfFaith",
+  "name": "Епанча веры",
+  "engName": "Mantle of faith",
+  "slot": {
+    "name": "Торс",
+    "alias": "chest"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

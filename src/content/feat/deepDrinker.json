@@ -1,0 +1,32 @@
+{
+  "alias": "deepDrinker",
+  "name": "Пьяный Мастер",
+  "engName": "Deep drinker",
+  "description": "Получите 2 временных ци от пьяного ци",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/class/monk\" class=\"link\">монах</a> 11 уровня, классовая способность Пьяный Ци",
+  "fullDescription": "Вы получаете больше Ци из своих возлияний.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/class/monk\" class=\"link\">монах</a> 11 уровня, Классовая способность Пьяный Ци.",
+  "benefit": "Когда вы получаете временный Ци от пьяного Ци, вы получаете 2 временных Ци, а не 1.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

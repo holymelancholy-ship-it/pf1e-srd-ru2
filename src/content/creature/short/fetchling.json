@@ -1,0 +1,37 @@
+{
+  "id": 1406,
+  "alias": "fetchling",
+  "name": "Фетчлинг",
+  "engName": "Fetchling",
+  "cr": 0.5,
+  "description": "Этот изможденный мужчина кажется лишенным цвета, как человек, увиденный в сумерках или в тёмном переулке.",
+  "exp": 200,
+  "fullCreatureType": "<a href=\"/race/fetchling\" class=\"link\">Фетчлинг</a> <a href=\"/class/rogue\" class=\"link\">плут</a> 1. Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>).",
+  "names": "Фетчлинг;Каял",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

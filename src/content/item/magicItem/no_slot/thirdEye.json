@@ -1,0 +1,16 @@
+{
+  "alias": "thirdEye",
+  "name": "Третий Глаз",
+  "engName": "Third Eye",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  }
+}

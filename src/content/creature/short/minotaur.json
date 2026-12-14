@@ -1,0 +1,37 @@
+{
+  "id": 597,
+  "alias": "minotaur",
+  "name": "Минотавр",
+  "engName": "Minotaur",
+  "cr": 4,
+  "description": "Существо с головой быка и телом крепко сложенного человека грозно скалится и бьёт копытом, намереваясь ринуться в бой.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичное злое крупное гуманоидное чудовище.",
+  "names": "Минотавр",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

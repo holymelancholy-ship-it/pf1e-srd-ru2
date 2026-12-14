@@ -1,0 +1,32 @@
+{
+  "alias": "extendedBane",
+  "name": "Расширенная Отповедь",
+  "engName": "Extended Bane",
+  "description": "Отповедь продлевается на количество раундов, равное вашей <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>",
+  "requirements": "Классовая черта Отповедь",
+  "fullDescription": "Ваша преданность не знает границ. Твой гнев усмирить тяжело.",
+  "prerequisites": "Классовая черта Отповедь.",
+  "benefit": "Добавьте свой Бонус <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> к числу раундов в день, которое вы можете использовать свою способность Отповедь.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

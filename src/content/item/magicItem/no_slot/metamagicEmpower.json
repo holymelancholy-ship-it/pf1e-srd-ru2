@@ -1,0 +1,16 @@
+{
+  "alias": "metamagicEmpower",
+  "name": "Метаскипетр мощных заклинаний, средний",
+  "engName": "Metamagic, Empower",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

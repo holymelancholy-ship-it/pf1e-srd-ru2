@@ -1,0 +1,37 @@
+{
+  "id": 1186,
+  "alias": "cacodaemon",
+  "name": "Какодаймон",
+  "engName": "Cacodaemon",
+  "cr": 2,
+  "description": "Вечно скрежещущая пасть этого ужасного существа, заполненная рядами несовпадающих друг с другом зубов, доминирует над похожим на шар телом.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное злое маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=daemon\" class=\"link\">даймон</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Какодаймон",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

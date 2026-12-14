@@ -1,0 +1,32 @@
+{
+  "id": 649,
+  "alias": "spiderSwarm",
+  "name": "Стая пауков",
+  "engName": "Spider swarm",
+  "cr": 1,
+  "description": "Из темноты с тихим шорохом выползают полчища мелких отвратительных пауков.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный миниатюрный вредитель (стая).",
+  "names": "Стая пауков",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

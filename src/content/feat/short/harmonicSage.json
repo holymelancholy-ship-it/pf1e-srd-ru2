@@ -1,0 +1,20 @@
+{
+  "id": 659,
+  "name": "Мудрая Гармония",
+  "alias": "harmonicSage",
+  "requirements": "Классовая черта Выступление Барда, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (инженерное дело) 5 рангов.",
+  "description": "Получите дополнительные способности при выступлении в искусственном окружении",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

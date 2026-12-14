@@ -1,0 +1,73 @@
+{
+  "alias": "recoilFire",
+  "name": "Отдача Выстрела",
+  "engName": "Recoil Fire",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (стружка копыт мула)",
+  "description": "Выбранное огнестрельное оружие внезапно выстреливает по собственному желанию, даже если оно разряжено, генерируя отдачу, настолько сильную, что владелец или носитель огнестрельного оружия должен постараться, чтобы удержать его, и становится застигнутым врасплох до начала его следующего хода. Если владелец уже застигнут врасплох, он вместо этого получает состояние распластан. Если огнестрельное оружие было заряжено, боеприпасы теряются.",
+  "shortDescription": "Боеприпасы в целевом огнестрельном оружии вызывают чрезмерную отдачу.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 огнестрельное оружие",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воля отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

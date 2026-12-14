@@ -1,0 +1,17 @@
+{
+  "alias": "slickImproved",
+  "name": "Скользкий+",
+  "engName": "Slick, improved",
+  "aura": "Среднее воплощение",
+  "cl": 10,
+  "bonusPrice": null,
+  "moneyPrice": 15000,
+  "description": "То же, что <dfn>скользкий</dfn>, но дает +10 (мастерство) к проверкам <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a>.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/grease\" class=\"link\">масло</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

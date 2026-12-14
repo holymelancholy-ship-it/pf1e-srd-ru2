@@ -1,0 +1,32 @@
+{
+  "alias": "freeSpirit",
+  "name": "Вольный дух",
+  "engName": "Free Spirit",
+  "description": "+2 бонус к испытаниям против воздействующих на разум эффектов и проверкам <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a> ",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, любое хаотичное мировоззрение.",
+  "fullDescription": "Твёрдая вера в ценность свободы защищает вас от ментальных и физических оков.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, любое хаотичное мировоззрение.",
+  "benefit": "вы получаете бонус +2 (боевой дух) к испытаниям против воздействующих на разум эффектов и ко всем проверкам <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a> или захвата при попытке освободиться от захвата или пут.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

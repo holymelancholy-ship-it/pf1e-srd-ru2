@@ -1,0 +1,20 @@
+{
+  "id": 359,
+  "name": "Повторное Откровение",
+  "alias": "abundantRevelations",
+  "requirements": "Особенность класса Таинство",
+  "description": "Используйте одно откровение несколько раз в день",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

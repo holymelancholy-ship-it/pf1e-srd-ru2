@@ -1,0 +1,20 @@
+{
+  "id": 575,
+  "name": "Быстрый Таран",
+  "alias": "quickBullRush",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/feat/improvedBullRush\" class=\"link\">Таран+</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, БМА +6.",
+  "description": "Можете совершить таран вместо одной из ваших рукопашных атак",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

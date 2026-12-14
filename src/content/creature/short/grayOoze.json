@@ -1,0 +1,35 @@
+{
+  "id": 688,
+  "alias": "grayOoze",
+  "name": "Серая жижа",
+  "engName": "Gray ooze",
+  "cr": 4,
+  "description": "Кажущиеся на первый взгляд обычными лужа, мокрое пятно на полу или влажный камень вдруг перестают быть таковыми, когда неожиданно выпускают ложноножки.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная средняя жижа.",
+  "names": "Серая жижа",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    689,
+    690
+  ]
+}

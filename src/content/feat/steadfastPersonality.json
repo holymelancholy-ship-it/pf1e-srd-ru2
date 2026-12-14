@@ -1,0 +1,26 @@
+{
+  "alias": "steadfastPersonality",
+  "name": "Стойкая личность",
+  "engName": "Steadfast Personality",
+  "description": "Используйте свой модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> при испытаниях против воздействующих на разум эффектов.",
+  "requirements": null,
+  "fullDescription": "Вы полагаетесь на свои чувства, чтобы сохранить ясность ума.",
+  "prerequisites": null,
+  "benefit": "Добавьте модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> вместо модификатора <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> к испытаниям Воли. Если у вас есть штраф <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>, вы должны применить как штраф <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>, так и модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 0,
+    "abbreviation": "ACG"
+  },
+  "helpers": null
+}

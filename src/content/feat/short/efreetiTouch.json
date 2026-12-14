@@ -1,0 +1,20 @@
+{
+  "id": 569,
+  "name": "Касание Ифрита",
+  "alias": "efreetiTouch",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 17, <a href=\"/feat/efreetiStyle\" class=\"link\">Стиль Ифрита</a>, <a href=\"/feat/efreetiStance\" class=\"link\">Стойка Ифрита</a>, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +13 или <a href=\"/class/monk\" class=\"link\">монах</a> 11 уровня.",
+  "description": "Можете испустить конус огня, который может поджечь противников",
+  "parentFeatId": 568,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

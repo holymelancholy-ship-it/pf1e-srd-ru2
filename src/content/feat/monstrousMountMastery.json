@@ -1,0 +1,35 @@
+{
+  "alias": "monstrousMountMastery",
+  "name": "Мастер чудовищного скакуна",
+  "engName": "Monstrous Mount Mastery",
+  "description": "Получите способность Мастерство для своего экзотического скакуна",
+  "requirements": "<a href=\"/feat/monstrousMount\" class=\"link\">Чудовищный скакун</a>, уровень персонажа равен или выше, чем указанный в записи Мастерство вашего скакуна",
+  "fullDescription": "Ваш <a href=\"/bestiary/animalCompanion?menu=monstrousMount\" class=\"link\">чудовищный скакун</a> развил способность, которой обычно обладают только его дикие сородичи.",
+  "prerequisites": "<a href=\"/feat/monstrousMount\" class=\"link\">Чудовищный скакун</a>, уровень персонажа равен или выше, чем указанный в записи Мастерство вашего скакуна.",
+  "benefit": "Ваш <a href=\"/bestiary/animalCompanion?menu=monstrousMount\" class=\"link\">чудовищный скакун</a> получает способности и бонусы, перечисленные в разделе Мастерство в его параметрах. У вас должен быть по крайней мере указанный уровень, чтобы скакун мог использовать эти способности, поэтому, если вы прогоняете скакуна и получаете нового скакуна другого типа, вы сохраняете черту, но можете быть ещё недостаточного уровня для того, чтобы новый скакун получил преимущества мастерства.",
+  "normal": "<a href=\"/bestiary/animalCompanion?menu=monstrousMount\" class=\"link\">Чудовищный скакун</a> не может использовать свои способности мастерства независимо от своего развития.",
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Чудовищный скакун",
+    "alias": "monstrousMount"
+  },
+  "book": {
+    "alias": "innerSeaCombat",
+    "name": "Inner Sea Combat",
+    "order": 0,
+    "abbreviation": "ISC"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

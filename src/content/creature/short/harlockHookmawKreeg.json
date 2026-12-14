@@ -1,0 +1,37 @@
+{
+  "id": 931,
+  "alias": "harlockHookmawKreeg",
+  "name": "Харлок «Брюхокрюк» Криг",
+  "engName": "Harlock \"Hookmaw\" Kreeg",
+  "cr": 8,
+  "description": "",
+  "exp": 4800,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/ogre\" class=\"link\">огр</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 5. Хаотичный злой крупный гуманоид (великан).",
+  "names": "Харлок «Брюхокрюк» Криг",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

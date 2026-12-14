@@ -1,0 +1,37 @@
+{
+  "id": 1239,
+  "alias": "thanadaemon",
+  "name": "Танадаймон",
+  "engName": "Thanadaemon",
+  "cr": 13,
+  "description": "Гремя с каждым шагом, эта надвигающаяся рогатая фигура скелета сжимает нечестивый посох. В его глазницах горит кипящее свечение.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральное злое среднее потустороннее существо (даймон, злой, экстрапланарный).",
+  "names": "Танадаймон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

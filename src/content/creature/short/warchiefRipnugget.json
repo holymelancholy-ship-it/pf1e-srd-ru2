@@ -1,0 +1,37 @@
+{
+  "id": 963,
+  "alias": "warchiefRipnugget",
+  "name": "Вождь Златохват",
+  "engName": "Warchief Ripnugget",
+  "cr": 4,
+  "description": "",
+  "exp": 1200,
+  "fullCreatureType": "Мужчина, <a href=\"/race/goblin\" class=\"link\">гоблин</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 5. Нейтральный злой небольшой гуманоид (гоблиноид).",
+  "names": "Вождь Златохват",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,93 @@
+{
+  "alias": "spitVenom",
+  "name": "Плевок Яда",
+  "engName": "Spit Venom",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы плюете поток яда в цель используя дистанционную атаку касанием. Если яд поражает цель, он вызывает слепоту на 1 раунд. Цель также должна пройти испытание или быть отравленна <a href=\"/afflictions\" class=\"link\">ядом черной гадюки</a>; СЛ в последовательных раундах яда равна СЛ заклинания.",
+  "shortDescription": "Плевать ослепляющий яд черной гадюки.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "один поток яда",
+  "duration": "мгновенное; см. текст",
+  "savingThrow": "Стойкость частично",
+  "spellResistance": 0,
+  "subSchool": "яд",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

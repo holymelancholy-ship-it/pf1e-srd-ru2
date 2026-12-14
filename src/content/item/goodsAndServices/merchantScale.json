@@ -1,0 +1,28 @@
+{
+  "alias": "merchantScale",
+  "name": "Торговые Весы",
+  "engName": "Merchant's Scale",
+  "equipmentSubType": null,
+  "cost": 2,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Торговые весы дают +2 (ситуативный) к проверкам <a href=\"/skill/appraise\" class=\"link\">Оценки</a> предметов, стоимость которых зависит от их веса (сюда, конечно же, относятся и предметы, сделанные из драгоценных металлов).",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

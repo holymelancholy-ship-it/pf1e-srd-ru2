@@ -1,0 +1,32 @@
+{
+  "alias": "furiousFinish",
+  "name": "Яростный Финиш",
+  "engName": "Furious Finish",
+  "description": "Нанесите максимальный урон и закончите свою ярость",
+  "requirements": "Классовая черта Ярость, <a href=\"/feat/vitalStrike\" class=\"link\">Жестокий Удар</a>, БМА +6.",
+  "fullDescription": "Вы направите всю свою ярость в один мощный удар, чтобы сокрушить врага.",
+  "prerequisites": "Классовая черта Ярость, <a href=\"/feat/vitalStrike\" class=\"link\">Жестокий Удар</a>, БМА +6.",
+  "benefit": "Во время ярости, когда вы используете черту <a href=\"/feat/vitalStrike\" class=\"link\">Жестокий Удар</a>, вы можете не бросать свои кубики урона и вместо этого нанести урон, равный максимально возможному броску на этих кубиках урона. Если вы это сделаете, ваша ярость немедленно заканчивается, и вы утомлены (даже если вы обычно не утомлены).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

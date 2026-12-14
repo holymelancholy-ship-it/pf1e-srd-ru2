@@ -1,0 +1,34 @@
+{
+  "id": 2737,
+  "alias": "bahor",
+  "name": "Бахор",
+  "engName": "Bahor",
+  "cr": 14,
+  "description": "Бахор вместе со своей сестрой <a href=\"/bestiary/beast/vimanda\" class=\"link\">Вимандой</a> убил своих родителей-ракшасов, после чего захватил контроль над семьёй Аркона и успешно маскировался под Глорио Аркона — патриарха одной из самых могущественных дворянских семей Корвосы.",
+  "exp": 38400,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/commonRakshasa\" class=\"link\">ракшаса</a>, <a href=\"/class/rogue\" class=\"link\">плут</a> 8.</p>\n<p class=\"indent\">Принципиальное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>).",
+  "names": "Бахор",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": [
+    2841
+  ]
+}

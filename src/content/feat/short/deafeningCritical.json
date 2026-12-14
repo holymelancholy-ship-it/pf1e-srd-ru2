@@ -1,0 +1,24 @@
+{
+  "id": 52,
+  "name": "Критическое оглушение",
+  "alias": "deafeningCritical",
+  "requirements": "Критическая точность, БМА +13",
+  "description": "Ваши критические удары оглушают противников",
+  "parentFeatId": 49,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

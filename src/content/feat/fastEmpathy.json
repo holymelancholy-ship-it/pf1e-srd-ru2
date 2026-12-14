@@ -1,0 +1,32 @@
+{
+  "alias": "fastEmpathy",
+  "name": "Быстрое Дружелюбие",
+  "engName": "Fast Empathy",
+  "description": "Используйте понимание животных как основное действие",
+  "requirements": "<a href=\"/skill/handleAnimal\" class=\"link\">Дрессировка</a> 5 рангов, классовая черта понимание животных",
+  "fullDescription": "Ваше доброе отношение к природе быстро вызывает отклик в умах животных.",
+  "prerequisites": "<a href=\"/skill/handleAnimal\" class=\"link\">Дрессировка</a> 5 рангов, классовая черта понимание животных.",
+  "benefit": "Использование понимание животных - теперь это для вас основное действие.",
+  "normal": "Использование понимание животных требует 1 минуту.",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

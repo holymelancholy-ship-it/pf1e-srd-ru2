@@ -1,0 +1,37 @@
+{
+  "id": 954,
+  "alias": "gyukak",
+  "name": "Гюкак",
+  "engName": "Gyukak",
+  "cr": 8,
+  "description": "",
+  "exp": 4800,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/ogreMage\" class=\"link\">огр-маг</a>. Принципиальное злое крупное потустороннее существо (великан, местный, они, перевёртыш).",
+  "names": "Гюкак",
+  "isUnique": true,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

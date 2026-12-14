@@ -1,0 +1,37 @@
+{
+  "alias": "spikedShieldHeavy",
+  "name": "Шипованный тяжелый щит",
+  "engName": "Spiked shield, heavy",
+  "type": "К",
+  "cost": -1,
+  "damageS": "1d4",
+  "damageM": "1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": -1,
+  "special": null,
+  "description": "Щиты с шипами - устрашающее оружие, они могут иметь один торчащий центральный шип, острые края щита или целый лес смертельных шипов. Вы можете бить тяжелым щитом с шипами вместо того, чтобы использовать его для защиты. Тяжелый щит с шипами не поддается разоружению. ",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

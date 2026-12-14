@@ -1,0 +1,20 @@
+{
+  "id": 399,
+  "name": "Скользящий Шаг",
+  "alias": "glidingSteps",
+  "requirements": "<a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая Поступь</a>, запас энергии ци",
+  "description": "Используйте ци, чтобы вызвать меньше внеочередных атак во время движения",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "alias": "dragonStyle",
+  "name": "Стиль Дракона",
+  "engName": "Dragon Style",
+  "description": "Получите +2 бонус против эффектов сна, паралича и шока, можете игнорировать сложную местность",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 3 ранга.",
+  "fullDescription": "Вы призываете души предков драконов, обретая большую мощь, подвижность и жестокость от благословения этих великих существ.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 3 ранга.",
+  "benefit": "Используя этот стиль, вы получаете +2 бонус на испытания против эффектов сна, эффектов паралича и эффектов шока. Вы игнорируете сложную местность, когда вы атакуете с разбега, бежите или отступаете. Вы также можете использовать для атаки с разбега с вторжением, квадраты содержащие союзников. Кроме того, вы можете добавить 1,5 вашего бонуса <a href=\"/ability/strength\" class=\"link\">Силы</a> к броску урона для вашего первого безоружного удара в данном раунде.",
+  "normal": "Вы не можете атаковать с разбега или бежать через труднопроходимую местность, и вы не можете атаковать с разбега через квадраты, содержащие союзников. При ударе без оружия вы обычно добавляете бонус <a href=\"/ability/strength\" class=\"link\">Силы</a> к броскам урона.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

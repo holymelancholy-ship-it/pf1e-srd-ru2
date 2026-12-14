@@ -1,0 +1,82 @@
+{
+  "alias": "colorSpray",
+  "name": "Цветные брызги",
+  "engName": "Color Spray",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (красный, желтый и голубой порошок либо цветной песок)",
+  "description": "С вашей руки срывается множество ярких цветных брызг, ослепляющих и ввергающих в шок всех существ в зоне действия, вплоть до потери сознания. Эффекты для каждого существа, на которое подействовало заклинание, зависят от количества его КЗ:\n<span class=\"textSubheader\">2 КЗ или меньше</span>: Существо теряет сознание и вдобавок оказывается ослепленным и в шоке на 2d4 раунда; затем еще 1d4 раунда оно остается ослепленным и в шоке, а потом - только в шоке на еще 1 раунд. Терять сознание могут только живые существа.\n<span class=\"textSubheader\">3 или 4 КЗ</span>: Существо ослеплено и в шоке на 1d4 раунда, затем только в шоке на 1 раунд.\n<span class=\"textSubheader\">5 и более КЗ</span>: Существо в шоке на 1 раунд.\nСлепые существа невосприимчивы к цветным брызгам.",
+  "shortDescription": "Ослепляет, повергает в шок или лишает сознания слабых существ.",
+  "shortDescriptionComponents": "",
+  "range": "15 футов",
+  "target": "",
+  "area": "взрыв в форме конуса",
+  "effect": "",
+  "duration": "мгновенное; см. текст",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "узор,разум",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

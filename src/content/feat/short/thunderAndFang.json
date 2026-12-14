@@ -1,0 +1,20 @@
+{
+  "id": 844,
+  "name": "Гром и Клык",
+  "alias": "thunderAndFang",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сила</a> 15, <a href=\"weaponFocus\" class=\"link\">Уверенное владение оружием</a> (<a href=\"/weapons?menu=alphabet_К&scroll=earthBreaker\" class=\"link\">камнелом</a>), <a href=\"weaponFocus\" class=\"link\">Уверенное владение оружием</a> (<a href=\"/weapons?menu=alphabet_К&scroll=klar\" class=\"link\">клар</a>), <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное оружие</a>",
+  "description": "Сражайтесь с большей эффективностью, используя <a href=\"/weapons?menu=alphabet_К&scroll=earthBreaker\" class=\"link\">камнелом</a> и <a href=\"/weapons?menu=alphabet_К&scroll=klar\" class=\"link\">клар</a>.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "varisiaBirthplaceOfLegends",
+    "name": "Varisia, Birthplace of Legends",
+    "order": 1000,
+    "abbreviation": "VBOL"
+  }
+}

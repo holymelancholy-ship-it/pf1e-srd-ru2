@@ -1,0 +1,32 @@
+{
+  "alias": "signatureSkill",
+  "name": "Фирменный Навык",
+  "engName": "Signature Skill",
+  "description": "Ваше владение определённым навыком легендарно и вы способны его использовать так, как другим не дано.",
+  "requirements": "5 пунктов в выбранном навыке",
+  "fullDescription": "Ваше владение определённым навыком легендарно и вы способны его использовать так, как другим не дано.",
+  "prerequisites": "5 пунктов в выбранном навыке",
+  "benefit": "Выберите один навык. Вы получаете силу совершенствования, указанную для 5 пунктов этого навыка. Вкладывая пункты в выбранный навык, вы получаете и новые способности. Если у вас вложено 10 и более пунктов в навык, то вы сразу же получаете соответствующие силы совершенствования. Если выбранный вами навык — <a href=\"/skill/perform\" class=\"link\">Исполнение</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a>, <a href=\"/skill/profession\" class=\"link\">Профессия</a> или <a href=\"/skill/craft\" class=\"link\">Ремесло</a>, то вы получаете указанные силы только для выбранной категории навыка, например для <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (лучных дел мастер). Данную черту можно взять лишь один раз, но она складывается со способностями плута <a href=\"/class/unchainedRogue\" class=\"link\">Конёк плута</a> и воровским приемом Гений.",
+  "normal": "",
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "pathfinderUnchained",
+    "name": "Pathfinder Unchained",
+    "order": 0,
+    "abbreviation": "PU"
+  },
+  "helpers": [
+    {
+      "name": "veryfnnice",
+      "alias": "https://vk.com/veryfnnice",
+      "isMain": true
+    }
+  ]
+}

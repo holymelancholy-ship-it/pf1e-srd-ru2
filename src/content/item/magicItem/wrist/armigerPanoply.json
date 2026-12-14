@@ -1,0 +1,19 @@
+{
+  "alias": "armigerPanoply",
+  "name": "Защита оруженосца",
+  "engName": "Armiger's Panoply",
+  "slot": {
+    "name": "Предплечья",
+    "alias": "wrist"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "knightsOfTheInnerSea",
+    "name": "Knights of the Inner Sea",
+    "order": 1000,
+    "abbreviation": "KIS"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1690,
+  "alias": "siltEel",
+  "name": "Иловый угорь",
+  "engName": "Silt eel",
+  "cr": 0.5,
+  "description": null,
+  "exp": 200,
+  "fullCreatureType": "Вариант <a href=\"/bestiary/beast/giantMorayEel\" class=\"link\">гигантской мурены</a>. Нейтральное маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Иловый угорь",
+  "isUnique": true,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

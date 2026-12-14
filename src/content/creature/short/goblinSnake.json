@@ -1,0 +1,37 @@
+{
+  "id": 860,
+  "alias": "goblinSnake",
+  "name": "Гоблинова змея",
+  "engName": "Goblin snake",
+  "cr": 1,
+  "description": "Туловище чёрной змеи со скользкой чешуёй увенчано гоблинской головой без губ, щеголяющей змеиными клыками.",
+  "exp": 400,
+  "fullCreatureType": "Хаотичная злая небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Гоблинова змея",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

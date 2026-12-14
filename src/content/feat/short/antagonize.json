@@ -1,0 +1,20 @@
+{
+  "id": 363,
+  "name": "Вывести Из Себя",
+  "alias": "antagonize",
+  "requirements": "-",
+  "description": "Используйте <a href=\"/skill/diplomacy\" class=\"link\">Дипломатию</a> или <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a>, чтобы подстрекать существ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

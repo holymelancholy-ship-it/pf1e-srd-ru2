@@ -1,0 +1,20 @@
+{
+  "id": 433,
+  "name": "Морозное Заклинание",
+  "alias": "rimeSpell",
+  "requirements": "-",
+  "description": "Заклинание с холодным дескриптором также опутывает существ, если заклинание наносит им урон",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

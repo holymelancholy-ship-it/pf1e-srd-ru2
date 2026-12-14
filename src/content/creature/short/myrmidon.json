@@ -1,0 +1,32 @@
+{
+  "id": 1513,
+  "alias": "myrmidon",
+  "name": "Мирмидон",
+  "engName": "Myrmidon",
+  "cr": 11,
+  "description": "У этого металлического существа руки с клешнями, единственный красный глаз и множество смертоносных вооружений.",
+  "exp": 12800,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=robot\" class=\"link\">робот</a>).",
+  "names": "Мирмидон",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

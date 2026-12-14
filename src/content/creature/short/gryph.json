@@ -1,0 +1,32 @@
+{
+  "id": 1541,
+  "alias": "gryph",
+  "name": "Грейф",
+  "engName": "Gryph",
+  "cr": 1,
+  "description": "Эта птица размером с ястреба очень похожа на шестиногого аиста. Её перья неопрятные и сальные, а клюв острый как бритва.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный злой небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Грейф",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

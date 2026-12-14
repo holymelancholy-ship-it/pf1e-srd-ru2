@@ -1,0 +1,39 @@
+{
+  "id": 1489,
+  "alias": "catfolk",
+  "name": "Котолюд",
+  "engName": "Catfolk",
+  "cr": 0.5,
+  "description": "У этого гибкого котоподобного гуманоида длинный хвост и заострённые уши. Её кошачьи глаза сверкают любопытством и озорством.",
+  "exp": 200,
+  "fullCreatureType": "<a href=\"/race/catfolk\" class=\"link\">Кошколюд</a> <a href=\"/class/ranger\" class=\"link\">следопыт</a> 1. Нейтральный добрый средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=catfolk\" class=\"link\">котолюд</a>).",
+  "names": "Котолюд",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    2334
+  ]
+}

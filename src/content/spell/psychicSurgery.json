@@ -1,0 +1,57 @@
+{
+  "alias": "psychicSurgery",
+  "name": "Экстрасенсорная хирургия",
+  "engName": "Psychic Surgery",
+  "castingTime": "10 минут",
+  "components": "С, Р (алмазная пыль стоимостью 250 зм)",
+  "description": "Экстрасенсорная хирургия излечивает цель от всех повреждений <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>, <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> и <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> и восстанавливает все очки, навсегда вытянутые из показателей <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>, <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> и <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> цели. Это также устраняет все продолжающиеся эффекты безумия, замешательства и страха. Экстрасенсорная хирургия также может удалить другие экстрасенсорные недуги, включая заклинания и способности очарования, и даже мгновенные эффекты, но в этом случае, если <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a> не может удалить эффект, экстрасенсорная хирургия работает только в том случае, если уровень заклинания или эквивалентный уровень заклинания эффекта был 6-го уровня или ниже. Экстрасенсорная хирургия удаляет все эффекты, волшебным образом изменяющие память цели, даже мгновенные эффекты, и может восстановить память до идеальной ясности, как второе использование <a href=\"/spell/modifyMemory\" class=\"link\">манипуляции памятью</a>.",
+  "shortDescription": "Вылечите все повреждения и вытягивания <a href=\"/ability/intelligence\" class=\"link\">Инт</a>, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> и <a href=\"/ability/charisma\" class=\"link\">Хар</a>, а также удалите другие ментальные недуги и состояния.",
+  "shortDescriptionComponents": "Р",
+  "range": "касание",
+  "target": "одно согласное живое существо",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

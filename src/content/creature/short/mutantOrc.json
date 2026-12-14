@@ -1,0 +1,32 @@
+{
+  "id": 1506,
+  "alias": "mutantOrc",
+  "name": "Орк Мутант",
+  "engName": "Mutant Orc",
+  "cr": 7,
+  "description": "Этот мутировавший, безглазый, заметно покрытый чешуёй орк держит в одной руке грубую дубину, но другая его рука иссохла и бесполезна.",
+  "exp": 3200,
+  "fullCreatureType": "<a href=\"/bestiary/appendix/acquiredTemplates?menu=mutant\" class=\"link\">Мутант</a> <a href=\"/race/orc\" class=\"link\">орк</a> <a href=\"/class/barbarian\" class=\"link\">варвар</a> 7. Хаотичная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=orc\" class=\"link\">орк</a>).",
+  "names": "Орк Мутант",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "skinHarp",
+  "name": "Кожаная арфа",
+  "engName": "Skin Harp",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "shatteredStarTheAsylumStone",
+    "name": "Shattered Star - The Asylum Stone",
+    "order": 1000,
+    "abbreviation": "SSAS"
+  }
+}

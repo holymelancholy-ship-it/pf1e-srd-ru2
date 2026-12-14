@@ -1,0 +1,26 @@
+{
+  "alias": "ragingConcentration",
+  "name": "Яростная концентрация",
+  "engName": "Raging Concentration",
+  "description": "Во время кровавого неистовства добавьте бонус боевого духа к <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> для проверок концентрации.",
+  "requirements": "Классовая особенность Кровавое сотворение заклинаний",
+  "fullDescription": "Когда вы в ярости, даже боль не может сломить вашу концентрацию.",
+  "prerequisites": "Классовая особенность Кровавое сотворение заклинаний.",
+  "benefit": "Находясь в кровавом неистовстве, вы получаете бонус на проверки концентрации, равный бонусу (боевой дух) к <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> от кровавого неистовства.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 0,
+    "abbreviation": "ACG"
+  },
+  "helpers": null
+}

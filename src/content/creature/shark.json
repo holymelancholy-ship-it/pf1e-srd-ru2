@@ -1,0 +1,170 @@
+{
+  "id": 306,
+  "isUnique": false,
+  "alias": "shark",
+  "name": "Акула",
+  "engName": "Shark",
+  "description": "Эта синяя акула взрезает водную гладь плавником, вращая глазами и широко распахнув полные острейших зубов челюсти.",
+  "names": "Акула",
+  "rootPageDescription": null,
+  "cr": 2,
+  "exp": 600,
+  "fullCreatureType": "Нейтральное крупное животное (подводный).",
+  "initiative": 5,
+  "senses": "слепое чутьё 30 футов, чуткий нюх",
+  "perception": 8,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 17,
+  "dexterity": 12,
+  "constitution": 13,
+  "intelligence": 1,
+  "wisdom": 12,
+  "charisma": 2,
+  "maxAcDexterity": null,
+  "acNatural": 4,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 22,
+  "hitPointsDescription": "<a href=\"/dice?notation=4d8&roll\" class=\"link\">4d8</a>+4",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 7,
+  "reflex": 5,
+  "will": 2,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": "плавание 60 футов",
+  "meleeAttacks": "укус +5 (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>+4)",
+  "rangedAttacks": null,
+  "space": "10 футов",
+  "reach": "5 футов",
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 3,
+  "combatManeuverBonus": 7,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 18,
+  "combatManeuverDefenseComment": null,
+  "feats": "<a href=\"/feat/greatFortitude\" class=\"link\">Внушительная стойкость</a>, <a href=\"/feat/improvedInitiative\" class=\"link\">Улучшенная инициатива</a>",
+  "skills": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> +8, <a href=\"/skill/swim\" class=\"link\">Плавание</a> +11",
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": "любые океаны",
+  "organization": "одиночка, пара, косяк (3-6) или стая (7-13)",
+  "treasure": "нет",
+  "specialAbilities": "<p class=\"indent\"><b>Чуткий нюх (Экс):</b> акула чует находящихся под водой существ по запаху, замечая их на расстоянии до 180 футов, а кровь - на расстоянии до мили.</p>",
+  "fullDescription": "<p class=\"indent\">Акула - вечно голодное существо, в результате тысячелетий эволюции ставшее идеальным охотником. Акулы занимают особое место в преданиях морских народов, которые считают их дьяволами, чудовищами и гневом богов.</p>\n<p class=\"indent\">Акула, описанная выше, - синяя акула длиной 10 футов и весом 300 фунтов.</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "animalCompanion": [
+    {
+      "name": "Акула",
+      "alias": "shark",
+      "typeAlias": "animalCompanion",
+      "typeName": "Верный зверь"
+    }
+  ],
+  "sizeType": {
+    "name": "Крупный (длинный)",
+    "alias": "largeLong"
+  },
+  "parent": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Большая белая акула",
+      "alias": "greatWhiteShark"
+    },
+    {
+      "name": "Бычья акула",
+      "alias": "bullShark"
+    },
+    {
+      "name": "Молотоголовая акула",
+      "alias": "hammerheadShark"
+    },
+    {
+      "name": "Тигровая акула",
+      "alias": "tigerShark"
+    },
+    {
+      "name": "Свирепая акула",
+      "alias": "direShark"
+    },
+    {
+      "name": "Мозаичная акула",
+      "alias": "jigsawShark"
+    },
+    {
+      "name": "Шкурорез",
+      "alias": "skinshear"
+    }
+  ]
+}

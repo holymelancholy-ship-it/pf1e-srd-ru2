@@ -1,0 +1,30 @@
+{
+  "alias": "laundryMagic",
+  "name": "Прачечная, магическая",
+  "engName": "Laundry, magic",
+  "equipmentSubType": null,
+  "cost": 1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Волшебная прачечная - это маг (обычно ученик волшебника) волшебным образом и мгновенно чистит вашу одежду <a href=\"/spell/prestidigitation\" class=\"link\">мелким фокусом</a>.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": [
+    "Прачечная"
+  ],
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,52 @@
+{
+  "alias": "intellectFortressII",
+  "name": "Крепость интеллекта II",
+  "engName": "Intellect Fortress II",
+  "castingTime": "1 прерывающее действие",
+  "components": "С",
+  "description": "Используя силу чистой логики, вы разрушаете ментальные атаки. Крепость интеллекта I подавляет все эффекты с дескрипторами эмоций и страха на время своего действия. Кроме того, любые воздействующие на разум эффекты, наносящие урон, уменьшают свой урон наполовину (до любого уменьшения из-за успешного испытания или другого эффекта). Это относится как к урону по ПЗ, так и к урону по показателям характеристик. Это заклинание может быть занижено.",
+  "shortDescription": "Подавите эффекты эмоций и страха в 20-футовом радиусе как прерывающее действие, а также уменьшите урон воздействующих на разум эффектов.",
+  "shortDescriptionComponents": "",
+  "range": "20 футов",
+  "target": null,
+  "area": "эманация радиусом 20 футов, с центром на вас",
+  "effect": null,
+  "duration": "1 раунд",
+  "savingThrow": "нет",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

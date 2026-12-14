@@ -1,0 +1,32 @@
+{
+  "id": 1232,
+  "alias": "vermlek",
+  "name": "Вермлек",
+  "engName": "Vermlek",
+  "cr": 3,
+  "description": "Ужасная, бледная, похожая на червя голова яростно высовывается из тела тучного мужчины.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичное злое среднее потустороннее существо (хаотичный, демон, злой, зкстрапланарный).",
+  "names": "Вермлек",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

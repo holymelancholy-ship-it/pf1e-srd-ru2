@@ -1,0 +1,77 @@
+{
+  "alias": "repeatingHandCrossbow",
+  "name": "Многозарядный Ручной Арбалет",
+  "engName": "Repeating Hand Crossbow",
+  "type": "К",
+  "cost": 800,
+  "damageS": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "damageM": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": "30",
+  "misfire": null,
+  "capacity": null,
+  "weight": 4,
+  "special": null,
+  "description": "Магазин многозарядного арбалета содержит 5 арбалетных болтов. Пока в магазине остаются болты, вы можете перезарядить арбалет при помощи специального рычага (свободное действие). Замена магазина - это действие полного хода, которое провоцирует внеочередные атаки.\nИз многозарядного арбалета можно стрелять одной рукой, а если взять по многозарядному арбалету в каждую руку, то при желании можно выстрелить из двух арбалетов одновременно, но со штрафом к атаке, зависящим от типа многозарядного арбалета. Для перезарядки арбалета и смены магазина вам понадобятся обе руки.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "boltsCrossbow10",
+      "name": "Болты (10)",
+      "engName": "Bolts, crossbow (10)",
+      "type": null,
+      "cost": 1,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 1,
+      "special": null,
+      "description": "Арбалетный болт, который используют в ближнем бою, считается одноручным импровизированным оружием (штраф -4 к атакам), которое наносит урон, как кинжал соответствующего размера (критический множитель x2). Обычно болты продают в колчанах или коробочках по 10 штук.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Тяжелый арбалет",
+        "Легкий арбалет",
+        "Ручной арбалет",
+        "Двойной Арбалет",
+        "Подводный Тяжелый Арбалет",
+        "Подводный Легкий Арбалет",
+        "Многозарядный Ручной Арбалет"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

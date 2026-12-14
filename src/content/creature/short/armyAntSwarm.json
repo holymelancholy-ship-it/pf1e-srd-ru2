@@ -1,0 +1,32 @@
+{
+  "id": 617,
+  "alias": "armyAntSwarm",
+  "name": "Колония муравьёв-солдат",
+  "engName": "Army ant swarm",
+  "cr": 5,
+  "description": "Волна из тысяч муравьёв накрывает землю, поглощая всё на своём пути.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральный крошечный вредитель (стая).",
+  "names": "Колония муравьёв-солдат",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

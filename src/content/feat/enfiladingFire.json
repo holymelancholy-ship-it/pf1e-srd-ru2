@@ -1,0 +1,36 @@
+{
+  "alias": "enfiladingFire",
+  "name": "Анфиладный Огонь",
+  "engName": "Enfilading Fire",
+  "description": "Когда союзник берет в тиски противника, вы получаете +2 к броскам атаки дальнего боя по противнику",
+  "requirements": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a>, еще одна командная черта.",
+  "fullDescription": "Ваши дальние атаки точнее во взятых в тиски противников.",
+  "prerequisites": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a>, еще одна командная черта.",
+  "benefit": "Вы получаете бонус +2 к дальним атакам против врага, взятого в тиски одним или несколькими союзниками с этой чертой.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

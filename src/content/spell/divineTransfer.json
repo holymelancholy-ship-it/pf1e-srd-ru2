@@ -1,0 +1,63 @@
+{
+  "alias": "divineTransfer",
+  "name": "Божественный перенос",
+  "engName": "Divine Transfer",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Одним касанием вы переносите на цель часть своей жизненной эссенции, передавая ей свои ПЗ и решимость. Когда вы прикасаетесь к цели, вы можете передать цели количество ПЗ, равное вашему показателю <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>. Эти ПЗ исцеляют цель, но не могут поднять ПЗ выше максимального значения. Кроме того, цель получает СУ/зло, равное вашему бонусу <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (если есть), на время действия заклинания.",
+  "shortDescription": "Перенесите очки жизни и дайте СУ/зло целевому существу.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "живое существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное + 1 раунд/1 УЗ (см. текст)",
+  "savingThrow": "Стойкости отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

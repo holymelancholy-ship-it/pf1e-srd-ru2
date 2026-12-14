@@ -1,0 +1,17 @@
+{
+  "alias": "cunning",
+  "name": "Хитрое",
+  "engName": "Cunning",
+  "aura": "Среднее прорицание",
+  "cl": 6,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Эта специальная способность позволяет оружию находить слабые места в обороне противника, используя знание цели. Всякий раз, когда атака оружия является критической, владелец получает +2 бонус на бросок подтверждения, если он имеет 5 или более рангов в навыке <a href=\"/skill/knowledge\" class=\"link\">Знания</a>, относящемся к типу существа цели (например, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (планы) для потустороннего существа).",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/trueStrike\" class=\"link\">Верный Удар</a>",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

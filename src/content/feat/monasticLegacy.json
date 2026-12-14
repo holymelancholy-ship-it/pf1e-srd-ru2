@@ -1,0 +1,32 @@
+{
+  "alias": "monasticLegacy",
+  "name": "Монашеское Наследие",
+  "engName": "Monastic Legacy",
+  "description": "Считайте половину ваших уровней не-<a href=\"/class/monk\" class=\"link\">монаха</a> уровнями <a href=\"/class/monk\" class=\"link\">монаха</a> для урона от невооруженного удара",
+  "requirements": "Классовая черта Непоколебимый Разум, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "fullDescription": "Ваше официальное обучение без оружия продолжает укреплять ваше обучение в других областях.",
+  "prerequisites": "Классовая черта Непоколебимый Разум, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "benefit": "Добавьте половину уровней, которые у вас есть в других классах, кроме <a href=\"/class/monk\" class=\"link\">монаха</a>, к уровню <a href=\"/class/monk\" class=\"link\">монаха</a>, чтобы определить эффективный уровень <a href=\"/class/monk\" class=\"link\">монаха</a> для базового урона от невооруженного удара. Это черта не позволяет уровням в других классах, кроме <a href=\"/class/monk\" class=\"link\">монаха</a>, рассчитывать на любые другие особенности класса <a href=\"/class/monk\" class=\"link\">монаха</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

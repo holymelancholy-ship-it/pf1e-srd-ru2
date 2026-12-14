@@ -1,0 +1,20 @@
+{
+  "id": 94,
+  "name": "Таран щитом",
+  "alias": "shieldSlam",
+  "requirements": "Удар щитом+, Парное оружие, БМА +6",
+  "description": "Возможна попытка протаранить противника при ударе щитом",
+  "parentFeatId": 93,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

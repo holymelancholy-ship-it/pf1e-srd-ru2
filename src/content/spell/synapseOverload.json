@@ -1,0 +1,57 @@
+{
+  "alias": "synapseOverload",
+  "name": "Перегрузка синапса",
+  "engName": "Synapse Overload",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы заставляете разум цели высвободить огромный поток информации, переполняющий ее тело, в результате чего синапсы цели срабатывают. Цель получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов электрического урона за уровень заклинателя (максимум <a href=\"/dice?notation=15d6&roll\" class=\"link\">15d6</a>) и ошеломлена на 1 минуту. Успешное испытание Стойкости не уменьшает урон, но сводит на нет эффект ошеломления.",
+  "shortDescription": "Наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона за уровень и ошеломляет цель на 1 минуту.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "живое существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости частично (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "разум",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

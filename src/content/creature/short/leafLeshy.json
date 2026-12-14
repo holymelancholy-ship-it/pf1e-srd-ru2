@@ -1,0 +1,37 @@
+{
+  "id": 1608,
+  "alias": "leafLeshy",
+  "name": "Лиственный леший",
+  "engName": "Leaf leshy",
+  "cr": 0.5,
+  "description": "Этот маленький растительный человечек одет в похожие на крылья плащ из листьев и доспехи из сосновых шишек, а веточка служит ему в качестве копья.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=leshy\" class=\"link\">леший</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>)",
+  "names": "Лиственный леший",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,34 @@
+{
+  "alias": "ghastRetchFlask",
+  "name": "Зловоние Призраков",
+  "engName": "Ghast Retch Flask",
+  "type": "Отравление",
+  "cost": 50,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "Урон брызгами, см. текст",
+  "description": "Собранный и сконцентрированный из останков убитых призраков, этот зловонный порошок хранится в плотно закрытых склянка. Это метательное оружие, и склянка разбивается при ударе, выпуская ядовитую пыль. Цель страдает от тошноты 1 раунд и дезориентации 3 раунда после этого. Успешное прохождение испытания Стойкости СЛ 12 предотвращает состояние тошноты, но не состояние дезориентации. Существа в пределах 5 футов от места попадания склянки дезориентированы на 1 раунд. Это эффект яда. Создание этого предмета - проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) со СЛ 20.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

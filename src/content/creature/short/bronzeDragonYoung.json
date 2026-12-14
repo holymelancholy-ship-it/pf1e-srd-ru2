@@ -1,0 +1,41 @@
+{
+  "id": 419,
+  "alias": "bronzeDragonYoung",
+  "name": "Молодой бронзовый дракон",
+  "engName": "Young bronze dragon",
+  "cr": 9,
+  "description": "Этот стройный дракон покрыт тусклой металлической чешуёй, переливающейся цветом от бронзового до синего в крапинку.",
+  "exp": 6400,
+  "fullCreatureType": "Принципиальный добрый крупный дракон (водяной).",
+  "names": "Молодой бронзовый дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

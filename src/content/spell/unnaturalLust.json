@@ -1,0 +1,87 @@
+{
+  "alias": "unnaturalLust",
+  "name": "Противоестественное влечение",
+  "engName": "Unnatural lust",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Ваша цель наполняется вожделением и желанием одного существа или объекта, обозначенного вами во время сотворения. Это существо или объект должны находиться в пределах досягаемости заклинания и восприниматься целью заклинания. Цель принуждается спешить к предмету своей похоти и страстно целовать или ласкать его на следующем ходу, не предпринимая никаких других действий. Если цель обычно не испытывает похотливых чувств к указанному существу или объекту, она получает +4 бонус к испытанию.",
+  "shortDescription": "Цель вынуждена целовать или ласкать другого.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,чувство,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

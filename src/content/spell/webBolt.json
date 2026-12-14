@@ -1,0 +1,82 @@
+{
+  "alias": "webBolt",
+  "name": "Удар паутины",
+  "engName": "Web Bolt",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы запускаете шар из паутины в цель, которая должна пройти испытание, иначе на нее действует заклинание <a href=\"/spell/web\" class=\"link\">паутина</a>, занимающее только пространство существа. Если существо проходит испытание или вырывается из паутины, оставшиеся паутины растворяются, и квадрат не считается труднопроходимой местностью. Заклинание не действует, если цель не находится на твердой поверхности, которая может поддерживать паутину, или не прилегает к ней.",
+  "shortDescription": "Шар из паутины мешает двигаться существу.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "капля паутины размером с кулак",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Реакции отменяет; см. текст",
+  "spellResistance": 0,
+  "subSchool": "созидание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": [
+    {
+      "name": "Дроу",
+      "alias": "drow"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

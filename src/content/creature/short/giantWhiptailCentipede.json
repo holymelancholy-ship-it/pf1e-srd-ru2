@@ -1,0 +1,32 @@
+{
+  "id": 603,
+  "alias": "giantWhiptailCentipede",
+  "name": "Хлыстохвостая многоножка",
+  "engName": "Giant whiptail centipede",
+  "cr": 3,
+  "description": "Многоножка размером со слона перебирает ногами и сердито хлещет раздвоенным хвостом.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный огромный вредитель.",
+  "names": "Хлыстохвостая многоножка",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

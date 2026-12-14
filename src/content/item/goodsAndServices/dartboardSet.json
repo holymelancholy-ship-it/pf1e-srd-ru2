@@ -1,0 +1,28 @@
+{
+  "alias": "dartboardSet",
+  "name": "Набор Для Дартса",
+  "engName": "Dartboard Set",
+  "equipmentSubType": null,
+  "cost": 0.5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 10,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "В этот набор входят разноцветная доска и шесть дротиков с латунными наконечниками. Доска обычно состоит из слоя мягкой древесины или пробки на деревянной основе.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

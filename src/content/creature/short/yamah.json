@@ -1,0 +1,35 @@
+{
+  "id": 2678,
+  "alias": "yamah",
+  "name": "Ямах",
+  "engName": "Yamah",
+  "cr": 5,
+  "description": "У этой синекожей женщины сине-белые крылья бабочки. Её чёрные волосы сверкают, как звёздное небо.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичное доброе среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (азата, хаотичный, экстрапланарный, добро).",
+  "names": "Ямах",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

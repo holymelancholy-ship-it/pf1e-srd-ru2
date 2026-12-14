@@ -1,0 +1,29 @@
+{
+  "id": 901,
+  "alias": "winterWitch",
+  "name": "Зимняя ведьма",
+  "engName": "Winter witch",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": [
+    902,
+    903
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 904,
+  "alias": "waterElemental",
+  "name": "Элементаль воды",
+  "engName": "Water elemental",
+  "cr": null,
+  "description": "Полупрозрачное тело этого существа меняет форму, становясь похожим то на бурлящий водяной столб, то на штормовую волну.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Элементаль воды",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    768,
+    764,
+    765,
+    766,
+    767,
+    769
+  ]
+}

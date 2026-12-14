@@ -1,0 +1,38 @@
+{
+  "alias": "pelletsHandful",
+  "name": "Дробь (ладонь)",
+  "engName": "Pellets (Handful)",
+  "type": null,
+  "cost": 1,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": null,
+  "description": "Горстка дробинок вместе с 1 порцией черного пороха обычно используется в качестве боеприпаса для одноручного и двуручного огнестрельного оружия с качеством рассеивающее, хотя вместо дробинок можно использовать камни или другие небольшие кусочки твердого вещества. Использование чего-либо, кроме гранул или алхимического картриджа, при атаке конусом с помощью рассеивающего оружия увеличивает шанс осечки оружия на 1 (хотя это увеличение можно убрать, вернувшись к стандартным боеприпасам). Тридцать горстей гранул весят полфунта.",
+  "proficientCategory": {
+    "name": "Боеприпас",
+    "alias": "ammunition"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": [
+    "Пистолет-Дракон",
+    "Мушкетон",
+    "Калверин"
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

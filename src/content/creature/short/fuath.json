@@ -1,0 +1,37 @@
+{
+  "id": 1856,
+  "alias": "fuath",
+  "name": "Фуах",
+  "engName": "Fuath",
+  "cr": 1,
+  "description": "У этого мокрого гремлина вместо рук клешни омара, почти собачья морда и перепончатые уши.",
+  "exp": 400,
+  "fullCreatureType": "Хаотичная злая маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Фуах;Фуат",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

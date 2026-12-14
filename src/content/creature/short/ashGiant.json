@@ -1,0 +1,37 @@
+{
+  "id": 1845,
+  "alias": "ashGiant",
+  "name": "Пепельный великан",
+  "engName": "Ash giant",
+  "cr": 11,
+  "description": "Бледная плоть этого уродливого великана, возвышающегося подобно башне над обычным человеком, покрыта гнойными язвами и вздувшимися опухолями.",
+  "exp": 12800,
+  "fullCreatureType": "Хаотичный нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=giant\" class=\"link\">великан</a>)",
+  "names": "Пепельный великан",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

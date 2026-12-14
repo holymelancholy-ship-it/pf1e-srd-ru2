@@ -1,0 +1,32 @@
+{
+  "id": 819,
+  "alias": "deathweb",
+  "name": "Смертопряд",
+  "engName": "Deathweb",
+  "cr": 6,
+  "description": "Эта ожившая оболочка огромного паука кажется наполненной тысячами живых пауков, которые выпадают из его тела, как капли крови.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральная крупная нежить.",
+  "names": "Смертопряд",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

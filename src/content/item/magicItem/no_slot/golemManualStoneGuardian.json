@@ -1,0 +1,16 @@
+{
+  "alias": "golemManualStoneGuardian",
+  "name": "Книга голема, каменного голема-стража",
+  "engName": "Golem manual, stone guardian",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

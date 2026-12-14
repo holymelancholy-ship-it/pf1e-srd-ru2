@@ -1,0 +1,20 @@
+{
+  "id": 201,
+  "name": "Мистический взрыв",
+  "alias": "arcaneBlast",
+  "requirements": "Мистический заклинатель, уровень заклинателя 10",
+  "description": "Пожертвуйте заклинанием для совершения атаки лучем",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

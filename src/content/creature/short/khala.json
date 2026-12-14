@@ -1,0 +1,32 @@
+{
+  "id": 898,
+  "alias": "khala",
+  "name": "Хала",
+  "engName": "Khala",
+  "cr": 17,
+  "description": "Этот большой змееподобный дракон летает на изодранных крыльях. Три шипящих треугольных головы обнажили ужасные клыки, а извивающийся хвост твари хлещет в разные стороны, свиваясь и развиваясь с маниакальной энергией.",
+  "exp": 102400,
+  "fullCreatureType": "Хаотично злой большой дракон (холод).",
+  "names": "Хала",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": null
+}

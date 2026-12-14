@@ -1,0 +1,28 @@
+{
+  "alias": "goat",
+  "name": "Козел",
+  "engName": "Goat",
+  "equipmentSubType": "Животные И Фамильяры;Рабочие И Фермерские Животные",
+  "cost": null,
+  "costSpecial": "1-6 зм",
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 50,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Как сельскохозяйственное животное, козы дают молоко, мясо, шерсть и шкуры, а иногда их используют для очистки полей от сорняков и кустарников. Некоторые заклинатели связываются с ними как фамильярами.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

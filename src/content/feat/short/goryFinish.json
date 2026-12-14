@@ -1,0 +1,20 @@
+{
+  "id": 631,
+  "name": "Кровавый Финиш",
+  "alias": "goryFinish",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>.",
+  "description": "Сделайте проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, если вы уменьшаете здоровье противника до отрицательных показателей",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

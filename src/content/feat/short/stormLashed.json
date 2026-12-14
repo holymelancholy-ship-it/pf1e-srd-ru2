@@ -1,0 +1,20 @@
+{
+  "id": 501,
+  "name": "Битый штормами",
+  "alias": "stormLashed",
+  "requirements": "",
+  "description": "Игнорируйте многие эффекты плохой погоды",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

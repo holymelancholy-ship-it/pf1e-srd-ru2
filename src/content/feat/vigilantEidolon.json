@@ -1,0 +1,32 @@
+{
+  "alias": "vigilantEidolon",
+  "name": "Бдительный Эйдолон",
+  "engName": "Vigilant Eidolon",
+  "description": "+4 к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a>, когда ваш <a href=\"/bestiary/eidolon\" class=\"link\">эйдолон</a> находится в пределах вашей досягаемости, в сознании и не беспомощен",
+  "requirements": "Классовая черта <a href=\"/bestiary/eidolon\" class=\"link\">Эйдолон</a>",
+  "fullDescription": "Ваш <a href=\"/bestiary/eidolon\" class=\"link\">эйдолон</a> очень наблюдателен, и его связь с вами увеличивает вашу бдительность.",
+  "prerequisites": "Классовая черта <a href=\"/bestiary/eidolon\" class=\"link\">Эйдолон</a>.",
+  "benefit": "Пока ваш <a href=\"/bestiary/eidolon\" class=\"link\">эйдолон</a> находится в пределах вашей досягаемости, вы получаете бонус +4 к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a>. Если у вас есть 10 или более рангов во <a href=\"/skill/perception\" class=\"link\">Внимании</a>, этот бонус увеличивается до +8. Это не работает, если ваш <a href=\"/bestiary/eidolon\" class=\"link\">эйдолон</a> беспомощен или без сознания.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

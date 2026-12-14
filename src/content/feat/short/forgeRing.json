@@ -1,0 +1,20 @@
+{
+  "id": 165,
+  "name": "Создание колец",
+  "alias": "forgeRing",
+  "requirements": "УЗ 7",
+  "description": "Позволяет создавать волшебные кольца",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

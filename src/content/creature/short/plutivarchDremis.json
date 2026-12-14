@@ -1,0 +1,32 @@
+{
+  "id": 1877,
+  "alias": "plutivarchDremis",
+  "name": "Плутиварх Дремис",
+  "engName": "Plutivarch Dremis",
+  "cr": 2,
+  "description": null,
+  "exp": 600,
+  "fullCreatureType": "Мужчина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/sorcerer\" class=\"link\">чародей</a> 3.\nНейтральный злой средний гуманоид (человек).",
+  "names": "Плутиварх Дремис",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

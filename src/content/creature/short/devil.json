@@ -1,0 +1,46 @@
+{
+  "id": 466,
+  "alias": "devil",
+  "name": "Дьявол",
+  "engName": "Devil",
+  "cr": null,
+  "description": "Дьяволы - мастера развращения и осквернения чистоты, стремящиеся уничтожить добро и завлечь души смертных в глубины Преисподней.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Дьявол",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1362,
+    475,
+    1951,
+    1069,
+    2844,
+    2845,
+    2752,
+    2725,
+    467,
+    468,
+    470,
+    471,
+    473,
+    476,
+    479,
+    481,
+    1187,
+    1363,
+    1650
+  ]
+}

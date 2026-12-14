@@ -1,0 +1,37 @@
+{
+  "alias": "sibat",
+  "name": "Сибат",
+  "engName": "Sibat",
+  "type": "К или Р",
+  "cost": 2,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": "захват",
+  "description": "Это оружие похоже на короткое копье с гибким стержнем из ротанга или бамбука и головой с замысловатыми зазубринами. Колючки могут зацепить плоть, одежду или броня, чтобы захватить врага.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

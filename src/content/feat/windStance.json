@@ -1,0 +1,29 @@
+{
+  "alias": "windStance",
+  "name": "Стремительность",
+  "engName": null,
+  "description": "Когда вы движетесь, противник атакует вас с вероятностью промаха 20%",
+  "requirements": "Уворот, Лвк 15, БМА +6",
+  "fullDescription": "Вы двигаетесь настолько быстро, что противники не успевают за вами следить.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, БМА +6.",
+  "benefit": "Если вы перемещаетесь в свой ход больше чем на 5 футов, то вас становится сложно разглядеть (вероятность промаха противника 20%, только для дистанционных атак) на 1 раунд.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Уворот",
+    "alias": "dodge"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

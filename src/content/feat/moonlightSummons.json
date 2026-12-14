@@ -1,0 +1,32 @@
+{
+  "alias": "moonlightSummons",
+  "name": "Призыв Лунного Света",
+  "engName": "Moonlight Summons",
+  "description": "Призванные существа невосприимчивы к эффектам замешательства и сна, а их естественное оружие рассматривается как серебро",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/conjuration\" class=\"link\">Воплощение</a>), способность сотворить призыв природного союзника",
+  "fullDescription": "Ваши призванные миньоны наполнены силой луны.",
+  "prerequisites": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/conjuration\" class=\"link\">Воплощение</a>), способность сотворить призыв природного союзника.",
+  "benefit": "Существа, которых вы вызываете, проливают свет как заклинание <a href=\"/spell/light\" class=\"link\">свет</a>. Они невосприимчивы к эффектам замешательства и сна, а их естественное оружие рассматривается как серебро для преодоления снижения урона.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

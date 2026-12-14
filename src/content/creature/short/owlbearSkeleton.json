@@ -1,0 +1,32 @@
+{
+  "id": 1567,
+  "alias": "owlbearSkeleton",
+  "name": "Медвесыч-скелет",
+  "engName": "Owlbear Skeleton",
+  "cr": 2,
+  "description": null,
+  "exp": 600,
+  "fullCreatureType": "<a href=\"/bestiary/beast/owlbear\" class=\"link\">Медвесыч</a> <a href=\"/bestiary/beast/skeleton\" class=\"link\">скелет</a>. Нейтральная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>.",
+  "names": "Медвесыч-скелет",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

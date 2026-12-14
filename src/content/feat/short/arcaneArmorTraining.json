@@ -1,0 +1,20 @@
+{
+  "id": 78,
+  "name": "Мистический доспех",
+  "alias": "arcaneArmorTraining",
+  "requirements": "Ношение легкой брони, УЗ 3",
+  "description": "Вероятность провала заклинания из-за надетых доспехов уменьшается на 10%",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

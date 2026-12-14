@@ -1,0 +1,20 @@
+{
+  "id": 325,
+  "name": "Стойкое Превращение",
+  "alias": "tenaciousTransmutation",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/transmutation\" class=\"link\">превращение</a>)",
+  "description": "+2 к СЛ, чтобы развеять ваши превращения",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

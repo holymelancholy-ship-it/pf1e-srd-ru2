@@ -1,0 +1,31 @@
+{
+  "id": 2673,
+  "alias": "balisse",
+  "name": "Балисс",
+  "engName": "Balisse",
+  "cr": 8,
+  "description": "Это небесное существо скрыто тьмой, но его крылья ярко светятся, обрисовывая силуэт сурового человека с сияющими глазами.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное доброе среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (ангел, экстрапланарный, добро).",
+  "names": "Балисс",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

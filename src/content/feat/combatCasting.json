@@ -1,0 +1,26 @@
+{
+  "alias": "combatCasting",
+  "name": "Боевая магия",
+  "engName": null,
+  "description": "+4 к концентрации при оборонительном сотворении заклинаний",
+  "requirements": null,
+  "fullDescription": "Вы умеете творить заклинания в опасных и неудобных условиях.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +4 к проверкам концентрации при оборонительном сотворении заклинания или псевдозаклинания, а также при сотворениии чар, когда вы находитесь в захвате.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

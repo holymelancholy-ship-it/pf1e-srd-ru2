@@ -1,0 +1,20 @@
+{
+  "id": 207,
+  "name": "Широта Опыта",
+  "alias": "breadthOfExperience",
+  "requirements": "<a href=\"/race/dwarf\" class=\"link\">Дварф</a>, <a href=\"/race/elf\" class=\"link\">эльф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>; 100+ лет",
+  "description": "+2 бонус на все проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> и <a href=\"/skill/profession\" class=\"link\">Профессии</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

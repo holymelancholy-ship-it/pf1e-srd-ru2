@@ -1,0 +1,37 @@
+{
+  "id": 2512,
+  "alias": "yithian",
+  "name": "Йитианец",
+  "engName": "Yithian",
+  "cr": 9,
+  "description": "У этого причудливого существа коническое тело, увенчанное четырьмя щупальцами с клешнями и трубками на концах, а также сферическая голову с щупальцами.",
+  "exp": 6400,
+  "fullCreatureType": "Принципиальная нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Йитианец",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

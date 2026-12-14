@@ -1,0 +1,32 @@
+{
+  "id": 566,
+  "alias": "pony",
+  "name": "Пони",
+  "engName": "Pony",
+  "cr": 0.5,
+  "description": "Эта приземистая лошадка топает вперёд, обводя окрестности большими любопытными глазами. Приблизившись, она вытягивает морду в ожидании лакомства.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Пони",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "runewellAmulet",
+  "name": "Амулет рунного колодца",
+  "engName": "Runewell amulet",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

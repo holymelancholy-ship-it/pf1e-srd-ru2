@@ -1,0 +1,34 @@
+{
+  "name": "Звериные облики",
+  "alias": "animalShapes",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Превращает одного союзника/УЗ в животное.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 8
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 8
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

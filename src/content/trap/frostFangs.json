@@ -1,0 +1,19 @@
+{
+  "alias": "frostFangs",
+  "name": "Ледяные клыки",
+  "engName": "Frost fangs",
+  "cr": 7,
+  "type": "механическая",
+  "dcPerception": 25,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "З раунда",
+  "reset": "нет",
+  "effect": "струи ледяной воды: <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> урона холодом, испытание Реакции (СЛ 20) 1/2 урона; несколько целей (все в помещении 40х40 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

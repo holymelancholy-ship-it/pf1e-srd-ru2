@@ -1,0 +1,32 @@
+{
+  "id": 1700,
+  "alias": "redMantisAssassin",
+  "name": "Ассасин Красного Богомола",
+  "engName": "Red Mantis assassin",
+  "cr": 8,
+  "description": null,
+  "exp": 4800,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a> <a href=\"/class/fighter\" class=\"link\">воин</a> 3/<a href=\"/class/rogue\" class=\"link\">плут</a> 3/<a href=\"/class/prestige/redMantisAssassin\" class=\"link\">ассасин красного богомола</a> 3. Принципиальный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>)",
+  "names": "Ассасин Красного Богомола",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": 459,
+  "alias": "treant",
+  "name": "Древень",
+  "engName": "Treant",
+  "cr": 8,
+  "description": "Это ожившее дерево напоминает гуманоида с ветвями вместо рук и корнями вместо ног.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное доброе огромное растение.",
+  "names": "Древень",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1038,
+    1147
+  ]
+}

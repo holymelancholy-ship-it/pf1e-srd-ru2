@@ -1,0 +1,68 @@
+{
+  "alias": "lendJudgmentGreater",
+  "name": "Вынесение приговора, высшее",
+  "engName": "Lend Judgment, Greater",
+  "castingTime": "1 основное действие",
+  "components": "С, СФ",
+  "description": "Вы создаете канал божественного знания и возмущения между вами и союзником. Этот союзник получает преимущества всех ваших активных приговоров (как и вы). Если вы не можете использовать приговор (например, если вы не участвуете в бою, испуганы или без сознанием и т. д.) или изменяете приговор, союзник теряет преимущество приговора.",
+  "shortDescription": "Союзник получает все ваши приговоры.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один союзник",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": null,
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 5
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

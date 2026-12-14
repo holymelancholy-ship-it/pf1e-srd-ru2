@@ -1,0 +1,35 @@
+{
+  "id": 2700,
+  "alias": "astralDragon",
+  "name": "Астральный дракон",
+  "engName": "Astral Dragon",
+  "cr": 5,
+  "description": "Этот величественный дракон кажется мерцающим, будто окружённый тысячами водоворотов астральных мыслей.",
+  "exp": 1600,
+  "fullCreatureType": null,
+  "names": "Астральный дракон",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": [
+    2701,
+    2702,
+    2703
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "alias": "conjureBlackPudding",
+  "name": "Вызов Черного Пудинга",
+  "engName": "Conjure Black Pudding",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р (фляга с кислотой стоимостью 10 зм)",
+  "description": "Вы вызываете <a href=\"/bestiary/beast/blackPudding\" class=\"link\">черный пудинг</a>, который немедленно атакует существ, находящихся рядом с ним. Вы не можете контролировать существо, и оно может атаковать вас, если больше нет явных противников. <a href=\"/bestiary/beast/blackPudding\" class=\"link\">Черный пудинг</a> рассматривается как вызванное существо и имеет экстрапланарный подтип. Способность разделения <a href=\"/bestiary/beast/blackPudding\" class=\"link\">черного пудинга</a> работает как обычно, но все пудинги, полученные из призванного, исчезают, когда заклинание заканчивается.",
+  "shortDescription": "Призвать <a href=\"/bestiary/beast/blackPudding\" class=\"link\">черный пудинг</a>.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "один вызванный черный пудинг",
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "призывание,кислота",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 5
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

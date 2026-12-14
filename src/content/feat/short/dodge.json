@@ -1,0 +1,20 @@
+{
+  "id": 148,
+  "name": "Уворот",
+  "alias": "dodge",
+  "requirements": "Лвк 13",
+  "description": "+1 (уклонение) к КБ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

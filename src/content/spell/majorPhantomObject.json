@@ -1,0 +1,83 @@
+{
+  "alias": "majorPhantomObject",
+  "name": "Фантомный объект, великий",
+  "engName": "Major Phantom Object",
+  "castingTime": "10 минут",
+  "components": "С, Ж",
+  "description": "Это заклинание действует как <a href=\"/spell/majorCreation\" class=\"link\">великое созидание</a>, за исключением случаев, отмеченных выше, и созданный объект является полуреальной иллюзией. Любое существо, которое взаимодействует с объектом, может пройти испытание Воли, успех заставляет объект перестать существовать. <a href=\"/race/gnome\" class=\"link\">Гном</a>, читающий это заклинание, может сделать проверку <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a> вместо любой проверки <a href=\"/skill/craft\" class=\"link\">Ремесла</a>, необходимой для создания сложного предмета.",
+  "shortDescription": "Создает один предмет, который является полуреальной иллюзией.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "иллюзорный, никому не принадлежащий, немагический объект до 1 куб. футов/уровень",
+  "duration": "10 минут/уровень (П)",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "тень",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": [
+    {
+      "name": "Гном",
+      "alias": "gnome"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

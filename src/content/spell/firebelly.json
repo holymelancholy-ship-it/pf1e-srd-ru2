@@ -1,0 +1,98 @@
+{
+  "alias": "firebelly",
+  "name": "Огнебрюх",
+  "engName": "Firebelly",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Магический огонь нагревает ваш живот, предоставляя вам сопротивление огню 5 и делая вашу кишку горячей на ощупь (но не достаточно горячей, что бы наносить урон вам или кому либо еще). В качестве основного действия, вы можете выдохнуть 15-футовый конус пламени, наносящий <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона огнем (Реакция 1/2 урона, УкМ применяется). Каждый раз, когда вы используете это губительное дыхание, уменьшите оставшуюся длительность заклинания на 1 минуту",
+  "shortDescription": "Вы можете выдохнуть 15-футовый конус пламени.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ",
+  "savingThrow": "Реакции 1/2 урона",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "innerSeaGods",
+    "name": "Inner Sea Gods",
+    "order": 30,
+    "abbreviation": "ISG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

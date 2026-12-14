@@ -1,0 +1,37 @@
+{
+  "alias": "dogslicer",
+  "name": "Собачий тесак",
+  "engName": "Dogslicer",
+  "type": "Р",
+  "cost": 8,
+  "damageS": "1d4",
+  "damageM": "1d6",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": null,
+  "description": "Примитивное оружие, созданное из выброшенных кусков острого металла, гоблины назвали оружие в честь его наиболее частого применения. Дыры, высверленные в клинке оружия, делают его более легким. Если владелец выбросит чистую 1 во время атаки собакорезом, то оружие сломается. Искусно сделанные собачьи тесаки и с магическим усилением не имеют этого недостатка. Большинство собачьих тесаков созданы для небольших существ.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

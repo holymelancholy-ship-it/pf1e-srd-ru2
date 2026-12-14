@@ -1,0 +1,97 @@
+{
+  "alias": "muffleSound",
+  "name": "Приглушить звук",
+  "engName": "Muffle Sound",
+  "castingTime": "1 раунд",
+  "components": "С, Ж",
+  "description": "Вы подавляете звуки, издаваемые целями, предоставляя им бонус +4 к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>. У целей есть 20% шанс провала заклинания при чтении заклинаний со словесным компонентом или при использовании способностей, которые полагаются на звуковые компоненты (например, некоторые выступления барда). Это заклинание не препятствует способности цели слышать другие звуки и не обеспечивает защиты от языковых или звуковых заклинаний и эффектов.",
+  "shortDescription": "Союзники получают бонус к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>, но рискуют провалить заклинания со словесным компонентом.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 союзник/УЗ",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ (П)",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

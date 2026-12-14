@@ -1,0 +1,32 @@
+{
+  "id": 1688,
+  "alias": "yvicca",
+  "name": "Ивика",
+  "engName": "Yvicca",
+  "cr": 5,
+  "description": null,
+  "exp": 1600,
+  "fullCreatureType": "Женщина <a href=\"/bestiary/beast/seaHag\" class=\"link\">морская карга</a> <a href=\"/class/druid\" class=\"link\">друид</a> 2. Нейтральный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Ивика",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

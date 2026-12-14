@@ -1,0 +1,35 @@
+{
+  "id": 709,
+  "alias": "herdAnimal",
+  "name": "Стадное животное",
+  "engName": "Herd Animal",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2634,
+    1725,
+    1651,
+    710,
+    712,
+    1409,
+    1410,
+    1726
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "alias": "objectPossessionLesser",
+  "name": "Одержимость предмета, низшая",
+  "engName": "Object Possession, Lesser",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание действует как <a href=\"/spell/possession\" class=\"link\">одержимость</a>, за исключением того, что вы овладеваете предметом вместо существа.\nОдержимый объект становится оживленным, получая статистики <a href=\"<a href=\"/bestiary/beast/animatedObject\" class=\"link\">живого предмета</a>\" class=\"link\">оживленного предмета</a> своего размера (включая способности стоимостью 1 ЭК). Вы не можете использовать какие-либо заклинания или другие способности, овладевая предметом. Духовная связь соединяет ваше тело с одержимым объектом аналогично серебряной нити. Если одержимый объект и ваше тело когда-либо оказываются дальше, чем на близком расстоянии (25 футов + 5 футов/2 уровня) друг от друга, эта связь разрывается, возвращая ваше сознание в тело.",
+  "shortDescription": "Спроецируйте свою душу в объект, оживляя его.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "оставленный без присмотра маленький или небольшой объект",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

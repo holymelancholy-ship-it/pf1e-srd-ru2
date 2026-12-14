@@ -1,0 +1,32 @@
+{
+  "id": 2623,
+  "alias": "styracosaurus",
+  "name": "Стиракозавр",
+  "engName": "Styracosaurus",
+  "cr": 5,
+  "description": "У этого громоздкого четвероногого динозавра длинный носовой рог и гребень, усеянный дополнительными рогами, отходящими от черепа.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Стиракозавр",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

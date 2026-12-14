@@ -1,0 +1,20 @@
+{
+  "id": 743,
+  "name": "Удар Школы",
+  "alias": "schoolStrike",
+  "requirements": "Классовая черта <a href=\"/spell/school\" class=\"link\">Школа Магии</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "description": "Можете доставить эффект <a href=\"/spell/school\" class=\"link\">школы магии</a> быстрым действием после рукопашной атаки",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

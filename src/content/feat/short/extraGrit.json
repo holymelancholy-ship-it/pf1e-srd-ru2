@@ -1,0 +1,20 @@
+{
+  "id": 590,
+  "name": "Дополнительная Выдержка",
+  "alias": "extraGrit",
+  "requirements": "Классовая черта Выдержка или черта <a href=\"/feat/amateurGunslinger\" class=\"link\">Стрелок-Любитель</a>.",
+  "description": "Получайте 2 дополнительных очка выдержки в день, а максимальная выдержка увеличивается на 2",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта выдержки",
+      "alias": "grit"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

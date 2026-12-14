@@ -1,0 +1,28 @@
+{
+  "alias": "bearTrap",
+  "name": "Медвежья Ловушка",
+  "engName": "Bear Trap",
+  "equipmentSubType": null,
+  "cost": 2,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 10,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Хотя ловушки для медведей предназначены для ловли крупных животных, они также эффективны для ловли гуманоидов или монстров. Шарнирные челюсти медвежьего капкана прикреплены к цепи, которая, в свою очередь, прикреплена к шипу, вбиваемому в землю, чтобы жертва не могла просто уползти. При вскрытии челюстей или вытягивании шипа с земли требуется проверка <a href=\"/ability/strength\" class=\"link\">Силы</a> СЛ 20.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

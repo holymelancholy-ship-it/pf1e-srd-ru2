@@ -1,0 +1,36 @@
+{
+  "alias": "coordinatedManeuvers",
+  "name": "Скоординированные Маневры",
+  "engName": "Coordinated maneuvers",
+  "description": "+2 бонус к проверкам боевых маневров",
+  "requirements": "-",
+  "fullDescription": "Вы умеете работать со своими союзниками для выполнения опасных боевых маневров.",
+  "prerequisites": "",
+  "benefit": "Всякий раз, когда вы находитесь рядом с союзником, у которого есть эта черта, вы получаете бонус +2 Мастерства на все проверки боевых маневров. Этот бонус увеличивается до +4 при попытке вырваться из захвата. ",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": 1373,
+  "isUnique": null,
+  "alias": "cloudDragon",
+  "name": "Облачный дракон",
+  "engName": "Cloud dragon",
+  "description": "Сине-белая чешуя этого четырехрогого дракона источает клочья тумана. Морда дракона короткая, но заполнена острыми зубами.",
+  "names": "Облачный дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Хаотичный нейтральный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=air\" class=\"link\">воздушный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 5; <b>Размер:</b> небольшой; <b>КЗ</b> <a href=\"/dice?notation=6d12&roll\" class=\"link\">6d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 40 футов, плавание 40 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +5;</p>\n<p class=\"indent\"><b><a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">Губительное дыхание</a>:</b> конус, <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> урона электричеством.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 10, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 13, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 10, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 14, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 13.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Небо.</p>\n<p class=\"indent\"><b>Климат:</b> Экстрапланарный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любое небо (План Воздуха).</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Форма Облака (Cloud Form) (Св):</b> взрослый или более старый облачный дракон может превратиться в облачный пар в качестве быстрого действия на количество раундов в день, равное его КЗ. Эта способность действует как <a href=\"/spell/gaseousForm\" class=\"link\">газообразность</a>, но скорость полёта дракона не изменяется.</p>\n<p class=\"indent\"><b>Дыхание облаков (Cloud Breath) (Св):</b> дыхание великого змея облачного дракона создаёт облако, которое сохраняет форму конуса в течение <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов. Считайте это облако <a href=\"/spell/fogCloud\" class=\"link\">облаком тумана</a>, которое наносит урон электричеством, равный половине урона от <a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">губительного дыхания</a> дракона, любому существу, которое заканчивает свой ход в облаке (испытание Реакции уменьшает урон вдвое - СЛ равняется СЛ испытания <a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">губительного дыхания</a> дракона).</p>\n<p class=\"indent\"><b>Туманное зрение (Mist Vision) (Св):</b> облачный дракон может видеть сквозь туман, облака и подобные скрывающие эффекты с идеальной чёткостью.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Spell-Like Abilities) (Пс):</b> облачный дракон получает следующие псевдозаклинания, которые можно использовать неограничено (если не указано иное) по достижении указанной возрастной категории: очень молодой - <a href=\"/spell/obscuringMist\" class=\"link\">непроглядный туман</a>; молодой - <a href=\"/spell/fogCloud\" class=\"link\">облако тумана</a>; взрослый - <a href=\"/spell/solidFog\" class=\"link\">плотный туман</a>; пожилой - <a href=\"/spell/cloudkill\" class=\"link\">смертельное облако</a> (3/день); древний - <a href=\"/spell/windWalk\" class=\"link\">путешествие с ветром</a>; великий змей - <a href=\"/spell/stormOfVengeance\" class=\"link\">буря возмездия</a> (1/день).</p>\n<p class=\"indent\"><b>Громовой укус (Thundering Bite) (Св):</b> укус древнего или более старого облачного дракона производит громовой удар всякий раз, когда он атакует, нанося дополнительные <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов урона звуком. Громовой укус великого змея наносит дополнительный урон звуком <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a>.</p>\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Возрастная категория</td>\n                <td>Особые способности</td>\n                <td>УЗ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Змеёныш</td>\n                <td>Невосприимчивость к электричеству, туманное зрение</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Очень молодой</td>\n                <td><a href=\"/spell/obscuringMist\" class=\"link\">Непроглядный туман</a></td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Молодой</td>\n                <td><a href=\"/spell/fogCloud\" class=\"link\">облако тумана</a></td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Юный</td>\n                <td><a href=\"/bestiary/appendix/universalMonsterRules?scroll=frightfulPresence\" class=\"link\">Пугающее присутствие</a></td>\n                <td>1</td>\n            </tr>\n            <tr>\n                <td>Подросток</td>\n                <td>СУ 5/магия, устойчивость к магии</td>\n                <td>3</td>\n            </tr>\n            <tr>\n                <td>Взрослый</td>\n                <td>Форма Облака, <a href=\"/spell/solidFog\" class=\"link\">плотный туман</a></td>\n                <td>5</td>\n            </tr>\n            <tr>\n                <td>Зрелый</td>\n                <td>СУ 10/магия</td>\n                <td>7</td>\n            </tr>\n            <tr>\n                <td>Пожилой</td>\n                <td><a href=\"/spell/cloudkill\" class=\"link\">Смертельное облако</a></td>\n                <td>9</td>\n            </tr>\n            <tr>\n                <td>Старый</td>\n                <td>СУ 15/магия</td>\n                <td>11</td>\n            </tr>\n            <tr>\n                <td>Древний</td>\n                <td>Громовой укус, <a href=\"/spell/windWalk\" class=\"link\">путешествие с ветром</a></td>\n                <td>13</td>\n            </tr>\n            <tr>\n                <td>Змей</td>\n                <td>СУ 20/магия</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Великий змей</td>\n                <td>Дыхание облаков, <a href=\"/spell/stormOfVengeance\" class=\"link\">буря возмездия</a></td>\n                <td>17</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "cr": 5,
+  "exp": 1600,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Первобытный Дракон",
+    "alias": "primalDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Взрослый Облачный дракон",
+      "alias": "adultCloudDragon"
+    },
+    {
+      "name": "Древний Облачный дракон",
+      "alias": "ancientCloudDragon"
+    },
+    {
+      "name": "Молодой Облачный дракон",
+      "alias": "youngCloudDragon"
+    }
+  ]
+}

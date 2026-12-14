@@ -1,0 +1,28 @@
+{
+  "alias": "alchemistLab",
+  "name": "Алхимическая Лаборатория",
+  "engName": "Alchemist's Lab",
+  "equipmentSubType": null,
+  "cost": 200,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 40,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Такая лаборатория используется для создания различных алхимических субстанций и предметов и дает +2 (ситуативный) к проверкам <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимик). Наличие этой лаборатории не сказывается на стоимости создания предметов при помощи <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимик), просто без нее персонажу придется обходиться минимумом оборудования, что сделает проверки навыка труднее.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

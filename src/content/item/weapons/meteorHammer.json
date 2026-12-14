@@ -1,0 +1,37 @@
+{
+  "alias": "meteorHammer",
+  "name": "Метеоритный Молот",
+  "engName": "Meteor Hammer",
+  "type": "Д",
+  "cost": 10,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 10,
+  "special": "длинное, сбивающее",
+  "description": "Это оружие состоит из одной или двух сферических гирь, прикрепленных 10-футовой цепью. Вы вращаете гири и оборачиваете их вокруг тела противника. Если вам удастся сбивание с ног метеоритным молотом, вы можете притащить к себе своего противника на 5 футов, вместо того, чтобы сбить его с ног. Вы можете использовать это оружие двумя разными способами: в режиме метеора вы используете его как двустороннее оружие, а в режиме защиты вы не можете использовать его как двустороннее оружие, но получаете бонус +1 щита к КБ. Переключение между этими двумя режимами - это свободное действие, которое выбирается в начале вашего хода.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

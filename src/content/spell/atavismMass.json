@@ -1,0 +1,63 @@
+{
+  "alias": "atavismMass",
+  "name": "Атавизм, Массовый",
+  "engName": "Atavism, Mass",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Выявляя первобытных животного, вы пробуждаете в цели дикую машину разрушения. Одно животное за 1 УЗ сразу же получает простой шаблон Усиленный. Они получают бонус +2 ко всем проверкам (включая проверки урона) и СЛ особых способностей, бонус +4 к КБ и ЗБМ и +2 пункта здоровья за КЗ. В течение длительности этого заклинания животное руководствуется первобытными инстинктами - если животное знает команды, предоставляемые навыком <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировка</a>, оно теряет доступ ко всем командам, кроме «Фас». Это заклинание не работает на животных, которые уже имеют шаблон Усиленный.",
+  "shortDescription": "Одно животное/1 УЗ получает усиленный шаблон.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно животное/1 УЗ, все в пределах 30 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

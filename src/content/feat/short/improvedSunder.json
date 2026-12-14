@@ -1,0 +1,20 @@
+{
+  "id": 123,
+  "name": "Разрушение+",
+  "alias": "improvedSunder",
+  "requirements": "Сокрушительный удар",
+  "description": "+2 к попыткам разрушения, не провоцируете внеочередных атак",
+  "parentFeatId": 118,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

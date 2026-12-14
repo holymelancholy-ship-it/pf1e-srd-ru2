@@ -1,0 +1,32 @@
+{
+  "alias": "desertDweller",
+  "name": "Пустынный житель",
+  "engName": "Desert Dweller",
+  "description": "Уменьшите эффекты голода, жажды и сильной жары",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/skill/survival\" class=\"link\">Выживание</a> 1.",
+  "fullDescription": "Вы немало времени прожили в пустыне и стали устойчивы к невыносимой жаре, голоду и жажде.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/skill/survival\" class=\"link\">Выживание</a> 1.",
+  "benefit": "невыносимую жару вы воспринимаете как сильную, а сильную - как обычную жару. Обычная жара на вас не влияет. Кроме того, вы получаете бонус +4 ко всем проверкам <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> против эффектов голода и жажды.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

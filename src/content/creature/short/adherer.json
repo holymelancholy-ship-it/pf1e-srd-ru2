@@ -1,0 +1,37 @@
+{
+  "id": 1667,
+  "alias": "adherer",
+  "name": "Прилипала",
+  "engName": "Adherer",
+  "cr": 3,
+  "description": "Это бледное гуманоидное существо обёрнуто тонкими полосками кожи с кусочками детрита и окружено кислой вонью.",
+  "exp": 800,
+  "fullCreatureType": "Принципиальное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>",
+  "names": "Прилипала",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

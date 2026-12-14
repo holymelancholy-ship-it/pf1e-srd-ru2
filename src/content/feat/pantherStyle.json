@@ -1,0 +1,36 @@
+{
+  "alias": "pantherStyle",
+  "name": "Стиль Пантеры",
+  "engName": "Panther Style",
+  "description": "Принимайте ответные меры против противников, которые атакуют вас внеочередной атакой",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "fullDescription": "Вы можете отвечать на удары врагов, которые атакуют вас, когда вы двигаетесь.",
+  "prerequisites": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "benefit": "При использовании этого стиля, когда противник совершает внеочередную атаку против вас при перемещении через контролируемые им клетки, вы можете провести быстрое действие, чтобы нанести ответный удар без оружия против этого противника. Ваша атака происходит после срабатывания внеочередной атаки противника.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

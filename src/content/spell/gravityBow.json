@@ -1,0 +1,91 @@
+{
+  "alias": "gravityBow",
+  "name": "Гравитационный Лук",
+  "engName": "Gravity Bow",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Гравитационный Лук значительно увеличивает вес и плотность стрел или болтов, выпущенных из вашего лука или арбалета, за мгновение до того, как они поразят цель, а затем возвращает их в нормальное состояние через несколько мгновений. Любая стрела, выпущенная из лука или арбалета, который вы несете во время наложения заклинания, наносит урон, как будто на один размер больше, чем она есть на самом деле. Например, стрела, пускаемая из среднего длинного лука, обычно наносит <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> пунктов урона, но вместо этого она наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов урона, если стрелять с помощью Гравитационного Лука. Только вы можете извлечь выгоду из этого заклинания. Если кто-то еще использует ваш лук для атаки, стрелы наносят урон как обычно для своего размера.",
+  "shortDescription": "Стрелы наносят урон как на одну размерную категорию больше.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

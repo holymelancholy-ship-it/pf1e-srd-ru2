@@ -1,0 +1,92 @@
+{
+  "alias": "shadowAnchor",
+  "name": "Теневой якорь",
+  "engName": "Shadow Anchor",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Тень цели становится гибкой привязью к ее текущему квадрату. Существо может перемещаться на расстояние до 5 футов от этого квадрата без штрафа. Для перемещения дальше, чем на 5 футов от точки привязки, цель должна выполнить проверку боевого маневра таран против МБМ 10 + 1/2 вашего уровня заклинателя + ваш модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> (если <a href=\"/class/witch\" class=\"link\">ведьма</a> или <a href=\"/class/wizard\" class=\"link\">волшебник</a>) или модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (если <a href=\"/class/bard\" class=\"link\">бард</a> или <a href=\"/class/sorcerer\" class=\"link\">чародей</a>). Цель получает -1 штраф за каждые 5 футов расстояния между ней и ее привязанным квадратом. Провал этой проверки означает, что движение цели потрачено впустую и она не может двигаться дальше. Если она проваливает эту проверку на 10 или больше, ее тянут на 5 футов к квадрату привязи и сбивают с ног. Если она превосходит проверку на 10 или более, заклинание заканчивается. Это заклинание не действует на существ, которые не отбрасывают тени или отражения. Если цель использует эффект телепортации или покидает текущий план, заклинание заканчивается.",
+  "shortDescription": "Привяжите цель ее тенью к вадрату.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/уровень (П); см. текст",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "тень",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": [
+    {
+      "name": "Ваянг",
+      "alias": "wayang"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

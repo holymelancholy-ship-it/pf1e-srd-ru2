@@ -1,0 +1,37 @@
+{
+  "id": 1128,
+  "alias": "gillman",
+  "name": "Рыболюд",
+  "engName": "Gillman",
+  "cr": 0.333,
+  "description": "Из воды выходит красивый, хорошо сложенный мужчина. По бокам его шеи открываются и закрываются жаберные щели.",
+  "exp": 135,
+  "fullCreatureType": "Рыбодюд, <a href=\"/npc/warrior\" class=\"link\">боец</a> 1",
+  "names": null,
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "childs": null
+}

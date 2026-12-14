@@ -1,0 +1,28 @@
+{
+  "alias": "turtle",
+  "name": "Черепаха",
+  "engName": "Turtle",
+  "equipmentSubType": "Животные И Фамильяры",
+  "cost": 3,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 4,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "У этих рептилий есть костяные панцири, в которые они могут спрятаться. Иногда их содержат как домашних животных и используют как фамильяров, а в некоторых местах их мясо едят или используют в качестве ингредиента в лекарствах.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

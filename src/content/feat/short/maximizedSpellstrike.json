@@ -1,0 +1,20 @@
+{
+  "id": 636,
+  "name": "Максимальный Удар Заклинания",
+  "alias": "maximizedSpellstrike",
+  "requirements": "Магическая Тайна Максимизированная Магия, классовая черта Мастерство Владения Оружием или <a href=\"/feat/quickDraw\" class=\"link\">Быстрое Выхватывание</a>.",
+  "description": "Максимизируйте заклинания, потратив 3 очка из магического запаса",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

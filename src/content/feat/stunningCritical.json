@@ -1,0 +1,33 @@
+{
+  "alias": "stunningCritical",
+  "name": "Критический шок",
+  "engName": null,
+  "description": "Ваши критические удары повергают противников в шок",
+  "requirements": "Критическое ошеломление, БМА +17",
+  "fullDescription": "Вы повергаете противника в шок своими критическими ударами.",
+  "prerequisites": "<a href=\"/feat/criticalFocus\" class=\"link\">Критическая точность</a>, <a href=\"/feat/staggeringCritical\" class=\"link\">Критическое ошеломление</a>, БМА +17.",
+  "benefit": "Противник, которому вы нанесли критический удар, впадает в шок на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда. При успешном испытании Воли он всего лишь ошеломлен на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда; сложность испытания равна 10 + ваш БМА. Эффекты этой черты не складываются, а новые попадания только продлевают их.",
+  "normal": "",
+  "special": "Вы можете применить к каждому критическому удару эффекты только одной критической черты, если у вас нет черты <a href=\"/feat/criticalMastery\" class=\"link\">Мастер критических ударов</a>.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "parent": {
+    "name": "Критическое ошеломление",
+    "alias": "staggeringCritical"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

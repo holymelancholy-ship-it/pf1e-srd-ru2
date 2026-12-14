@@ -1,0 +1,63 @@
+{
+  "alias": "restoreEidolon",
+  "name": "Восстановление Эйдолона",
+  "engName": "Restore Eidolon",
+  "castingTime": "1 минута",
+  "components": "С, Ж, Р (алмазная пыль стоимостью 100 зм или 1,000 зм, см. текст)",
+  "description": "Восстановление Эйдолона снимает временные отрицательные уровни или один постоянный отрицательный уровень <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a>. Для снятия постоянного отрицательного уровня в качестве реагента требуется алмазная пыль стоимостью 1 000 зм. Снимать постоянный отрицательный уровень этим заклинанием с <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a> можно только один раз в неделю. Восстановление Эйдолона также избавляет от всего временного урона, нанесенного характеристикам и возвращает все потерянные пункты одной характеристики (если таких характеристик несколько, вы выбираете одну). Наконец, оно полностью снимает утомление и бессилие.",
+  "shortDescription": "Восстанавливает потерянные уровни и пункты характеристик для <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a>.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "эйдолон (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "исцеление",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 3
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "alias": "flameBlade",
+  "name": "Огненный клинок",
+  "engName": "Flame Blade",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Из вашей руки вырывается огненный луч в 3 фута длиной; вы можете пользоваться им как скимитаром, но атаки огненным клинком считаются атаками касанием в ближнем бою. Это заклинание наносит 1d8 урона огнем + 1 за 2 УЗ (максимум +10). Поскольку клинок не является твердым, ваш модификатор Силы не добавляется курону. Огненный клинок может поджигать легко воспламеняющиеся материалы вроде бумаги, соломы, сухих веток и тканей.",
+  "shortDescription": "Атака касанием в ближнем бою, наносящая 1d8 +1/2 УЗ урона.",
+  "shortDescriptionComponents": "",
+  "range": "0 футов",
+  "target": "",
+  "area": "",
+  "effect": "луч, похожий на меч",
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "огонь",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

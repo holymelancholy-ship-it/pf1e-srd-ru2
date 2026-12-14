@@ -1,0 +1,31 @@
+{
+  "alias": "greenHaze",
+  "name": "Зелёная дымка",
+  "engName": "Green Haze",
+  "typeDescription": "грибок",
+  "save": "Стойкости СЛ 13",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "-4 на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a>, цель навсегда слепнет, если проваливает 3 испытания",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Контакт",
+      "alias": "contact"
+    }
+  ],
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "alias": "billiardsGear",
+  "name": "Бильярдный Набор",
+  "engName": "Billiards Gear",
+  "equipmentSubType": null,
+  "cost": 0.5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 8,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "В набор входят деревянный кий, мел, 16 деревянных шаров и треугольная деревянная подставка для шаров.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

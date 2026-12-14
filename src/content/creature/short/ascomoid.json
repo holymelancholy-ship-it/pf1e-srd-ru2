@@ -1,0 +1,32 @@
+{
+  "id": 1287,
+  "alias": "ascomoid",
+  "name": "Аскомоид",
+  "engName": "Ascomoid",
+  "cr": 5,
+  "description": "Эта бесформенная сфера из бледно-желто-зеленого грибка катится с пугающей скоростью, извергая облака гнилых спор по мере продвижения.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a>.",
+  "names": "Аскомоид",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

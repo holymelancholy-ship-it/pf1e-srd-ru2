@@ -1,0 +1,19 @@
+{
+  "alias": "pillarOf1000Arrows",
+  "name": "Колонна Тысячи Стрел",
+  "engName": "Pillar of 1 000 Arrows",
+  "cr": 2,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "10 раундов",
+  "reset": "вручную",
+  "effect": "дистанционная атака +10 (x<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>) (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> несмертельного урона/хЗ); несколько целей (все в помещении).",
+  "book": {
+    "alias": "cryptOfTheEverflame",
+    "name": "Crypt of the Everflame",
+    "order": 30,
+    "abbreviation": "CE"
+  }
+}

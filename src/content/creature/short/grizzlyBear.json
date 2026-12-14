@@ -1,0 +1,32 @@
+{
+  "id": 577,
+  "alias": "grizzlyBear",
+  "name": "Гризли",
+  "engName": "Grizzly bear",
+  "cr": 4,
+  "description": "Под густым коричневым мехом огромного медведя переливаются широкие и мощные мышцы.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Гризли",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

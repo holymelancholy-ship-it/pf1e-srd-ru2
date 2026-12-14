@@ -1,0 +1,97 @@
+{
+  "alias": "feastOnFear",
+  "name": "Пир на страхе",
+  "engName": "Feast on Fear",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Каждый раунд, как основное действие, вы можете нацелить на одно живое существо до 9 КЗ и поразить его ужасающими волнами силы. Если цель проваливает испытание, она впадает в панику на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда, а вы получаете 5 временных ПЗ (которые исчезают через 1 час). После окончания паники существо остается потрясенным в течение 10 минут за каждый уровень заклинателя, и оно автоматически снова паникует, если оно окажется в пределах вашей видимости в это время.\nЭти временные очки жизни складываются, если они исходят от разных существ.",
+  "shortDescription": "Цели в панике, а вы получаете временные очки жизни.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно или более живых существ (см. текст)",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/уровень",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "эмоции,страх,разум",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

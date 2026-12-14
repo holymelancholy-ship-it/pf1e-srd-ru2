@@ -1,0 +1,17 @@
+{
+  "alias": "slick",
+  "name": "Скользкий",
+  "engName": "Slick",
+  "aura": "Слабое воплощение",
+  "cl": 4,
+  "bonusPrice": null,
+  "moneyPrice": 3750,
+  "description": "Скользкий доспех постоянно покрыт маслом. Он дает носящему +5 (мастерство) на проверки <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a>. Штраф за доспехи при этом применяется по обычным правилам.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/grease\" class=\"link\">масло</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

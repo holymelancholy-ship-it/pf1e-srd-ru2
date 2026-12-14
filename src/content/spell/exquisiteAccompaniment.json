@@ -1,0 +1,63 @@
+{
+  "alias": "exquisiteAccompaniment",
+  "name": "Изысканый Акомпонемент",
+  "engName": "Exquisite Accompaniment",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы создаете призрачный инструмент, светящиеся магией в виде портативного музыкального инструмента на ваш выбор. Инструмент плавает рядом с вами, двигаясь как вы двигаетесь (даже если вы телепортируетесь). Он не может быть поврежден, но может быть рассеян. Инструмент играет так, как вы управляете, и до тех пор, пока он играет, вы не должны расходовать раунды выступления барда из своего ежедневного распределения, чтобы сохранить эффект.\nАктивирование выступление барда или переключение на новый эффект по-прежнему стоит раунд вашего выступления барда в день.",
+  "shortDescription": "Инструмент исполняет выступление барда для вас.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": null,
+  "area": null,
+  "effect": "фантомный инструмент",
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "тень",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 618,
+  "alias": "giantFlytrap",
+  "name": "Мухоловка, гигантская",
+  "engName": "Giant flytrap",
+  "cr": 10,
+  "description": "Это огромное растение - масса переплетённых между собой побегов и колючих лиан. Некоторые из них ужасно подвижны и заканчиваются парой зелёных зубастых челюстей.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральное огромное растение.",
+  "names": "Мухоловка, гигантская",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

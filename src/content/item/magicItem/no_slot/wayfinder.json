@@ -1,0 +1,16 @@
+{
+  "alias": "wayfinder",
+  "name": "Путеискатель",
+  "engName": "Wayfinder",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

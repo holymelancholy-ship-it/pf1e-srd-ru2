@@ -1,0 +1,24 @@
+{
+  "id": 732,
+  "name": "Анфиладный Огонь",
+  "alias": "enfiladingFire",
+  "requirements": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a>, еще одна командная черта.",
+  "description": "Когда союзник берет в тиски противника, вы получаете +2 к броскам атаки дальнего боя по противнику",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

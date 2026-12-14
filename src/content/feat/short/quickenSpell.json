@@ -1,0 +1,20 @@
+{
+  "id": 170,
+  "name": "Быстрое заклинание",
+  "alias": "quickenSpell",
+  "requirements": null,
+  "description": "Сотворение заклинания - быстрое действие",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1851,
+  "alias": "fossilGolem",
+  "name": "Ископаемый голем",
+  "engName": "Fossil golem",
+  "cr": 12,
+  "description": "Окаменелые кости составляют тело этой оживлённой конструкции с рогатыми плечами и руками в виде черепов тираннозавров.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральная огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>",
+  "names": "Ископаемый голем",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

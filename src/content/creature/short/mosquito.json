@@ -1,0 +1,26 @@
+{
+  "id": 883,
+  "alias": "mosquito",
+  "name": "Комар",
+  "engName": "Mosquito",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": null,
+  "creatureType": null,
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    866,
+    884
+  ]
+}

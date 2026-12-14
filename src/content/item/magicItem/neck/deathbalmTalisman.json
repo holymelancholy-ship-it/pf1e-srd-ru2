@@ -1,0 +1,19 @@
+{
+  "alias": "deathbalmTalisman",
+  "name": "Талисман целительного бальзама",
+  "engName": "Deathbalm Talisman",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "shatteredStarCurseOfTheLadyLight",
+    "name": "Shattered Star - Curse of the Lady's Light",
+    "order": 1000,
+    "abbreviation": "SSCLL"
+  }
+}

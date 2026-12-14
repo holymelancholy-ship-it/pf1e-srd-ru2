@@ -1,0 +1,32 @@
+{
+  "id": 1276,
+  "alias": "swampBarracuda",
+  "name": "Болотная Барракуда",
+  "engName": "Swamp Barracuda",
+  "cr": 2,
+  "description": "Эта продолговатая оливкового цвета рыба имеет плотный набор челюстей с выступающим прикусом, а ее тело покрыто толстым слоем водорослей.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Болотная Барракуда",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "magnimarCityOfMonuments",
+    "name": "Magnimar, City of Monuments",
+    "order": 100,
+    "abbreviation": "MCM"
+  },
+  "childs": null
+}

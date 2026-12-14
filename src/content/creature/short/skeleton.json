@@ -1,0 +1,38 @@
+{
+  "id": 691,
+  "alias": "skeleton",
+  "name": "Скелет",
+  "engName": "Skeleton",
+  "cr": 0.333,
+  "description": "Куча костей внезапно поднимается, собираясь в человекоподобную фигуру. Она заносит костлявую руку для удара.",
+  "exp": 135,
+  "fullCreatureType": "Нейтральная злая средняя нежить.",
+  "names": "Скелет",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    693,
+    692,
+    694,
+    887,
+    1567
+  ]
+}

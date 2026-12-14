@@ -1,0 +1,17 @@
+{
+  "alias": "shadowGreater",
+  "name": "Теневой++",
+  "engName": "Shadow, greater",
+  "aura": "Сильная иллюзия",
+  "cl": 15,
+  "bonusPrice": null,
+  "moneyPrice": 33750,
+  "description": "То же, что <dfn>теневой</dfn>, но дает бонус +15 (мастерство) к <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/invisibility\" class=\"link\">невидимость</a>, <a href=\"/spell/silence\" class=\"link\">тишина</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

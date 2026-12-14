@@ -1,0 +1,20 @@
+{
+  "id": 669,
+  "name": "Обманчивый Обмен",
+  "alias": "deceptiveExchange",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedFeint\" class=\"link\">Финт+</a>.",
+  "description": "После успешного финта вы можете заставить противника принять объект",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

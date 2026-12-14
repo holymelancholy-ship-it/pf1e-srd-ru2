@@ -1,0 +1,31 @@
+{
+  "alias": "bloodfireFever",
+  "name": "Лихорадка горящей крови",
+  "engName": "Bloodfire fever",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 14",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> урона <a href=\"/ability/strength\" class=\"link\">Силы</a>, <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и цель <a href=\"/conditions?scroll=fatigued\" class=\"link\">утомлена</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": "Существа, укушенные <a href=\"/bestiary/beast/trollhound\" class=\"link\">псом троллей</a>, часто страдают лихорадкой горящей крови - болезнью, характеризующейся глубокой внутренней болью, как будто кровь жертвы горит. Дополнительные симптомы включают потерю мышечной координации, заполненные гноем волдыри, общую вялость и утомляемость.",
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  }
+}

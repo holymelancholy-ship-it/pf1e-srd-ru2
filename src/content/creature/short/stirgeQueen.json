@@ -1,0 +1,32 @@
+{
+  "id": 1274,
+  "alias": "stirgeQueen",
+  "name": "Королева комаров",
+  "engName": "Stirge Queen",
+  "cr": 7,
+  "description": "Под яростно бьющимися крыльями этого массивного комара свисает раздутый красный живот.",
+  "exp": 3200,
+  "fullCreatureType": "Усиленный <a href=\"/bestiary/beast/giantMosquito\" class=\"link\">гигантский комар</a>. Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>.",
+  "names": "Королева комаров",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "pathfinderSocietyScenario8_7",
+    "name": "Pathfinder Society Scenario #8–07: From the Tome of Righteous Repose",
+    "order": 10000,
+    "abbreviation": "PSS8_7"
+  },
+  "childs": null
+}

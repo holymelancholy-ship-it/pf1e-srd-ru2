@@ -1,0 +1,37 @@
+{
+  "alias": "greataxe",
+  "name": "Двуручный топор",
+  "engName": "Greataxe",
+  "type": "Р",
+  "cost": 20,
+  "damageS": "1d10",
+  "damageM": "1d12",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 12,
+  "special": null,
+  "description": "Этот двуручный боевой топор достаточно тяжелый, чтобы вы могли его использовать одной рукой. Он может иметь одно лезвие или два. И может иметь зацеп внизу, чтобы увеличить мощность расщепления и помочь сбить вражеские щиты. Топор обычно имеет длину от 3 до 4 футов.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

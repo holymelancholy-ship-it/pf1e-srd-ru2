@@ -1,0 +1,46 @@
+{
+  "id": 442,
+  "alias": "greenDragon",
+  "name": "Зелёный дракон",
+  "engName": "Green dragon",
+  "cr": 4,
+  "description": "Этот свирепый дракон покрыт чешуёй изумрудного цвета, а на носу у него растёт одинокий острый рог.",
+  "exp": 1200,
+  "fullCreatureType": null,
+  "names": "Зелёный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    443,
+    444,
+    445,
+    1088
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 816,
+  "alias": "ogreBarbarian",
+  "name": "Огр-варвар",
+  "engName": "Ogre barbarian",
+  "cr": 10,
+  "description": "",
+  "exp": 9600,
+  "fullCreatureType": "<a href=\"/bestiary/beast/ogre\" class=\"link\">Огр</a>, <a href=\"/class/barbarian\" class=\"link\">варвар</a> 7. Хаотичный злой крупный гуманоид (великан).",
+  "names": "Огр-варвар",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": [
+    934
+  ]
+}

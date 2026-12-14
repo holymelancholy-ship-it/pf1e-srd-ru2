@@ -1,0 +1,46 @@
+{
+  "id": 446,
+  "alias": "redDragon",
+  "name": "Красный дракон",
+  "engName": "Red dragon",
+  "cr": 6,
+  "description": "Голова этого могучего дракона увенчана острыми зазубренными рогами, а всё его тело покрыто толстой чешуёй цвета раскалённой лавы.",
+  "exp": 2400,
+  "fullCreatureType": null,
+  "names": "Красный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    447,
+    448,
+    449,
+    1008
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1036,
+  "alias": "highladyAthroxis",
+  "name": "Высшая Леди Атроксис",
+  "engName": "Highlady Athroxis",
+  "cr": 15,
+  "description": "",
+  "exp": 51200,
+  "fullCreatureType": "Женщина, ацланти, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 1/<a href=\"/class/wizard\" class=\"link\">волшебник</a> (школа <a href=\"/spell/school/evocation\" class=\"link\">разрушения</a>) 5/<a href=\"/class/prestige/eldritchKnight\" class=\"link\">рыцарь-колдун</a> 10. Принципиальный злой средний гуманоид (человек).",
+  "names": "Высшая Леди Атроксис",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

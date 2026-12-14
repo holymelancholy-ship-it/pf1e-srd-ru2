@@ -1,0 +1,20 @@
+{
+  "id": 654,
+  "name": "Удар Гадюки",
+  "alias": "adderStrike",
+  "requirements": "Классовая черта Специалист По Ядам, <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) 1 ранг, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "description": "Можете применить контактный яд к невооруженным ударам",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

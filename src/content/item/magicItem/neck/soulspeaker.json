@@ -1,0 +1,19 @@
+{
+  "alias": "soulspeaker",
+  "name": "Говорящий с духами",
+  "engName": "Soulspeaker",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "hollowLastHope",
+    "name": "Hollow's Last Hope",
+    "order": 30,
+    "abbreviation": "HLH"
+  }
+}

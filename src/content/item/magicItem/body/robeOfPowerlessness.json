@@ -1,0 +1,19 @@
+{
+  "alias": "robeOfPowerlessness",
+  "name": "Мантия бессилия",
+  "engName": "Robe of powerlessness",
+  "slot": {
+    "name": "Одежда",
+    "alias": "body"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

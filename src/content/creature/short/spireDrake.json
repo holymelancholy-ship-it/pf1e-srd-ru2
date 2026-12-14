@@ -1,0 +1,37 @@
+{
+  "id": 2637,
+  "alias": "spireDrake",
+  "name": "Горный дрейк",
+  "engName": "Spire Drake",
+  "cr": 7,
+  "description": "Сухопарое тело, лапы и лицо как у летучей мыши этого рептильного существа покрыты длинными шипами. Из туловища торчат два крыла.",
+  "exp": 3200,
+  "fullCreatureType": "Принципиальный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a>.",
+  "names": "Горный дрейк",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

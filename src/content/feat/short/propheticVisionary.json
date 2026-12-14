@@ -1,0 +1,20 @@
+{
+  "id": 420,
+  "name": "Вещие Видения",
+  "alias": "propheticVisionary",
+  "requirements": "Классовая черта Таинство",
+  "description": "Раз в день входите в глубокий транс и обретайте пророческое видение",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 510,
+  "name": "Безымянный",
+  "alias": "noName",
+  "requirements": "Классовая черта Выдержка или черта <a href=\"/feat/amateurGunslinger\" class=\"link\">Стрелок-Любитель</a>, <a href=\"/skill/bluff\" class=\"link\">Блеф</a> 4 ранга.",
+  "description": "Получите +2 по проверкам <a href=\"/skill/bluff\" class=\"link\">Блефа</a> и потратите выдержку, чтобы получить +10 по проверкам <a href=\"/skill/disguise\" class=\"link\">Маскировки</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта выдержки",
+      "alias": "grit"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

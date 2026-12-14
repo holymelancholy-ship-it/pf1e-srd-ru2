@@ -1,0 +1,41 @@
+{
+  "id": 390,
+  "alias": "babau",
+  "name": "Бабау",
+  "engName": "Babau",
+  "cr": 6,
+  "description": "Это истощённое существо выглядит как рогатый человеческий скелет, плотно обтянутый сочащейся слизью кожей.",
+  "exp": 2400,
+  "fullCreatureType": "Хаотичное злое среднее потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Бабау",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

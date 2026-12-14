@@ -1,0 +1,19 @@
+{
+  "alias": "planarInvasionShield",
+  "name": "Щит Вторжения",
+  "engName": "Planar Invasion Shield",
+  "slot": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

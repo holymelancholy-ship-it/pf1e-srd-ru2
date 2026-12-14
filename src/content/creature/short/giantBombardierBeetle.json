@@ -1,0 +1,32 @@
+{
+  "id": 1110,
+  "alias": "giantBombardierBeetle",
+  "name": "Гигантский Жук-бомбардир",
+  "engName": "Giant Bombardier Beetle",
+  "cr": 2,
+  "description": "",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный средний вредитель.",
+  "names": "Гигантский Жук-бомбардир",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "cryptOfTheEverflame",
+    "name": "Crypt of the Everflame",
+    "order": 30,
+    "abbreviation": "CE"
+  },
+  "childs": null
+}

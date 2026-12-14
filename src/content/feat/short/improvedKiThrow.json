@@ -1,0 +1,20 @@
+{
+  "id": 275,
+  "name": "Бросок Ци+",
+  "alias": "improvedKiThrow",
+  "requirements": "<a href=\"/feat/improvedBullRush\" class=\"link\">Таран+</a>, <a href=\"/feat/kiThrow\" class=\"link\">Бросок Ци</a>",
+  "description": "Бросьте противника на занятую клетку как при таране",
+  "parentFeatId": 274,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

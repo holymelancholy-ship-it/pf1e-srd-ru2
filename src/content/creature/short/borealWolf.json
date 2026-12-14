@@ -1,0 +1,32 @@
+{
+  "id": 896,
+  "alias": "borealWolf",
+  "name": "Волк, арктический",
+  "engName": "Boreal wolf",
+  "cr": 2,
+  "description": "Этот могучий волк с белым мехом наблюдает за своей добычей своими пронзительными светло-голубыми глазами, проводя своим языком по острым белоснежным зубам.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный средний волшебный зверь (холод).",
+  "names": "Волк, арктический",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": null
+}

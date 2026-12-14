@@ -1,0 +1,19 @@
+{
+  "alias": "cloakOfImmolation",
+  "name": "Плащь Жертвоприношения",
+  "engName": "Cloak of Immolation",
+  "slot": {
+    "name": "Плечи",
+    "alias": "shoulders"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

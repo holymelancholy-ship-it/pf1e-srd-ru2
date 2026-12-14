@@ -1,0 +1,37 @@
+{
+  "alias": "ranseur",
+  "name": "Рунка",
+  "engName": "Ranseur",
+  "type": "К",
+  "cost": 10,
+  "damageS": "1d6",
+  "damageM": "2d4",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 12,
+  "special": "разоружающее, длинное",
+  "description": "Это напоминающее трезубец оружие представляет собой копье с короткой, похожей на полумесяц поперечиной.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

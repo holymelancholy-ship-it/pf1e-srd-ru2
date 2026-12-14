@@ -1,0 +1,26 @@
+{
+  "alias": "phobia",
+  "name": "Фобия",
+  "engName": "Phobia",
+  "typeDescription": null,
+  "save": "Воли со СЛ 14",
+  "onset": "1 день",
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "Цель <a href=\"/conditions?scroll=shaken\" class=\"link\">потрясена</a> рядом с очевидным источником мании или фобии; шанс стать <a href=\"/conditions?scroll=frightened\" class=\"link\">напуганной</a> (см. ниже)",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": null,
+  "cost": null,
+  "description": "Фобия - это иррациональный страх перед (обычно распространённым) объектом или ситуацией. Кроме того, если персонажа, страдающего от фобии, заставляют непосредственно столкнуться с этим объектом (что требует основного действия), он должен пройти испытание Воли против безумия или стать <a href=\"/conditions?scroll=frightened\" class=\"link\">напуганным</a> этим объектом на <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов.",
+  "mainType": {
+    "name": "Безумие",
+    "alias": "madness"
+  },
+  "secondaryTypes": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  }
+}

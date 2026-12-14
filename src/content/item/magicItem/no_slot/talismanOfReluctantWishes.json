@@ -1,0 +1,16 @@
+{
+  "alias": "talismanOfReluctantWishes",
+  "name": "Талисман Неохотного Желания",
+  "engName": "Talisman of Reluctant Wishes",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

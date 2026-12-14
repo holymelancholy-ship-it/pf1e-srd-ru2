@@ -1,0 +1,36 @@
+{
+  "alias": "savageDisplay",
+  "name": "Дикая Демонстрация",
+  "engName": "Savage Display",
+  "description": "Получите +2 к проверкам <a href=\"/skill/perform\" class=\"link\">Исполнения</a> и +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> к броскам урона",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>.",
+  "fullDescription": "С вашим победным ревом вы продвигаетесь вперед с растущей дикостью.",
+  "prerequisites": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>.",
+  "benefit": "Когда вы проводите быстрое действие, чтобы выполнить проверку боевого выступления, вы получаете бонус +2 к проверке боевого выступления и бонус +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> к броскам урона до конца вашего следующего хода. Этот дополнительный урон не является уроном за точность.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта выступления",
+      "alias": "performance"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

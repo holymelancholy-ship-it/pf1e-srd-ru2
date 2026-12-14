@@ -1,0 +1,26 @@
+{
+  "alias": "ironWill",
+  "name": "Стальная воля",
+  "engName": null,
+  "description": "+2 к испытаниям Воли",
+  "requirements": null,
+  "fullDescription": "Вы менее восприимчивы к воздействиям на разум.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +2 к испытаниям Воли.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

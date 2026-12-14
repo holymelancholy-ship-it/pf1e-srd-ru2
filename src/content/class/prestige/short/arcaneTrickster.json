@@ -1,0 +1,11 @@
+{
+  "alias": "arcaneTrickster",
+  "name": "Мистический трикстер",
+  "description": "Проказник и обманщик, чья магия помогает ему заниматься воровством и осуществлять самые невероятные проделки.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

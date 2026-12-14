@@ -1,0 +1,73 @@
+{
+  "alias": "blessingOfTheSalamander",
+  "name": "Благословение Саламандры",
+  "engName": "Blessing of the Salamander",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Когда вы накладываете это заклинание на существо, его кожа становится скользкой и липкой, и она может восстанавливать урон каждый раунд. Находясь под действием заклинания, существо получает быстрое исцеление 5, сопротивление огню 20 и бонус +2 (мастерство) к ЗБМ.",
+  "shortDescription": "Субъект получает быстрое исцеление 5, сопротивление огню 20 и +2 к ЗБМ.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Стойкости отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "полиморфизм",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

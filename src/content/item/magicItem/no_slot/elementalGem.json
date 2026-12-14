@@ -1,0 +1,16 @@
+{
+  "alias": "elementalGem",
+  "name": "Самоцвет элементаля",
+  "engName": "Elemental gem",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": 446,
+  "isUnique": false,
+  "alias": "redDragon",
+  "name": "Красный дракон",
+  "engName": "Red dragon",
+  "description": "Голова этого могучего дракона увенчана острыми зазубренными рогами, а всё его тело покрыто толстой чешуёй цвета раскалённой лавы.",
+  "names": "Красный дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Хаотичный злой дракон (огненный).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 6; <b>Размер:</b> небольшой; <b>КЗ</b> <a href=\"/dice?notation=7d12&roll\" class=\"link\">7d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 40 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +6;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> конус, <a href=\"/dice?notation=2d10&roll\" class=\"link\">2d10</a> урона огнём.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 17, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 14, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 15, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 10, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 11, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 10.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Горы.</p>\n<p class=\"indent\"><b>Климат:</b> Тропический.</p>\n<p class=\"indent\"><b>Среда обитания:</b> тёплые горы.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Дымное зрение (Экс):</b> по достижении очень молодого возраста красный дракон прекрасно видит в условиях задымления (например, созданного заклинанием <a href=\"/spell/pyrotechnics\" class=\"link\">пиротехника</a>).</p>\n<p class=\"indent\"><b>Испепеление (Св):</b> по достижении возраста великого змея красный дракон способен испепелять врагов своим огненным дыханием. Существо, чьё здоровье из-за губительного дыхания уменьшилось до 0 или ниже, должно пройти испытание Стойкости (СЛ такая же, как у губительного дыхания этого дракона) и при провале обращается в пепел. Испепелённые существа могут быть возвращены к жизни лишь заклинанием <a href=\"/spell/trueResurrection\" class=\"link\">истинное воскрешение</a> или аналогичной магией.</p>\n<p class=\"indent\"><b>Огненная аура (Св):</b> взрослого красного дракона окружает сильный жар. Существа в пределах 5 футов получают <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона огнём в начале хода дракона. Аура пожилого дракона увеличивается в радиусе до 10 футов, а аура древнего дракона наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона.</p>\n<p class=\"indent\"><b>Плавление камня (Св):</b> по достижении древнего возраста красный дракон может использовать губительное дыхание, чтобы расплавить камень на расстоянии до 100 футов, превращая каменную поверхность радиусом 5 футов за возрастную категорию в лужу лавы глубиной 1 фут. Любое существо, находящееся в контакте с лавой, получает <a href=\"/dice?notation=20d6&roll\" class=\"link\">20d6</a> урона огнём в первом раунде и <a href=\"/dice?notation=10d6&roll\" class=\"link\">10d6</a> во втором раунде, после чего лава застывает и не наносит урон. Если в лаву превращён участок стены или потолка, эффект этой способности аналогичен лавине, но наносит огненный урон.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Пс):</b> красный дракон получает следующие псевдозаклинания, которые может неограниченно использовать по достижении указанного возраста: молодой - <a href=\"/spell/detectMagic\" class=\"link\">обнаружение магии</a>; юный - <a href=\"/spell/pyrotechnics\" class=\"link\">пиротехника</a>; взрослый - <a href=\"/spell/suggestion\" class=\"link\">внушение</a>; пожилой - <a href=\"/spell/fireWall\" class=\"link\">огненная стена</a>; древний - <a href=\"/spell/findThePath\" class=\"link\">поиск пути</a>; великий змей - <a href=\"/spell/discernLocation\" class=\"link\">точный адрес</a>.</p>\n<p class=\"indent\"><b>Управление пламенем (Св):</b> по достижении пожилого возраста красный дракон может в качестве основного действия контролировать любое огненное заклинание в пределах 10 футов за возрастную категорию. Эта способность позволяет ему перемещать любой огненный эффект в указанных пределах, как если бы он был заклинателем, создавшим его. Эта способность также позволяет ему изменить местоположение стационарного огненного эффекта, при условии что новое местоположение не противоречит условиям заклинания. В довершение ко всему, в течение 1 раунда после применения этой способности дракон может управлять любым вновь сотворённым заклинанием в пределах действия этой способности, как если бы он был заклинателем, сотворившим его, и может принимать все связанные с этим решения, включая отмену заклинания, если захочет.</p>\n<div class=\"tableBlock\"><table class=\"commonTable\"><thead><tr><td>Возрастная категория</td><td>Особые способности</td><td>УЗ</td></tr></thead><tbody><tr><td>Змеёныш</td><td>Огненный подтип</td><td>-</td></tr><tr><td>Очень молодой</td><td>Дымное зрение</td><td>-</td></tr><tr><td>Молодой</td><td><a href=\"/spell/detectMagic\" class=\"link\">Обнаружение магии</a></td><td>1</td></tr><tr><td>Юный</td><td>Пиротехника, пугающее присутствие</td><td>3</td></tr><tr><td>Подросток</td><td>СУ 5/магия, устойчивость к магии</td><td>5</td></tr><tr><td>Взрослый</td><td><a href=\"/spell/suggestion\" class=\"link\">Внушение</a>, огненная аура</td><td>7</td></tr><tr><td>Зрелый</td><td>СУ 10/магия</td><td>9</td></tr><tr><td>Пожилой</td><td><a href=\"/spell/fireWall\" class=\"link\">Огненная стена</a>, управление пламенем</td><td>11</td></tr><tr><td>Старый</td><td>СУ 15/магия</td><td>13</td></tr><tr><td>Древний</td><td>Плавление камня, <a href=\"/spell/findThePath\" class=\"link\">поиск пути</a></td><td>15</td></tr><tr><td>Змей</td><td>СУ 20/магия</td><td>17</td></tr><tr><td>Великий змей</td><td>Испепеление, <a href=\"/spell/discernLocation\" class=\"link\">точный адрес</a></td><td>19</td></tr></tbody></table></div>",
+  "cr": 6,
+  "exp": 2400,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Цветной Дракон",
+    "alias": "chromaticDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой красный дракон",
+      "alias": "redDragonYoung"
+    },
+    {
+      "name": "Взрослый красный дракон",
+      "alias": "redDragonAdult"
+    },
+    {
+      "name": "Древний красный дракон",
+      "alias": "redDragonAncient"
+    },
+    {
+      "name": "Длиннозуб",
+      "alias": "longtooth"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "alias": "universalFormula",
+  "name": "Универсальная формула",
+  "engName": "Universal Formula",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (ртуть и порошкообразная платина стоимостью 100 зм)",
+  "description": "Когда вы принимаете этот экстракт, он превращается в соответствующий экстракт любой формулы, которую вы знаете, 3-го уровня или ниже, и вступает в силу немедленно. Если выбранная формула имеет дорогостоящий материальный компонент, он должна быть использован вместе с компонентом для этой формулы. Вы не можете создать настоянный экстракт этой формулой.",
+  "shortDescription": "Действует как любой экстракт 3-го уровня или ниже.",
+  "shortDescriptionComponents": "Р",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

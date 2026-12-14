@@ -1,0 +1,20 @@
+{
+  "id": 315,
+  "name": "Шагая По Облакам",
+  "alias": "cloudStep",
+  "requirements": "<a href=\"/feat/spiderStep\" class=\"link\">Шаг Паука</a>, 12 уровень <a href=\"/class/monk\" class=\"link\">монаха</a>",
+  "description": "Ходите по воздуху на половину расстояния замедленного падения",
+  "parentFeatId": 314,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

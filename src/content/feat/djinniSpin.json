@@ -1,0 +1,35 @@
+{
+  "alias": "djinniSpin",
+  "name": "Вращение Джина",
+  "engName": "Djinni Spin",
+  "description": "Используйте <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, чтобы окружить себя электричеством",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 17, <a href=\"/feat/djinniStyle\" class=\"link\">Стиль Джина</a>, <a href=\"/feat/djinniSpirit\" class=\"link\">Дух Джина</a>, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +13 или <a href=\"/class/monk\" class=\"link\">монах</a> 11 уровня.",
+  "fullDescription": "Вы можете окружить себя силой бури, вращающейся как ураган, чтобы выпустить сильный взрыв электрической энергии.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 17, <a href=\"/feat/djinniStyle\" class=\"link\">Стиль Джина</a>, <a href=\"/feat/djinniSpirit\" class=\"link\">Дух Джина</a>, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +13 или <a href=\"/class/monk\" class=\"link\">монах</a> 11 уровня.",
+  "benefit": "При использовании стиля Джина в качестве основного действия вы можете потратить два использования черты <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, чтобы окружить себя вихрем наэлектризованного воздуха. Существа, находящиеся рядом с вами, получают урон от невооруженного удара и урон от электричества от вашего <a href=\"/feat/elementalFist\" class=\"link\">Стихийного Кулака</a> и становятся глухими в течение <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов. Успешное испытание Стойкости (СЛ 10 + 1/2 уровня вашего персонажа + ваш модификатор <a href=\"/ability/wisdom\" class=\"link\">Мдр</a>) уменьшает урон вдвое и предотвращает глухоту.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Дух Джина",
+    "alias": "djinniSpirit"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

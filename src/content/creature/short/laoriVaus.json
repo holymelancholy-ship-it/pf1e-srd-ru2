@@ -1,0 +1,32 @@
+{
+  "id": 1741,
+  "alias": "laoriVaus",
+  "name": "Лаори Ваус",
+  "engName": "Laori Vaus",
+  "cr": 10,
+  "description": "Лаори Ваус редко можно встретить без широкой улыбки восторга. Она остаётся загадкой для товарищей по Братству костей, которые, возможно, обеспокоены её радостным настроем даже больше, чем её враги.",
+  "exp": 9600,
+  "fullCreatureType": "Женщина <a href=\"/race/elf\" class=\"link\">эльф</a> <a href=\"/class/cleric\" class=\"link\">жрец</a> <a href=\"/god?menu=type_core&scroll=zonKuthon\" class=\"link\">Зон-Кутона</a> 11. Принципиальный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=elf\" class=\"link\">эльф</a>)",
+  "names": "Лаори Ваус",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

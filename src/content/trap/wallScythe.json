@@ -1,0 +1,19 @@
+{
+  "alias": "wallScythe",
+  "name": "Спрятанная коса",
+  "engName": "Wall scythe",
+  "cr": 4,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "автоматически",
+  "effect": "атака в ближнем бою +20 (<a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a>+6/х4).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "alias": "objectReading",
+  "name": "Чтение объекта",
+  "engName": "Object Reading",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы читаете экстрасенсорные впечатления, оставленные на объекте эмоционально или экстрасенсорно заряженными событиями в истории предмета, или информацию, запечатленную заклинаниями <a href=\"/spell/chargeObject\" class=\"link\">заряд объекта</a> или <a href=\"/spell/implantFalseReading\" class=\"link\">внедрение ложного толкования</a>. Это заклинание возвращает ту же информацию, что и разблокировка оккультного умения психометрии, но дает 1 часть информации при использовании и требует 1 раунд концентрации на каждую дополнительную часть информации вместо 1 минуты. Вы все равно должны попытаться пройти проверку <a href=\"/skill/appraise\" class=\"link\">Оценки</a>, чтобы узнать, сколько информации вы получили. Вы получаете +10 бонус компетентности к проверке.",
+  "shortDescription": "Прочитайте экстрасенсорные впечатления, оставленные на объекте.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один предмет (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "концентрация, до 1 раунда/УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

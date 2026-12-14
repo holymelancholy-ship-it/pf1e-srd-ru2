@@ -1,0 +1,19 @@
+{
+  "alias": "girdleOfOppositeGender",
+  "name": "Пояс Гендерного Негатива",
+  "engName": "Girdle of Opposite Gender",
+  "slot": {
+    "name": "Пояс",
+    "alias": "belts"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

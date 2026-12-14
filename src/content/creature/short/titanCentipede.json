@@ -1,0 +1,32 @@
+{
+  "id": 605,
+  "alias": "titanCentipede",
+  "name": "Исполинская многоножка",
+  "engName": "Titan centipede",
+  "cr": 9,
+  "description": "Извивающееся, кажущееся бесконечным сегментированное чудовище ползет вперед, его огромные челюсти лязгают, когда оно следит за добычей.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральный колоссальный вредитель.",
+  "names": "Исполинская многоножка",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

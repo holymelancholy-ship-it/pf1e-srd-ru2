@@ -1,0 +1,26 @@
+{
+  "alias": "alertness",
+  "name": "Бдительность",
+  "engName": null,
+  "description": "+2 к проверкам Внимания и Проницательности",
+  "requirements": null,
+  "fullDescription": "Вы замечаете то, что упускают другие.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +2 к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a> и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>. Если у вас 10 или более пунктов в одном из этих навыков, бонус к нему возрастает до +4.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

@@ -1,0 +1,37 @@
+{
+  "alias": "improvedSteal",
+  "name": "Кража+",
+  "engName": "Improved Steal",
+  "description": "Вы приноровились снимать предметы с противников.",
+  "requirements": "Инт 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>.",
+  "fullDescription": "Вы приноровились снимать предметы с противников.",
+  "prerequisites": "Инт 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>.",
+  "benefit": "Вы не провоцируете внеочередные атаки при краже у противников. Вы получаете +2 к проверкам кражи предмета у противника и +2 к ЗБМ против чужих попыток украсть предмет у вас.",
+  "normal": "При попытке кражи вы провоцируете внеочередные атаки.",
+  "special": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "veryfnnice",
+      "alias": "https://vk.com/veryfnnice",
+      "isMain": true
+    },
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

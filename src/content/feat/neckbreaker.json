@@ -1,0 +1,35 @@
+{
+  "alias": "neckbreaker",
+  "name": "Ломатель Шеи",
+  "engName": "Neckbreaker",
+  "description": "Можете нанести урон <a href=\"/ability/strength\" class=\"link\">Сил</a> или <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> прижатому противнику",
+  "requirements": "<a href=\"/feat/bonebreaker\" class=\"link\">Костелом</a>, <a href=\"/feat/greaterGrapple\" class=\"link\">Захват++</a>, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/jawbreaker\" class=\"link\">Зубодробитель</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/heal\" class=\"link\">Лечение</a> 12 рангов.",
+  "fullDescription": "Быстрым рывком вы ломаете вражеские шеи.",
+  "prerequisites": "<a href=\"/feat/bonebreaker\" class=\"link\">Костелом</a>, <a href=\"/feat/greaterGrapple\" class=\"link\">Захват++</a>, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/jawbreaker\" class=\"link\">Зубодробитель</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/heal\" class=\"link\">Лечение</a> 12 рангов.",
+  "benefit": "Если ваш противник вашего размера или меньше беспомощен или обездвижен, после того как вы инициируете или сохраняете захват, вы можете сделать попытку использования <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> с штрафом -5 к броску атаки. Если вам это удастся, вы ломаете шею противника, нанося <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона <a href=\"/ability/strength\" class=\"link\">Силе</a> или <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>. Если характеристики цели уменьшены до 0, любой оставшийся урон наносится <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> этого противника. Существо, которое невосприимчиво к критическим ударам или не имеет заметной головы и шеи, неуязвимо к воздействию этой черты.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Костелом",
+    "alias": "bonebreaker"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

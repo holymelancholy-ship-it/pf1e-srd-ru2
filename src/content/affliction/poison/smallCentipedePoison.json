@@ -1,0 +1,31 @@
+{
+  "alias": "smallCentipedePoison",
+  "name": "Яд маленькой многоножки",
+  "engName": "Small centipede poison",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 11",
+  "onset": null,
+  "frequency": "1/раунд на 4 раундов",
+  "effect": "1 пункт урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": 90,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

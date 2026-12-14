@@ -1,0 +1,20 @@
+{
+  "id": 588,
+  "name": "Выстрел Навскидку+",
+  "alias": "improvedSnapShot",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый Выстрел</a>, <a href=\"/feat/snapShot\" class=\"link\">Выстрел Навскидку</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, БМА +9.",
+  "description": "Вы угрожаете еще 5 футам с помощью <a href=\"/feat/snapShot\" class=\"link\">Выстрела Навскидку</a>",
+  "parentFeatId": 586,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

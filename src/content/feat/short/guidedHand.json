@@ -1,0 +1,20 @@
+{
+  "id": 608,
+  "name": "Руководящая Рука",
+  "alias": "guidedHand",
+  "requirements": "Классовая черта Божественная сила (проведение энергии), <a href=\"/feat/channelSmite\" class=\"link\">Проводящий Удар</a>, мастерство с любимым оружием вашего божества.",
+  "description": "Можете использовать модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> для бросков атаки любимым оружием",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

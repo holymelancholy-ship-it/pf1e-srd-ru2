@@ -1,0 +1,63 @@
+{
+  "alias": "restoreEidolonLesser",
+  "name": "Восстановление Эйдолона, Низшее",
+  "engName": "Restore Eidolon, Lesser",
+  "castingTime": "3 раунда",
+  "components": "С, Ж",
+  "description": "Низшее Восстановление Эйдолона рассеивает все магические эффекты, временно снижающие характеристики <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a>, или снимает <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона, нанесенного одной характеристике. Оно также снимает состояние утомления и улучшает состояние бессилия до утомления. Оно не возвращает потерянные пункты характеристик.",
+  "shortDescription": "Убирает штрафы к характеристике или восстанавливает <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона, нанесенного характеристике для <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a>.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "эйдолон (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "исцеление",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 2
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

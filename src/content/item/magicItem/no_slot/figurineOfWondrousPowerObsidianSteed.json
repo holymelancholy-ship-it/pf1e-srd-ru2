@@ -1,0 +1,16 @@
+{
+  "alias": "figurineOfWondrousPowerObsidianSteed",
+  "name": "Чудесная статуэтка, обсидиановый конь",
+  "engName": "Figurine of wondrous power, obsidian steed",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

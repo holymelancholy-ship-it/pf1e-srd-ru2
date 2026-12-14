@@ -1,0 +1,37 @@
+{
+  "id": 822,
+  "alias": "thassilonianMummy",
+  "name": "Тассилонская мумия",
+  "engName": "Thassilonian mummy",
+  "cr": 7,
+  "description": "",
+  "exp": 3200,
+  "fullCreatureType": "Особая мумия. Принципиальная злая средняя нежить.",
+  "names": "Тассилонская мумия",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

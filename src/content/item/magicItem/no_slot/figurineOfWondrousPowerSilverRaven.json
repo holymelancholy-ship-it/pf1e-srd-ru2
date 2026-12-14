@@ -1,0 +1,16 @@
+{
+  "alias": "figurineOfWondrousPowerSilverRaven",
+  "name": "Чудесная статуэтка, серебряный ворон",
+  "engName": "Figurine of wondrous power, silver raven",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

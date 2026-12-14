@@ -1,0 +1,37 @@
+{
+  "id": 462,
+  "alias": "drowNoble",
+  "name": "Высокорожденный дроу",
+  "engName": "Drow noble",
+  "cr": 3,
+  "description": "Примерно один из 20 дроу рождается с особым даром, но подавляющее большинство этих исключительных дроу - женщины, что объясняет матриархат в их обществе.",
+  "exp": 800,
+  "fullCreatureType": "Женщина, <a href=\"/race/drowNoble\" class=\"link\">высокорожденный дроу</a>, <a href=\"/class/cleric\" class=\"link\">жрец</a> 3. Хаотичный злой средний гуманоид (эльф).",
+  "names": "Высокорожденный дроу",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

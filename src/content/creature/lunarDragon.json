@@ -1,0 +1,153 @@
+{
+  "id": 2688,
+  "isUnique": false,
+  "alias": "lunarDragon",
+  "name": "Лунный дракон",
+  "engName": "Lunar Dragon",
+  "description": "Мерцающий ореол окружает увенчанную шипами голову этого царственного дракона, а его широкие крылья колеблются, словно молочная паутина, освещённая луной.",
+  "names": "Лунный дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Базовые параметры:</b> КО 5; размер небольшой; КЗ <a href=\"/dice?notation=6d12&roll\" class=\"link\">6d12</a>; Скорость 40 футов, рытьё 20 футов; естественная броня +6; губительное дыхание линия, <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> урона холодом; Сил 13, Лвк 13, Вын 12, Инт 14, Мдр 16, Хар 15</p>\n<p class=\"indent\"><b>Абсолютный холод (Absolute Cold) (Св)</b>: по достижении пожилого древнего возраста губительное дыхание лунного дракона может воздействовать на существ, невосприимчивых к урону холодом. Такое существо получает лишь половину урона от губительного дыхания при провале испытания или не получает вовсе при успехе. При наличии у существа устойчивости к холоду, она считается на 10 меньше, чем обычно. <b>Инопланетное присутствие (Alien Presence) (Св)</b>: инопланетное присутствие лунного дракона воздействует на проваливших испытания противников как <i><a href=\"/spell/touchOfIdiocy\" class=\"link\">отупляющее касание</a></i> (или <i><a href=\"/spell/feeblemind\" class=\"link\">слабоумие</a></i> для существ с 4 или меньше КЗ) на <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> раундов. Это эффект принуждения, воздействующий на разум. <b>Лунное серебро (Moonsilver) (Экс)</b>: естественное оружие лунного дракона считается серебром в целях преодоления снижения урона. <b>Отражение лучей (Reflect Rays) (Св)</b>: по достижении древнего возраста лучи и эффекты, требующие дистанционной атаки касанием, которые попадают в лунного дракона, но не могут преодолеть его УкМ, отражаются обратно в источник, используя исходную проверку атаки для определения попадания. <b>Отражённый свет (Reflected Light) (Экс)</b>: по достижении очень молодого возраста лунный дракон не может быть ослеплён или растерянно из-за яркого света или узоров. <b>Сбивающее с толку дыхание (Bewildering Breath) (Св)</b>: провалившее испытание против губительного дыхания лунного дракона существо излучает свет (аналогично <i><a href=\"/spell/faerieFire\" class=\"link\">фейскому сиянию</a></i>) и становится растерянным на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда. По достижении взрослого возраста губительное дыхание лунного дракона также заставляет существо оказаться в замешательстве на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда.</p>\n<table class=\"table\"><thead><tr><th>Возрастная категория</th><th>Особые способности</th><th>УЗ</th></tr></thead><tbody><tr><td>Змеёныш</td><td>Лунное серебро, невосприимчивость к холоду, сбивающее с толку дыхание</td><td>–</td></tr><tr><td>Очень молодой</td><td>Отражённый свет</td><td>–</td></tr><tr><td>Молодой</td><td><i><a href=\"/spell/dancingLights\" class=\"link\">Пляшущие огоньки</a></i></td><td>1</td></tr><tr><td>Юный</td><td><i><a href=\"/spell/lifeBubble\" class=\"link\">Жизненная оболочка</a></i>, инопланетное присутствие</td><td>3</td></tr><tr><td>Подросток</td><td>СУ 5/магия, устойчивость к магии</td><td>5</td></tr><tr><td>Взрослый</td><td><i><a href=\"/spell/moonstruck\" class=\"link\">Помешательство</a></i></td><td>7</td></tr><tr><td>Зрелый</td><td>СУ 10/магия</td><td>9</td></tr><tr><td>Пожилой</td><td>Абсолютный холод, <i><a href=\"/spell/scrying\" class=\"link\">тайновидение</a></i></td><td>11</td></tr><tr><td>Старый</td><td>СУ 15/магия</td><td>13</td></tr><tr><td>Древний</td><td>Отражение лучей</td><td>15</td></tr><tr><td>Змей</td><td>СУ 20/магия</td><td>17</td></tr><tr><td>Великий змей</td><td><i><a href=\"/spell/scryingGreater\" class=\"link\">Высшее тайновидение</a></i>, <i><a href=\"/spell/polarMidnight\" class=\"link\">полярная полночь</a></i></td><td>19</td></tr></tbody></table>",
+  "cr": 5,
+  "exp": 1600,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": "<p class=\"indent\">Лунные драконы часто взаимодействуют со смертными, проводя долгие часы, наблюдая за событиями, происходящими на интересующих их планетах.</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Небольшой",
+    "alias": "small"
+  },
+  "parent": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Взрослый лунный дракон",
+      "alias": "lunarDragonAdult"
+    },
+    {
+      "name": "Древний лунный дракон",
+      "alias": "lunarDragonAncient"
+    },
+    {
+      "name": "Молодой лунный дракон",
+      "alias": "lunarDragonYoung"
+    }
+  ]
+}

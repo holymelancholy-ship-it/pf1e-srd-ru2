@@ -1,0 +1,20 @@
+{
+  "id": 612,
+  "name": "Дробильщик",
+  "alias": "bludgeoner",
+  "requirements": "",
+  "description": "Наносите несмертельный урон дробящим оружием",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

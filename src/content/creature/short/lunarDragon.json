@@ -1,0 +1,39 @@
+{
+  "id": 2688,
+  "alias": "lunarDragon",
+  "name": "Лунный дракон",
+  "engName": "Lunar Dragon",
+  "cr": 5,
+  "description": "Мерцающий ореол окружает увенчанную шипами голову этого царственного дракона, а его широкие крылья колеблются, словно молочная паутина, освещённая луной.",
+  "exp": 1600,
+  "fullCreatureType": null,
+  "names": "Лунный дракон",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": [
+    2690,
+    2691,
+    2689
+  ]
+}

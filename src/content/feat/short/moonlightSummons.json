@@ -1,0 +1,20 @@
+{
+  "id": 412,
+  "name": "Призыв Лунного Света",
+  "alias": "moonlightSummons",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/conjuration\" class=\"link\">Воплощение</a>), способность сотворить призыв природного союзника",
+  "description": "Призванные существа невосприимчивы к эффектам замешательства и сна, а их естественное оружие рассматривается как серебро",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

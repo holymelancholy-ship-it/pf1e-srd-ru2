@@ -1,0 +1,24 @@
+{
+  "id": 820,
+  "name": "Автономность руки",
+  "alias": "handAutonomy",
+  "requirements": "<a href=\"/feat/countenancedCarbuncle\" class=\"link\">Поддерживаемый карбункул</a>",
+  "description": "Поддерживаемый карбункул может действовать самостоятельно.",
+  "parentFeatId": 819,
+  "types": [
+    {
+      "name": "Карбункул",
+      "alias": "carbuncle"
+    },
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

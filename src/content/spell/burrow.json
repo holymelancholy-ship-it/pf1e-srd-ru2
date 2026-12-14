@@ -1,0 +1,103 @@
+{
+  "alias": "burrow",
+  "name": "Бурение",
+  "engName": "Burrow",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Цель получает скорость рытья 15 футов (или 10 футов, если он носит среднюю или тяжелую броню, или если он несет среднюю или тяжелую нагрузку) через песок, рыхлую почву или гравий, или скорость 5 футов через камень. Использование бурения требует только такой же концентрации, как и ходьба, поэтому цель может атаковать или читать заклинания как обычно. При использовании рытья нельзя атаковать с разбега или бежать. Сыпучий материал рушится позади цели через 1 раунд после того, как она покинет область. Это заклинание не дает способность дышать под землей, поэтому, проходя сквозь сыпучий материал, существо должно задерживать дыхание и совершать только короткие переходы, иначе оно может задохнуться.",
+  "shortDescription": "Цель получает скорость рытья 15.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

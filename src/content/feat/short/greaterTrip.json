@@ -1,0 +1,20 @@
+{
+  "id": 44,
+  "name": "Сбивание с ног++",
+  "alias": "greaterTrip",
+  "requirements": "Сбивание с ног+, БМА +6",
+  "description": "Внеочередные атаки по сбитым с ног противникам",
+  "parentFeatId": 43,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

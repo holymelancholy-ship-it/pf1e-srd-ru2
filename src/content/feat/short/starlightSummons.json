@@ -1,0 +1,20 @@
+{
+  "id": 447,
+  "name": "Призыв Звездного Света",
+  "alias": "starlightSummons",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/conjuration\" class=\"link\">Воплощение</a>), способность сотворить призыв природного союзника",
+  "description": "Призванные существа получают бонус к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a> и <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

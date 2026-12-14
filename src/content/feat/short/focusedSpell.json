@@ -1,0 +1,20 @@
+{
+  "id": 340,
+  "name": "Сфокусированное Заклинание",
+  "alias": "focusedSpell",
+  "requirements": "-",
+  "description": "Увеличивает СЛ спасброска против заклинания для одной цели в группе",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

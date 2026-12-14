@@ -1,0 +1,20 @@
+{
+  "id": 239,
+  "name": "Дополнительные Воровские Приемы",
+  "alias": "extraRogueTalent",
+  "requirements": "Классовая способность Воровской прием",
+  "description": "Получите один дополнительный воровской прием",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

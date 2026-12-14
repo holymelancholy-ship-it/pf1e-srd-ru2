@@ -1,0 +1,24 @@
+{
+  "alias": "captainBlade",
+  "name": "Клинок капитана",
+  "engName": "Captain's Blade",
+  "benefit": "Вы были рождены на борту корабля и научились сражаться вместе с моряками из Серых Корсаров Андорана. Пока вы находитесь на борту любого водного транспорта, вы получаете бонус (штрих) +1 на проверки <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> и <a href=\"/skill/climb\" class=\"link\">Лазания</a>, один из этих навыков (на ваш выбор) становится для вас классовым.",
+  "prerequisites": "",
+  "type": {
+    "name": "Клинок свободы",
+    "alias": "libertyEdge",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

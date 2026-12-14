@@ -1,0 +1,37 @@
+{
+  "id": 1042,
+  "alias": "gamigin",
+  "name": "Гамигин",
+  "engName": "Gamigin",
+  "cr": 16,
+  "description": "",
+  "exp": 76800,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/iceDevil\" class=\"link\">ледяной дьявол</a>, <a href=\"/class/sorcerer\" class=\"link\">чародей</a> 3. Принципиальное злое крупное потустороннее существо (дьявол, злой, принципиальный, экстрапланарный).",
+  "names": "Гамигин",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

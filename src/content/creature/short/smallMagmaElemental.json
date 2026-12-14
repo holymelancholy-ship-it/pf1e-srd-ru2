@@ -1,0 +1,37 @@
+{
+  "id": 1400,
+  "alias": "smallMagmaElemental",
+  "name": "Небольшой Элементаль магмы",
+  "engName": "Small Magma elemental",
+  "cr": 1,
+  "description": "Этот каменный монстр светится внутренним жаром. Красный свет льётся из его глаз и рта, а также из трещин на поверхности.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=elemental\" class=\"link\">элементаль</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>).",
+  "names": "Небольшой Элементаль магмы",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2743,
+  "alias": "lashton",
+  "name": "Лэштон",
+  "engName": "Lashton",
+  "cr": 10,
+  "description": "Ужасный скелет (Advanced Bestiary 107), <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 10.",
+  "exp": 9600,
+  "fullCreatureType": "Принципиальная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Лэштон",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

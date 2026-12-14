@@ -1,0 +1,20 @@
+{
+  "id": 532,
+  "name": "Дух Джина",
+  "alias": "djinniSpirit",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 15, <a href=\"/feat/djinniStyle\" class=\"link\">Стиль Джина</a>, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +11 или <a href=\"/class/monk\" class=\"link\">монах</a> 9 уровня.",
+  "description": "Получите 1 дополнительное использование <a href=\"/feat/elementalFist\" class=\"link\">Стихийного Кулака</a> в день и сопротивляемость электричеству",
+  "parentFeatId": 531,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

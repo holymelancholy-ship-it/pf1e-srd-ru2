@@ -1,0 +1,112 @@
+{
+  "alias": "touchOfCombustion",
+  "name": "Прикосновение возгорания",
+  "engName": "Touch Of Combustion",
+  "castingTime": "1 основное действие ",
+  "components": "С, Ж",
+  "description": "Ваша успешная ближняя касательная атака заставляет цель воспламениться сильным взрывом пламени, нанося <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона огнем. Если цель проваливает испытание, она также загорается. Если цель загорелась, в первом раунде после этого соседние с ней существа (включая вас) должны преуспеть в испытании Реакции или получить <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов урона от огня.",
+  "shortDescription": "Ваша ближняя касательная атака заставляет цель воспламениться.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо или объект (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Реакции отменяет; см. текст",
+  "spellResistance": 1,
+  "subSchool": "огонь",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": [
+    {
+      "name": "Африт",
+      "alias": "ifrit"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

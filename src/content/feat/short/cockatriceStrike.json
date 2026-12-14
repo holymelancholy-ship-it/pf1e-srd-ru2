@@ -1,0 +1,20 @@
+{
+  "id": 211,
+  "name": "Окаменяющий Удар",
+  "alias": "cockatriceStrike",
+  "requirements": "<a href=\"/feat/nedusasWrath\" class=\"link\">Гнев Медузы</a>, БМА +14",
+  "description": "Превратите цель в камень критическим попаданием",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

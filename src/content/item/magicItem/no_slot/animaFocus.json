@@ -1,0 +1,16 @@
+{
+  "alias": "animaFocus",
+  "name": "Средоточие души",
+  "engName": "Anima focus",
+  "slot": null,
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 120,
+  "name": "Бойня+",
+  "alias": "greatCleave",
+  "requirements": "Бойня, БМА +4",
+  "description": "Дополнительная атака после каждой успешной",
+  "parentFeatId": 119,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

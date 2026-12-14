@@ -1,0 +1,29 @@
+{
+  "alias": "improvedDisarm",
+  "name": "Разоружение+",
+  "engName": null,
+  "description": "+2 к разоружению, не провоцируете внеочередных атак",
+  "requirements": "Защитная стойка",
+  "fullDescription": "Вы умеете выбивать оружие из рук противника.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>.",
+  "benefit": "Вы не провоцируете внеочередных атак, когда совершаете маневр разоружения. Вы также получаете +2 к его проверкам и +2 к ЗБМ от попыток противников разоружить вас.",
+  "normal": "Предпринимая маневр разоружения, вы провоцируете внеочередные атаки.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Защитная стойка",
+    "alias": "combatExpertise"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

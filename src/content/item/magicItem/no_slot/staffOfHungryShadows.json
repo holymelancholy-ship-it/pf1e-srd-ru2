@@ -1,0 +1,16 @@
+{
+  "alias": "staffOfHungryShadows",
+  "name": "Посох голодных теней",
+  "engName": "Staff of hungry shadows",
+  "slot": null,
+  "type": {
+    "name": "Посох",
+    "alias": "stave"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

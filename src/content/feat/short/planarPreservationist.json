@@ -1,0 +1,20 @@
+{
+  "id": 417,
+  "name": "Планарный Хранитель",
+  "alias": "planarPreservationist",
+  "requirements": "Архетип алхимика <a href=\"/class/archetype/alchemist/preservationist\" class=\"link\">Консервщик</a>",
+  "description": "С каждым экстрактом призыва природного союзника, который узнаете, выучите соответствующий экстракт призыва монстра",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

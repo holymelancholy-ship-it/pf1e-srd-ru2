@@ -1,0 +1,32 @@
+{
+  "id": 2852,
+  "alias": "immenseTortoise",
+  "name": "Огромная черепаха",
+  "engName": "Immense Tortoise",
+  "cr": 8,
+  "description": "Растения и даже деревья растут на панцире этой массивной черепахи, которая смотрит по сторонам тусклыми, безмятежными глазами.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное колоссальное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Огромная черепаха",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

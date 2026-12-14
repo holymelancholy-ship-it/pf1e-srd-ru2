@@ -1,0 +1,29 @@
+{
+  "alias": "greaterFeint",
+  "name": "Финт++",
+  "engName": null,
+  "description": "Финт нивелирует бонус от Ловкости врага на 1 раунд",
+  "requirements": "Финт+, БМА +6",
+  "fullDescription": "Вы умеете делать обманные движения в бою.",
+  "prerequisites": "<a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>, <a href=\"/feat/improvedFeint\" class=\"link\">Финт+</a>, БМА +6, <a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13.",
+  "benefit": "В результате вашего применения финта противник теряет модификатор <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> до начала вашего следующего хода.",
+  "normal": "После удачного применения финта противник теряет модификатор <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> только для вашей следующей атаки.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Финт+",
+    "alias": "improvedFeint"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

@@ -1,0 +1,26 @@
+{
+  "alias": "multiattack",
+  "name": "Мультиатака",
+  "engName": null,
+  "description": "Существо хорошо умеет сражаться естественным оружием.",
+  "requirements": "Три и более естественных атаки.",
+  "fullDescription": "Существо хорошо умеет сражаться естественным оружием.",
+  "prerequisites": "Три и более естественных атаки.",
+  "benefit": "Вспомогательные атаки естественным оружием получают штраф -2.",
+  "normal": "Вспомогательные атаки естественным оружием получают штраф -5.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 0,
+    "abbreviation": "B1"
+  },
+  "helpers": null
+}

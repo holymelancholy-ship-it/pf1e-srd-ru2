@@ -1,0 +1,32 @@
+{
+  "alias": "spinningThrow",
+  "name": "Вращающий Бросок",
+  "engName": "Spinning Throw",
+  "description": "Проведите быстрое действие, чтобы атаковать противника, переместите его, а затем сбейте с ног",
+  "requirements": "<a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedBullRush\" class=\"link\">Таран+</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/kiThrow\" class=\"link\">Бросок Ци</a>.",
+  "fullDescription": "Вы вращаете своего врага и затем отпускаете.",
+  "prerequisites": "<a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedBullRush\" class=\"link\">Таран+</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/kiThrow\" class=\"link\">Бросок Ци</a>.",
+  "benefit": "При успешном боевом маневре сбивания с ног без оружия против противника вашего размера или меньше вы можете потратить быстрое действие, чтобы предпринять боевой маневр тарана против этого противника. Если ваш таран преуспевает, вы можете переместить этого противника на любой незанятый квадрат, которому вы угрожаете, а затем толкнуть этого противника на число 5-футовых шагов, которое позволяет ваш успешный таран. Затем цель падает и становится распластаной. Если таран терпит неудачу, вы можете использовать черту <a href=\"/feat/kiThrow\" class=\"link\">Бросок Ци</a> как обычно.\nЕсли у вас также есть черта <a href=\"/feat/improvedKiThrow\" class=\"link\">Улучшенный Бросок Ци</a>, успешный таран позволяет вам толкнуть противника в пространство, которое занимают второстепенные цели. Вы используете этот эффект так, как будто вы использовали <a href=\"/feat/improvedKiThrow\" class=\"link\">Улучшенный Бросок Ци</a>, чтобы бросить противника в это пространство.",
+  "normal": "",
+  "special": "Согласно черте <a href=\"/feat/kiThrow\" class=\"link\">Бросок Ци</a>, <a href=\"/class/monk\" class=\"link\">монах</a> может использовать ци, чтобы воздействовать на существ Крупнее, чем он сам.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

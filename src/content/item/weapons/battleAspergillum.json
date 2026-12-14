@@ -1,0 +1,37 @@
+{
+  "alias": "battleAspergillum",
+  "name": "Боевое Кропило",
+  "engName": "Battle aspergillum",
+  "type": "Д",
+  "cost": 5,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 4,
+  "special": "см. текст",
+  "description": "Эта светлая булава, названная в честь обычного, булавоподобного инструмента, используемого жрецами для разбрызгивания святой воды, имеет полую голову, в которую можно залить святую воду. Когда булава ударяется о существо, святая вода льется через крошечные отверстия; Существо уязвимое к святой воде получают дополнительно 1 урон. Будучи не магическим оружием, булава все равно нанесет урон бестелесному существу, даже если это только урон от святой воды. После 5 ударов вода заканчивается и её надо налить основным действием, провоцирующим внеочередную атаку. Булаву держат вертикально, если её опустить вниз, то вода вытечет за сопутствующее действие.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

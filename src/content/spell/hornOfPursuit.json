@@ -1,0 +1,93 @@
+{
+  "alias": "hornOfPursuit",
+  "name": "Рог Погони",
+  "engName": "Horn Of Pursuit",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Вы создаете звук большого охотничьего рога, дуя до трех громких звуков, как ревущий дракон. Эти ноты можно услышать на расстоянии до 2 миль в типичных уличных условиях.\nВы можете издавать эти звуки в любой момент в течение длительности заклинания как свободное действие, и каждое звучание может быть коротким или длинным, что позволяет вам отправлять очень простые закодированные сообщения.",
+  "shortDescription": "Создайте три ноты, которые слышно за несколько миль.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": null,
+  "area": null,
+  "effect": "3 звука рога",
+  "duration": "1 раунд",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

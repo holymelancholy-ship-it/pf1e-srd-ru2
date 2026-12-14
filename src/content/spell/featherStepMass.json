@@ -1,0 +1,83 @@
+{
+  "alias": "featherStepMass",
+  "name": "Легкий Шаг, Массовый",
+  "engName": "Feather Step, Mass",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Во время действия этого заклинания субъекты игнорируют неблагоприятные эффекты движения в труднопроходимой местности и даже могут делать 5-футовые шаги в труднопроходимой местности.",
+  "shortDescription": "Несколько существ игнорируют штраф за движение в труднопроходимой местности.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо/УЗ, два из которых не могут быть дальше 30 футов друг от друга.",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "Стойкости отменяет (безвредно)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1138,
+  "alias": "drinker",
+  "name": "Пьяница",
+  "engName": "Drunkard",
+  "cr": 1,
+  "description": null,
+  "exp": 400,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/npc/commoner\" class=\"link\">простолюдин</a> 1/<a href=\"/npc/warrior\" class=\"link\">боец</a> 2. Нейтральный средний гуманоид (человек)",
+  "names": "Пьяница",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

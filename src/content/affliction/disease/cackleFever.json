@@ -1,0 +1,31 @@
+{
+  "alias": "cackleFever",
+  "name": "Горячечный кашель",
+  "engName": "Cackle fever",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 16",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "1d6 урона Мудрости",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Дыхание",
+      "alias": "inhaled"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

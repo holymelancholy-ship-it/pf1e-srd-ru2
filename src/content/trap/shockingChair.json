@@ -1,0 +1,19 @@
+{
+  "alias": "shockingChair",
+  "name": "Электрическое кресло",
+  "engName": "Shocking chair",
+  "cr": 3,
+  "type": "магическая",
+  "dcPerception": 25,
+  "dcDisableDevice": 25,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "автоматическая (после задержки в один раунд)",
+  "effect": "электрошок (<a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> урона электричеством); испытание Реакции со СЛ 20 уменьшает урон вдвое.",
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

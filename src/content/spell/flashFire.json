@@ -1,0 +1,73 @@
+{
+  "alias": "flashFire",
+  "name": "Огненная Вспышка",
+  "engName": "Flash Fire",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (щепотка золота дурака)",
+  "description": "Огнестрельное оружие стреляет с ослепительной вспышкой, даже если оно не заряжено. Каждое существо в пределах 15 футов от существа, несущего оружие, должно успешно пройти испытание Стойкости или быть ослепленным в течение <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов. Существо, несущее огнестрельное оружие, получает штраф -4 на эту проверку испытаний. Если оружие заряжено, боеприпасы потрачены впустую.",
+  "shortDescription": "Боеприпасы в целенаправленном огнестрельном оружии создают огромную вспышку, способную ослепить владельца оружия и тех, кто его окружает.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 огнестрельное оружие",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воля отменяет (предмет); см. текст",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

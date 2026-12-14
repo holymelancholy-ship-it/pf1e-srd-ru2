@@ -1,0 +1,20 @@
+{
+  "id": 665,
+  "name": "Меняющий Облик Охотник",
+  "alias": "shapeshiftingHunter",
+  "requirements": "Классовая черта Заклятый Враг, классовая черта Природный Облик.",
+  "description": "Добавьте уровни <a href=\"/class/druid\" class=\"link\">друида</a> и <a href=\"/class/ranger\" class=\"link\">следопыта</a> для заклятого врага",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

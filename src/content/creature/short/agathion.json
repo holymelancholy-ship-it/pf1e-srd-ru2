@@ -1,0 +1,34 @@
+{
+  "id": 795,
+  "alias": "agathion",
+  "name": "Агафион",
+  "engName": "Agathion",
+  "cr": 0,
+  "description": "Агафионы - это народ потусторонних существ со звериным аспектом, родом из плана Нирвана — царства чистого добра.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Агафион",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    801,
+    798,
+    1988,
+    796,
+    799,
+    797,
+    800
+  ]
+}

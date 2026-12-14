@@ -1,0 +1,20 @@
+{
+  "id": 421,
+  "name": "Чистая Вера",
+  "alias": "pureFaith",
+  "requirements": "Классовая черта Божественное Здоровье",
+  "description": "Получите +4 священный бонус к испытанию против яда",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

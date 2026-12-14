@@ -1,0 +1,32 @@
+{
+  "alias": "missileShield",
+  "name": "Отбивая Щитом",
+  "engName": "Missile shield",
+  "description": "Отражайте одну дальнюю атаку за раунд щитом",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/shieldFocus\" class=\"link\">Уверенное Владение Щитом</a>",
+  "fullDescription": "Вы умеете отражать дальние атаки своим щитом.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/shieldFocus\" class=\"link\">Уверенное владение щитом</a>.",
+  "benefit": "Для использования этой черты вы должны использовать легкий, тяжелый или башенный щит. Один раз за раунд, когда вас обычно атакуют оружием дальнего боя (не включая эффекты заклинаний, естественные атаки или массивное оружие дальнего боя), вы можете отклонять его, чтобы не получать урон, как если бы у вас была черта <a href=\"/feat/deflectArrows\" class=\"link\">Отбивание стрел</a>. Вы должны быть осведомлены об атаке и не бояться.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

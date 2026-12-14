@@ -1,0 +1,97 @@
+{
+  "alias": "falseVision",
+  "name": "Ложная картина",
+  "engName": "False Vision",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (жадеитовый порошок стоимостью 250 зм)",
+  "description": "Это заклинание создает иллюзию, которая показывает любым средствам прорицания (тайновидения) выбранное вами ложное изображение, похожее на полноценный образ, вместо того, что они могли бы увидеть в области действия заклинания. Пока ложная картина работает, вы можете в любой момент сконцентироваться и поменять картину, которую показывает это заклинание. Если вы специально не концентрируетесь, то картина остается неподвижной.",
+  "shortDescription": "Обманывает тайновидение иллюзией.",
+  "shortDescriptionComponents": "Р",
+  "range": "касание",
+  "target": "",
+  "area": "эманация радиусом 40 футов",
+  "effect": "",
+  "duration": "1 час/1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 5
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

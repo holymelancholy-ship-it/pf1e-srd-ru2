@@ -1,0 +1,127 @@
+{
+  "alias": "catatonia",
+  "name": "Кататония",
+  "engName": "Catatonia",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Вы касаетесь цели и переводите ее в состояние, похожее на смерть, которое сохраняется все время. Цель кажется мертвой, и любое существо, которое взаимодействует с целью, должно пройти проверку <a href=\"/skill/heal\" class=\"link\">Лечения</a> со СЛ 20, чтобы распознать, что оно действительно живо.\nПока заклинание не закончится, цель считается мертвой с целью разрешения любых эффектов, нацеленных или затрагивающих только живые существа, но не считается нежитью. Субъект беспомощен, и его все еще можно убить обычным способом. Любой эффект, который вернул бы существо к жизни или оживил его как нежить, терпит неудачу, но прекращает кататонию. На цель можно воздействовать заклинаниями, которые воздействуют только на объекты, включая <a href=\"/spell/animateObjects\" class=\"link\">оживить предметы</a> (если существо небольшое) и <a href=\"/spell/teleportObject\" class=\"link\">телепортация предмета</a>. Однако все, что может привести к изменению формы тела (например, <a href=\"/spell/shrinkItem\" class=\"link\">уменьшение предмета</a>), терпит неудачу и прекращает кататонию. Это не предотвращает действие заклинаний, которые просто наносят урон или иным образом разрушают объекты.",
+  "shortDescription": "Сделайте так, чтобы согласная цель казалась мертвой.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "согласное существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,26 @@
+{
+  "alias": "improvisedWeaponMastery",
+  "name": "Смертоносная импровизация",
+  "engName": null,
+  "description": "Импровизированное оружие становится смертоносным",
+  "requirements": "БМА +8, Мастер импровизации или Универсальный метатель",
+  "fullDescription": "Вы умеете убивать чем угодно - от ножки стула до мешка с мукой.",
+  "prerequisites": "<a href=\"/feat/catchOffGuard\" class=\"link\">Мастер импровизации</a> или <a href=\"/feat/throwAnything\" class=\"link\">Универсальный метатель</a>, БМА +8.",
+  "benefit": "Вы не получаете штрафа, атакуя импровизированным оружием. Когда вы пользуетесь таким оружием, кость для определения урона возрастает на одну ступень (например, <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> заменяется на <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>) до максимума в <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> (и <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> для двуручного). Такое импровизированное оружие имеет диапазон критического удара 19-20 с множителем x2.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

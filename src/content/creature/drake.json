@@ -1,0 +1,168 @@
+{
+  "id": 1241,
+  "isUnique": null,
+  "alias": "drake",
+  "name": "Дрейк",
+  "engName": "Drake",
+  "description": "",
+  "names": "Дрейк",
+  "rootPageDescription": null,
+  "cr": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": null,
+  "childs": [
+    {
+      "name": "Туманный дрейк",
+      "alias": "mistDrake"
+    },
+    {
+      "name": "Ущельный дрейк",
+      "alias": "riftDrake"
+    },
+    {
+      "name": "Огненный Дрейк",
+      "alias": "flameDrake"
+    },
+    {
+      "name": "Морозный Дрейк",
+      "alias": "frostDrake"
+    },
+    {
+      "name": "Джунглевый дрейк",
+      "alias": "jungleDrake"
+    },
+    {
+      "name": "Теневой дрейк",
+      "alias": "shadowDrake"
+    },
+    {
+      "name": "Горный дрейк",
+      "alias": "spireDrake"
+    },
+    {
+      "name": "Морской Дрейк",
+      "alias": "seaDrake"
+    },
+    {
+      "name": "Лавовый дрейк",
+      "alias": "lavaDrake"
+    },
+    {
+      "name": "Лесной дрейк",
+      "alias": "forestDrake"
+    },
+    {
+      "name": "Пустынный дрейк",
+      "alias": "desertDrake"
+    },
+    {
+      "name": "Речной дрейк",
+      "alias": "riverDrake"
+    }
+  ]
+}

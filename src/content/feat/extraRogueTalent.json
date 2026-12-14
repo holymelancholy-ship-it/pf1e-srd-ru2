@@ -1,0 +1,32 @@
+{
+  "alias": "extraRogueTalent",
+  "name": "Дополнительные Воровские Приемы",
+  "engName": "Extra rogue talent",
+  "description": "Получите один дополнительный воровской прием",
+  "requirements": "Классовая способность Воровской прием",
+  "fullDescription": "Благодаря постоянной практике вы научились выполнять особые трюки.",
+  "prerequisites": "Классовая способность Воровской прием.",
+  "benefit": "Вы получаете еще один воровской прием. Вы должны выполнить все предпосылки для этого воровского приема.",
+  "normal": "",
+  "special": "Вы можете получить <a href=\"/feat/extraRogueTalent\" class=\"link\">Дополнительные Воровские Приемы</a> несколько раз.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

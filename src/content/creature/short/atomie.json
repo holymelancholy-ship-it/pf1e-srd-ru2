@@ -1,0 +1,37 @@
+{
+  "id": 1483,
+  "alias": "atomie",
+  "name": "Атоми",
+  "engName": "Atomie",
+  "cr": 1,
+  "description": "Этот крохотный зеленокожий гуманоид владеет тонкой, как игла, рапирой. Пара крыльев стрекозы удерживает крошечное существо в воздухе.",
+  "exp": 400,
+  "fullCreatureType": "Хаотичная нейтральная миниатюрная <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>.",
+  "names": "Атоми",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

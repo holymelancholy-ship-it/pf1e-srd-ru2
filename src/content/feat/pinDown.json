@@ -1,0 +1,32 @@
+{
+  "alias": "pinDown",
+  "name": "Прижать",
+  "engName": "Pin Down",
+  "description": "Противники, которые делают широкий шаг или отступают, провоцируют внеочередную атаку",
+  "requirements": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 11 уровня.",
+  "fullDescription": "Вы легко блокируете побег врага.",
+  "prerequisites": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 11 уровня.",
+  "benefit": "Всякий раз, когда оппонент, которому вы угрожаете, делает Широкий Шаг или использует Отступление, этот оппонент провоцирует у вас внеочередную атаку. Если атака попадает, вы не наносите урон, но целевое существо не может выполнить сопутствующее действие для Широкого Шага или действие Отступления и не двигается.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

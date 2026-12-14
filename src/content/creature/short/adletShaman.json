@@ -1,0 +1,37 @@
+{
+  "id": 1808,
+  "alias": "adletShaman",
+  "name": "Адлет-шаман",
+  "engName": "Adlet shaman",
+  "cr": 11,
+  "description": "Мех этого гуманоидного волка снежно-белая, а глаза пронзительно-голубые; в кулаке он сжимает богато украшенное копье.",
+  "exp": 12800,
+  "fullCreatureType": "Хаотичный нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=adlet\" class=\"link\">адлет</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=cold\" class=\"link\">холодный</a>)",
+  "names": "Адлет-шаман",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

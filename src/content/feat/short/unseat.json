@@ -1,0 +1,20 @@
+{
+  "id": 10,
+  "name": "Выбивание из седла",
+  "alias": "unseat",
+  "requirements": "Таран+, Бой верхом",
+  "description": "Выбивание противника из седла",
+  "parentFeatId": 8,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

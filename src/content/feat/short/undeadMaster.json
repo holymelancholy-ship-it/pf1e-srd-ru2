@@ -1,0 +1,20 @@
+{
+  "id": 458,
+  "name": "Мастер Нежити",
+  "alias": "undeadMaster",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/necromancy\" class=\"link\">Некромантия</a>), способность использовать <a href=\"/spell/animateDead\" class=\"link\">оживить мертвецов</a> или <a href=\"/spell/commandUndead\" class=\"link\">управление нежитью</a>",
+  "description": "Оживляйте и управляйте большим количеством нежити",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

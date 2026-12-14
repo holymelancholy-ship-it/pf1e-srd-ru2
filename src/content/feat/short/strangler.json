@@ -1,0 +1,20 @@
+{
+  "id": 613,
+  "name": "Душитель",
+  "alias": "strangler",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, атака исподтишка +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "description": "Наносите урон исподтишка схваченному противнику",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

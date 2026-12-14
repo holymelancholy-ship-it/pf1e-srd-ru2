@@ -1,0 +1,87 @@
+{
+  "alias": "angelicAspect",
+  "name": "Ангельский аспект",
+  "engName": "Angelic Aspect",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы принимаете аспект ангельского существа, включая некоторые его физические характеристики. Вы получаете сумеречное зрение, ночное зрение 60 футов, устойчивость к кислоте 10, устойчивость к холоду 10, СУ 10/зло, преимущества <a href=\"/spell/protectionFromEvil\" class=\"link\">защиты от зла</a> и у вас появляются белые оперенные крылья, позволяющие вам летать со скоростью 30 футов со средней маневренностью. Кроме того, ваше естественное оружие и любое оружие, которым вы владеете, считается добрым с точки зрения преодоления снижения урона.",
+  "shortDescription": "Вы принимаете аспект ангельского существа и больше характеристик.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "добро",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 5
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 5
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 5
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 5
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "championsOfPurity",
+    "name": "Champions of Purity",
+    "order": 100,
+    "abbreviation": "CP"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

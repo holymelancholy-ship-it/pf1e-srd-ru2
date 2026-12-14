@@ -1,0 +1,98 @@
+{
+  "alias": "decrepitDisguise",
+  "name": "Ветхая маскировка",
+  "engName": "Decrepit Disguise",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы заставляете объект казаться никчемной версией самого себя. Искусный или волшебный меч кажется бесполезным, ржавым, выброшенным клинком, а роскошный трон кажется ветхим деревянным стулом. Если заклинание используется против удерживаемого объекта, владелец может немедленно попытаться пройти испытание Воли, чтобы разоблачить эффект. Ветхая маскировка нейтрализует и рассеивает <a href=\"/spell/quintessence\" class=\"link\">квинтэссенцию</a>.\nЗаклинатель 9-го или выше уровня за 500 зм может сделать ветхую маскировку постоянной с помощью заклинания <a href=\"/spell/permanency\" class=\"link\">постоянство</a>.",
+  "shortDescription": "Сделайте объект кажущимся бесполезным.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 объект/УЗ, все в пределах 15 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "1 день/УЗ",
+  "savingThrow": "нет (объект) или Воли разоблачает (при взаимодействии)",
+  "spellResistance": 0,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

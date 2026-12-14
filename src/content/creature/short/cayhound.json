@@ -1,0 +1,32 @@
+{
+  "id": 1682,
+  "alias": "cayhound",
+  "name": "Кейхаунд",
+  "engName": "Cayhound",
+  "cr": 5,
+  "description": "Этот красноватый мастиф в холке ростом с большинство <a href=\"/race/dwarf\" class=\"link\">дварфов</a>. В его мощном строении слышится далёкий раскат грома.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичное доброе среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a>",
+  "names": "Кейхаунд;Прыгучая собака",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "innerSeaBestiary",
+    "name": "Inner Sea Bestiary",
+    "order": 100,
+    "abbreviation": "ISB"
+  },
+  "childs": null
+}

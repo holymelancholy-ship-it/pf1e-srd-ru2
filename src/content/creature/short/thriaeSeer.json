@@ -1,0 +1,37 @@
+{
+  "id": 2495,
+  "alias": "thriaeSeer",
+  "name": "Фрии-провидица",
+  "engName": "Thriae Seer",
+  "cr": 11,
+  "description": "На лице это стройное и прекрасное существо — наполовину пчела, наполовину женщина — носит замысловатый макияж, а в руках держит богато украшенный посох.",
+  "exp": 12800,
+  "fullCreatureType": "Принципиальное нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>.",
+  "names": "Фрии-провидица;Пророчица фрий",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

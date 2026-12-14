@@ -1,0 +1,19 @@
+{
+  "alias": "mithralFullPlateOfSpeed",
+  "name": "Мифральный полный латный доспех скорости",
+  "engName": "Mithral full plate of speed",
+  "slot": {
+    "name": "Броня",
+    "alias": "armor"
+  },
+  "type": {
+    "name": "Доспех",
+    "alias": "armor"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

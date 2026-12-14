@@ -1,0 +1,32 @@
+{
+  "id": 988,
+  "alias": "chuckles",
+  "name": "Хихикоть",
+  "engName": "Chuckles",
+  "cr": 3,
+  "description": "",
+  "exp": 800,
+  "fullCreatureType": "Ослокрыса (особая <a href=\"/bestiary/beast/direRat\" class=\"link\">свирепая крыса</a>). Нейтральное среднее животное.",
+  "names": "Хихикоть",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

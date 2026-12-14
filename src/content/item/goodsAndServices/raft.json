@@ -1,0 +1,28 @@
+{
+  "alias": "raft",
+  "name": "Плот",
+  "engName": "Raft",
+  "equipmentSubType": "Морской",
+  "cost": null,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": 0.01,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Самый простой и примитивный тип водного транспорта, плот - это простая плоская лодка без корпуса, часто сделанная из бревен, связанных вместе. Обычно он использует от двух до четырех весел для приведения в движение.",
+  "type": {
+    "name": "Транспорт",
+    "alias": "transport",
+    "description": "Транспортные средства можно купить или нанять для проезда. Ниже приводится ряд транспортных средств, как обычных, так и экзотических, которые можно купить или взять напрокат. В таблице транспорт отсортирован по наземному и морскому транспорту и включают затраты на покупку этих транспортных средств или аренду."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

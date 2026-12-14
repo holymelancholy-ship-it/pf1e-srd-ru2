@@ -1,0 +1,32 @@
+{
+  "id": 2436,
+  "alias": "fachen",
+  "name": "Фахен",
+  "engName": "Fachen",
+  "cr": 5,
+  "description": "У этого чудовища лишь половина тела, широкий рот и грубые волосы. Несмотря на неуклюжее сложение, оно ловко прыгает на одной ноге. Странный облик дополняют один глаз и единственная жилистая рука, торчащая из середины груди.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Фахен",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarTheAsylumStone",
+    "name": "Shattered Star - The Asylum Stone",
+    "order": 1000,
+    "abbreviation": "SSAS"
+  },
+  "childs": null
+}

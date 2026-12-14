@@ -1,0 +1,72 @@
+{
+  "alias": "slingStaffHalfling",
+  "name": "Полуросличий посох-праща",
+  "engName": "Sling staff, halfling",
+  "type": "Д",
+  "cost": 20,
+  "damageS": "1d6",
+  "damageM": "1d8",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": "80",
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": null,
+  "description": "Это оружие, на удивление грозное в умелых руках, представляет собой особым образом сконструированную пращу, прикрепленную к короткой дубинке. К урону посоха-пращи прибавляется модификатор Силы стрелка, как если бы речь шла о метательном оружии. Из посоха-пращи можно выстрелить и одной рукой, но зарядить - только двумя. Зарядка посоха-пращи - сопутствующее действие, провоцирующее внеочередные атаки.\nВместо пращных ядер можно использовать обыкновенные камни, но последние обычно имеют неправильную форму и меньшую (по сравнению с металлическими ядрами) плотность, так что метающий камни наносит урон, как если бы посох-праща был на размер меньше, и получает штраф -1 к атакам.\nПолуросличий посох-праща может служить и простым оружием ближнего боя, урон от которого равен урону от дубинки того же размера. Для полуросликов посохи-пращи считаются особым оружием.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "bulletsSling10",
+      "name": "Пращные ядра (10)",
+      "engName": "Bullets, sling (10)",
+      "type": null,
+      "cost": 0.1,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": 5,
+      "special": null,
+      "description": "Литые металлические шарики, предназначенные для стрельбы из пращи или полуросличьего посоха-пращи. Обычно они продаются в небольших кожаных мешочках по 10 штук.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Праща",
+        "Полуросличий посох-праща"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2102,
+  "alias": "fleshdreg",
+  "name": "Полуплоть",
+  "engName": "Fleshdreg",
+  "cr": 1,
+  "description": "Это существо на двух чудовищных ногах состоит из полуоформившихся кусков тел. Большую часть его огромной головы занимает рот, полный острых зубов. Сквозь прозрачную кожу видно, как пульсируют сосуды.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральная злая небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Полуплоть",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

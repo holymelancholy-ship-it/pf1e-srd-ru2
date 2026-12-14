@@ -1,0 +1,32 @@
+{
+  "alias": "stoneFaced",
+  "name": "Каменное Лицо",
+  "engName": "Stone-faced",
+  "description": "+4 бонус к проверкам <a href=\"/skill/bluff\" class=\"link\">Блефа</a> для обмана или скрытия мотивов",
+  "requirements": "<a href=\"/race/dwarf\" class=\"link\">Дварф</a>",
+  "fullDescription": "Скалы выражают больше, чем вы.",
+  "prerequisites": "<a href=\"/race/dwarf\" class=\"link\">Дварф</a>.",
+  "benefit": "Вы получаете бонус +4 на проверки <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, чтобы лгать или скрывать свои чувства или истинные мотивы, но не финтовать в бою или доставлять секретные сообщения. Кроме того, СЛ для <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>, чтобы подозревать вас 25, а не 20.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

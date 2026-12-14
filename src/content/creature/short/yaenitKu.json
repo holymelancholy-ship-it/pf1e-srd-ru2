@@ -1,0 +1,37 @@
+{
+  "id": 945,
+  "alias": "yaenitKu",
+  "name": "Йеррин-ку",
+  "engName": "Yaenit-ku",
+  "cr": 13,
+  "description": "",
+  "exp": 25600,
+  "fullCreatureType": "Мужчина, демон, <a href=\"/bestiary/beast/glabrezu\" class=\"link\">глабрезу</a>. Хаотичное злое огромное потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Йеррин-ку",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

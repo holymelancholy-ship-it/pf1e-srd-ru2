@@ -1,0 +1,32 @@
+{
+  "id": 1366,
+  "alias": "chromaticDragon",
+  "name": "Цветной Дракон",
+  "engName": "Chromatic Dragon",
+  "cr": null,
+  "description": "Практически все цветные драконы - злые, все их мысли заняты поисками пищи, накоплением сокровищ и желанием убивать.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Цветной Дракон",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    450,
+    438,
+    442,
+    446,
+    454
+  ]
+}

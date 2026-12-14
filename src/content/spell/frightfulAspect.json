@@ -1,0 +1,98 @@
+{
+  "alias": "frightfulAspect",
+  "name": "Аспект Ужаса",
+  "engName": "Frightful Aspect",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (шкура жабы)",
+  "description": "Вы становитесь большой и ужасной версией себя. Вы становитесь крупного размера и приобретаете особенности, которые ужасают ваших врагов. Вы получаете следующие способности: бонус +6 (размер) к <a href=\"/ability/strength\" class=\"link\">Силе</a>, бонус +4 (размер) к <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>, +6 бонус естественной брони, СУ 10/магия и УкМ, равную 10 + половина вашего УЗ. Вы также излучаете ауру радиусом 30 футов. Враги внутри ауры потрясены. Каждый раз, когда существо, потрясенное аурой, попадает по вам рукопашной атакой, это существо становится испуганным на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов и по окончанию этого времени существо больше не подвергается эффекту этой ауры. Эффект ауры - это эффект страха, влияющий на разум.",
+  "shortDescription": "Вы становитесь Крупного размера и приобретаете черты, которые ужасают ваших врагов.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "полиморф",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 8
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 8
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 8
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

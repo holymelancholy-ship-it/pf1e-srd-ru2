@@ -1,0 +1,32 @@
+{
+  "id": 1020,
+  "alias": "theHeadlessLord",
+  "name": "Обезглавленный властелин",
+  "engName": "The headless lord",
+  "cr": 11,
+  "description": "",
+  "exp": 12800,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/fastZombie\" class=\"link\">быстрый зомби</a>, <a href=\"/bestiary/beast/ogre\" class=\"link\">огр</a>, немёртвый владыка, <a href=\"/class/fighter\" class=\"link\">воин</a> 6. Нейтральная злая крупная нежить.",
+  "names": "Обезглавленный властелин",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

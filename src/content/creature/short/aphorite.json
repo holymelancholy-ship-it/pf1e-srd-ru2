@@ -1,0 +1,37 @@
+{
+  "id": 1732,
+  "alias": "aphorite",
+  "name": "Афорит",
+  "engName": "Aphorite",
+  "cr": 0.5,
+  "description": "Мерцающая плоть этой золотокожей фигуры сверкает точками света, которые временами создают странные рунические формы.",
+  "exp": 200,
+  "fullCreatureType": "Афорит <a href=\"/class/fighter\" class=\"link\">воин</a> 1. Принципиальное нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>)",
+  "names": "Афорит",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "planarAdventures",
+    "name": "Planar Adventures",
+    "order": 100,
+    "abbreviation": "PA"
+  },
+  "childs": null
+}

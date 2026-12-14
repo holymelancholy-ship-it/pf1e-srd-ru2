@@ -1,0 +1,31 @@
+{
+  "alias": "hellwaspSwarmPoison",
+  "name": "Яд роя ос Преисподней",
+  "engName": "Hellwasp Swarm Poison",
+  "typeDescription": null,
+  "save": "Стойкости СЛ 20",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона <a href=\"/ability/dexterity\" class=\"link\">Лвк</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": "",
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  }
+}

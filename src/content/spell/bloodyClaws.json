@@ -1,0 +1,68 @@
+{
+  "alias": "bloodyClaws",
+  "name": "Кровавые Когти",
+  "engName": "Bloody Claws",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы даете существу возможность наносить урон кровотечением при естественных атаках, если атака наносит рубящий или колющий урон. Этот урон от кровотечения для каждой атаки равен половине вашего уровня заклинателя (ограничен максимальным уроном при этой атаке), хотя урон от кровотечения не складывается. Когда две или более атаки наносят урон, кровотечение получает атака с худшим результатом.",
+  "shortDescription": "Наносит урон кровотечением естественными атаками.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "живое существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Стойкости отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

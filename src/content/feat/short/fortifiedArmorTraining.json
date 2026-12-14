@@ -1,0 +1,20 @@
+{
+  "id": 649,
+  "name": "Мастерство Ношения Усиленнной Брони",
+  "alias": "fortifiedArmorTraining",
+  "requirements": "Опытный с броней или щитом.",
+  "description": "Разбейте броню или щит, чтобы превратить критический удар в обычный удар",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

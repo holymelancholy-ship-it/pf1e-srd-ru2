@@ -1,0 +1,32 @@
+{
+  "id": 1754,
+  "alias": "fox",
+  "name": "Лиса",
+  "engName": "Fox",
+  "cr": 0.25,
+  "description": null,
+  "exp": 100,
+  "fullCreatureType": "Нейтральное маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Лиса",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

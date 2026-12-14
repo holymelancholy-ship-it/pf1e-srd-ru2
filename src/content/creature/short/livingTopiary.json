@@ -1,0 +1,26 @@
+{
+  "id": 2684,
+  "alias": "livingTopiary",
+  "name": "Живой топиарий",
+  "engName": "Living Topiary",
+  "cr": 4,
+  "description": "Этому фигурно вырезанному кусту придали грубую форму слона. Он неуклюже двигается на колючих конечностях и потрясает бивнями.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a>.",
+  "names": "Живой топиарий",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

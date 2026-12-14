@@ -1,0 +1,26 @@
+{
+  "alias": "kassenCurse",
+  "name": "Проклятие Кассена",
+  "engName": "Kassen's curse",
+  "typeDescription": null,
+  "save": "Воли со СЛ 15 отменяет",
+  "onset": null,
+  "frequency": "1/день",
+  "effect": "всё снаряжение существа ветшает, словно от времени и ржавчины, получая <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона (твёрдость игнорируется)",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": null,
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Проклятие",
+    "alias": "curse"
+  },
+  "secondaryTypes": null,
+  "book": {
+    "alias": "cryptOfTheEverflame",
+    "name": "Crypt of the Everflame",
+    "order": 30,
+    "abbreviation": "CE"
+  }
+}

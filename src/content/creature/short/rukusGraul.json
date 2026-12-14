@@ -1,0 +1,32 @@
+{
+  "id": 979,
+  "alias": "rukusGraul",
+  "name": "Рукус Грол",
+  "engName": "Rukus Graul",
+  "cr": 7,
+  "description": "",
+  "exp": 3200,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/ogrekin\" class=\"link\">полуогр</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 7. Хаотичный злой средний гуманоид (великан).",
+  "names": "Рукус Грол",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

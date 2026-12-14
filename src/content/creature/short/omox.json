@@ -1,0 +1,37 @@
+{
+  "id": 829,
+  "alias": "omox",
+  "name": "Омокс",
+  "engName": "Omox",
+  "cr": 12,
+  "description": "Этот дурнопахнувший курган живой жижи своим изменчивым видом напоминает отвратительную форму наполовину расплавленного человека.",
+  "exp": 19200,
+  "fullCreatureType": "Хаотичное злое среднее потустороннее существо (демон, злой, подводный, хаотичный, экстрапланарный).",
+  "names": "Омокс",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

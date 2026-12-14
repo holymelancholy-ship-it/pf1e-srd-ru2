@@ -1,0 +1,20 @@
+{
+  "id": 140,
+  "name": "Демонстрация силы",
+  "alias": "dazzlingDisplay",
+  "requirements": "Уверенное владение оружием",
+  "description": "Вы запугиваете всех противников в радиусе 30 футов от вас",
+  "parentFeatId": 139,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

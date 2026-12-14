@@ -1,0 +1,11 @@
+{
+  "alias": "brawler",
+  "name": "Дебошир",
+  "description": "Сосредоточившись на рукопашном бою, дебошир сочетает боевое искусство <a href=\"/class/monk\" class=\"link\">монаха</a> со специальной подготовкой <a href=\"/class/fighter\" class=\"link\">воина</a>.",
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 0,
+    "abbreviation": "ACG"
+  }
+}

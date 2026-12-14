@@ -1,0 +1,41 @@
+{
+  "id": 421,
+  "alias": "bronzeDragonAncient",
+  "name": "Древний бронзовый дракон",
+  "engName": "Ancient bronze dragon",
+  "cr": 18,
+  "description": "Этот стройный дракон покрыт тусклой металлической чешуёй, переливающейся цветом от бронзового до синего в крапинку.",
+  "exp": 153600,
+  "fullCreatureType": "Принципиальный добрый гигантский дракон (водяной).",
+  "names": "Древний бронзовый дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

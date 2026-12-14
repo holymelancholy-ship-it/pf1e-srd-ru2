@@ -1,0 +1,28 @@
+{
+  "alias": "armorOintment",
+  "name": "Смазка Для Брони",
+  "engName": "Armor Ointment",
+  "equipmentSubType": null,
+  "cost": 30,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": 15,
+  "description": "Эта густая смазка делает суставы брони более подвижными. Нанесение мази занимает 1 минуту и снижает штраф за проверку брони на 1 (минимум -1) на 8 часов.",
+  "type": {
+    "name": "Алхимические Инструменты",
+    "alias": "alchemicalTools",
+    "description": "Алхимические инструменты - это предметы, которые могут оказаться чрезвычайно полезными в самых разных ситуациях, включая сражения, исследования подземелий или создание других алхимических предметов. Все эти инструменты может изготовить персонаж с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

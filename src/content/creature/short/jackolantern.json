@@ -1,0 +1,32 @@
+{
+  "id": 2322,
+  "alias": "jackolantern",
+  "name": "Тыква-фонарь",
+  "engName": "Jack-o'-Lantern",
+  "cr": 1,
+  "description": "Резная тыква покоится на извивающейся массе толстых, похожих на верёвки лиан. Зловещее пламя танцует внутри её ухмыляющегося, грубо вырезанного лица.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a>",
+  "names": "Тыква-фонарь",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

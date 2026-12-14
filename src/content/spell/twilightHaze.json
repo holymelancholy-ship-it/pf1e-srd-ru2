@@ -1,0 +1,82 @@
+{
+  "alias": "twilightHaze",
+  "name": "Сумеречная дымка",
+  "engName": "Twilight Haze",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы создаете серую дымку, которая закрывает вид (как <a href=\"/spell/fogCloud\" class=\"link\">облако тумана</a>) и заставляет уровень освещения внутри него тускнеть на один шаг (как при <a href=\"/spell/darkness\" class=\"link\">тьме</a>). Поскольку это заклинание создает иллюзию, а не настоящий физический туман, оно не подвержено влиянию ветра и может быть использовано под водой.",
+  "shortDescription": "Иллюзорный туман закрывает зрение.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "облако тумана 20 футов в радиусе",
+  "duration": "1 раунд/уровень",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "тень,тьма",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Божественная Стрела",
+  "alias": "divineArrow",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Наполняет снаряд священной энергией.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

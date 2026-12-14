@@ -1,0 +1,34 @@
+{
+  "alias": "brassKnuckles",
+  "name": "Латунный Кастет",
+  "engName": "Brass knuckles",
+  "type": "Д",
+  "cost": 1,
+  "damageS": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a>",
+  "damageM": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "монашеское, см. текст",
+  "description": "Это оружие ближнего боя разработано так, чтобы удобно располагаться вокруг костяшек пальцев, сужая область контакта и, следовательно, увеличивая количество силы, оказываемой ударом. Они позволяют вам наносить смертельный урон безоружными атаками. Вы можете держать, но не владеть оружием или другим предметом в руке с латунным кастетом. Вы можете сотворить заклинание с жестовым компонентом, нося латунные кастеты, если вы делаете проверку концентрации (СЛ 10 + уровень заклинания, которое вы разыгрываете). Монахи хорошо владеют латунными кастетами и могут использовать для своих безоружных атак.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

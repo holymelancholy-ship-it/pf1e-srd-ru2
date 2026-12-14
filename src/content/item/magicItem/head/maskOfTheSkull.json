@@ -1,0 +1,19 @@
+{
+  "alias": "maskOfTheSkull",
+  "name": "Маска-череп",
+  "engName": "Mask of the skull",
+  "slot": {
+    "name": "Голова",
+    "alias": "head"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

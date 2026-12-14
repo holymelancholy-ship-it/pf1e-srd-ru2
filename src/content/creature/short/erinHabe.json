@@ -1,0 +1,32 @@
+{
+  "id": 970,
+  "alias": "erinHabe",
+  "name": "Эрин Хейб",
+  "engName": "Erin Habe",
+  "cr": 2,
+  "description": "",
+  "exp": 600,
+  "fullCreatureType": "Мужчина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/npc/expert\" class=\"link\">умелец</a> 4. Принципиальный нейтральный средний гуманоид (человек).",
+  "names": "Эрин Хейб",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

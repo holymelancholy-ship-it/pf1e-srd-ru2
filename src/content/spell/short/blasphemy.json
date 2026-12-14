@@ -1,0 +1,44 @@
+{
+  "name": "Святотатство",
+  "alias": "blasphemy",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Убивает, парализует, ослабляет или повергает в ступор незлых существ.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 7
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 6
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 6
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 7
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2220,
+  "alias": "chanukrah",
+  "name": "Чанукра",
+  "engName": "Chanukrah",
+  "cr": 8,
+  "description": "Этот безволосый гуманоид качается на изогнутых, похожих на собачьи, ногах, его отвратительный рот обрамлён крошечными ручками с трёхпалыми ладонями.",
+  "exp": 4800,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/appendix/simpleTemplate#advanced\" class=\"link\">усиленное</a> <a href=\"/bestiary/beast/sinspawn\" class=\"link\">исчадие греха</a> (<a href=\"/bestiary/beast/lustspawn\" class=\"link\">похоть</a>), <a href=\"/class/sorcerer\" class=\"link\">чародей</a> 6.</p>\n<p class=\"indent\">Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Чанукра",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "shatteredStarCurseOfTheLadyLight",
+    "name": "Shattered Star - Curse of the Lady's Light",
+    "order": 1000,
+    "abbreviation": "SSCLL"
+  },
+  "childs": null
+}

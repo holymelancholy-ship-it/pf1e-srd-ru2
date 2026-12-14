@@ -1,0 +1,37 @@
+{
+  "id": 687,
+  "alias": "svirfneblin",
+  "name": "Свирфнеблин",
+  "engName": "Svirfneblin",
+  "cr": 1,
+  "description": "Кожа этого жилистого лысого гнома серая, а бледные глаза чересчур велики и выразительны.",
+  "exp": 400,
+  "fullCreatureType": "<a href=\"/race/svirfneblin\" class=\"link\">Свирфнеблин</a>, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 1. Нейтральный небольшой гуманоид (гном).",
+  "names": "Свирфнеблин;Глубинный гном",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

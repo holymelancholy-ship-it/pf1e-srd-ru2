@@ -1,0 +1,32 @@
+{
+  "id": 1235,
+  "alias": "pooka",
+  "name": "Пука",
+  "engName": "Pooka",
+  "cr": 2,
+  "description": "Это существо сочетает в себе черты бодрой девушки и чёрного кролика. На её лице мерцает зловещая, ехидная ухмылка.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичная нейтральная маленькая фея.",
+  "names": "Пука",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

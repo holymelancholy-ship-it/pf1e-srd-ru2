@@ -1,0 +1,28 @@
+{
+  "alias": "pig",
+  "name": "Свинья",
+  "engName": "Pig",
+  "equipmentSubType": "Животные И Фамильяры;Рабочие И Фермерские Животные",
+  "cost": null,
+  "costSpecial": "3 зм",
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 100,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Домашние свиньи являются потомками диких свиней и выращиваются ради мяса и шкур, являясь одними из самых универсальных и обычных сельскохозяйственных животных.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "staffOfToxins",
+  "name": "Посох Токсинов",
+  "engName": "Staff Of Toxins",
+  "slot": null,
+  "type": {
+    "name": "Посох",
+    "alias": "stave"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

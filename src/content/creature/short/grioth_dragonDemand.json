@@ -1,0 +1,35 @@
+{
+  "id": 1080,
+  "alias": "grioth_dragonDemand",
+  "name": "Гриот",
+  "engName": "Grioth",
+  "cr": 1,
+  "description": "Этот тощий гуманоид напоминает летучую мышь. У него длинный хвост и четыре узких глаза. Молчаливое существо двигается с пугающей грацией.",
+  "exp": 400,
+  "fullCreatureType": "Хаотичное злое среднее гуманоидное чудовище.",
+  "names": "Гриот",
+  "isUnique": true,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": [
+    1081,
+    1082
+  ]
+}

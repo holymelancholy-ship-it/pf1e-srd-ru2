@@ -1,0 +1,31 @@
+{
+  "alias": "oilOfTaggit",
+  "name": "Масло таггита",
+  "engName": "Oil of taggit",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 15",
+  "onset": null,
+  "frequency": "1 минута",
+  "effect": "потеря сознания на 1d3 часа",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": 90,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

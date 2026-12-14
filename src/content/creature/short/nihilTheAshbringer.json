@@ -1,0 +1,32 @@
+{
+  "id": 2752,
+  "alias": "nihilTheAshbringer",
+  "name": "Нигиль Пеплоносная",
+  "engName": "Nihil the Ashbringer",
+  "cr": 13,
+  "description": "Женщина, <a href=\"/bestiary/beast/devil\" class=\"link\">дьявол,</a> ашмед (The Book of Fiends 146)",
+  "exp": 25600,
+  "fullCreatureType": "Принципиальное злое крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=devil\" class=\"link\">дьявол</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=lawful\" class=\"link\">принципиальный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Нигиль Пеплоносная",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

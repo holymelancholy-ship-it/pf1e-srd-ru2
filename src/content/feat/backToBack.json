@@ -1,0 +1,32 @@
+{
+  "alias": "backToBack",
+  "name": "Спина К Спине",
+  "engName": "Back To Back",
+  "description": "Получите +2 к КБ против противников, которые взяли вас в тиски",
+  "requirements": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> 3 ранга.",
+  "fullDescription": "Глаза твоего союзника твои, а твои - его.",
+  "prerequisites": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> 3 ранга.",
+  "benefit": "Пока вы взяты в тиски и рядом союзник с этой чертой, вы получаете +2 к ситуационному бонусу КБ против атак противников, взявших вас в тиски.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

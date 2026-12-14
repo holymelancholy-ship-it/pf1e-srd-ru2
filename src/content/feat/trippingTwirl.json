@@ -1,0 +1,35 @@
+{
+  "alias": "trippingTwirl",
+  "name": "Сбивающий Вихрь",
+  "engName": "Tripping Twirl",
+  "description": "Используйте боевой посох, чтобы сбить с ног всех ближайших врагов",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/trippingStaff\" class=\"link\">Сбивающий Посох</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> (боевой посох), <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное Оружие</a> (боевой посох), БМА +12",
+  "fullDescription": "Вы можете сбить с ног боевым посохом всех соседних врагов.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/trippingStaff\" class=\"link\">Сбивающий Посох</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> (боевой посох), <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное Оружие</a> (боевой посох), БМА +12.",
+  "benefit": "В качестве действия полного хода, владея двуручным боевым посохом, вы можете попытаться совершить боевой маневр против каждого ближайшего к вам противника.",
+  "normal": "",
+  "special": "Если вы <a href=\"/class/magus\" class=\"link\">маг</a> с архетипом <a href=\"/class/archetype/magus/staffMagus\" class=\"link\">маг с посохом</a>, вы можете использовать Удар Заклинания в любом боевом маневре, который вы совершаете с посохом.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Сбивающий Посох",
+    "alias": "trippingStaff"
+  },
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

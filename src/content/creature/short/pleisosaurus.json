@@ -1,0 +1,32 @@
+{
+  "id": 414,
+  "alias": "pleisosaurus",
+  "name": "Плезиозавр",
+  "engName": "Pleisosaurus",
+  "cr": 6,
+  "description": "Эта длинношеяя и длиннохвостая хищная рептилия скользит сквозь толщу воды, отталкиваясь четырьмя мощными ластами.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Плезиозавр",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

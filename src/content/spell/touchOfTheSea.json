@@ -1,0 +1,103 @@
+{
+  "alias": "touchOfTheSea",
+  "name": "Прикосновение моря",
+  "engName": "Touch of the Sea",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (рыбья чешуя)",
+  "description": "Вы заставляете отрастить перемычки между пальцами цели и превращаете ее ноги в плавники, предоставляя скорость плавания 30 футов вместе со стандартным бонусом +8 к проверкам Плавания и способностью брать 10, даже если они отвлечены или подвергаются опасности. Вы также можете использовать действие бега во время плавания, если вы плывете по прямой линии. Это преобразование приводит к тому, что любые ботинки или перчатки, которые носит цель, сливаются с новой формой конечностей (хотя магические предметы с постоянным эффектом продолжают функционировать). Это заклинание не дает цели способность дышать водой.",
+  "shortDescription": "Скорость плавания становится 30 футов.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 минута/уровень",
+  "savingThrow": "Стойкости отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "water",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "wuXingWater",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

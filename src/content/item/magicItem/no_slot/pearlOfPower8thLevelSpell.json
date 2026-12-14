@@ -1,0 +1,16 @@
+{
+  "alias": "pearlOfPower8thLevelSpell",
+  "name": "Жемчужина магической силы, 8 круг",
+  "engName": "Pearl of power, 8th-level spell",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

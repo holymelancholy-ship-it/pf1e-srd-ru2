@@ -1,0 +1,32 @@
+{
+  "alias": "goryFinish",
+  "name": "Кровавый Финиш",
+  "engName": "Gory Finish",
+  "description": "Сделайте проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, если вы уменьшаете здоровье противника до отрицательных показателей",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>.",
+  "fullDescription": "Опираясь на собственную дикость, вы можете убивать своего врага творчески и ужасным способом, запугивая ближайших противников.",
+  "prerequisites": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>.",
+  "benefit": "Когда вы используете действие атаки, вы можете использовать оружие, которым вы обладаете с чертой <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, чтобы совершить одиночную атаку с вашим самым высоким БМА. Если вы уменьшите очки здоровья своей цели до отрицательных показателей, вы можете потратить быстрое действие, чтобы выполнить проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы деморализовать всех противников в пределах 30 футов, которые могли видеть вашу атаку.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

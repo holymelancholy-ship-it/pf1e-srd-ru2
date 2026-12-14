@@ -1,0 +1,32 @@
+{
+  "alias": "disorientingManeuver",
+  "name": "Дезориентирующий Маневр",
+  "engName": "Disorienting Maneuver",
+  "description": "После успешного кувыркания через клетку противника, получите +2 к броскам атаки против этого противника",
+  "requirements": "<a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 5 рангов.",
+  "fullDescription": "Ваши беспорядочные движения дезориентируют вашего противника.",
+  "prerequisites": "<a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 5 рангов.",
+  "benefit": "Если вы успешно используете <a href=\"/skill/acrobatics\" class=\"link\">Акробатику</a>, чтобы пробираться через пространство противника, вы получаете +2 ситуативный бонус на броски атаки против этого противника до начала вашего следующего хода. Если вы решите совершить попытку сбивания с ног этого противника, вы получите +4 ситуативный бонус при проверке боевого маневра. Этот бонус также действует до начала вашего следующего хода.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

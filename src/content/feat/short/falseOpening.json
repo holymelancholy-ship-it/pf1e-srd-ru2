@@ -1,0 +1,20 @@
+{
+  "id": 634,
+  "name": "Ложное Открытие",
+  "alias": "falseOpening",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Ловкость</a> 13, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/closeQuartersThrower\" class=\"link\">Метатель Ближнего Боя</a> или <a href=\"/feat/pointBlankMaster\" class=\"link\">Мастер Стрельбы В Упор</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> с выбранным оружием дальнего боя.",
+  "description": "Может выбрать спровоцировать внеочередную атаку и получить +4 к КБ против атак",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

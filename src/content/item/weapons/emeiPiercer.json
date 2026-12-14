@@ -1,0 +1,37 @@
+{
+  "alias": "emeiPiercer",
+  "name": "Эмичи",
+  "engName": "Emei Piercer",
+  "type": "К",
+  "cost": 3,
+  "damageS": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a>",
+  "damageM": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": "см. текст",
+  "description": "Это оружие используется для улучшения боевых приемов без оружия. Они представляют собой пару металлических стержней с острыми концами, которые используются для нанесения ударов. Длиной от 8 до 10 дюймов. Они обычно устанавливаются на съемное кольцо, надетое на средний палец, что позволяет им вращаться и искусно манипулировать ими. Кольцо предотвращает разоружающее владельца и превращает безоружный удар в колющую атаку.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

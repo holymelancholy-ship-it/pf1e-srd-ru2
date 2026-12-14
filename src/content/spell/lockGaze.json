@@ -1,0 +1,113 @@
+{
+  "alias": "lockGaze",
+  "name": "Приковать Взгляд",
+  "engName": "Lock Gaze",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы заставляете цель смотреть на вас и только на вас на время действия заклинания или пока оно не будет снято. Смотря на вас, считается, что цель отводит взгляд от каждого существа, кроме вас, предоставляя другим существам, кроме вас, плохую видимость от атак цели. Если цель добровольно покидает вашу линию видимости, то ослепляется на 1 раунд, и заклинание заканчивается. Если вы добровольно покидаете линию видимости цели или становитесь без сознания или мертвым, цель заклинания не переносит вредных последствий. Слепые существа и существа, неуязвимые к атакам взглядом, невосприимчивы к этому заклинанию.",
+  "shortDescription": "Заставляет цель смотреть только на вас на время действия заклинания.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воля отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждения,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

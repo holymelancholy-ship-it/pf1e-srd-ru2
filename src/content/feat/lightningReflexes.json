@@ -1,0 +1,26 @@
+{
+  "alias": "lightningReflexes",
+  "name": "Молниеносная реакция",
+  "engName": null,
+  "description": "+2 к испытаниям Реакции",
+  "requirements": null,
+  "fullDescription": "Вы быстро реагируете на опасность.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +2 к испытаниям Реакции.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

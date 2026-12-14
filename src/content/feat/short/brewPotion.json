@@ -1,0 +1,20 @@
+{
+  "id": 164,
+  "name": "Создание зелий",
+  "alias": "brewPotion",
+  "requirements": "УЗ 3",
+  "description": "Позволяет создавать волшебные зелья",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

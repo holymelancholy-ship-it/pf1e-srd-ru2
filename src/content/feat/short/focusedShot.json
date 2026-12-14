@@ -1,0 +1,20 @@
+{
+  "id": 244,
+  "name": "Сфокусированный Выстрел",
+  "alias": "focusedShot",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a>",
+  "description": "Добавьте модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> на броски урона луками или арбалетами",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "alias": "flaming",
+  "name": "Огненное",
+  "engName": "Flaming",
+  "aura": "Среднее разрушение",
+  "cl": 10,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "По произнесении волшебного слова <dfn>огненное</dfn> оружие окутывается пламенем, наносящим дополнительно <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона огнем при попадании. Владельцу этот огонь не причиняет вреда. Эффект продолжается, пока не будет сказано второе волшебное слово.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/flameBlade\" class=\"link\">огненный клинок</a>, <a href=\"/spell/flameStrike\" class=\"link\">огненный столп</a> или <a href=\"/spell/fireball\" class=\"link\">огненный шар</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

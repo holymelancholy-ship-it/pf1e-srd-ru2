@@ -1,0 +1,20 @@
+{
+  "id": 790,
+  "name": "Бегун по Черепицам",
+  "alias": "shingleRunner",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/acrobatic\" class=\"link\">Акробат</a>",
+  "description": "+2 на проверки <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> и <a href=\"/skill/climb\" class=\"link\">Лазания</a>, можно брать 10 на <a href=\"/skill/climb\" class=\"link\">Лазание</a>, легче падать с высоты",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  }
+}

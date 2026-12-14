@@ -1,0 +1,20 @@
+{
+  "id": 299,
+  "name": "Раздирающие Когти",
+  "alias": "rendingClaws",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, две атаки когтями, БМА +6",
+  "description": "Нанесите <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> дополнительного урона, если попадаете обоими когтями",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

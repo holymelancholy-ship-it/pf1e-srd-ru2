@@ -1,0 +1,73 @@
+{
+  "alias": "summonMinorAlly",
+  "name": "Призыв меньшего союзника",
+  "engName": "Summon Minor Ally",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, СФ",
+  "description": "Это заклинание позволяет вам призвать <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> Маленьких или более мелких животных, таких как <a href=\"/bestiary/beast/bat\" class=\"link\">летучие мыши</a>, <a href=\"/bestiary/beast/lizard\" class=\"link\">ящерицы</a>, <a href=\"/bestiary/beast/monkey\" class=\"link\">обезьяны</a>, <a href=\"/bestiary/beast/rat\" class=\"link\">крысы</a>, <a href=\"/bestiary/beast/raven\" class=\"link\">вороны</a>, <a href=\"/bestiary/beast/toad\" class=\"link\">жабы</a> или <a href=\"/bestiary/beast/weasel\" class=\"link\">ласки</a>. Все призванные животные должны быть однотипными существами.\nСоюзник появляется там, где вы укажете, и немедленно начинает действовать в ваш ход: нападает на ваших противников как умеет. Если вы способны с ним общаться, то можете приказать не драться, драться с определенным противником или производить иные действия.\nПризванное существо не может призывать других, а также пользоваться средствами для телепортации или путешествия между планами.\nНельзя призвать существо в среду, где оно нежизнеспособно. Призванные существа не могут использовать заклинания и псевдозаклинания, воспроизводящие чары с дорогими реагентами (например <a href=\"/spell/wish\" class=\"link\">желание</a>).\nПри каждом сотворении заклинания вы сами выбираете, кого из списка призывать. Все существа являются нейтральными по мировоззрению.",
+  "shortDescription": "Призвать <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> крошечных животных.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> вызванных существ",
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "призывание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

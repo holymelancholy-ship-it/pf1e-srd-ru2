@@ -1,0 +1,37 @@
+{
+  "alias": "warhammer",
+  "name": "Боевой молот",
+  "engName": "Warhammer",
+  "type": "Д",
+  "cost": 12,
+  "damageS": "1d6",
+  "damageM": "1d8",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 5,
+  "special": null,
+  "description": "Это оружие состоит из деревянного древка и тяжелой металлической головы. Голова может быть одиночной (как у молотка плотника) или двусторонней (как у кувалды). Рукоять достаточно длинная, чтобы использовать ее одной или двумя руками. Несмотря на то, что они тяжелые и относительно медленные в обращении, боевые молоты способны наносить сильные удары, сокрушая броню и плоть.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

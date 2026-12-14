@@ -1,0 +1,20 @@
+{
+  "id": 826,
+  "name": "Кошмар Смерти",
+  "alias": "deathNightmare",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 14",
+  "description": "Неразумная нежить подвержена страху.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Техника охотника на вампиров",
+      "alias": "vampireHunterTechnique"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

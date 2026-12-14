@@ -1,0 +1,39 @@
+{
+  "id": 467,
+  "alias": "imp",
+  "name": "Бес",
+  "engName": "Imp",
+  "cr": 2,
+  "description": "За спиной этой краснокожей бестии хлопают два кожистых крыла и покачивается скорпионий хвост.",
+  "exp": 600,
+  "fullCreatureType": "Принципиальное злое маленькое потустороннее существо (дьявол, злой, принципиальный, экстрапланарный).",
+  "names": "Бес",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1052
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "cypherMagic",
+  "name": "Шифромагия",
+  "engName": "Cypher Magic",
+  "description": "Получите бонусы к УЗ при использовании свитков",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 15, <a href=\"/feat/scribeScroll\" class=\"link\">Написание свитков</a>.",
+  "fullDescription": "Благодаря знакомству с рунами и тайнами древних чар вы нашли способ извлечь ещё больше могущества из магических писаний. Эти необычные приёмы когда-то разработали шифромаги из Ридлпорта, но с тех пор они распространились по всему региону Внутреннего моря.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 15, <a href=\"/feat/scribeScroll\" class=\"link\">Написание свитков</a>.",
+  "benefit": "если вы творите заклинание со свитка, его УЗ увеличивается на 1. Это преимущество распространяется на свитки, созданные вами. Кроме того, вы получаете бонус +2 к проверкам УЗ при активации свитков с более высоким УЗ, чем ваш собственный.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

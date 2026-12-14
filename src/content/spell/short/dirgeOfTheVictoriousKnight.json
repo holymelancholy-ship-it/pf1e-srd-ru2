@@ -1,0 +1,34 @@
+{
+  "name": "Погребальная Песнь Победителей",
+  "alias": "dirgeOfTheVictoriousKnight",
+  "shortDescriptionComponents": "Ф",
+  "shortDescription": "Призрачные рыцари топчут все на своем пути",
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

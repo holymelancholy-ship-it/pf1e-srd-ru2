@@ -1,0 +1,24 @@
+{
+  "id": 354,
+  "name": "Парные Оппортунисты",
+  "alias": "pairedOpportunists",
+  "requirements": "-",
+  "description": "+4 бонус к внеочередным атакам",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

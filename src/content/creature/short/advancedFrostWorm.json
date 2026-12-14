@@ -1,0 +1,32 @@
+{
+  "id": 951,
+  "alias": "advancedFrostWorm",
+  "name": "Усиленный ледяной червь",
+  "engName": "Advanced frost worm",
+  "cr": 13,
+  "description": "",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральный огромный волшебный зверь (холодный).",
+  "names": "Усиленный ледяной червь",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

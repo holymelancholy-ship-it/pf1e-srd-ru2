@@ -1,0 +1,48 @@
+{
+  "id": 1103,
+  "alias": "heraldOfRazmir",
+  "name": "Вестник Размира",
+  "engName": "Herald of Razmir",
+  "cr": 4,
+  "description": "",
+  "exp": 1200,
+  "fullCreatureType": "Мужчина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 2/<a href=\"/class/rogue\" class=\"link\">плут</a> 3. Принципиальный злой средний гуманоид.",
+  "names": "Вестник Размира",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "masksOfTheLivingGod",
+    "name": "Masks of the Living God",
+    "order": 30,
+    "abbreviation": "MLG"
+  },
+  "childs": [
+    1104,
+    1105,
+    1106,
+    1107,
+    1118,
+    1119
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 1672,
+  "alias": "psychopomp",
+  "name": "Психопомп",
+  "engName": "Psychopomp",
+  "cr": 3,
+  "description": "Психопомпы управляют течением жизни. Их основные заботы сосредоточены на душах в уязвимом переходе между смертью и их конечным пунктом назначения на планах.",
+  "exp": 800,
+  "fullCreatureType": null,
+  "names": "Психопомп",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": [
+    2940,
+    1673,
+    1674,
+    1675,
+    1676,
+    1677,
+    1787,
+    1788
+  ]
+}

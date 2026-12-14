@@ -1,0 +1,20 @@
+{
+  "id": 611,
+  "name": "Дорога К Отступлению",
+  "alias": "escapeRoute",
+  "requirements": "",
+  "description": "Вы не провоцируете внеочередных атак, перемещаясь через области, прилегающие к союзникам",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

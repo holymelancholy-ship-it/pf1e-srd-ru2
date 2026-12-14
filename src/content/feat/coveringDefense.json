@@ -1,0 +1,32 @@
+{
+  "alias": "coveringDefense",
+  "name": "Защитное Прикрытие",
+  "engName": "Covering defense",
+  "description": "Обеспечьте союзнику прикрытие с полной защитой",
+  "requirements": "<a href=\"/feat/shieldFocus\" class=\"link\">Уверенное Владение Щитом</a>, БМА +6",
+  "fullDescription": "Вы умеете защищать себя и своих союзников своим щитом.",
+  "prerequisites": "<a href=\"/feat/shieldFocus\" class=\"link\">Уверенное владение щитом</a>, БМА +6.",
+  "benefit": "Когда вы уходите в глухую оборону при использовании легкого, тяжелого или башенного щита, вы можете предоставить бонус укрытия для КБ против всех атак на соседнего союзника вашего размера или меньше. Этот бонус укрытия равен бонусу щита вашего щита и действует до начала вашего следующего хода. Ваш щит не дает бонуса к проверкам Реакции.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 723,
+  "name": "Смерть Свыше",
+  "alias": "deathFromAbove",
+  "requirements": "",
+  "description": "Получите +5 бонус к броскам атаки при атаке с разбега с возвышенности или в полете",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1191,
+  "alias": "skaveling",
+  "name": "Мертвопырь",
+  "engName": "Skaveling",
+  "cr": 5,
+  "description": "Эта чудовищная по размеру, летучая мышь-нежить имеет пятнистую, разложившуюся плоть и глаза, которые тлеют от нечестивого зеленого свечения.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>.",
+  "names": "Мертвопырь;Скавелинг",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

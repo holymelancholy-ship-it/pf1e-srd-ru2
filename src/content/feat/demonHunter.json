@@ -1,0 +1,32 @@
+{
+  "alias": "demonHunter",
+  "name": "Охотник на демонов",
+  "engName": "Demon Hunter",
+  "description": "Получите <a href=\"/skill/knowledge\" class=\"link\">Знания</a> и боевые бонусы против демонов",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (планы) 6.",
+  "fullDescription": "Вы многое знаете о демонах.",
+  "prerequisites": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (планы) 6.",
+  "benefit": "вы получаете бонус +2 к проверкам <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (планы), когда хотите узнать силу и способности демонов. Вы получаете бонус +2 (боевой дух) ко всем проверкам атаки и бонус +2 (боевой дух) к своему УЗ для преодоления УкМ существ с подтипом «демон», которых вы опознаёте как демонов.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

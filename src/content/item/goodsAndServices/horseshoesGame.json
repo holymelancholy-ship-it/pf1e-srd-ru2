@@ -1,0 +1,28 @@
+{
+  "alias": "horseshoesGame",
+  "name": "Игра В Подковы",
+  "engName": "Horseshoes Game",
+  "equipmentSubType": null,
+  "cost": 0.5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 3,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "В эту игру входят два железных кола и четыре железных подковы.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

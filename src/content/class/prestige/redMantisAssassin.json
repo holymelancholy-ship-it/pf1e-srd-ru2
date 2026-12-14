@@ -1,0 +1,177 @@
+{
+  "name": "Ассасин Красного Богомола",
+  "fullDescription": "В орден Красного Богомола чаще вступают <a href=\"/class/rogue\" class=\"link\">плуты</a>, <a href=\"/class/fighter\" class=\"link\">воины</a>/<a href=\"/class/rogue\" class=\"link\">плуты</a> или <a href=\"/class/ranger\" class=\"link\">следопыты</a>/<a href=\"/class/rogue\" class=\"link\">плуты</a>, поскольку скрытность н навыки обращения с оружием являются необходимыми условиями.",
+  "role": "",
+  "alignment": "",
+  "hitDie": 8,
+  "requirements": "<p class=\"indent\"><b>Мировоззрение:</b> принципиальное злое.</p>\n<p class=\"indent\"><b>Навыки:</b> <a href=\"/skill/perception\" class=\"link\">Внимание</a> 5, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 5, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> 5.</p>\n<p class=\"indent\"><b>Черты:</b> <a href=\"/feat/alertness\" class=\"link\">Бдительность</a>, <a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение с экзотическим оружием</a> (зазубренная сабля), <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное оружие</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a> (зазубренная сабля).</p>",
+  "skillRanksPerLevel": 6,
+  "tableFeatures": "<div class=\"tableBlock\">\n    <div class=\"tableHeader\">Ассасин Красного Богомола</div>\n    <table class=\"fullPageTable commonTable\">\n        <thead>\n            <tr>\n                <td rowspan=\"2\">Уровень</td>\n                <td rowspan=\"2\">БМА</td>\n                <td rowspan=\"2\">Стойкость</td>\n                <td rowspan=\"2\">Реакция</td>\n                <td rowspan=\"2\">Воля</td>\n                <td rowspan=\"2\">Прочее</td>\n                <td colspan=\"4\">Заклинания в день (по кругам)</td>\n            </tr>\n            <tr>\n                <td>1</td>\n                <td>2</td>\n                <td>3</td>\n                <td>4</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>1</td>\n                <td>+0</td>\n                <td>+0</td>\n                <td>+1</td>\n                <td>+1</td>\n                <td>Атака исподтишка +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>, владение саблей 1</td>\n                <td>1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>2</td>\n                <td>+1</td>\n                <td>+1</td>\n                <td>+1</td>\n                <td>+1</td>\n                <td>Атака молельщика</td>\n                <td>2</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>3</td>\n                <td>+2</td>\n                <td>+1</td>\n                <td>+2</td>\n                <td>+2</td>\n                <td>Красный саван</td>\n                <td>3</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>4</td>\n                <td>+3</td>\n                <td>+1</td>\n                <td>+2</td>\n                <td>+2</td>\n                <td>Призыв богомола, атака исподтишка +<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a></td>\n                <td>3</td>\n                <td>1</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>5</td>\n                <td>+3</td>\n                <td>+2</td>\n                <td>+3</td>\n                <td>+3</td>\n                <td>Чутье на воскрешение, владение саблей 2</td>\n                <td>4</td>\n                <td>2</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>6</td>\n                <td>+4</td>\n                <td>+2</td>\n                <td>+3</td>\n                <td>+3</td>\n                <td>Облик богомола</td>\n                <td>4</td>\n                <td>3</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>7</td>\n                <td>+5</td>\n                <td>+2</td>\n                <td>+4</td>\n                <td>+4</td>\n                <td>Атака исподтишка +<a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a>, владение саблей 3</td>\n                <td>4</td>\n                <td>3</td>\n                <td>1</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>8</td>\n                <td>+6</td>\n                <td>+3</td>\n                <td>+4</td>\n                <td>+4</td>\n                <td>Облик кровавого богомола, растворение а воздухе</td>\n                <td>4</td>\n                <td>4</td>\n                <td>2</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>9</td>\n                <td>+6</td>\n                <td>+3</td>\n                <td>+5</td>\n                <td>+5</td>\n                <td>Богомолья погибель</td>\n                <td>5</td>\n                <td>4</td>\n                <td>3</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>10</td>\n                <td>+7</td>\n                <td>+3</td>\n                <td>+5</td>\n                <td>+5</td>\n                <td>Облик богомола смерти, атака исподтишка +<a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a></td>\n                <td>5</td>\n                <td>4</td>\n                <td>3</td>\n                <td>1</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "tableSpellCount": "<div class=\"tableBlock\">\n    <div class=\"tableHeader\">Заклинания ассасина Красного Богомола</div>\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td rowspan=\"2\">Уровень</td>\n                <td colspan=\"4\">Число известных ассасину Красного Богомола заклинаний (по кругам)</td>\n            </tr>\n            <tr>\n                <td>1</td>\n                <td>2</td>\n                <td>3</td>\n                <td>4</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>1</td>\n                <td>2</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>2</td>\n                <td>3</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>3</td>\n                <td>4</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>4</td>\n                <td>4</td>\n                <td>2</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>5</td>\n                <td>4</td>\n                <td>3</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>6</td>\n                <td>4</td>\n                <td>4</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>7</td>\n                <td>5</td>\n                <td>4</td>\n                <td>2</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>8</td>\n                <td>5</td>\n                <td>4</td>\n                <td>3</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>9</td>\n                <td>5</td>\n                <td>4</td>\n                <td>4</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>10</td>\n                <td>5</td>\n                <td>5</td>\n                <td>4</td>\n                <td>2</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "features": "<p class=\"indent\"><b>Ношение брони и обращение с оружием (Weapon and Armor Proficiency):</b> ассасин Красного Богомола умеет обращаться с любым простым оружием и всеми видами одноручного особого оружия, а также с лёгкими доспехами, но не щитами.</p>\n<p class=\"indent\"><b>Заклинания (Spells):</b> ассасин Красного Богомола умеет творить мистические заклинания <a href=\"/spell/school/illusion\" class=\"link\">иллюзии</a> и <a href=\"/spell/school/transmutation\" class=\"link\">превращения</a> из списка заклинаний <a href=\"/spell/list/sorcerer\" class=\"link\">чародея</a>/<a href=\"/spell/list/wizard\" class=\"link\">волшебника</a>. Он может сотворить любое известное ему заклинание, не готовя его заранее. Чтобы освоить или применить заклинание, ассасин Красного Богомола должен иметь значение <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> не менее 10 + круг заклинания. Его дополнительные заклинания связаны с <a href=\"/ability/charisma\" class=\"link\">Харизмой</a>, и СЛ испытания против заклинаний ассасина Красного Богомола равна 10 + круг заклинания + модификатор его <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (если есть). Его набор заклинаний крайне ограничен - на каждом уровне Красный Богомол получает одно или несколько новых заклинаний, как указано в таблице «Заклинания ассасина Красного Богомола». На 4, 6, 8 и 10 уровне он может выучить по одному новому заклинанию взамен уже известного. Новое заклинание должно быть того же круга, что и старое.</p>\n<p class=\"indent\">Как сказано выше, ассасину Красного Богомола доступны только заклинания <a href=\"/spell/school/illusion\" class=\"link\">иллюзии</a> и <a href=\"/spell/school/transmutation\" class=\"link\">превращения</a> из списка <a href=\"/spell/list/sorcerer\" class=\"link\">чародея</a>/<a href=\"/spell/list/wizard\" class=\"link\">волшебника</a>, но по мере повышения уровня к списку известных заклинаний добавляется некоторое число новых. Когда эти заклинания становятся доступны, он не выучивает их автоматически - их нужно выбрать в добавление к уже известным заклинаниям. На 2 уровне ассасин Красного Богомола добавляет к своему списку заклинаний <a href=\"/spell/obscuringMist\" class=\"link\">непроглядный туман</a> и <a href=\"/spell/trueStrike\" class=\"link\">верный удар</a>. На 4 уровне он добавляет <a href=\"/spell/darkness\" class=\"link\">тьму</a> и <a href=\"/spell/summonSwarm\" class=\"link\">призыв стаи тварей</a>. На 6 уровне - <a href=\"/spell/fogCloud\" class=\"link\">облако тумана</a> и <a href=\"/spell/seeInvisibility\" class=\"link\">увидеть невидимое</a>. На 8 уровне - <a href=\"/spell/clairaudienceClairvoyance\" class=\"link\">ясновидение/яснослышание</a> и <a href=\"/spell/holdPerson\" class=\"link\">паралич (гуманоид)</a>. На 10 уровне - <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a> и <a href=\"/spell/modifyMemory\" class=\"link\">манипуляцию памятью</a>.</p>\n<p class=\"indent\"><b>Атака исподтишка (Sneak Attack) (Экс):</b> эта способность действует точно так же, как аналогичная способность <a href=\"/class/rogue\" class=\"link\">плута</a>. Если у ассасина Красного Богомола уже есть модификаторы за атаку исподтишка, бонусы к урону суммируются.</p>\n<p class=\"indent\"><b>Владение саблей (Sabre Fighting) (Экс):</b> на 1 уровне ассасин Красного Богомола получает дополнительную черту <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное оружие</a> (зазубренная сабля). На 5 уровне он получает дополнительную черту <a href=\"/feat/greaterWeaponFocus\" class=\"link\">Уверенное владение оружием+</a> (зазубренная сабля), а на 7 уровне - дополнительную черту <a href=\"/feat/greaterWeaponSpecialization\" class=\"link\">Привычное оружие+</a> (зазубренная сабля).</p>\n<p class=\"indent\"><b>Атака молельщика (Prayer Attack) (Св):</b> на 2 уровне ассасин Красного Богомола осваивает особый стиль убийства, характерный для этого ордена. Чтобы начать атаку, ассасин должен находиться в пределах 30 футов, держать зазубренную саблю (или сабли) остриём вниз, подобно конечностям богомола, и быть видимым для своей жертвы. Атака молельщика выполняется в качестве основного действия. Если жертва проваливает испытание Воли, то становится заворожённой ассасином (СЛ 10 + уровень ассасина Красного Богомола + его модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>; если он использует две зазубренные сабли, СЛ повышается еще на 2). Концентрируясь, ассасин может поддерживать завораживающий эффект. При появлении любой другой угрозы (кроме самого воздействующего на нее ассасина) жертва может снова попытаться пройти испытание, что освободиться от эффекта завораживания. В любой момент после 3 раундов ассасин может нанести жертве добивающий удар, если она еще заворожена. Активация или концентрация на атаке молельщика не провоцирует внеочередной атаки.</p>\n<p class=\"indent\"><b>Красный саван (Red Shroud) (Св):</b> на 3 уровне ассасин Красного Богомола получает способность создавать вокруг себя завесу красного тумана. Он может использовать эту способность столько раз в день, сколько составляет его модификатор <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> (минимум 1/день), в качестве сопутствующего действия. Эффект красного савана длится 1 раунд за каждый уровень в классе. Он даёт бонус +1 (уклонение) к КБ и быстрое исцеление, равное модификатору <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> персонажа (минимум быстрое исцеление 1). Такой туман не развеивается ветром. Если ассасин Красного Богомола убит, пока эта способность активна, он может выбрать, остаться ли трупом или развеяться облачком красного тумана, оставив после себя только снаряжение, чтобы враги не получили останки.</p>\n<p class=\"indent\"><b>Призыв богомола (Summon Mantis) (Пс):</b> раз в день на 4 уровне ассасин Красного Богомола может призвать <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">усиленного</a> <a href=\"/bestiary/beast/giantMantis\" class=\"link\">гигантского богомола</a>-<a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">бестию</a>, <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> <a href=\"/bestiary/beast/giantMantis\" class=\"link\">гигантских богомола</a>-<a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">бестии</a> или <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1 <a href=\"/bestiary/beast/giantMantis\" class=\"link\">гигантских богомолов</a>, как при <a href=\"/spell/summonMonsterV\" class=\"link\">призыве чудовища V</a>. Он может мысленно руководить действиями призванных тварей в качестве свободного действия. Все призванные этим псевдозаклинанием богомолы - кроваво-красные и не имеют бонуса народа к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> в лесу.</p>\n<p class=\"indent\"><b>Чутьё на воскрешение (Resurrection Sense) (Св):</b> на 5 уровне ассасин Красного Богомола получает способность чувствовать, если существо, убитое им в течение года, вернулось к жизни (при условии что оба находятся на одном плане).</p>\n<p class=\"indent\"><b>Облик богомола (Mantis Form) (Св):</b> на б уровне ассасин Красного Богомола может раз день в качестве основного действия превратиться в кроваво-красного <a href=\"/bestiary/beast/giantMantis\" class=\"link\">гигантского богомола</a>, как если бы он сотворил заклинание <a href=\"/spell/verminShapeII\" class=\"link\">облик вредителя II</a> (уровень заклинателя равен уровню в классе ассасина Красного Богомола). Помимо стандартных изменений <a href=\"/ability/strength\" class=\"link\">Силы</a>, <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и естественной брони от этого заклинания, ассасин Красного Богомола получает от гигантского богомола следующие экстраординарные способности: ночное зрение 60 футов, захват, выпад, жвалы и внезапный удар. Но ассасину не передаются невосприимчивость к эффектам, воздействующим на разум, и модификаторы народа к <a href=\"/skill/perception\" class=\"link\">Вниманию</a> и <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>, присущие богомолу. Если во время превращения он держит в руке волшебную зазубренную саблю, то магические улучшения этого оружия применяются к соответствующей атаке когтем; если он держит две сабли, то улучшения каждого оружия применяются к атаке соответствующим когтем.</p>\n<p class=\"indent\"><dfn>Кровавый богомол (Blood Mantis):</dfn> на 8 уровне его атака когтем при попадании дополнительно вызывает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона от кровотечения. Ассасин Красного Богомола также получает СУ 5/добро, пока находится в этом облике.</p>\n<p class=\"indent\"><dfn>Богомол смерти (Death Mantis):</dfn> на 10 уровне всякий раз, когда ассасин Красного Богомола использует для атаки жвалы, цель успешней атаки получает 1 отрицательный уровень. За каждый наложенный таким образом отрицательный уровень ассасин Красного Богомола получает 5 временных ПЗ, которые сохраняются в течение 1 часа. СЛ испытания для снятия отрицательных уровней равна 20 + модификатор <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> ассасина Красного Богомола. Кроме того, СУ ассасина Красного Богомола повышается до 10/добро, пока он находится в этом облике.</p>\n<p class=\"indent\"><b>Растворение в воздухе (Fading) (Св):</b> на 8 уровне ассасин Красного Богомола приобретает способность становиться эфирным в качестве свободного действия. Он может использовать эту способность столько раз в день, сколько составляет его модификатор <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> (минимум 1/день), - сразу, как только его атакуют оружием или вынуждают пройти испытание Реакции. Ассасин Красного Богомола должен выбрать, активировать эту способность перед проверкой атаки оружием или перед объявлением эффектов заклинания. Это позволит ассасину Красного Богомола с вероятностью 50% избежать урона от атаки или действия заклинания.</p>\n<p class=\"indent\"><b>Богомолья погибель (Mantis Doom) (Пс):</b> на 9 уровне ассасин Красного Богомола получает возможность трижды в день применять <a href=\"/spell/creepingDoom\" class=\"link\">ползучую погибель</a> в качестве псевдозаклинания. Эта версия заклинания призывает стаю ядовитых богомолов, но в остальном действует аналогично.</p>",
+  "skills": [
+    {
+      "name": "Акробатика",
+      "alias": "acrobatics",
+      "ability": {
+        "name": "Ловкость",
+        "alias": "dexterity",
+        "shortName": "Лвк",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Блеф",
+      "alias": "bluff",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Внимание",
+      "alias": "perception",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Запугивание",
+      "alias": "intimidate",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (высший свет)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (краеведение)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (природа)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (религия)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Изворотливость",
+      "alias": "escapeArtist",
+      "ability": {
+        "name": "Ловкость",
+        "alias": "dexterity",
+        "shortName": "Лвк",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Лазание",
+      "alias": "climb",
+      "ability": {
+        "name": "Сила",
+        "alias": "strength",
+        "shortName": "Сил",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Лечение",
+      "alias": "heal",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Маскировка",
+      "alias": "disguise",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Оценка",
+      "alias": "appraise",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Проницательность",
+      "alias": "senseMotive",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Скрытность",
+      "alias": "stealth",
+      "ability": {
+        "name": "Ловкость",
+        "alias": "dexterity",
+        "shortName": "Лвк",
+        "isSkillArmorPenalty": true
+      }
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

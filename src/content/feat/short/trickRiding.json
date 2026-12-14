@@ -1,0 +1,20 @@
+{
+  "id": 327,
+  "name": "Трюковая езда",
+  "alias": "trickRiding",
+  "requirements": "9 пунктов в навыке <a href=\"/skill/ride\" class=\"link\">Верховая езда</a>, <a href=\"/feat/mountedCombat\" class=\"link\">Бой Верхом</a>",
+  "description": "Автоматически проходите простые проверки навыка <a href=\"/skill/ride\" class=\"link\">Верховая езда</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

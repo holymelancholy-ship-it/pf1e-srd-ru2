@@ -1,0 +1,32 @@
+{
+  "id": 2530,
+  "alias": "sufestra",
+  "name": "Суфестра",
+  "engName": "Sufestra",
+  "cr": 12,
+  "description": "Женщина, <a href=\"/bestiary/beast/medusa\" class=\"link\">медуза</a>, <a href=\"/class/cleric\" class=\"link\">жрица</a> <a href=\"/god?menu=type_demonLords&scroll=mestama\" class=\"link\">Местамы</a> 8.",
+  "exp": 19200,
+  "fullCreatureType": "Хаотичное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>.",
+  "names": "Суфестра",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  },
+  "childs": null
+}

@@ -1,0 +1,29 @@
+{
+  "alias": "improvedGrapple",
+  "name": "Захват+",
+  "engName": null,
+  "description": "+2 к попыткам захвата, не провоцирует внеочередную атаку",
+  "requirements": "Мастер кулачного боя, Лвк 13",
+  "fullDescription": "Вы хороший борец.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер кулачного боя</a>.",
+  "benefit": "Предпринимая попытку захвата, вы не провоцируете внеочередные атаки. Вы также получаете +2 к проверкам захвата и +2 к ЗБМ против чужих попыток взять вас в захват.",
+  "normal": "Вы провоцируете внеочередные атаки, когда пытаетесь взять кого-то в захват.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Мастер кулачного боя",
+    "alias": "improvedUnarmedStrike"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

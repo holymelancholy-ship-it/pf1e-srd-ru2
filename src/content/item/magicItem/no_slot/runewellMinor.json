@@ -1,0 +1,16 @@
+{
+  "alias": "runewellMinor",
+  "name": "Рунный колодец, малый",
+  "engName": "Runewell, minor",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

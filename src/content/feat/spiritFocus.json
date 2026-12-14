@@ -1,0 +1,26 @@
+{
+  "alias": "spiritFocus",
+  "name": "Любимый дух",
+  "engName": "Spirit Focus",
+  "description": "Ваш бонус духа выше на 1.",
+  "requirements": "Классовая особенность Бонус духа",
+  "fullDescription": "Вы имеете сильную связь с конкретной легендой, что усиливает вызываемых вами духов.",
+  "prerequisites": "Классовая особенность Бонус духа.",
+  "benefit": "Выберите духа. Ваш бонус духа при вызове этого духа выше на 1.",
+  "normal": null,
+  "special": "Эту черту можно выбирать больше 1 раза, каждый раз применяя ее к другому духу.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "legendaryMediums",
+    "name": "Legendary mediums",
+    "order": 0,
+    "abbreviation": "LM"
+  },
+  "helpers": null
+}

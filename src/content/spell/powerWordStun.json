@@ -1,0 +1,72 @@
+{
+  "alias": "powerWordStun",
+  "name": "Слово силы: шок",
+  "engName": "Power Word Stun",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы произносите слово силы, которое мгновенно ввергает в шок одно существо по вашему выбору, даже если оно не может вас слышать. Длительность заклинания зависит от текущих П3 жертвы. Если у нее 151 ПЗ или более, то заклинание на нее не действует.\n<div class=\"tableBlock\">\n\t<table class=\"commonTable\">\n\t\t<thead>\n\t\t\t<tr>\n\t\t\t\t<td>ПЗ</td>\n\t\t\t\t<td>Длительность</td>\n\t\t\t</tr>\n\t\t</thead>\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td>50 или меньше</td>\n\t\t\t\t<td>4d4 раунда</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>51-100</td>\n\t\t\t\t<td>2d4 раунда</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>101-150</td>\n\t\t\t\t<td>1d4 раунда</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n</div>",
+  "shortDescription": "Повергает в шок существо со 150 П3 или менее.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо со 150 ПЗ или меньше",
+  "area": "",
+  "effect": "",
+  "duration": "см. текст",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

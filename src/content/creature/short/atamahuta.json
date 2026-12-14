@@ -1,0 +1,37 @@
+{
+  "id": 2079,
+  "alias": "atamahuta",
+  "name": "Атамахута",
+  "engName": "Atamahuta",
+  "cr": 11,
+  "description": "У этого крупного гуманоидного существа две головы: одна свирепого вида, а другая с тремя глазами и драгоценными камнями и татуировками, украшающими её лоб.",
+  "exp": 12800,
+  "fullCreatureType": "Принципиальное злое крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=giant\" class=\"link\">великан</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=oni\" class=\"link\">они</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>)",
+  "names": "Атамахута",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "jadeRegentTheHungryStorm",
+    "name": "Jade Regent - The Hungry Storm",
+    "order": 1000,
+    "abbreviation": "JRTHS"
+  },
+  "childs": null
+}

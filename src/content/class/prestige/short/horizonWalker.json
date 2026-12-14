@@ -1,0 +1,11 @@
+{
+  "alias": "horizonWalker",
+  "name": "Горизонтоход",
+  "description": "Разведчик и странник, чувствующий себя комфортно даже в самой незнакомой местности.",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  }
+}

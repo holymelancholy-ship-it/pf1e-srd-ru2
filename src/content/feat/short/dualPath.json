@@ -1,0 +1,20 @@
+{
+  "id": 845,
+  "name": "Двойной путь",
+  "alias": "dualPath",
+  "requirements": "1-й мифический уровень",
+  "description": "Вы следуете двумя мифическими путями.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Мифическая",
+      "alias": "mythic"
+    }
+  ],
+  "book": {
+    "alias": "mythicAdventures",
+    "name": "Mythic Adventures",
+    "order": 100,
+    "abbreviation": "MA"
+  }
+}

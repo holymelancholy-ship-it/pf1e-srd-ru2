@@ -1,0 +1,35 @@
+{
+  "alias": "snakeSidewind",
+  "name": "Выпад Змеи",
+  "engName": "Snake Sidewind",
+  "description": "Получите бонус, чтобы не быть сбитым с ног, и используйте проверку <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> для подтверждения критических ударов",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/snakeStyle\" class=\"link\">Стиль Змеи</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 3 ранга, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 6 рангов.",
+  "fullDescription": "Ваши извилистые движения затрудняют предвидение боя противником.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/snakeStyle\" class=\"link\">Стиль Змеи</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 3 ранга, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 6 рангов.",
+  "benefit": "Вы получаете бонус +4 к ЗБМ против боевых маневров сбивания с ног, а также при проверках <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> и испытаниях, чтобы избежать состояния распластан. Используя черту <a href=\"/feat/snakeStyle\" class=\"link\">Стиль Змеи</a>, всякий раз, когда вы получаете критическую угрозу своим невооруженным ударом, вы можете сделать проверку <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> вместо броска атаки, чтобы подтвердить критический удар. Всякий раз, когда вы наносите критический удар своим безоружным ударом, вы можете провести прерывающее действие, чтобы сделать широкий шаг, даже если вы иным образом ходили в этот раунд.",
+  "normal": "Вы можете сделать Широкий Шаг, только если вы не перемещались в этом раунде.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стиль Змеи",
+    "alias": "snakeStyle"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

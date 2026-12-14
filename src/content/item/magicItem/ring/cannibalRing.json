@@ -1,0 +1,19 @@
+{
+  "alias": "cannibalRing",
+  "name": "Кольцо Канибала",
+  "engName": "Cannibal Ring",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

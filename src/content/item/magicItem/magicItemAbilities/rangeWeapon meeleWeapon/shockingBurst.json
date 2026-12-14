@@ -1,0 +1,17 @@
+{
+  "alias": "shockingBurst",
+  "name": "Грозового взрыва",
+  "engName": "Shocking burst",
+  "aura": "Среднее разрушение",
+  "cl": 10,
+  "bonusPrice": 2,
+  "moneyPrice": null,
+  "description": "Оружие <dfn>грозового взрыва</dfn> работает так же, как оружие <dfn>грозы</dfn>, но при критическом ударе бьет молнией особенно сильно. Этот эффект не вредит тому, кто им пользуется. В дополнение к урону от электричества, как у оружия <dfn>грозы</dfn>, оружие <dfn>грозового взрыва</dfn> наносит дополнительно <a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a> урона электричеством при успешном критическом ударе. Если у оружия множитель критического удара xЗ, то дополнительный урон вместо этого равен <a href=\"/dice?notation=2d10&roll\" class=\"link\">2d10</a>, а если x4 - то <a href=\"/dice?notation=3d10&roll\" class=\"link\">3d10</a>. Даже если свойство <dfn>грозы</dfn> неактивно, оружие <dfn>грозового взрыва</dfn> все равно наносит дополнительный урон электричеством при успешном критическом ударе.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/callLightning\" class=\"link\">вызов молний</a> или <a href=\"/spell/lightningBolt\" class=\"link\">удар молнии</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

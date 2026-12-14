@@ -1,0 +1,32 @@
+{
+  "id": 710,
+  "alias": "bison",
+  "name": "Бизон",
+  "engName": "Bison",
+  "cr": 4,
+  "description": "Это существо покрыто длинной спутанной шерстью, на голове у него два коротких смотрящих вверх рога, а на спине - большой горб.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Бизон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

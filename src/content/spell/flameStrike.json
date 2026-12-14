@@ -1,0 +1,87 @@
+{
+  "alias": "flameStrike",
+  "name": "Огненный столп",
+  "engName": "Flame Strike",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Огненный столп создает вертикальный столб священного огня. Он наносит 1d6 урона за единицу УЗ (максимум 15d6). Половина этого урона - огненная, а вторая половина представляет собой прямое проявление божественной силы, от которого не защищает устойчивость к огню.",
+  "shortDescription": "Поражает врагов божественным огнем (урон 1d6/УЗ).",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ}",
+  "target": "",
+  "area": "цилиндр (радиус 10 футов, высота 40 футов)",
+  "effect": "",
+  "duration": "мгновенно",
+  "savingThrow": "Реакции 1/2 урона",
+  "spellResistance": 1,
+  "subSchool": "огонь",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 5
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 5
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 5
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 5
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 5
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

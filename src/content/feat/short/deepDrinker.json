@@ -1,0 +1,20 @@
+{
+  "id": 220,
+  "name": "Пьяный Мастер",
+  "alias": "deepDrinker",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/class/monk\" class=\"link\">монах</a> 11 уровня, классовая способность Пьяный Ци",
+  "description": "Получите 2 временных ци от пьяного ци",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

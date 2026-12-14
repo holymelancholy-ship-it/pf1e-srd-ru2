@@ -1,0 +1,40 @@
+{
+  "id": 350,
+  "alias": "gargoyle",
+  "name": "Гаргулья",
+  "engName": "Gargoyle",
+  "cr": 4,
+  "description": "Этот зловещий гуманоид, напоминающий крылатого рогатого демона, похоже, выточен из тёмно-серого камня.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичное злое среднее гуманоидное чудовище (земляной).",
+  "names": "Гаргулья",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    351,
+    1730
+  ]
+}

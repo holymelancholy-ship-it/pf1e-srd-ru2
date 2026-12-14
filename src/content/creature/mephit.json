@@ -1,0 +1,166 @@
+{
+  "id": 585,
+  "isUnique": false,
+  "alias": "mephit",
+  "name": "Мефит",
+  "engName": "Mephit",
+  "description": "У этого небольшого гуманоидного существа тонкие кожистые крылья, на голове - маленькие рожки, а лицо озарено хитрой ухмылкой.",
+  "names": "Мефит",
+  "rootPageDescription": "<p class=\"indent\">Мефиты - слуги могущественных стихийных существ. Ключевые места стихийных планов полны снующих туда-сюда мефитов, выполняющих важные поручения и задания. Каждый мефит связан с одной из стихий, определяющей его заклинания и способности.</p>",
+  "cr": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Водяной мефит",
+      "alias": "waterMephit"
+    },
+    {
+      "name": "Воздушный мефит",
+      "alias": "airMephit"
+    },
+    {
+      "name": "Земляной мефит",
+      "alias": "earthMephit"
+    },
+    {
+      "name": "Иловый мефит",
+      "alias": "oozeMephit"
+    },
+    {
+      "name": "Ледяной мефит",
+      "alias": "iceMephit"
+    },
+    {
+      "name": "Магмовый мефит",
+      "alias": "magmaMephit"
+    },
+    {
+      "name": "Огненный мефит",
+      "alias": "fireMephit"
+    },
+    {
+      "name": "Паровой мефит",
+      "alias": "steamMephit"
+    },
+    {
+      "name": "Пылевой мефит",
+      "alias": "dustMephit"
+    },
+    {
+      "name": "Солевой мефит",
+      "alias": "saltMephit"
+    }
+  ]
+}

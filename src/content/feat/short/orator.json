@@ -1,0 +1,20 @@
+{
+  "id": 801,
+  "name": "Оратор",
+  "alias": "orator",
+  "requirements": "<a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/linguistics\" class=\"link\">Языкознание</a>)",
+  "description": "В некоторых случаях используйте <a href=\"/skill/linguistics\" class=\"link\">Языкознание</a> вместо <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  }
+}

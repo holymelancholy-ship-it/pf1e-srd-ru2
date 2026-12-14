@@ -1,0 +1,19 @@
+{
+  "alias": "theScribblerSuggestion",
+  "name": "Внушение писаки",
+  "engName": "The Scribbler's suggestion",
+  "cr": 7,
+  "type": "магическая",
+  "dcPerception": 31,
+  "dcDisableDevice": 31,
+  "trigger": "приближение",
+  "duration": "",
+  "reset": "автоматически",
+  "effect": "эффект заклинания (<a href=\"/spell/suggestion\" class=\"link\">внушение</a>; испытание Воли со СЛ 22 отменяет).",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "ringOfDrainStrength",
+  "name": "Кольцо иссушения силы",
+  "engName": "Ring of drain strength",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

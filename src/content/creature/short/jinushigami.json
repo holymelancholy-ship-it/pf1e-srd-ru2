@@ -1,0 +1,37 @@
+{
+  "id": 2376,
+  "alias": "jinushigami",
+  "name": "Дзинусигами",
+  "engName": "Jinushigami",
+  "cr": 20,
+  "description": "Это огромное соединение камня и растений имеет форму старика, опирающегося на столь же огромный посох.",
+  "exp": 307200,
+  "fullCreatureType": "Нейтральное гигантское <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=kami\" class=\"link\">ками</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>).",
+  "names": "Дзинусигами;Ками земель",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

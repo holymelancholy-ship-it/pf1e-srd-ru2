@@ -1,0 +1,32 @@
+{
+  "id": 947,
+  "alias": "armoredClayGolem",
+  "name": "Бронированный глиняный голем",
+  "engName": "Armored clay golem",
+  "cr": 11,
+  "description": "",
+  "exp": 12800,
+  "fullCreatureType": "Особый <a href=\"/bestiary/beast/clayGolem\" class=\"link\">глиняный голем</a>. Нейтральная крупная конструкция.",
+  "names": "Бронированный глиняный голем",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

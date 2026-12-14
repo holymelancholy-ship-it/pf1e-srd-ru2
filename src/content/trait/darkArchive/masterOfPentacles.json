@@ -1,0 +1,24 @@
+{
+  "alias": "masterOfPentacles",
+  "name": "Мастер пентаклей",
+  "engName": "Master of Pentacles",
+  "benefit": "Ваши многолетние изучения искусства призыва даровали вам исключительные знания этой тонкой и сложной дисциплины. Раз в день, читая заклинание <a href=\"/spell/schools\" class=\"link\">школы воплощения</a>, для определения длительности заклинания вы можете считать ваш уровень заклинателя выше на 2.",
+  "prerequisites": "",
+  "type": {
+    "name": "Темный архив",
+    "alias": "darkArchive",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

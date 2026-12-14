@@ -1,0 +1,19 @@
+{
+  "alias": "energyResistanceGreater",
+  "name": "Кольцо устойчивости к стихии, великое",
+  "engName": "Energy resistance, greater",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

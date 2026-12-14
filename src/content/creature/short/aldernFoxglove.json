@@ -1,0 +1,32 @@
+{
+  "id": 921,
+  "alias": "aldernFoxglove",
+  "name": "Альдерн Фоксглав",
+  "engName": "Aldern Foxglove",
+  "cr": 7,
+  "description": "",
+  "exp": 3200,
+  "fullCreatureType": "<a href=\"/bestiary/beast/ghast\" class=\"link\">Вурдалак</a>, <a href=\"/npc/aristocrat\" class=\"link\">аристократ</a> 4/<a href=\"/class/rogue\" class=\"link\">плут</a> 3. Хаотичная злая средняя нежить.",
+  "names": "Альдерн Фоксглав",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,11 @@
+{
+  "alias": "evangelist",
+  "name": "Евангелист",
+  "description": "Преданные послушники, верующие в своего бога.",
+  "book": {
+    "alias": "innerSeaGods",
+    "name": "Inner Sea Gods",
+    "order": 0,
+    "abbreviation": "ISG"
+  }
+}

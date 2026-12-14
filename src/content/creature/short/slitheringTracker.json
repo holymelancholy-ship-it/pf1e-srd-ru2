@@ -1,0 +1,37 @@
+{
+  "id": 1596,
+  "alias": "slitheringTracker",
+  "name": "Скользящий отслеживатель",
+  "engName": "Slithering tracker",
+  "cr": 4,
+  "description": "Длинная влажная полоса на тёмном камне вдруг изгибается, как змея, а затем поднимается для атаки.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a>",
+  "names": "Скользящий отслеживатель",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 638,
+  "alias": "giantOctopus",
+  "name": "Гигантский осьминог",
+  "engName": "Giant octopus",
+  "cr": 8,
+  "description": "Двадцатифутовые щупальца этого огромного осьминога способны обрушиваться на противника с убийственной точностью.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное крупное животное (подводный).",
+  "names": "Гигантский осьминог",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

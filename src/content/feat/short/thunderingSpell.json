@@ -1,0 +1,20 @@
+{
+  "id": 348,
+  "name": "Громовое Заклинание",
+  "alias": "thunderingSpell",
+  "requirements": "-",
+  "description": "Оглушает существо, получившее урон от заклинания",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

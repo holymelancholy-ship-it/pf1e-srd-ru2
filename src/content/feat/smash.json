@@ -1,0 +1,32 @@
+{
+  "alias": "smash",
+  "name": "Разгромить",
+  "engName": "Smash",
+  "description": "Игнорировать 5 пунктов твердости при разбивании объекта",
+  "requirements": "<a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>",
+  "fullDescription": "Вы преодолеваете препятствия, разбивая их.",
+  "prerequisites": "<a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный удар</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>.",
+  "benefit": "Когда вы атакуете неодушевленный, бесхозный объект, вы игнорируете первые 5 пунктов его твердости. Вы также получаете +5 бонус на проверки <a href=\"/ability/strength\" class=\"link\">Силы</a>, чтобы выбить или сломать двери.",
+  "normal": "",
+  "special": "Преимущества этой черты не распространяются на попытки Разрушения или атаки на конструкции, а только на неодушевленные, бесхозные объекты.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

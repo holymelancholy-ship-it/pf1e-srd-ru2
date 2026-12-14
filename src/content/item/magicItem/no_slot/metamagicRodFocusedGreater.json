@@ -1,0 +1,16 @@
+{
+  "alias": "metamagicRodFocusedGreater",
+  "name": "Метаскипетр Сфокусированных Заклинаний, великий",
+  "engName": "Metamagic Rod, Focused, greater",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

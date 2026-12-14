@@ -1,0 +1,77 @@
+{
+  "alias": "powerWordBlind",
+  "name": "Слово силы: слепота",
+  "engName": "Power Word Blind",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы произносите слово, от которого существо слепнет, даже если оно не может вас слышать. Длительность заклинания зависит от текущих ПЗ жертвы; если у жертвы 201 ПЗ или более, заклинание на нее не действует.\n<div class=\"tableBlock\">\n\t<table class=\"commonTable\">\n\t\t<thead>\n\t\t\t<tr>\n\t\t\t\t<td>ПЗ</td>\n\t\t\t\t<td>Длительность</td>\n\t\t\t</tr>\n\t\t</thead>\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td>50 или меньше</td>\n\t\t\t\t<td>Постоянное</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>51-100</td>\n\t\t\t\t<td>1d4+1 минут</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>101-200</td>\n\t\t\t\t<td>1d4+1 раундов</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n</div>",
+  "shortDescription": "Ослепляет существо с 200 ПЗ или менее.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо с 200 ПЗ или меньше",
+  "area": "",
+  "effect": "",
+  "duration": "см. текст",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

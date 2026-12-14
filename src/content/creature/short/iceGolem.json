@@ -1,0 +1,32 @@
+{
+  "id": 381,
+  "alias": "iceGolem",
+  "name": "Ледяной голем",
+  "engName": "Ice golem",
+  "cr": 5,
+  "description": "Эта ледяная статуя на голову выше человеческого роста. Её тело покрыто изморозью, а из конечностей торчат острые сосульки.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральная средняя конструкция (холодный).",
+  "names": "Ледяной голем",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

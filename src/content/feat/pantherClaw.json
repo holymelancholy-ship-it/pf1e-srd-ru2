@@ -1,0 +1,35 @@
+{
+  "alias": "pantherClaw",
+  "name": "Коготь Пантеры",
+  "engName": "Panther Claw",
+  "description": "Ответный удар как свободное действие, а не как быстрое действие",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 15, <a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/pantherStyle\" class=\"link\">Стиль Пантеры</a>.",
+  "fullDescription": "Вы наносите серию быстрых ударов по противникам, которые пытаются атаковать вас, когда вы двигаетесь.",
+  "prerequisites": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 15, <a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/pantherStyle\" class=\"link\">Стиль Пантеры</a>.",
+  "benefit": "При использовании Стиля Пантеры вы можете провести свободное действие вместо того, чтобы совершать быстрое действие, чтобы нанести ответный удар без оружия. В свой ход вы можете наносить ответный удар без оружия количество раз, равное вашему модификатору <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стиль Пантеры",
+    "alias": "pantherStyle"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

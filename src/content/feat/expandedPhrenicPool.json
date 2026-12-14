@@ -1,0 +1,26 @@
+{
+  "alias": "expandedPhrenicPool",
+  "name": "Расширенный френический запас",
+  "engName": "Expanded Phrenic Pool",
+  "description": "Получите 2 дополнительных очка френического запаса.",
+  "requirements": "Классовая особенность Френический запас",
+  "fullDescription": "Ваш резервуар ментальной энергии больше, чем обычно.",
+  "prerequisites": "Классовая особенность Френический запас.",
+  "benefit": "Общее количество очков френического запаса увеличивается на 2.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 0,
+    "abbreviation": "OA"
+  },
+  "helpers": null
+}

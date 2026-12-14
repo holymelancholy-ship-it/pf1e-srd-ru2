@@ -1,0 +1,32 @@
+{
+  "id": 1093,
+  "alias": "cityGuard",
+  "name": "Городской стражник",
+  "engName": "City guard",
+  "cr": 0.5,
+  "description": "Городская стража - защитники порядка в цивилизованных городах, в случае необходимости обороняющие их от врагов.",
+  "exp": 200,
+  "fullCreatureType": "Принципиальный нейтральный средний гуманоид.",
+  "names": "Городской стражник",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "starter",
+    "name": "Starter",
+    "order": 30,
+    "abbreviation": "S"
+  },
+  "childs": null
+}

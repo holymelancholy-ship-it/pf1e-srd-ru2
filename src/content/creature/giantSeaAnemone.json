@@ -1,0 +1,159 @@
+{
+  "id": 2444,
+  "isUnique": false,
+  "alias": "giantSeaAnemone",
+  "name": "Гигантская актиния",
+  "engName": "Giant Sea Anemone",
+  "description": "Это гигантское трубчатое существо оканчивается массой толстых и ярко окрашенных усиков, расположенных вокруг огромной беззубой пасти.",
+  "names": "Гигантская актиния;Гигантская морская анемона",
+  "rootPageDescription": null,
+  "cr": 2,
+  "exp": 600,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "initiative": 2,
+  "senses": "<a href=\"/bestiary/appendix/universalMonsterRules?scroll=blindsight\" class=\"link\">слепозрение</a> 30 футов",
+  "perception": 0,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 12,
+  "dexterity": 15,
+  "constitution": 18,
+  "intelligence": null,
+  "wisdom": 10,
+  "charisma": 2,
+  "maxAcDexterity": null,
+  "acNatural": 3,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 34,
+  "hitPointsDescription": "<a href=\"/dice?notation=4d8&roll\" class=\"link\">4d8</a>+16",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 8,
+  "reflex": 3,
+  "will": 1,
+  "willComment": null,
+  "defensiveAbilities": "<a href=\"/bestiary/appendix/universalMonsterRules?scroll=amorphous\" class=\"link\">аморфный</a>",
+  "damageResist": null,
+  "immune": "атаки взглядом, визуальные эффекты, воздействующие на разум эффекты, яд",
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": "5 футов",
+  "meleeAttacks": "щупальца +3 (<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>+1, <a href=\"/bestiary/appendix/universalMonsterRules?scroll=grab\" class=\"link\">захват</a> и <a href=\"/bestiary/appendix/universalMonsterRules?scroll=poison\" class=\"link\">яд</a>)",
+  "rangedAttacks": null,
+  "space": "10 футов",
+  "reach": "10 футов",
+  "specialAttacks": "<a href=\"/bestiary/appendix/universalMonsterRules?scroll=swallowWhole\" class=\"link\">проглатывание</a> <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>+1 дробящего урона, КБ 11, 3 ПЗ)",
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 3,
+  "combatManeuverBonus": 5,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 17,
+  "combatManeuverDefenseComment": "нельзя сбить с ног",
+  "feats": null,
+  "skills": "<a href=\"/skill/stealth\" class=\"link\">Скрытность</a> +6",
+  "skillsRacialModifiers": "+8 к <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>",
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": "незрячая, якорение",
+  "environment": "любые океаны или побережья",
+  "organization": "одиночка, пара или кластер (2-10)",
+  "treasure": "скудные",
+  "specialAbilities": "<p class=\"indent\"><b>Незрячая (Sightless) (Экс):</b> актиния слепа и не подвергается воздействию эффектов, основанных на зрении, таких как атаки взглядом и ослепление.</p>\n<p class=\"indent\"><b>Яд (Poison) (Экс):</b> щупальце — ранение; <i>Испытание:</i> Стойкости со СЛ 16; <i>Частота:</i> 1/раунд до 6 раундов; <i>Действие:</i> <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>; <i>Лечение:</i> 2 испытания подряд.</p>\n<p class=\"indent\"><b>Якорение (Anchored) (Экс):</b> в качестве действия полного хода гигантская актиния может закрепиться на твёрдой поверхности. При якорении она не может двигаться и получает бонус +4 к ЗБМ против вторжения, перемещения, перетаскивания или тарана. Этот бонус увеличивается на +4 за каждую категорию размера, превышающую размер противника, пытающегося выполнить этот манёвр. Разъякорение — действие полного хода.</p>",
+  "fullDescription": "<p class=\"indent\">Гигантские морские анемоны или гигантские актинии — это красивые, но смертельно опасные обитатели океана, которые используют камуфляж и парализующие токсины для привлечения добычи. У них длинное цилиндрическое тело, заканчивающееся плоским круглым диском с щелевидным отверстием для поглощения пищи и выведения отходов. Этот диск окружён густым скоплением усиков, толщина которых варьируется от тонких, похожих на волоски ресничек до толстых, раздутых отростков. При нападении на добычу существо использует все эти щупальца одновременно. Как и их более мелкие сородичи, гигантские актинии бывают самых разных цветов — многие из них известны своими яркими оттенками.</p>\n<p class=\"indent\">Гигантские морские анемоны могут медленно передвигаться, перемещаясь благодаря выступам у основания тела. Однако чаще эти хищники прикрепляются к скалам, кораллам или затонувшим объектам, таким как корабли, а затем ждут, пока добыча приблизится к ним.</p>\n<p class=\"indent\">Будучи неразумными существами, гигантские актинии не нуждаются в сокровищах, но остатки переваренной и затем выведенной добычи часто усеивают пространство вокруг этих существ. Сообщается, что в самых глубоких частях океана обитают массивные морские анемоны, достаточно большие, чтобы поедать <a href=\"/bestiary/beast/dolphin\" class=\"link\">дельфинов</a>, <a href=\"/bestiary/beast/whale\" class=\"link\">китов</a> или даже <a href=\"/bestiary/beast/seaSerpent\" class=\"link\">морских змеев</a>. Называемые «глубоководными тиграми» за чередующиеся чёрные и ярко-оранжевые полосам, эти гигантские морские анемоны, как говорят, обитают в подводных руинах и затонувших кораблях, где обещание заветных сокровищ служит удобным приманкой, обеспечивая постоянный приток пищи.</p>\n<p class=\"indent\">Существуют и другие виды актиний, некоторые меньше, но большинство значительно крупнее и предпочитают разные океанические регионы и глубины. Вы можете подстроить параметры гигантской морской анемоны, изменив количество костей здоровья и размер (при необходимости скорректировав <a href=\"/ability/strength\" class=\"link\">Силу</a>, <a href=\"/ability/dexterity\" class=\"link\">Ловкость</a> и <a href=\"/ability/constitution\" class=\"link\">Выносливость</a>), чтобы представить широкий спектр видов. Часто разные виды обладают дополнительными способностями, например, актиния — тёмный лес может <a href=\"/bestiary/appendix/universalMonsterRules?scroll=constrict\" class=\"link\">сдавливать</a> добычу, а глубоководный тигр — выпускать кислоту. В следующей таблице перечислены наиболее распространённые варианты.</p>\n<div class=\"tableBlock\">\n    <table class=\"fullPageTable commonTable\">\n        <thead>\n            <tr>\n                <td>Вид</td>\n                <td>КО</td>\n                <td>Размер</td>\n                <td>КЗ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td><a href=\"/bestiary/beast/commonAnemone\" class=\"link\">Обычная актиния</a></td>\n                <td>1/4</td>\n                <td>Маленький</td>\n                <td><a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a></td>\n            </tr>\n            <tr>\n                <td><a href=\"/bestiary/beast/bluehairAnemone\" class=\"link\">Синеволосая актиния</a></td>\n                <td>1/2</td>\n                <td>Небольшой</td>\n                <td><a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a></td>\n            </tr>\n            <tr>\n                <td><a href=\"/bestiary/beast/coffinAnemone\" class=\"link\">Гробовая актиния</a></td>\n                <td>1</td>\n                <td>Средний</td>\n                <td><a href=\"/dice?notation=3d8&roll\" class=\"link\">3d8</a></td>\n            </tr>\n            <tr>\n                <td><a href=\"/bestiary/beast/darkforestAnemone\" class=\"link\">Актиния — тёмный лес</a></td>\n                <td>6</td>\n                <td>Огромный</td>\n                <td><a href=\"/dice?notation=9d8&roll\" class=\"link\">9d8</a></td>\n            </tr>\n            <tr>\n                <td><a href=\"/bestiary/beast/sirensBedAnemone\" class=\"link\">Актиния — сиренино ложе</a></td>\n                <td>9</td>\n                <td>Гигантский</td>\n                <td><a href=\"/dice?notation=14d8&roll\" class=\"link\">14d8</a></td>\n            </tr>\n            <tr>\n                <td><a href=\"/bestiary/beast/deepTigerAnemone\" class=\"link\">Актиния — глубоководный тигр</a></td>\n                <td>13</td>\n                <td>Колоссальный</td>\n                <td><a href=\"/dice?notation=19d8&roll\" class=\"link\">19d8</a></td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Крупный (высокий)",
+    "alias": "largeTall"
+  },
+  "parent": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Гробовая актиния",
+      "alias": "coffinAnemone"
+    },
+    {
+      "name": "Актиния — тёмный лес",
+      "alias": "darkforestAnemone"
+    },
+    {
+      "name": "Обычная актиния",
+      "alias": "commonAnemone"
+    },
+    {
+      "name": "Синеволосая актиния",
+      "alias": "bluehairAnemone"
+    },
+    {
+      "name": "Актиния — глубоководный тигр",
+      "alias": "deepTigerAnemone"
+    },
+    {
+      "name": "Актиния — сиренино ложе",
+      "alias": "sirensBedAnemone"
+    }
+  ]
+}

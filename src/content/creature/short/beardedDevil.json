@@ -1,0 +1,37 @@
+{
+  "id": 468,
+  "alias": "beardedDevil",
+  "name": "Бородатый дьявол",
+  "engName": "Bearded devil",
+  "cr": 5,
+  "description": "Этот яростный дьявол ловко размахивает ужасной иззубренной глефой. Под его зубастой пастью извивается и подёргивается жуткого вида борода.",
+  "exp": 1600,
+  "fullCreatureType": "Принципиальное злое среднее потустороннее существо (дьявол, злой, принципиальный, экстрапланарный).",
+  "names": "Бородатый дьявол;Барбазу",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 851,
+  "alias": "runeslave",
+  "name": "Рунный раб",
+  "engName": "Runeslave",
+  "cr": 8,
+  "description": "У этого неуклюжего великана странное пустое выражение лица, а на теле вырезана большая сияющая руна.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичный злой крупный гуманоид (великан).",
+  "names": "Рунный раб",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

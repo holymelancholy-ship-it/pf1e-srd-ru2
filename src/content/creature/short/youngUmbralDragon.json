@@ -1,0 +1,41 @@
+{
+  "id": 1386,
+  "alias": "youngUmbralDragon",
+  "name": "Молодой Теневой дракон",
+  "engName": "Young Umbral Dragon",
+  "cr": 10,
+  "description": "Этот гладкий тёмный дракон движется с тревожащей змеиной грацией, его глаза светятся, как будто изнутри освещены багровыми углями.",
+  "exp": 9600,
+  "fullCreatureType": "Хаотичный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Молодой Теневой дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

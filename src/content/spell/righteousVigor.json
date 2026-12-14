@@ -1,0 +1,73 @@
+{
+  "alias": "righteousVigor",
+  "name": "Праведная Энергия",
+  "engName": "Righteous Vigor",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Наполняя цель волной яростной божественной энергии, вы увеличиваете способность существа поражать противника, исходя из того, сколько раз оно уже ударило противника успешной атакой. Каждый раз, когда субъект успешно поражает противника успешной рукопашной атакой, он получает кумулятивный бонус +1 к морали на броски атаки (максимум +4 бонус) и получает <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> временных хитпоинтов (максимум 20 временных хитпоинтов). Если атака пропущена, бонус атаки сбрасывается до +0, но все накопленные временные очки жизни остаются. Временные очки жизни исчезают в конце действия заклинания.",
+  "shortDescription": "Увеличивает бонус атаки с каждым ударом.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

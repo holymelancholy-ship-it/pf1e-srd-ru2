@@ -1,0 +1,20 @@
+{
+  "id": 240,
+  "name": "Быстрый Пьяница",
+  "alias": "fastDrinker",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 18, Классовая способность Пьяный Ци",
+  "description": "Пить как быстрое действие",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

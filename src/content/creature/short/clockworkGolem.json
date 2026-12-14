@@ -1,0 +1,34 @@
+{
+  "id": 1535,
+  "alias": "clockworkGolem",
+  "name": "Механический голем",
+  "engName": "Clockwork golem",
+  "cr": 12,
+  "description": "Смутно гуманоидная фигура, сделанная из металла, оживает со скрежещущим жужжанием и бешеным тиканьем сотен шестеренок.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Механический голем",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    2541
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 983,
+  "alias": "mammyGraul",
+  "name": "Мамаша Грол",
+  "engName": "Mammy Graul",
+  "cr": 8,
+  "description": "",
+  "exp": 4800,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/beast/ogrekin\" class=\"link\">полуогр</a>, <a href=\"/class/wizard\" class=\"link\">волшебник</a> (<a href=\"/spell/school/necromancy\" class=\"link\">школа некромантии</a>) 8. Хаотичный злой средний гуманоид (великан).",
+  "names": "Мамаша Грол",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

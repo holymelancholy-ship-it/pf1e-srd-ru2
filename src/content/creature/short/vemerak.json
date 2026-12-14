@@ -1,0 +1,37 @@
+{
+  "id": 1598,
+  "alias": "vemerak",
+  "name": "Вемерак",
+  "engName": "Vemerak",
+  "cr": 14,
+  "description": "Это огромное чудовище похоже на какое-то инопланетное когтистое насекомое, с неопределенно гуманоидными чертами лица и тремя хвостами-щупальцами.",
+  "exp": 38400,
+  "fullCreatureType": "Хаотичная злая огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>",
+  "names": "Вемерак",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

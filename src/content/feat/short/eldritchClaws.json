@@ -1,0 +1,20 @@
+{
+  "id": 227,
+  "name": "Призрачные Когти",
+  "alias": "eldritchClaws",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, естественное оружие, БМА +6",
+  "description": "Естественное оружие рассматривается как магия и серебро",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

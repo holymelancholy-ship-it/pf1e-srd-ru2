@@ -1,0 +1,34 @@
+{
+  "alias": "pilum",
+  "name": "Тяжёлый пилум",
+  "engName": "Pilum",
+  "type": "К",
+  "cost": 5,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "20",
+  "misfire": null,
+  "capacity": null,
+  "weight": 4,
+  "special": "см. текст",
+  "description": "Кончик этого тяжелого копья предназначен для того, чтобы врезаться в щит и сломаться после удара. Как и боеприпасы, брошенный пилум, поражающий цель, уничтожается. Если вы ударите противника, использующего щит, пилумом, он теряет бонусы КБ от этого щита, пока не предпримет основное действие, чтобы вырвать остатки пилума из своего щита.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

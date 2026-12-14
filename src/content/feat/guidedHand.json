@@ -1,0 +1,32 @@
+{
+  "alias": "guidedHand",
+  "name": "Руководящая Рука",
+  "engName": "Guided Hand",
+  "description": "Можете использовать модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> для бросков атаки любимым оружием",
+  "requirements": "Классовая черта Божественная сила (проведение энергии), <a href=\"/feat/channelSmite\" class=\"link\">Проводящий Удар</a>, мастерство с любимым оружием вашего божества.",
+  "fullDescription": "Ваше божество благословляет любой удар, который вы наносите любимым оружием этого божества.",
+  "prerequisites": "Классовая черта Божественная сила (проведение энергии), <a href=\"/feat/channelSmite\" class=\"link\">Проводящий Удар</a>, мастерство с любимым оружием вашего божества.",
+  "benefit": "С излюбленным оружием вашего божества вы можете использовать свой модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> вместо модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> или модификатора <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> к броскам атаки.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

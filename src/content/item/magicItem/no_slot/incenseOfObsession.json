@@ -1,0 +1,16 @@
+{
+  "alias": "incenseOfObsession",
+  "name": "Благовония одержимости",
+  "engName": "Incense of obsession",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

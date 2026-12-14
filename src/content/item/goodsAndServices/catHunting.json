@@ -1,0 +1,28 @@
+{
+  "alias": "catHunting",
+  "name": "Кошка, Охотничья",
+  "engName": "Cat, Hunting",
+  "equipmentSubType": "Животные И Фамильяры;Животные-Защитники И Охотники",
+  "cost": 100,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 100,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Редко средние кошки, такие как <a href=\"/bestiary/beast/cheetah\" class=\"link\">гепарды</a> и <a href=\"/bestiary/beast/leopard\" class=\"link\">леопарды</a>, обучаются охотиться совместно с гуманоидными хозяевами.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

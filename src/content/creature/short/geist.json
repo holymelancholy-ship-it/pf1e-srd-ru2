@@ -1,0 +1,34 @@
+{
+  "id": 2713,
+  "alias": "geist",
+  "name": "Гейст",
+  "engName": "Geist",
+  "cr": 9,
+  "description": "Этот бестелесный фантом носит чёрные одежды, которые кружатся вокруг пасти с острыми зубами.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (бестелесность).",
+  "names": "Гейст",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

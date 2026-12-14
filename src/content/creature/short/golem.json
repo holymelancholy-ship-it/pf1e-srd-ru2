@@ -1,0 +1,47 @@
+{
+  "id": 375,
+  "alias": "golem",
+  "name": "Голем",
+  "engName": "Golem",
+  "cr": null,
+  "description": "Големы - магически созданные автоматоны, обладающие огромной мощью. Они отличаются от прочих конструкций тем, что их приводит в движение элементальный дух. ",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Голем",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2714,
+    1236,
+    1252,
+    1535,
+    376,
+    377,
+    378,
+    380,
+    381,
+    382,
+    1108,
+    1111,
+    1286,
+    1504,
+    1534,
+    1536,
+    1848,
+    1849,
+    1850,
+    1851
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 101,
+  "name": "Сила двух рук",
+  "alias": "doubleSlice",
+  "requirements": "Парное оружие",
+  "description": "Вы добавляете свой модификатор Силы к атакам неведущей рукой",
+  "parentFeatId": 97,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

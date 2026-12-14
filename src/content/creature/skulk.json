@@ -1,0 +1,152 @@
+{
+  "id": 838,
+  "isUnique": false,
+  "alias": "skulk",
+  "name": "Скрытник",
+  "engName": "Skulk",
+  "description": "У этого гладкокожего безволосого гуманоида проницательные глаза и кожа, которая смещается и меняется, имитируя окружение.",
+  "names": "Скрытник",
+  "rootPageDescription": null,
+  "cr": 1,
+  "exp": 400,
+  "fullCreatureType": "Хаотичный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (скрытник).",
+  "initiative": 6,
+  "senses": "<a href=\"/bestiary/appendix/universalMonsterRules?scroll=lowLightVision\" class=\"link\">сумеречное зрение</a>",
+  "perception": 5,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 11,
+  "dexterity": 14,
+  "constitution": 13,
+  "intelligence": 10,
+  "wisdom": 14,
+  "charisma": 7,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 16,
+  "hitPointsDescription": "<a href=\"/dice?notation=3d8&roll\" class=\"link\">3d8</a>+3",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 2,
+  "reflex": 5,
+  "will": 3,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": "30 футов",
+  "meleeAttacks": "<a href=\"/weapons?menu=alphabet_%D0%9A&scroll=swordShort\" class=\"link\">короткий меч</a> +2 (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>/19-20)",
+  "rangedAttacks": "<a href=\"/weapons?menu=alphabet_%D0%9A&scroll=dagger\" class=\"link\">кинжал</a> +4 (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>/19-20)",
+  "space": null,
+  "reach": null,
+  "specialAttacks": "атака исподтишка +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 2,
+  "combatManeuverBonus": 2,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 14,
+  "combatManeuverDefenseComment": null,
+  "feats": "<a href=\"/feat/improvedInitiative\" class=\"link\">Улучшенная инициатива</a>, <a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/stealth\" class=\"link\">Скрытность</a>)",
+  "skills": "<a href=\"/skill/perception\" class=\"link\">Внимание</a> +5, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> +16",
+  "skillsRacialModifiers": "+8 к <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>",
+  "languages": "всеобщий, подземный",
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": "кожа хамелеона, скрытый шаг",
+  "environment": "любые наземные и подземные области",
+  "organization": "одиночка, пара, группа (3-8) или племя (9-16)",
+  "treasure": "обычные (<a href=\"/weapons?menu=alphabet_%D0%9A&scroll=swordShort\" class=\"link\">короткий меч</a>, 2 <a href=\"/weapons?menu=alphabet_%D0%9A&scroll=dagger\" class=\"link\">кинжала</a> и другие сокровища)",
+  "specialAbilities": "<p class=\"indent\"><b>Кожа хамелеона (Chameleon Skin) (Экс):</b> скрытник получает модификатор народа к <a href=\"/skill/stealth\" class=\"link\">Скрытности</a> благодаря способности менять цвет кожи под окружение, даже под сложный «узор» - например, под кирпичную кладку. Скрытник теряет этот бонус, если надевает броню или какую-либо одежду, прикрывающую больше четверти тела, - скрытники могут менять цвет тела, но не того, что на нём надето. Скрытник обычно прячет небольшие предметы за телом; прижавшись спиной к стене и изменив переднюю часть тела, скрытник может спрятать какой-то предмет от другого существа, поскольку предмет не будет находиться на линии видимости наблюдателя.</p>\n<p class=\"indent\"><b>Скрытый шаг (Camouflaged Step) (Экс):</b> скрытники могут проходить через лес и подземелья, практически не оставляя следов. Добавляйте +10 к СЛ выслеживания скрытника в данных условиях.</p>",
+  "fullDescription": "<p class=\"indent\">Скрытники - народ трусливых и ленивых гуманоидов, которые живут на задворках общества, крадут то, что им нужно, и делают то, что должны, - даже совершая случайные убийства, - чтобы выжить. Их бесстыдная трусость, пожалуй, самая известная их черта, но скрытники не считают себя особенно трусливыми. Вместо этого они считают свое бесчестное поведение наиболее целесообразным методом выживания. Они ненавидят большинство других гуманоидов, считая их ленивыми и глупыми, и не думают о том, чтобы проникнуть в дом, убить всех жителей и ограбить то, что они могут унести, не будучи пойманными.</p>\n<p class=\"indent\">Скрытники путешествуют небольшими группами, редко формируя племена численностью более 16 человек, поскольку в больших группах ссора быстро приводит к ожесточенным конфликтам. Убийства между скрытниками не редкость, но они понимают, что безопасность в количестве, и большинство не одобряют измену в группе, которая и без того относительно небольшая, наказывая предателей быстрой смертью. Когда это возможно, они разбивают лагеря в укромных местах рядом с другими поселениями, обычно населяя канализации, пещеры или леса - хотя их отвратительная, убийственная тактика часто вынуждает их переехать, пока местные стражи порядка не узнали об их присутствии, как только останки семьи жертв находят.</p>\n<p class=\"indent\">Скрытники примерно того же размера, что и человек, в среднем 6 футов в высоту, хотя они значительно более долговязые и проворные и обычно весят всего 140 фунтов. Худые руки и ноги помогают им обходить препятствия и протискиваться в узких местах. Скрытники могут жить до 50 лет, хотя большинство из них умирают насильственной смертью задолго до этого. Хотя у скрытников есть КЗ народа, они обычно набирают силу, получая уровни класса. <a href=\"/class/rogue\" class=\"link\">Плуты</a> - любимый выбор среди скрытников, поскольку их природные способности к скрытности и атакам исподтишка хорошо сочетаются с этим выбором, но они также преуспевают в ролях <a href=\"/class/cleric\" class=\"link\">жрецов</a>, <a href=\"/class/fighter\" class=\"link\">воинов</a> и <a href=\"/class/ranger\" class=\"link\">следопытов</a>, которые специализируются на оружии дальнего боя, и редко в качестве <a href=\"/class/wizard\" class=\"link\">волшебников</a> (особенно иллюзионистов).</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Средний",
+    "alias": "medium"
+  },
+  "parent": null,
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Культист Бледной Тропы",
+      "alias": "pallidPathCultist"
+    },
+    {
+      "name": "Скрытник-вампир",
+      "alias": "vampireSkulk"
+    },
+    {
+      "name": "Моргив",
+      "alias": "morgiv"
+    }
+  ]
+}

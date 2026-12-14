@@ -1,0 +1,52 @@
+{
+  "alias": "screech",
+  "name": "Визг",
+  "engName": "Screech",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы издаете резкий пронзительный крик, заставляя окружающих потерять бдительность. Враги в этой области должны пройти испытание или немедленно спровоцировать внеочередные атаки противников. Вы и ваши союзники не подвергаются вашему визгу.",
+  "shortDescription": "Враг провоцирует внеочередные атаки.",
+  "shortDescriptionComponents": "",
+  "range": "30 футов",
+  "target": "",
+  "area": "облако радиусом 30 футов с центром на вас",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

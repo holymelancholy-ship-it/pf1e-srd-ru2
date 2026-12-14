@@ -1,0 +1,60 @@
+{
+  "alias": "controlPlants",
+  "name": "Власть над растениями",
+  "engName": "Control Plants",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "При помощи этого заклинания вы можете напрямую управлять действиями одного или нескольких растений-чудовищ в течение короткого периода времени. Растения при этом понимают ваши устные приказы, на каком бы языке вы ни говорили. Даже если словесное общение невозможно, подконтрольные растения на вас не нападают. Когда длительность заклинания кончается, растения возвращаются к своему обычному поведению. Они игнорируют самоубийственные и саморазрушительные приказы.",
+  "shortDescription": "Заставляет растения-чудовища действовать по вашей воле.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "до 2 КЗ существ типа «растение»/1 УЗ; все в пределах 30 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 0,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа дерева",
+      "alias": "wuXingWood",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

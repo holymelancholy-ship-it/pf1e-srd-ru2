@@ -1,0 +1,31 @@
+{
+  "id": 2674,
+  "alias": "choral",
+  "name": "Хорал",
+  "engName": "Choral",
+  "cr": 6,
+  "description": "Это мерцающее существо выглядит как миниатюрный человек с широкими переливающимися крыльями и медленно развевающимися в воздухе волосами.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное доброе небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (ангел, экстрапланарный, добро).",
+  "names": "Хорал",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

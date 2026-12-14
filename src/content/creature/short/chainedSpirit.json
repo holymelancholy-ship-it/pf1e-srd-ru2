@@ -1,0 +1,37 @@
+{
+  "id": 2742,
+  "alias": "chainedSpirit",
+  "name": "Скованный дух",
+  "engName": "Chained Spirit",
+  "cr": 14,
+  "description": "Тело этой гуманоидной фигуры исчезает в тумане ниже бедер, а верхняя часть призрачного туловища скована длинными извивающимися цепями.",
+  "exp": 38400,
+  "fullCreatureType": "Принципиальная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=incorporeal\" class=\"link\">бестелесный</a>).",
+  "names": "Скованный дух",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

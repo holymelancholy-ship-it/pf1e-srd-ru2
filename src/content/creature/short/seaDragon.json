@@ -1,0 +1,41 @@
+{
+  "id": 1619,
+  "alias": "seaDragon",
+  "name": "Морской дракон",
+  "engName": "Sea dragon",
+  "cr": 4,
+  "description": "Длинное волнообразное тело этого змеевидного дракона перекатывается и изгибается, отливая чешуёй цвета океанских волн.",
+  "exp": 1200,
+  "fullCreatureType": null,
+  "names": "Морской дракон;Цзяолунг",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1620,
+    1621,
+    1622
+  ]
+}

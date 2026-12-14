@@ -1,0 +1,32 @@
+{
+  "id": 1656,
+  "alias": "blindborn",
+  "name": "Слепорожденный",
+  "engName": "Blindborn",
+  "cr": 1,
+  "description": "Бледно-зеленовато-серый по цвету и слегка люминесцентный, этот гнойнорожденный передает <a href=\"/afflictions?menu=alphabet_С&scroll=blindingSickness\" class=\"link\">слепящий недуг</a> (Стойкость СЛ 14) существам.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральная маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a>",
+  "names": "Слепорожденный",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

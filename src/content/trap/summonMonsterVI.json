@@ -1,0 +1,19 @@
+{
+  "alias": "summonMonsterVI",
+  "name": "Призыв чудовища VI",
+  "engName": "Summon monster VI",
+  "cr": 7,
+  "type": "магическая",
+  "dcPerception": 31,
+  "dcDisableDevice": 31,
+  "trigger": "приближение (<a href=\"/spell/alarm\" class=\"link\">сигнал тревоги</a>)",
+  "duration": "",
+  "reset": "нет",
+  "effect": "аналогично заклинанию <a href=\"/spell/summonMonsterVI\" class=\"link\">призыв чудовища VI</a>, призывает <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> крупных элементаля или 1 огромного элементаля.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

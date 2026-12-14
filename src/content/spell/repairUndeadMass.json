@@ -1,0 +1,67 @@
+{
+  "alias": "repairUndeadMass",
+  "name": "Ремонт нежити, массовый",
+  "engName": "Repair Undead, Mass",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы направляете негативную энергию, которая исцеляет одну нежить/1 УЗ на <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> единиц урона + 1 за уровень заклинателя (максимум +20). Это заклинание не действует на живых существ, за исключением тех, кто лечится негативной энергией - они также исцеляются заклинанием.",
+  "shortDescription": "Исцеляет одну нежить/1 УЗ на <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> + 1/УЗ ПЗ.",
+  "shortDescriptionComponents": null,
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одна нежить/1 УЗ; все в пределах 30 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Воли 1/2 урона (безвредно)",
+  "spellResistance": 2,
+  "subSchool": null,
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

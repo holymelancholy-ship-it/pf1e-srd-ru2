@@ -1,0 +1,34 @@
+{
+  "id": 2710,
+  "alias": "festeringSpirit",
+  "name": "Гнойный дух",
+  "engName": "Festering Spirit",
+  "cr": 8,
+  "description": "Это призрачное существо пахнет могилой, и с него капает гниющая слизь.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (бестелесность).",
+  "names": "Гнойный дух",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

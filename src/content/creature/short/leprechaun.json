@@ -1,0 +1,37 @@
+{
+  "id": 1549,
+  "alias": "leprechaun",
+  "name": "Лепрекон",
+  "engName": "Leprechaun",
+  "cr": 2,
+  "description": "У этого маленького гуманоида заостренные уши, зелёные глаза и злая ухмылка. В одной руке он держит бутылку, а в другой дубинку.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичная нейтральная небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>.",
+  "names": "Лепрекон",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

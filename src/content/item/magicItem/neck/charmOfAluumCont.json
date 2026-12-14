@@ -1,0 +1,19 @@
+{
+  "alias": "charmOfAluumCont",
+  "name": "Амулет Контроля Над Алуумом",
+  "engName": "Charm of Aluum Cont",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

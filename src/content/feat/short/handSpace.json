@@ -1,0 +1,24 @@
+{
+  "id": 823,
+  "name": "Пространство руки",
+  "alias": "handSpace",
+  "requirements": "<a href=\"/feat/countenancedCarbuncle\" class=\"link\">Поддерживаемый карбункул</a>, <a href=\"/feat/handHunger\" class=\"link\">Голод руки</a>",
+  "description": "Карбункул может проглотить маленькие предметы.",
+  "parentFeatId": 821,
+  "types": [
+    {
+      "name": "Карбункул",
+      "alias": "carbuncle"
+    },
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

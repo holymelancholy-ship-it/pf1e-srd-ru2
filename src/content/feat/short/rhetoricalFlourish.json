@@ -1,0 +1,20 @@
+{
+  "id": 582,
+  "name": "Цветистая Риторика",
+  "alias": "rhetoricalFlourish",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>.",
+  "description": "Используйте вербальное неверное направление при проверке <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

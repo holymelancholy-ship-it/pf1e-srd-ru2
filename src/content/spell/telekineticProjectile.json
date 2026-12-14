@@ -1,0 +1,62 @@
+{
+  "alias": "telekineticProjectile",
+  "name": "Телекинетический снаряд",
+  "engName": "Telekinetic Projectile",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы бросаете в цель предмет весом до 5 фунтов. Вы должны преуспеть в дистанционной атаке (а не в дистанционной касательной атаке), чтобы поразить вашу цель; если вы попали, вы нанесете <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов дробящего урона как цели, так и объекту. Тип брошенного объекта не меняет тип урона или какие-либо другие свойства атаки, даже если вы бросаете таким образом оружие или магический предмет.",
+  "shortDescription": "Телекинетически бросает объект, нанося <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона цели и объекту.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 0
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 0
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

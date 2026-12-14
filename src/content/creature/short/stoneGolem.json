@@ -1,0 +1,34 @@
+{
+  "id": 380,
+  "alias": "stoneGolem",
+  "name": "Каменный голем",
+  "engName": "Stone golem",
+  "cr": 11,
+  "description": "Этот огромный каменный автоматон похож на статую древнего воина, закованного в броню. Его поступь тяжела и неотвратима.",
+  "exp": 12800,
+  "fullCreatureType": "Нейтральная крупная конструкция.",
+  "names": "Каменный голем",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1037
+  ]
+}

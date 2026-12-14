@@ -1,0 +1,26 @@
+{
+  "alias": "extraPerformance",
+  "name": "Дополнительные выступления",
+  "engName": null,
+  "description": "Еще 6 раундов выступления барда в день",
+  "requirements": "Классовая особенность выступление барда",
+  "fullDescription": "Вы можете дольше использовать свое выступление барда.",
+  "prerequisites": "Классовая особенность выступление барда.",
+  "benefit": "Вы можете примеять выступление барда в течение еще 6 раундов в день.",
+  "normal": "",
+  "special": "Вы можете брать эту черту несколько раз. Ее эффекты складываются.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

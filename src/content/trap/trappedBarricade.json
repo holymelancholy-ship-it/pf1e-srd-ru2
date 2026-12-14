@@ -1,0 +1,19 @@
+{
+  "alias": "trappedBarricade",
+  "name": "Баррикада с ловушкой",
+  "engName": "Trapped barricade",
+  "cr": 2,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 25,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "атака в ближнем бою +6 (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>+2).",
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

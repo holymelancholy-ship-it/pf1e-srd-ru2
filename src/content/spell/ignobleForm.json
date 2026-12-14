@@ -1,0 +1,113 @@
+{
+  "alias": "ignobleForm",
+  "name": "Неблагородный облик",
+  "engName": "Ignoble Form",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (ухо полуэльфа)",
+  "description": "Цель принимает облик <a href=\"/race/halfElf\" class=\"link\">полуэльфа</a> с поверхности. Её кожа, волосы и глаза изменяются, что бы соответствовать специфической этничности людей. Вы можете изменить черты лица цели или создать небольшие волосы на лице или щетину. Цель теряет Ночное зрение, Световую слепоту и Светочувствительность, если они у нее есть. При этом она получает Сумеречное зрение; бонус +3 к одному навыку из разряда <a href=\"/skill/craft\" class=\"link\">Ремесла</a>, <a href=\"/skill/knowledge\" class=\"link\">Знания</a>, <a href=\"/skill/perform\" class=\"link\">Исполнения</a> или <a href=\"/skill/profession\" class=\"link\">Профессии</a> по ее выбору; и бонусы +4 к <a href=\"/skill/bluff\" class=\"link\">Блефу</a> и +10 к <a href=\"/skill/disguise\" class=\"link\">Маскировке</a>, чтобы сойти за <a href=\"/race/halfElf\" class=\"link\">полуэльфа</a>.",
+  "shortDescription": "Измените внешность <a href=\"/race/drow\" class=\"link\">дроу</a> в <a href=\"/race/halfElf\" class=\"link\">полуэльфа</a>.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один <a href=\"/race/drow\" class=\"link\">дроу</a>",
+  "area": null,
+  "effect": null,
+  "duration": "24 часа",
+  "savingThrow": "Стойкости отменяет (безвредно)",
+  "spellResistance": 0,
+  "subSchool": "полиморфизм",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "bloodOfShadows",
+    "name": "Blood of Shadows",
+    "order": 1000,
+    "abbreviation": "BS"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "slayingArrow",
+  "name": "Стрела истребления",
+  "engName": "Slaying arrow",
+  "slot": null,
+  "type": {
+    "name": "Оружие дальнего боя",
+    "alias": "rangeWeapon"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

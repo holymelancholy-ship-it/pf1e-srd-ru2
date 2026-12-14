@@ -1,0 +1,35 @@
+{
+  "alias": "frostspore",
+  "name": "Ледоспоры",
+  "engName": "Frostspore",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 13",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона холодом и <a href=\"/conditions?scroll=staggered\" class=\"link\">ошеломление</a> на 1 раунд",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания",
+  "cost": 100,
+  "description": "В бледно-голубой, прохладной на ощупь жидкости растворены споры бурой плесени.",
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    },
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  }
+}

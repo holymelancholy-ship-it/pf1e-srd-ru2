@@ -1,0 +1,32 @@
+{
+  "id": 572,
+  "alias": "poisonFrog",
+  "name": "Ядовитая лягушка",
+  "engName": "Poison frog",
+  "cr": 0.5,
+  "description": "Эта маленькая лягушка имеет яркую окраску: её тело зелёнокрасное, а на задних лапках ярко-синие полосы.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральное маленькое животное.",
+  "names": "Ядовитая лягушка",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1416,
+  "alias": "ifrit",
+  "name": "Африт",
+  "engName": "Ifrit",
+  "cr": 0.5,
+  "description": "У этого мускулистого мужчины с огненной кожей пылающие волосы и пятнистые рога на лбу.",
+  "exp": 200,
+  "fullCreatureType": "<a href=\"/race/ifrit\" class=\"link\">Африт</a> <a href=\"/class/sorcerer\" class=\"link\">чародей</a> 1. Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>).",
+  "names": "Африт",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

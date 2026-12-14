@@ -1,0 +1,20 @@
+{
+  "id": 41,
+  "name": "Разоружение+",
+  "alias": "improvedDisarm",
+  "requirements": "Защитная стойка",
+  "description": "+2 к разоружению, не провоцируете внеочередных атак",
+  "parentFeatId": 39,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

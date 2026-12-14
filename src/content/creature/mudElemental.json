@@ -1,0 +1,164 @@
+{
+  "id": 1332,
+  "isUnique": null,
+  "alias": "mudElemental",
+  "name": "Элементаль Грязи",
+  "engName": "Mud elemental",
+  "description": "Эта живая куча грязи едва способна сохранять видимость гуманоидной формы, сделанной из капающей жижи.",
+  "names": "Элементаль Грязи",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель</p>\n<p class=\"indent\">Нейтральное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=water\" class=\"link\">водяной</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=elemental\" class=\"link\">элементаль</a>).</p>\n<p class=\"indent\"><b>Языки:</b> терран.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Подземелье.</p>\n<p class=\"indent\"><b>Климат:</b> Экстрапланарный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любая суша или вода (план Земли).</p>\n<p class=\"indent\"><b>Численность:</b> одиночка, пара или банда (3-8).</p>\n<p class=\"indent\"><b>Сокровища:</b> нет.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Пленение (Entrap) (Экс):</b> Грязь от пленения элементаля может быть смыта погружением в воду на <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> раунда.</p>\n<p class=\"indent\"><b>Скольжение сквозь твердь (Earth Glide) (Экс):</b> элементаль грязи может передвигаться сквозь землю, гравий и другие сыпучие или пористые породы, как рыба в толще воды. Пройти через сплошную твёрдую преграду вроде скалы или кирпичной стены он подобным образом не может. Во время рытья элементаль грязи не оставляет туннелей и ничем не выдаёт своё присутствие. Заклинание <a href=\"https://localhost:44374/spell/moveEarth\" class=\"link\">движение грунта</a>, сотворённое на область, в которой находится элементаль грязи, отбрасывает его назад на 30 футов и приводит в <a href=\"/conditions?scroll=stunned\" class=\"link\">шок</a> на 1 раунд, если он провалит испытание Стойкости со СЛ 15.</p>\n<br />\n<p class=\"indent\">Там, где План Земли граничит с Планом Воды, происходит смешение фундаментальных элементов - именно в этой пограничной области обитают элементали грязи. Презираемые элементалями <a href=\"/bestiary/beast/earthElemental\" class=\"link\">земли</a> и <a href=\"/bestiary/beast/waterElemental\" class=\"link\">воды</a>, элементали грязи обычно выглядят как смутно узнаваемые капли грязи в форме существа Материального Плана, будь то гуманоид, животное или даже огромное насекомое. Точная плотность их илистых тел варьируется - некоторые могут состоять из илистой воды, а другие толстые, как речная глина. Крупные и мощные элементали грязи обычно имеют червеобразные, рептильные или лягушачьи формы.</p>",
+  "cr": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Элементаль",
+    "alias": "elemental"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Небольшой Элементаль Грязи",
+      "alias": "smallMudElemental"
+    },
+    {
+      "name": "Средний Элементаль Грязи",
+      "alias": "mediumMudElemental"
+    },
+    {
+      "name": "Крупный Элементаль Грязи",
+      "alias": "largeMudElemental"
+    },
+    {
+      "name": "Огромный Элементаль Грязи",
+      "alias": "hugeMudElemental"
+    },
+    {
+      "name": "Высший Элементаль Грязи",
+      "alias": "greaterMudElemental"
+    },
+    {
+      "name": "Древний Элементаль Грязи",
+      "alias": "elderMudElemental"
+    }
+  ]
+}

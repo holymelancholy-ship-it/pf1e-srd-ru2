@@ -1,0 +1,16 @@
+{
+  "alias": "metamagicRodIntensified",
+  "name": "Метаскипетр Усиленных Заклинаний, средний",
+  "engName": "Metamagic Rod, Intensified",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

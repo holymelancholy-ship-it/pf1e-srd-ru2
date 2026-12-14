@@ -1,0 +1,32 @@
+{
+  "id": 1364,
+  "alias": "parasaurolophus",
+  "name": "Паразауролоф",
+  "engName": "Parasaurolophus",
+  "cr": 4,
+  "description": "У этого толстого динозавра хлыстоподобный хвост и длинная шея, а голова увенчана гребнем изогнутого назад рога.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Паразауролоф",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

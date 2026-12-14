@@ -1,0 +1,121 @@
+{
+  "alias": "saddleExotic",
+  "name": "Седло, экзотическое",
+  "engName": "Saddle, exotic",
+  "equipmentSubType": "Снаряжение Для Животных",
+  "cost": null,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти седла предназначены для езды на необычных животных.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": [
+    "Седло"
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "saddleExoticMilitary",
+      "name": "Седло, экзотическое, кавалерийское",
+      "engName": "Saddle, exotic, Military",
+      "equipmentSubType": "Снаряжение Для Животных",
+      "cost": 60,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 40,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Это седло выше и глубже скакового, что дает +2 (ситуативный) к проверкам Верховой езды при попытках удержаться в седле. Если вы потеряете сознание, сидя в кавалерийском седле, то упадете с вашего скакуна с вероятностью лишь 25%.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Седло, экзотическое"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "saddleExoticPack",
+      "name": "Седло, экзотическое, вьючное",
+      "engName": "Saddle, exotic, Pack",
+      "equipmentSubType": "Снаряжение Для Животных",
+      "cost": 15,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 20,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Вьючное седло предназначено для перевозки снаряжения и припасов, а не поездок верхом. При помощи этого седла на животное можно навьючить возможный для него вес.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Седло, экзотическое"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "saddleExoticRiding",
+      "name": "Седло, экзотическое, скаковое",
+      "engName": "Saddle, exotic, Riding",
+      "equipmentSubType": "Снаряжение Для Животных",
+      "cost": 30,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 30,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Эти седла - самый распространенный тип скакового снаряжения. Если вы потеряете сознание, сидя в скаковом седле, то упадете с вашего скакуна с вероятностью лишь 50%.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Седло, экзотическое"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

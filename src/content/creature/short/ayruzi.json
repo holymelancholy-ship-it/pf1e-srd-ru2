@@ -1,0 +1,41 @@
+{
+  "id": 1051,
+  "alias": "ayruzi",
+  "name": "Айрузи",
+  "engName": "Ayruzi",
+  "cr": 16,
+  "description": "",
+  "exp": 76800,
+  "fullCreatureType": "Нейтральное доброе крупное потустороннее существо (ангел, добрый, экстрапланарный)",
+  "names": "Айрузи",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

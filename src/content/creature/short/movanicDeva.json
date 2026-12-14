@@ -1,0 +1,41 @@
+{
+  "id": 1166,
+  "alias": "movanicDeva",
+  "name": "Мованический Дэва",
+  "engName": "Movanic Deva",
+  "cr": 10,
+  "description": "Этот ангел угловатый, мускулистый, но худощавый, с большими крыльями и могучим пылающим двуручным мечом.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральное доброе среднее потустороннее существо (ангел, экстрапланарный, добрый).",
+  "names": "Мованический Дэва",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

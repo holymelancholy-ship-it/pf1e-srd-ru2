@@ -1,0 +1,32 @@
+{
+  "alias": "improvedBlindFight",
+  "name": "Бой Вслепую+",
+  "engName": "Improved blind-fight",
+  "description": "Игнорировать шанс промаха для укрытия меньше, чем полное сокрытие",
+  "requirements": "10 пунктов навыка <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/feat/blindFight\" class=\"link\">Бой Вслепую</a>",
+  "fullDescription": "Ваши острые чувства направляют вашу руку к скрытым противникам.",
+  "prerequisites": "10 пунктов навыка <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/feat/blindFight\" class=\"link\">Бой Вслепую</a>.",
+  "benefit": "Ваши атаки ближнего боя игнорируют шанс промаха для менее чем полного сокрытия. Вы по-прежнему должны использовать шанс на промах для полного сокрытия. Если вы успешно обнаружите невидимого или скрытого атакующего в радиусе 30 футов, этот атакующий не получит никаких преимуществ, связанных с нанесением вам ударов дальнего боя. То есть вы не теряете бонус <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> к классу брони, а злоумышленник не получает обычный бонус +2 за то, что он невидим.",
+  "normal": "",
+  "special": "Черта <a href=\"/feat/improvedBlindFight\" class=\"link\">Бой Вслепую+</a> бесполезна против персонажа, который является объектом заклинания <a href=\"мерцания\" class=\"link\">мерцания</a>.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

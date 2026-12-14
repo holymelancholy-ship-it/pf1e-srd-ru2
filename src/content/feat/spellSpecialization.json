@@ -1,0 +1,32 @@
+{
+  "alias": "spellSpecialization",
+  "name": "Привычное заклинание",
+  "engName": "Spell Specialization",
+  "description": "Выберите одно заклинание и произнесите его, как если бы вы были выше уровня",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/spellFocus\" class=\"link\">Любимая школа магии</a>",
+  "fullDescription": "Выберите одно заклинание. Вы творите это заклинание с силой, большей чем обычно.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> 13, <a href=\"/feat/spellFocus\" class=\"link\">Любимая школа магии</a>.",
+  "benefit": "Выберите одно заклинание <a href=\"/spell/schools\" class=\"link\">школы</a>, для которой вы взяли черту <a href=\"/feat/spellFocus\" class=\"link\">Любимая школа магии</a>. Относитесь к уровню заклинателя как на 2 выше для всех эффектов заклинания, зависящих от уровня.\nКаждый раз, когда вы получаете четный уровень в классе колдовства, из которого вы выбрали свое заклинание, вы можете выбрать новое заклинание, чтобы заменить заклинание, выбранное этой чертой, и это заклинание становится вашим специализированным заклинанием.",
+  "normal": null,
+  "special": "Вы можете получить эту черту несколько раз. Ее эффекты не складываются. Каждый раз, когда вы берете черту, она применяется к другому заклинанию.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 126,
+  "name": "Таран++",
+  "alias": "greaterBullRush",
+  "requirements": "Таран+, БМА +6",
+  "description": "Враги, которых вы тараните, провоцируют внеочередные атаки",
+  "parentFeatId": 125,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": 617,
+  "name": "Импульс Критического Выстрела",
+  "alias": "impactCriticalShot",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, БМА +9.",
+  "description": "Вы можете совершить маневр тарана при критическом ударе",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

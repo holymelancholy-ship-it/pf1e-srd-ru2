@@ -1,0 +1,32 @@
+{
+  "id": 1414,
+  "alias": "behemothHippopotamus",
+  "name": "Гиппопотам-бегемот",
+  "engName": "Behemoth hippopotamus",
+  "cr": 10,
+  "description": "Этот огромный бегемот больше слона. Его зубы похожи на скимитары, и он движется неукротимой походкой.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Гиппопотам-бегемот",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

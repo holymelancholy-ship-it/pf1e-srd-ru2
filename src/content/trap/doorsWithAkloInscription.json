@@ -1,0 +1,19 @@
+{
+  "alias": "doorsWithAkloInscription",
+  "name": "Двери с надписью на акло",
+  "engName": "Doors with aklo inscription",
+  "cr": 16,
+  "type": "магическая",
+  "dcPerception": 35,
+  "dcDisableDevice": 35,
+  "trigger": "касание или приближение",
+  "duration": "",
+  "reset": "автоматически",
+  "effect": "эффект заклинания (<a href=\"/spell/maze\" class=\"link\">лабиринт</a>; каждый раунд существа, пленённые в <a href=\"/spell/maze\" class=\"link\">лабиринте</a>, подвергаются эффекту <a href=\"/spell/phantasmalKiller\" class=\"link\">убийственного фантазма</a> (СЛ испытания 16), но как только пленённое существо проходит проверку <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> со СЛ 20, чтобы выбраться из <a href=\"/spell/maze\" class=\"link\">лабиринта</a>, все пленённые на данный момент существа немедленно освобождаются, появляясь с северной стороны вновь закрытых дверей с надписью на акло); несколько целей (все подходящие цели в пределах 30 футов).",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

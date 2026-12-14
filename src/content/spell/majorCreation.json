@@ -1,0 +1,100 @@
+{
+  "alias": "majorCreation",
+  "name": "Созидание, великое",
+  "engName": "Major Creation",
+  "castingTime": "10 минут",
+  "components": "близкая (25 футов + 5 футов/2 УЗ)",
+  "description": "Вы создаете предмет из неживого растительного материала или из неорганических материалов: камня, стекла, металла и т. д., немагический и бесхозный. Его объем должен быть не больше 1 куб. фута за УЗ. Вы должны пройти проверку навыка соответствующего Ремесла, если хотите сотворить что-то сложное. При попытке использовать такой предмет в качестве реагента заклинания, которое вы пытаетесь сотворить, оно не срабатывает. Предметы из неживого растительного материала существуют 1 час/1 УЗ. Время существования остальных предметов зависит от его твердости и редкости, как показано в таблице ниже.\n<div class=\"tableBlock\">\n\t<table class=\"commonTable\">\n\t\t<thead>\n\t\t\t<tr>\n\t\t\t\t<td>Примеры твердости и редкости</td>\n\t\t\t\t<td>Длительность</td>\n\t\t\t</tr>\n\t\t</thead>\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td>Материалы растительного происхождения</td>\n\t\t\t\t<td>2 часа/1 УЗ</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>Камень, хрусталь, черные металлы</td>\n\t\t\t\t<td>1 час/1 УЗ</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>Драгоценные металлы</td>\n\t\t\t\t<td>20 мин./1 УЗ</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>Драгоценные камни</td>\n\t\t\t\t<td>10 мин./1 УЗ</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>Экзотический металл*</td>\n\t\t\t\t<td>1 раунд/1 УЗ</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td colspan=\"2\">* Включает адамантин, алхимическое серебро и мифрал. С помощью этого заклинания нельзя создать холодное железо.</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n</div>",
+  "shortDescription": "Создает один предмет из дерева, ткани, каменя или металла.",
+  "shortDescriptionComponents": "",
+  "range": "",
+  "target": null,
+  "area": null,
+  "effect": null,
+  "duration": "см. текст",
+  "savingThrow": "",
+  "spellResistance": 1,
+  "subSchool": "созидание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Адепт",
+      "alias": "adept",
+      "level": 5
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

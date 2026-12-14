@@ -1,0 +1,20 @@
+{
+  "id": 807,
+  "name": "Уличная смекалка",
+  "alias": "streetSmarts",
+  "requirements": null,
+  "description": "Бонус +2 на проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (краеведение) и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

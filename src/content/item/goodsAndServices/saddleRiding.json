@@ -1,0 +1,30 @@
+{
+  "alias": "saddleRiding",
+  "name": "Седло, скаковое",
+  "engName": "Saddle, Riding",
+  "equipmentSubType": "Снаряжение Для Животных",
+  "cost": 10,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 25,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти седла - самый распространенный тип скакового снаряжения. Если вы потеряете сознание, сидя в скаковом седле, то упадете с вашего скакуна с вероятностью лишь 50%.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": [
+    "Седло"
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

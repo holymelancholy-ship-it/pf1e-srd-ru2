@@ -1,0 +1,24 @@
+{
+  "alias": "fullPlate",
+  "name": "Полный латный доспех",
+  "engName": "Full plate",
+  "armorBonus": 9,
+  "maxDexBonus": 1,
+  "armorCheckPenalty": -6,
+  "cost": 1500,
+  "arcaneSpellFailureChance": 35,
+  "speed30": 20,
+  "speed20": 15,
+  "weight": 50,
+  "description": "В комплекте с этим сплошным доспехом из кованых металлических пластин идут латные рукавицы, тяжелые кожаные сапоги, шлем с забралом и толстый набивной поддоспешник.\nКаждый латный доспех индивидуален и создается мастером-оружейником под конкретного заказчика, но трофейный доспех можно подогнать под нового хозяина за сумму от 200 до 800 зм (<a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> x 100).",
+  "type": {
+    "name": "Тяжелая броня",
+    "alias": "heavyArmor"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

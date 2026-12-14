@@ -1,0 +1,52 @@
+{
+  "alias": "mentalBarrierI",
+  "name": "Ментальный барьер I",
+  "engName": "Mental Barrier I",
+  "castingTime": "1 прерывающее действие",
+  "components": "С",
+  "description": "Вы ставите барьер из ментальной энергии, защищающий вас от вреда. Этот барьер дает вам бонус щита +4 к КБ. Кроме того, вы получаете половину урона от <a href=\"/spell/mindThrustI\" class=\"link\">удара разума I</a> и <a href=\"/spell/mindThrustII\" class=\"link\">удара разума II</a> (уменьшается до 1/4 при успешном испытании Воли).",
+  "shortDescription": "Получите бонус щита +4 к КД и сопротивление удару разума на 1 раунд в качестве прерывающего действия.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

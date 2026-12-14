@@ -1,0 +1,37 @@
+{
+  "id": 1430,
+  "alias": "freshwaterMerrow",
+  "name": "Пресноводный мерроу",
+  "engName": "Freshwater Merrow",
+  "cr": 3,
+  "description": "У этого великана бледно-зелёная чешуйчатая кожа и большие перепончатые руки и ноги. По бокам шеи расположены жабры.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=giant\" class=\"link\">великан</a>).",
+  "names": "Пресноводный мерроу",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

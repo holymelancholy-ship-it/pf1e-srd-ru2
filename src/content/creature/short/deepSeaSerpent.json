@@ -1,0 +1,32 @@
+{
+  "id": 2475,
+  "alias": "deepSeaSerpent",
+  "name": "Глубоководный морской змей",
+  "engName": "Deep sea serpent",
+  "cr": 19,
+  "description": "У этого огромного, обитающего в воде змея яркие, выпуклые глаза и округлые челюсти, усеянные длинными, зазубренными зубами.",
+  "exp": 204800,
+  "fullCreatureType": "Нейтральный гигантский <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Глубоководный морской змей",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

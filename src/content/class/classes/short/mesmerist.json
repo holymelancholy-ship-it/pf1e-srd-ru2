@@ -1,0 +1,11 @@
+{
+  "alias": "mesmerist",
+  "name": "Гипнотизёр",
+  "description": "Пронзительный взгляд гипнотизера позволяет ему проникать в умы других людей. Мастер чар и иллюзий, гипнотизер контролирует и влияет на поведение других.",
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 0,
+    "abbreviation": "OA"
+  }
+}

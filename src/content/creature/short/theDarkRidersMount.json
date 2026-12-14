@@ -1,0 +1,32 @@
+{
+  "id": 2429,
+  "alias": "theDarkRidersMount",
+  "name": "Скакун Тёмного Всадника",
+  "engName": "The Dark Rider’s Mount",
+  "cr": 0,
+  "description": "<a href=\"/bestiary/animalCompanion/description\" class=\"link\">Верный зверь</a>, <a href=\"/bestiary/beast/heavyHorse\" class=\"link\">тяжеловоз</a>-<a href=\"/bestiary/appendix/simpleTemplate?menu=advanced#fiendish\" class=\"link\">бестия</a>",
+  "exp": null,
+  "fullCreatureType": "Принципиальное злое крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Скакун Тёмного Всадника",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarTheAsylumStone",
+    "name": "Shattered Star - The Asylum Stone",
+    "order": 1000,
+    "abbreviation": "SSAS"
+  },
+  "childs": null
+}

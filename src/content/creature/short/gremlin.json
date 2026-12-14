@@ -1,0 +1,32 @@
+{
+  "id": 1212,
+  "alias": "gremlin",
+  "name": "Гремлин",
+  "engName": "Gremlin",
+  "cr": 0,
+  "description": "Известные своей озорной натурой, отвратительным чувством юмора и деструктивными привычками, феи, известные как гремлины, по праву заслужили репутацию жестоких шутников и садистов-саботажников.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Гремлин",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1538,
+    1856,
+    1135,
+    1254,
+    1255
+  ]
+}

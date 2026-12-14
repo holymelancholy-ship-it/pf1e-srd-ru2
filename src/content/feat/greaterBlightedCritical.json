@@ -1,0 +1,35 @@
+{
+  "alias": "greaterBlightedCritical",
+  "name": "Критическое Увядание+",
+  "engName": "Greater Blighted Critical",
+  "description": "Ваш критический удар от заклинания или псевдозаклинания поражает цель случайной высшей порчей",
+  "requirements": "<a href=\"/feat/blightedCritical\" class=\"link\">Критическое Увядание</a>, УЗ 12",
+  "fullDescription": "Ваш критический удар от заклинания или псевдозаклинания поражает цель высшей порчей.",
+  "prerequisites": "<a href=\"/feat/blightedCritical\" class=\"link\">Критическое Увядание</a>, УЗ 12.",
+  "benefit": "Всякий раз, когда вы подтверждаете критическое попадание заклинанием касания, заклинанием касания дальнего боя или псевдозаклинанием, жертва получает случайную высшую порчу.",
+  "normal": "",
+  "special": "Вы можете применять эффекты только одной критической черты к данному критическому удару, если только вы не обладаете чертой <a href=\"/feat/criticalMastery\" class=\"link\">Мастер Критических Ударов</a>.",
+  "types": [
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "parent": {
+    "name": "Критическое Увядание",
+    "alias": "blightedCritical"
+  },
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

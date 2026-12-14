@@ -1,0 +1,73 @@
+{
+  "alias": "retribution",
+  "name": "Возмездие",
+  "engName": "Retribution",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Возмездие обрушивается на тех, кто имеет смелость напасть на вас. Вы можете выбрать целью любого, кто попал по вам атакой в предыдущем раунде, будь то оружие ближнего или дальнего боя, или естественное оружие, или заклинание, требующее броска атаки. Цель терзают стреляющие боли, которые накладывают -4 штраф на броски атаки, проверки навыков и проверки способностей. При успешном испытании Стойкости штраф длится только 1 раунд.\nЦель, поклоняющаяся тому же богу, что и вы, получает штраф -2 к испытаниям.",
+  "shortDescription": "Недавний злоумышленник получает штрафы.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо, которое только что попало по вам атакой",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Стойкость частично",
+  "spellResistance": 1,
+  "subSchool": "зло",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

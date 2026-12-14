@@ -1,0 +1,19 @@
+{
+  "alias": "poisonedPit",
+  "name": "Яма с отравленными кольями",
+  "engName": "Poisoned pit",
+  "cr": 12,
+  "type": "механическая",
+  "dcPerception": 25,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "яма глубиной 50 футов (<a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> урона от падения); колья (атака в ближнем бою +15, <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> кола на цель по <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>+5 урона каждый и еще яд (эссенция тени); испытание Реакции СЛ 25 для избегания урона; несколько целей (все в квадрате 10х10 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

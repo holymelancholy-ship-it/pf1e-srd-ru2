@@ -1,0 +1,29 @@
+{
+  "id": 1711,
+  "alias": "fungalCreature",
+  "name": "Грибное существо",
+  "engName": "Fungal Creature",
+  "cr": 0,
+  "description": "Грибное существо - это оживлённое растение, имеющее вид живого существа.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Грибное существо",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": [
+    1712,
+    1713
+  ]
+}

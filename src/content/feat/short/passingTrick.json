@@ -1,0 +1,20 @@
+{
+  "id": 697,
+  "name": "Беглый Трюк",
+  "alias": "passingTrick",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/improvedFeint\" class=\"link\">Финт+</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, размер Небольшой или меньше.",
+  "description": "Успешная проверка <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> позволяет вам делать финт",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "alias": "haltUndead",
+  "name": "Удержание нежити",
+  "engName": "Halt Undead",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (щепотка серы и толченый чеснок)",
+  "description": "Это заклинание заставляет замереть до трех представителей нежити. Неразумная нежить не имеет шанса пройти испытание, разумная - имеет.\nПроваливших испытание заклинание удерживает в течение времени действия, оказывая такой же эффект, как паралич (гуманоид) на живых существ.\nЭффект сразу прерывается, если замершую нежить атакуют или она получает какой-либо урон.",
+  "shortDescription": "Обездвиживает нежить на 1 раунд/УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "до трех представителей нежити; все в пределах 30 футов друг от друга",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воли отменяет (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

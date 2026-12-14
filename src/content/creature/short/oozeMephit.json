@@ -1,0 +1,37 @@
+{
+  "id": 589,
+  "alias": "oozeMephit",
+  "name": "Иловый мефит",
+  "engName": "Ooze mephit",
+  "cr": 3,
+  "description": "Иловые мефиты обычно встречаются на плане Воды. Они отвратительны и медлительны. ",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное небольшое потустороннее существо (водяной).",
+  "names": "Иловый мефит",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

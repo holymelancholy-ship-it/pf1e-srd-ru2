@@ -1,0 +1,63 @@
+{
+  "alias": "hunterHowl",
+  "name": "Охотничий Вой",
+  "engName": "Hunter's Howl",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Своим воем вы наводите страх на своих противников.\nДо конца действия заклинания вы обращаетесь с теми, кого оно затрагивает, так, как если бы они были вашим заклятым врагом, получая бонус +2 к броскам атаки оружия и урона против них, и бонус +2 к <a href=\"https://pathfinder.family/skill/bluff\" class=\"link\">Блефу</a>, <a href=\"https://pathfinder.family/skill/knowledge\" class=\"link\">Знанию</a>, <a href=\"https://pathfinder.family/skill/perception\" class=\"link\">Вниманию</a>, <a href=\"https://pathfinder.family/skill/senseMotive\" class=\"link\">Проницательности</a> и <a href=\"https://pathfinder.family/skill/survival\" class=\"link\">Выживанию</a>. Если затронутое существо уже является одним из ваших любимых врагов, оно вместо этого получает Потрясение. Это эффект страха, влияющий на разум.",
+  "shortDescription": "Относитесь к врагам как к заклятым в течение 1 раунда/1 УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "20 футов",
+  "target": "",
+  "area": "взрыв радиусом 20 футов",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 0,
+  "subSchool": "ужас,разум",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

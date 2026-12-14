@@ -1,0 +1,16 @@
+{
+  "alias": "tomeOfUnderstanding4",
+  "name": "Трактат о понимании +4",
+  "engName": "Tome of understanding +4",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

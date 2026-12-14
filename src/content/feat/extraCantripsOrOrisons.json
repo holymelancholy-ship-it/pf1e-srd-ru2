@@ -1,0 +1,32 @@
+{
+  "alias": "extraCantripsOrOrisons",
+  "name": "Дополнительные Фокусы Или Молитвы",
+  "engName": "Extra Cantrips Or Orisons",
+  "description": "Получите 2 дополнительных фокуса или молитвы",
+  "requirements": "Возможность использовать фокусы или молитвы",
+  "fullDescription": "Вы мастер незначительных заклинаний.",
+  "prerequisites": "Возможность использовать фокусы или молитвы.",
+  "benefit": "Добавьте два фокуса к вашим известным фокусам или две молитвы к вашим молитвам.",
+  "normal": "",
+  "special": "Вы можете взять эту черту несколько раз. Каждый раз, когда вы делаете, добавьте два фокуса или две молитвы к вашим известным заклинаниям.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

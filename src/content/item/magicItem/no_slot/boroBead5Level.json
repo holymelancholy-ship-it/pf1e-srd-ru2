@@ -1,0 +1,16 @@
+{
+  "alias": "boroBead5Level",
+  "name": "Бусина боро, 5 круг",
+  "engName": "Boro Bead, 5 level",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  }
+}

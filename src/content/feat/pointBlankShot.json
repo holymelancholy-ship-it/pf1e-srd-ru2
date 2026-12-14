@@ -1,0 +1,26 @@
+{
+  "alias": "pointBlankShot",
+  "name": "Стрельба вблизи",
+  "engName": null,
+  "description": "+1 к атакам и урону по целям в радиусе 30 футов от вас",
+  "requirements": null,
+  "fullDescription": "Вы хорошо попадаете дистанционными атаками по ближним целям.",
+  "prerequisites": "",
+  "benefit": "При атаках дистанционным оружием на расстоянии до 30 футов, вы получаете +1 к атакам и урону.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

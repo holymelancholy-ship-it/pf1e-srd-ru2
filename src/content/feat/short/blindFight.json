@@ -1,0 +1,20 @@
+{
+  "id": 14,
+  "name": "Бой вслепую",
+  "alias": "blindFight",
+  "requirements": null,
+  "description": "Переброс вероятности промаха из-за плохой видимости цели",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

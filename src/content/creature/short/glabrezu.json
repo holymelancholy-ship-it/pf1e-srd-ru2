@@ -1,0 +1,39 @@
+{
+  "id": 393,
+  "alias": "glabrezu",
+  "name": "Глабрезу",
+  "engName": "Glabrezu",
+  "cr": 13,
+  "description": "В глазах этого огромного четырёхрукого чудовища читаются ум и жестокость.",
+  "exp": 25600,
+  "fullCreatureType": "Хаотичное злое огромное потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Глабрезу",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    945
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 837,
+  "alias": "abominableSnowmen",
+  "name": "Кошмарный снежный человек",
+  "engName": "Abominable snowmen",
+  "cr": 10,
+  "description": "",
+  "exp": 9600,
+  "fullCreatureType": "<a href=\"/bestiary/beast/yeti\" class=\"link\">Йети</a> <a href=\"/class/barbarian\" class=\"link\">варвар</a> 2/<a href=\"/class/fighter\" class=\"link\">воин</a> 4. Хаотичное злое крупное гуманоидное чудовище (холодный).",
+  "names": "Кошмарный снежный человек",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

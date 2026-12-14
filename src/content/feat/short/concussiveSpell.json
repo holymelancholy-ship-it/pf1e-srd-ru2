@@ -1,0 +1,20 @@
+{
+  "id": 369,
+  "name": "Шокирующее Заклинание",
+  "alias": "concussiveSpell",
+  "requirements": "-",
+  "description": "Заклинание со звуковым дескриптором приобретает изнуряющий эффект дезориентации",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

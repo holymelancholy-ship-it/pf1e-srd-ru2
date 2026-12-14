@@ -1,0 +1,37 @@
+{
+  "alias": "monkSpade",
+  "name": "Шеструм",
+  "engName": "Monk's Spade",
+  "type": "Д или К или Р",
+  "cost": 20,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>/<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>/<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 12,
+  "special": "двустороннее, монашеское",
+  "description": "Это шеструм - двустороннее оружие. Одна сторона снабжена широким, похожим на лопату заостренным лезвием, а противоположная сторона снабжена лезвием в форме полумесяца, которое выступает вперед, как пара бычьих рогов. Заступ шеструма наносит много видов ущерба. Тип урона, который он наносит, зависит от того, как им владеют, при этом сторона заступа может наносить дробящие и рубящие удары, а сторона полумесяца может резать и колоть.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

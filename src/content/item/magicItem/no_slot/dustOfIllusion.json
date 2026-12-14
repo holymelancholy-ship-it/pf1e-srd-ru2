@@ -1,0 +1,16 @@
+{
+  "alias": "dustOfIllusion",
+  "name": "Пыльца иллюзий",
+  "engName": "Dust of illusion",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

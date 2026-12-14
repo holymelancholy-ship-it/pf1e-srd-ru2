@@ -1,0 +1,19 @@
+{
+  "alias": "necklaceOfFireballsTypeVII",
+  "name": "Ожерелье взрывчатых бусин, тип VII",
+  "engName": "Necklace of fireballs type VII",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

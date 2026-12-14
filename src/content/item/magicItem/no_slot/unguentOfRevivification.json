@@ -1,0 +1,16 @@
+{
+  "alias": "unguentOfRevivification",
+  "name": "Живительная Мазь",
+  "engName": "Unguent of Revivification",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

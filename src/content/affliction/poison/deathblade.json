@@ -1,0 +1,31 @@
+{
+  "alias": "deathblade",
+  "name": "Стебель смерти",
+  "engName": "Deathblade",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 20",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "1d3 урона <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": 1800,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

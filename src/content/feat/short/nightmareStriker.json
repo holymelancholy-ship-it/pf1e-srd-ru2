@@ -1,0 +1,20 @@
+{
+  "id": 624,
+  "name": "Кошмарный Нападающий",
+  "alias": "nightmareStriker",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/nightmareFist\" class=\"link\">Кошмарный Кулак</a>, <a href=\"/feat/nightmareWeaver\" class=\"link\">Кошмарный Ткач</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/heal\" class=\"link\">Лечение</a> 5 рангов, умение использовать <a href=\"/spell/faerieFire\" class=\"link\">фейское сияние</a>.",
+  "description": "Пока противник находится под действием <a href=\"/spell/faerieFire\" class=\"link\">фейского сияния</a>, СЛ для <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> увеличивается на 2",
+  "parentFeatId": 623,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

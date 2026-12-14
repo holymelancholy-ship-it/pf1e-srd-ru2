@@ -1,0 +1,171 @@
+{
+  "id": 875,
+  "isUnique": false,
+  "alias": "ogrekin",
+  "name": "Огролюд",
+  "engName": "Ogrekin",
+  "description": "У этого уродливого, неуклюжего великана искривленное и деформированное тело и крохотные глаза, а во рту полно острых зубов. Из его пасти раздаётся яростный рёв.",
+  "names": "Огролюд;Полуогр",
+  "rootPageDescription": null,
+  "cr": 2,
+  "exp": 600,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/bestiary/beast/ogrekin\" class=\"link\">полуогр</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 2. Хаотичный злой средний гуманоид (великан).",
+  "initiative": 5,
+  "senses": "сумеречное зрение",
+  "perception": 1,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 21,
+  "dexterity": 13,
+  "constitution": 18,
+  "intelligence": 8,
+  "wisdom": 12,
+  "charisma": 6,
+  "maxAcDexterity": null,
+  "acNatural": 3,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 25,
+  "hitPointsDescription": "<a href=\"/dice?notation=2d10&roll\" class=\"link\">2d10</a>+10",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 7,
+  "reflex": 1,
+  "will": 1,
+  "willComment": null,
+  "defensiveAbilities": "храбрость +1",
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": "30 футов",
+  "meleeAttacks": "короткое копьё +7 (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>+5), укус +2 (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+2)",
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 2,
+  "combatManeuverBonus": 7,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 18,
+  "combatManeuverDefenseComment": null,
+  "feats": "<a href=\"/feat/cleave\" class=\"link\">Бойня</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный удар</a>, <a href=\"/feat/ironWill\" class=\"link\">Стальная воля</a>, <a href=\"/feat/improvedInitiative\" class=\"link\">Улучшенная инициатива</a>",
+  "skills": "<a href=\"/skill/climb\" class=\"link\">Лазание</a> +10, <a href=\"/skill/swim\" class=\"link\">Плавание</a> +10",
+  "skillsRacialModifiers": null,
+  "languages": "великаний",
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": "уродство полуогра (имбецильность, огромная челюсть)",
+  "environment": "любая",
+  "organization": "одиночка или семья (2-6)",
+  "treasure": "снаряжение ПВ (копьё, другие сокровища)",
+  "specialAbilities": "<p class=\"indent\"><b>Уродство полуогра (Экс):</b> огромная челюсть даёт полуогру использовать атаку укусом, а из-за огромной и уродливой головы он получает штраф -2 к испытаниям Воли.</p>",
+  "fullDescription": "<p class=\"indent\">В результате неудачного союза <a href=\"/bestiary/beast/ogre\" class=\"link\">огра</a> и гуманоида, огролюд (или полуогр) проклят ужасными уродствами из-за своего трагического происхождения. Избегая обоих родителей, полуогры, как правило, образуют собственные нестабильные кланы, часто прибегая к близкородственным связям, чтобы поддерживать популяцию. Хотя нельзя отрицать слухи о добродушных полуограх, их очень мало.</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Средний",
+    "alias": "medium"
+  },
+  "parent": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Рукус Грол",
+      "alias": "rukusGraul"
+    },
+    {
+      "name": "Птицекорм",
+      "alias": "crowfood"
+    },
+    {
+      "name": "Лаки Грол",
+      "alias": "luckyGraul"
+    },
+    {
+      "name": "Молгро Грол",
+      "alias": "maulgroGraul"
+    },
+    {
+      "name": "Мамаша Грол",
+      "alias": "mammyGraul"
+    },
+    {
+      "name": "Хукер Грол",
+      "alias": "huckerGraul"
+    },
+    {
+      "name": "Хограт Грол",
+      "alias": "hograthGraul"
+    },
+    {
+      "name": "Джеппо Грол",
+      "alias": "jeppoGraul"
+    },
+    {
+      "name": "Шугар Грол",
+      "alias": "sugarGraul"
+    }
+  ]
+}

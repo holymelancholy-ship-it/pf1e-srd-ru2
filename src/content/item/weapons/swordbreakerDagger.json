@@ -1,0 +1,37 @@
+{
+  "alias": "swordbreakerDagger",
+  "name": "Мечелом",
+  "engName": "Swordbreaker dagger",
+  "type": "Р",
+  "cost": 10,
+  "damageS": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "damageM": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": "разоружающее, см. текст",
+  "description": "Вы можете использовать этот кинжал, чтобы разоружить или расколоть вражеские клинки, поймав их в пазы на задней части клинка и используя свое оружие в качестве рычага. Если вы владеете этим оружием, добавьте +4 к своим попыткам разоружения или раскола против холодного оружия.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "shieldsplitterLance",
+  "name": "Копье Раскалывающее Щиты",
+  "engName": "Shieldsplitter lance",
+  "slot": null,
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

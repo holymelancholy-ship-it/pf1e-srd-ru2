@@ -1,0 +1,17 @@
+{
+  "alias": "thundering",
+  "name": "Громовое",
+  "engName": "Thundering",
+  "aura": "Слабая некромантия",
+  "cl": 5,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "<dfn>Громовое</dfn> оружие издает раскат грома, когда наносит критический удар. Этот эффект не вредит владельцу. <dfn>Громовое</dfn> оружие наносит дополнительно <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> урона звуком при успешном критическом ударе. Если у оружия множитель критического удара xЗ, то дополнительный урон вместо этого равен <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a>, а если x4 - то <a href=\"/dice?notation=3d8&roll\" class=\"link\">3d8</a>. Получивший такой критический удар должен пройти испытание Стойкости со СЛ 14 и в случае провала навсегда оглохнуть.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/blindnessDeafness\" class=\"link\">слепота/глухота</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

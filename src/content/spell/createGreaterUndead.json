@@ -1,0 +1,83 @@
+{
+  "alias": "createGreaterUndead",
+  "name": "Создание высшей нежити",
+  "engName": "Create Greater Undead",
+  "castingTime": "1 час",
+  "components": "С, Ж, Р (глиняный горшочек с могильной землей и оникс стоимостью хотя бы 50 зм за каждую КЗ создаваемой нежити)",
+  "description": "Это усиленная версия заклинания <a href=\"/spell/animateDead\" class=\"link\">оживить мертвецов</a>. С его помощью вы направляете в труп негативную энергию, чтобы создать могущественную нежить: теней, духов, призраков и пожирателей. Тип нежити, которую вы можете сотворить, зависит от вашего УЗ, как показано на таблице ниже.\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>УЗ</td>\n                <td>Нежить</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>15 или ниже</td>\n                <td><a href=\"/bestiary/beast/shadow\" class=\"link\">Тень</a></td>\n            </tr>\n            <tr>\n                <td>16-17</td>\n                <td><a href=\"/bestiary/beast/spectre\" class=\"link\">Призрак</a></td>\n            </tr>\n            <tr>\n                <td>18-19</td>\n                <td><a href=\"/bestiary/beast/devourer\" class=\"link\">Пожиратель</a></td>\n            </tr>\n            <tr>\n                <td>18 и выше</td>\n                <td><a href=\"/bestiary/beast/totenmaske\" class=\"link\">Тотемная маска</a></td>\n            </tr>\n            <tr>\n                <td>20 и выше</td>\n                <td><a href=\"/bestiary/beast/mohrg\" class=\"link\">Морг</a></td>\n            </tr>\n        </tbody>\n    </table>\n</div>\nЕсли вы хотите, то можете создать менее могущественную нежить, чем позволяет ваш УЗ. Новая нежить не находится под вашим контролем. Если у вас есть иные средства управления ею, вы можете попробовать применить их сразу после создания. Это заклинание можно творить только ночью.",
+  "shortDescription": "Создает теней, духов, призраков или пожирателей.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один труп",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "зло",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 8
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 8
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Официальный перевод от Hobby Games",
+      "alias": null,
+      "isMain": true
+    }
+  ]
+}

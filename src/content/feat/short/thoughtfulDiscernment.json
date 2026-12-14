@@ -1,0 +1,20 @@
+{
+  "id": 452,
+  "name": "Вдумчивая Проницательность",
+  "alias": "thoughtfulDiscernment",
+  "requirements": "Классовая черта Выявление Лжи",
+  "description": "Выявите ложь в услышанном вами высказывании даже через несколько часов после его произнесения",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

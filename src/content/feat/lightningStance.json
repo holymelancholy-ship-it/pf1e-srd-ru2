@@ -1,0 +1,29 @@
+{
+  "alias": "lightningStance",
+  "name": "Стремительность+",
+  "engName": null,
+  "description": "Когда вы движетесь, противник атакует вас с вероятностью промаха 50%",
+  "requirements": "Стремительность, Лвк 17, БМА +11",
+  "fullDescription": "Вы движетесь настолько быстро, что противники не успевают вас атаковать.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 17, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/windStance\" class=\"link\">Стремительность</a>, БМА +11.",
+  "benefit": "Если вы используете двойное перемещение или отступление, то считаетесь плохо видимым (вероятность промаха 50%) на один раунд.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стремительность",
+    "alias": "windStance"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": 320,
+  "alias": "lanternArchon",
+  "name": "Архон-светоч",
+  "engName": "Lantern archon",
+  "cr": 2,
+  "description": "Этот парящий шар бесшумно и грациозно плывёт по воздуху, излучая тёплый и успокаивающий свет.",
+  "exp": 600,
+  "fullCreatureType": "Принципиальное доброе небольшое потустороннее существо (архон, добрый, принципиальный, экстрапланарный).",
+  "names": "Архон-светоч",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

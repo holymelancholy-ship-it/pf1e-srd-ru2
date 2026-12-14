@@ -1,0 +1,10 @@
+{
+  "alias": "changeling",
+  "name": "Подменыш",
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 0,
+    "abbreviation": "B4"
+  }
+}

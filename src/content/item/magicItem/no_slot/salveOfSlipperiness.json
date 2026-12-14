@@ -1,0 +1,16 @@
+{
+  "alias": "salveOfSlipperiness",
+  "name": "Скользкая мазь",
+  "engName": "Salve of slipperiness",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

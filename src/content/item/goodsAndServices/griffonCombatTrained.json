@@ -1,0 +1,59 @@
+{
+  "alias": "griffonCombatTrained",
+  "name": "Грифон, Боевой",
+  "engName": "Griffon, Combat Trained",
+  "equipmentSubType": "Скакуны",
+  "cost": 8000,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 500,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти смертоносные, но величественные летчики - излюбленная воздушная кавалерия многих королевств. Хотя <a href=\"/bestiary/beast/griffon\" class=\"link\">грифонов</a> можно дрессировать, некоторые добрые божества считают это сродни введению в рабство, настаивая на том, что <a href=\"/bestiary/beast/griffon\" class=\"link\">грифон</a> должен прийти к своему наезднику самостоятельно, по собственной воле. Цена указана за дрессированного <a href=\"/bestiary/beast/griffon\" class=\"link\">грифона</a> (получение бесплатных определяется ведущим). Более подробную информацию о <a href=\"/bestiary/beast/griffon\" class=\"link\">грифонах</a> можно найти на <a href=\"/bestiary/beast/griffon\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "griffonEgg",
+      "name": "Яйцо <a href=\"/bestiary/beast/griffon\" class=\"link\">Грифона</a>",
+      "engName": "Griffon Egg",
+      "equipmentSubType": "Скакуны",
+      "cost": 3500,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 10,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Недобросовестные авантюристы и отчаявшиеся иногда крадут яйца из гнезд <a href=\"/bestiary/beast/griffon\" class=\"link\">грифонов</a>, поскольку дрессировщикам легче вырастить <a href=\"/bestiary/beast/griffon\" class=\"link\">грифона</a> из птенца, чем пытаться дрессировать взрослого.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Грифон, Боевой"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    }
+  ]
+}

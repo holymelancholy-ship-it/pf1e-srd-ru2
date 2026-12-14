@@ -1,0 +1,37 @@
+{
+  "id": 1781,
+  "alias": "lammasu",
+  "name": "Ламмасу",
+  "engName": "Lammasu",
+  "cr": 8,
+  "description": "У этого величественного существа тело льва, крылья орла и лицо мудрого человеческого мужчины.",
+  "exp": 4800,
+  "fullCreatureType": "Принципиальный добрый крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>",
+  "names": "Ламмасу",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

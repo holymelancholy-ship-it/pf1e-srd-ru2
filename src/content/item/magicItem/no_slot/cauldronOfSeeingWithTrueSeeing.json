@@ -1,0 +1,16 @@
+{
+  "alias": "cauldronOfSeeingWithTrueSeeing",
+  "name": "Котел Всевидения (истинное зрение)",
+  "engName": "Cauldron of seeing With True Seeing",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

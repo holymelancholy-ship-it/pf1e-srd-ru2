@@ -1,0 +1,37 @@
+{
+  "alias": "danBong",
+  "name": "Дэн Бонг",
+  "engName": "Dan Bong",
+  "type": "Д",
+  "cost": 0.1,
+  "damageS": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a>",
+  "damageM": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": "блокирующее, монашеское, см. текст",
+  "description": "Эти короткие тупые палки удерживаются в руках, чтобы улучшить боевые техники без оружия, и фиксируются шнуром, намотанным на большой палец. Они предоставляют владельцу возможность блокировать противника и целевые точки давления, предоставляя вам бонус +2 к проверкам боевого маневра для захвата.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

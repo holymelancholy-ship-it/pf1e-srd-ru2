@@ -1,0 +1,39 @@
+{
+  "id": 321,
+  "alias": "bugbear",
+  "name": "Багбер",
+  "engName": "Bugbear",
+  "cr": 2,
+  "description": "Маленькие молочно-белые глаза этого существа вспыхивают предвкушением грядущих страданий жертвы, когда оно заносит шипастую булаву.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичный злой средний гуманоид (гоблиноид).",
+  "names": "Багбер",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    966
+  ]
+}

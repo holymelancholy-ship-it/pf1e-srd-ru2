@@ -1,0 +1,41 @@
+{
+  "id": 943,
+  "alias": "econtredor",
+  "name": "Эконтредор",
+  "engName": "Econtredor",
+  "cr": 10,
+  "description": "",
+  "exp": 9600,
+  "fullCreatureType": "Хаотичный злой крупный дракон (огненный).",
+  "names": "Эконтредор",
+  "isUnique": true,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

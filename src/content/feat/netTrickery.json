@@ -1,0 +1,35 @@
+{
+  "alias": "netTrickery",
+  "name": "Обман С Сетью",
+  "engName": "Net Trickery",
+  "description": "Можете использовать сеть, чтобы ослепить вашего оппонента",
+  "requirements": "<a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение С Экзотическим Оружием</a> (сеть), <a href=\"/feat/netAdept\" class=\"link\">Адепт Сети</a>, <a href=\"/feat/netManeuvering\" class=\"link\">Маневры С Сетью</a>, БМА +6.",
+  "fullDescription": "Вы стали очень опытным в использовании своей сети, чтобы препятствовать своим врагам.",
+  "prerequisites": "<a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение С Экзотическим Оружием</a> (сеть), <a href=\"/feat/netAdept\" class=\"link\">Адепт Сети</a>, <a href=\"/feat/netManeuvering\" class=\"link\">Маневры С Сетью</a>, БМА +6.",
+  "benefit": "Вместо одной из ваших ближних атак вы можете использовать свою сеть, чтобы предпринять грязный трюк и ослепить противника. Если вы опутали противника, вы можете попытаться сбить с ног этого противника, пока он находится в пределах досягаемости вашей сети или вы контролируете конец веревки своей сети. Вы также получаете бонус +2 к проверкам боевых маневров перетаскивания и перемещения, которые вы делаете, используя свою сеть.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Маневры С Сетью",
+    "alias": "netManeuvering"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

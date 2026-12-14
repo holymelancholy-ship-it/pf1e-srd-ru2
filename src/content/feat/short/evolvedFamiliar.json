@@ -1,0 +1,20 @@
+{
+  "id": 383,
+  "name": "Развитый Фамильяр",
+  "alias": "evolvedFamiliar",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, классовая черта <a href=\"/bestiary/familiar\" class=\"link\">Фамильяр</a>",
+  "description": "<a href=\"/bestiary/familiar\" class=\"link\">Фамильяр</a> получает эволюцию <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

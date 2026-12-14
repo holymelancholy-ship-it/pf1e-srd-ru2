@@ -1,0 +1,68 @@
+{
+  "alias": "jesterJaunt",
+  "name": "Перепрыжка",
+  "engName": "Jester's Jaunt",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы телепортируете цель в пространство, которое вы можете увидеть в пределах 30 футов от цели. Пункт назначения должен находиться на твердой почве, и телепортация не может закончиться в пространстве, которое по природе опасно для существа, которое вы телепортируете.",
+  "shortDescription": "Телепортация цели в пределах 30 футов от себя.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно живое существо",
+  "area": "",
+  "effect": "",
+  "duration": "конкретизации",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "телепортация",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

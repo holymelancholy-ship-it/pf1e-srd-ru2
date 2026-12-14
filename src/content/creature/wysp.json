@@ -1,0 +1,157 @@
+{
+  "id": 1515,
+  "isUnique": null,
+  "alias": "wysp",
+  "name": "Висп",
+  "engName": "Wysp",
+  "description": "Эта сфера элементальной материи издаёт странный гул, который резонирует элементальной силой.",
+  "names": "Висп",
+  "rootPageDescription": "<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Руины/катакомбы.</p>\n<p class=\"indent\"><b>Климат:</b> Экстрапланарный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любая (Стихийный план или Эфирный план).</p>\n<p class=\"indent\"><b>Численность:</b> одиночка, облако (3-8), симфония (10-40 и 1 висп-проводник) или свита (1-6 и мощное стихийное существо).</p>\n<p class=\"indent\"><b>Сокровища:</b> нет.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Живая Батарея (Living Battery) (Экс):</b> В качестве прерывающего действия висп может убить себя, чтобы заставить существо, пользующееся его резонансом, исцелить 2 ПЗ за каждый КЗ этого существа. Если висп использует эту способность, его смерть не может быть предотвращена, и его жизнь не может быть восстановлена никаким эффектом, меньшим, чем <a href=\"/spell/trueResurrection\" class=\"link\">истинное воскрешение</a>, <a href=\"/spell/miracle\" class=\"link\">чудо</a> или <a href=\"/spell/wish\" class=\"link\">желание</a>, даже если такой эффект обычно может оживить потустороннее существо.</p>\n<p class=\"indent\"><b>Резонанс (Resonance) (Экс):</b> Естественный резонанс виспа усиливает мощь его стихии. Висп предоставляет бонус (мастерство) +2 к броскам атаки и урона всем существам в пределах 30 футов с подтипом <a href=\"/bestiary/appendix/creatureTypes?scroll=elemental\" class=\"link\">элементаль</a>, соответствующим подтипу виспа, а также СЛ всех псевдозаклинаний, сверхъестественных и экстраординарные способностей народа таких существ (как обычно сюда не входят существа, принимающие форму элементаля). <a href=\"/class/kineticist\" class=\"link\">Кинетики</a> в пределах 30 футов, которые разделяют элемент виспа, получают бонус (мастерства) +1 к броскам атаки и урона. Параметры виспа уже включают эти бонусы.</p>\n<p class=\"indent\"><b>Слуга (Servitor) (Экс):</b> Висп - естественный слуга. Когда он использует действие помощь другому, чтобы помочь существу, пользующемуся его резонансом, висп может предоставить этому существу бонус +4 вместо +2. Никакой другой эффект не может увеличить этот бонус больше +4.</p>\n<br />\n<p class=\"indent\">Виспы - это пять народов крошечных элементалей. Эфирные виспы были первыми виспами, рожденными в результате того же сближения между эфиром и стихиями, которое породило эфирный элемент. Какое-то время первые виспы свободно бродили по Эфирному и Элементальным Планам в симфониях, возглавляемых энергичными виспами-проводниками, воспроизводя потустороннюю музыку своих резонансов, но вскоре повелители элементалей открыли ценность виспов как миньонов и вывели их в новые народы, чтобы поддержать свои силы в бою. Сегодня большинство виспов изо всех сил стараются поддерживать союзников, даже отдавая жизни за своих хозяев. Свободные симфонии виспов всё ещё существуют на домашних планах и на Материальном плане, хотя порабощение их вида сделало их скрытными.</p>\n<p class=\"indent\">Даже в самом суровом рабстве виспы сохраняют любопытство и разумность. Когда они свободны действовать, как им заблагорассудится, они игривы и беззаботны, с небольшими различиями в личности между стихиями. Эфирные виспы застенчивы и загадочны, воздушные виспы непостоянны и капризны, земляные виспы осторожны и медленно проникаются доверием, огненные виспы стремительны и полны буйства, а водяные виспы нежны и заботливы.</p>\n<p class=\"indent\">Виспы с радостью предлагают свои услуги добрым союзникам, хотя, как правило, только стихийно настроенные существа, <a href=\"/class/kineticist\" class=\"link\">кинетики</a> и заклинатели, вызывающие элементалей, могут широко использовать помощь виспа. Заклинатель 7-го уровня, обладающий чертой <a href=\"/feat/improvedFamiliar\" class=\"link\">Улучшенный фамильяр</a>, может получить виспа как <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a>.</p>\n<h2 class=\"commonPage\">Виспы-проводники</h2>\n<p class=\"indent\">Эти свободные духом лидеры висп-симфоний часто имеют либо простой шаблон усиленное существо (с пунктами в <a href=\"/skill/perform\" class=\"link\">Исполнении</a>), либо уровни <a href=\"/class/bard\" class=\"link\">барда</a>. Их резонанс не сочетается с песней отваги, поэтому виспы-проводники часто берут архетипы, которые заменяют песнь отваги или наделяют силой стихий. Некоторые виспы-проводники берут уровни класса <a href=\"/class/kineticist\" class=\"link\">кинетик</a>, <a href=\"/class/sorcerer\" class=\"link\">чародей</a> со <a href=\"/class/sorcerer/bloodline/elemental\" class=\"link\">стихийным наследием</a> или другие классы, связанные со стихиями.</p>",
+  "cr": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": null,
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Эфирный Висп",
+      "alias": "aetherWysp"
+    },
+    {
+      "name": "Воздушный Висп",
+      "alias": "airWysp"
+    },
+    {
+      "name": "Земляной Висп",
+      "alias": "earthWysp"
+    },
+    {
+      "name": "Огненный Висп",
+      "alias": "fireWysp"
+    },
+    {
+      "name": "Водный Висп",
+      "alias": "waterWysp"
+    }
+  ]
+}

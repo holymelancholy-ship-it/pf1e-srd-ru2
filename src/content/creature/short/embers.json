@@ -1,0 +1,32 @@
+{
+  "id": 1011,
+  "alias": "embers",
+  "name": "Уголь",
+  "engName": "Embers",
+  "cr": 10,
+  "description": "",
+  "exp": 9600,
+  "fullCreatureType": "Мужчина, усиленный <a href=\"/bestiary/beast/direBear\" class=\"link\">свирепый медведь</a>. Нейтральное огромное животное.",
+  "names": "Уголь",
+  "isUnique": true,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

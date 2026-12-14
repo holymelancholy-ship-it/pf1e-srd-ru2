@@ -1,0 +1,16 @@
+{
+  "alias": "spearCursedBackbiter",
+  "name": "Самобойное копье",
+  "engName": "Spear, cursed backbiter",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

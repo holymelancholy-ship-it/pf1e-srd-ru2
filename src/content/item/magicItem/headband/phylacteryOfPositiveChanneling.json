@@ -1,0 +1,19 @@
+{
+  "alias": "phylacteryOfPositiveChanneling",
+  "name": "Филактерия позитивной энергии",
+  "engName": "Phylactery of positive channeling",
+  "slot": {
+    "name": "Лоб",
+    "alias": "headband"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

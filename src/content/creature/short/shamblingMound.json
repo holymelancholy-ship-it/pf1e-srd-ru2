@@ -1,0 +1,37 @@
+{
+  "id": 755,
+  "alias": "shamblingMound",
+  "name": "Ходячая куча",
+  "engName": "Shambling mound",
+  "cr": 6,
+  "description": "Масса спутанных лиан сочится слизью, поднимаясь на двух толстых, как стволы деревьев, ногах. От неё разит гнилью и свежевспаханной землёй.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное крупное растение.",
+  "names": "Ходячая куча;Ходок",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

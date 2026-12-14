@@ -1,0 +1,121 @@
+{
+  "alias": "sadomasochism",
+  "name": "Садомазохизм",
+  "engName": "Sadomasochism",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Под действием этого заклинания каждый раз, когда вам наносят урон, атакующий должен дважды бросить кости урона и взять более высокий результат, но атакующий также должен пройти испытание Воли или стать <a href=\"/skill/intimidate\" class=\"link\">деморализованным</a> на 1 раунд. Каждый раз, когда вы наносите урон деморализованному этим заклинанием существу, вы дважды бросаете урон и выбираете больший результат.",
+  "shortDescription": "Получаете больше урона от противников, но деморализуете их.",
+  "shortDescriptionComponents": null,
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ (П)",
+  "savingThrow": "Воля отменяет, см. текст",
+  "spellResistance": 1,
+  "subSchool": "боль",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "god": {
+    "name": "Зон-Кутон",
+    "alias": "zonKuthon"
+  },
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

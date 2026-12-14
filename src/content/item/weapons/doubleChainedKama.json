@@ -1,0 +1,37 @@
+{
+  "alias": "doubleChainedKama",
+  "name": "Двойная Кама",
+  "engName": "Double-Chained Kama",
+  "type": "Р",
+  "cost": 8,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>/<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>/<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 4,
+  "special": "двустороннее, монашеское, длинное, сбивающее",
+  "description": "Это оружие состоит из пары кам, соединенных 8-футовой цепью. Владелец может атаковать, как если бы он был вооружен по одной каме в каждой руке, или удлинить цепь, чтобы совершить одиночную дистанционную атаку. Раскачивая цепь, владелец может использовать каму для разоружения или сбивания с ног противников. Более того, если одно из оружий упало, владелец может поднять его как свободное действие, потянув за цепь.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

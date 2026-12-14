@@ -1,0 +1,37 @@
+{
+  "id": 658,
+  "alias": "intellectDevourer",
+  "name": "Пожиратель интеллекта",
+  "engName": "Intellect devourer",
+  "cr": 8,
+  "description": "У этого существа нет ни головы, ни хвоста, лишь четыре когтистые лапы, поддерживающие тело, выглядящее как огромный, влажно блестящий мозг.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичная злая небольшая аберрация.",
+  "names": "Пожиратель интеллекта",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

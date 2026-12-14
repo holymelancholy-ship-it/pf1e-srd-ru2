@@ -1,0 +1,36 @@
+{
+  "id": 562,
+  "alias": "lich",
+  "name": "Лич",
+  "engName": "Lich",
+  "cr": 12,
+  "description": "Этот иссушённый труп облачён в лохмотья, бывшие некогда богатыми одеждами. Его пустые глазницы испускают бледноголубой свет.",
+  "exp": 19200,
+  "fullCreatureType": "Лич-<a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/wizard\" class=\"link\">волшебник</a> (<a href=\"/spell/school/necromancy\" class=\"link\">школа некромантии</a>) 11. Нейтральная злая средняя нежить (изменённый гуманоид).",
+  "names": "Лич",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1025,
+    1660,
+    1747
+  ]
+}

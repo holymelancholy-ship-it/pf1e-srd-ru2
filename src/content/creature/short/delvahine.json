@@ -1,0 +1,39 @@
+{
+  "id": 1032,
+  "alias": "delvahine",
+  "name": "Дельвэхайн",
+  "engName": "Delvahine",
+  "cr": 15,
+  "description": "",
+  "exp": 51200,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/beast/succubus\" class=\"link\">суккуб</a>, <a href=\"/class/bard\" class=\"link\">бард</a> 6/доминант 5. Хаотичное злое среднее потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Дельвэхайн",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": [
+    1034
+  ]
+}

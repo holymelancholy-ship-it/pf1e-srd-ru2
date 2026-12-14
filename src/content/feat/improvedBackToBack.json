@@ -1,0 +1,32 @@
+{
+  "alias": "improvedBackToBack",
+  "name": "Спина К Спине+",
+  "engName": "Improved Back To Back",
+  "description": "Дайте соседнему союзнику +2 к КБ против противников, которые взяли вас в тиски",
+  "requirements": "<a href=\"/feat/backToBack\" class=\"link\">Спина к Спине</a>, <a href=\"/skill/perception\" class=\"link\">Внимание</a> 5 рангов.",
+  "fullDescription": "После долгих тренировок вы и союзник стали единым целым в бою в непосредственной близости друг от друга.",
+  "prerequisites": "<a href=\"/feat/backToBack\" class=\"link\">Спина к Спине</a>, <a href=\"/skill/perception\" class=\"link\">Внимание</a> 5 рангов.",
+  "benefit": "Пока вы находитесь рядом с союзником, который взят в тиски и также имеет эту черту, вы можете потратить быстрое действие, чтобы получить бонус +2 к КБ против всех взявших его в тиски до начала вашего следующего хода.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

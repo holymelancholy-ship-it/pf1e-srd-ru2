@@ -1,0 +1,32 @@
+{
+  "alias": "hydroponicAdaptation",
+  "name": "Гидропонная адаптация",
+  "engName": "Hydroponic Adaptation",
+  "description": "Раз в день преобразуйте скорость полёта в скорость плавания за 1 раунд",
+  "requirements": "<a href=\"/race/gathlain\" class=\"link\">гатлейн</a>, скорость полёта от народа",
+  "fullDescription": "Вы можете изменить свои крылья, чтобы они стали эффективными под водой.",
+  "prerequisites": "<a href=\"/race/gathlain\" class=\"link\">гатлейн</a>, скорость полёта от народа.",
+  "benefit": "Один раз в день в качестве действия полного хода вы можете потерять скорость полёта и получить скорость плавания 30 футов, когда вы перенастраиваете симбиотические лианы, чтобы они помогали вам двигаться под водой. Этот эффект длится 1 час или пока вы не закончите его в качестве действия полного хода.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "legacyOfTheFirstWorld",
+    "name": "Legacy of the First World",
+    "order": 0,
+    "abbreviation": "LOTFW"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1346,
+  "alias": "neegog",
+  "name": "Нигог",
+  "engName": "Neegog",
+  "cr": 5,
+  "description": "Это существо с львиным телом, драконьими крыльями и головой, напоминающей человеческую. Кончик его хвоста покрыт длинными и острыми шипами.",
+  "exp": 1600,
+  "fullCreatureType": "Принципиальный злой крупный волшебный зверь.",
+  "names": "Нигог",
+  "isUnique": true,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarCurseOfTheLadyLightWebSupplement",
+    "name": "Shattered Star - Curse of the Lady's Light - Web Supplement",
+    "order": 1000,
+    "abbreviation": "SSCLLWS"
+  },
+  "childs": null
+}

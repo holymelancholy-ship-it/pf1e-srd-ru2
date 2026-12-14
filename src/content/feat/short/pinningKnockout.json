@@ -1,0 +1,20 @@
+{
+  "id": 519,
+  "name": "Обездвиживающий нокаут",
+  "alias": "pinningKnockout",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/greaterGrapple\" class=\"link\">Захват++</a>, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +9 или <a href=\"/class/monk\" class=\"link\">монах</a> 9-го уровня.",
+  "description": "Против прижатого противника вы можете удвоить несмертельный урон с помощью проверки захвата",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

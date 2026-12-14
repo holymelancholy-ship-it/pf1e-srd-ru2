@@ -1,0 +1,37 @@
+{
+  "alias": "swordCane",
+  "name": "Меч Трость",
+  "engName": "Sword cane",
+  "type": "К",
+  "cost": 45,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 4,
+  "special": "",
+  "description": "Этот тонкий легкий клинок находится в деревянном контейнере, который служит одновременно его ножнами и тростью. Вы можете вытащить клинок из трости как быстрое действие (или бесплатное действие, если у вас есть навык Быстрое выхватывание). Наблюдатель должен сделать проверку Внимания СЛ 20, чтобы понять, что трость - это оружие; СЛ уменьшается до 10, если наблюдатель может взять трость в руки. Вы можете использовать черту Фехтование, чтобы применить модификатор Ловкости вместо модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> к броскам атаки с тростью, даже если это не легкое оружие. Вы не можете держать трость двумя руками, чтобы применить к урону полтора модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a>.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

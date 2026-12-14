@@ -1,0 +1,24 @@
+{
+  "id": 821,
+  "name": "Голод руки",
+  "alias": "handHunger",
+  "requirements": "<a href=\"/feat/countenancedCarbuncle\" class=\"link\">Поддерживаемый карбункул</a>",
+  "description": "Притяните объект или существо к себе.",
+  "parentFeatId": 819,
+  "types": [
+    {
+      "name": "Карбункул",
+      "alias": "carbuncle"
+    },
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "crusaderFlurry",
+  "name": "Шквал Крестоносца",
+  "engName": "Crusader's Flurry",
+  "description": "Можете использовать град ударов любимым холодным оружием божества",
+  "requirements": "классовая черта божественная сила (проведение энергии), классовая черта град ударов, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> с любимым оружием ближнего боя вашего божества.",
+  "fullDescription": "Вы научились использовать любимое оружие вашего божества как часть формы боевых искусств.",
+  "prerequisites": "классовая черта божественная сила (проведение энергии), классовая черта град ударов, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> с любимым оружием ближнего боя вашего божества.",
+  "benefit": "Вы можете использовать любимое оружие вашего божества, как будто это оружие <a href=\"/class/monk\" class=\"link\">монаха</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

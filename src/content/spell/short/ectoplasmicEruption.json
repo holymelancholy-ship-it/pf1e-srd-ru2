@@ -1,0 +1,34 @@
+{
+  "name": "Эктоплазматическое извержение",
+  "alias": "ectoplasmicEruption",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Нанесите <a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a> единиц урона и опутайте существ в радиусе 30 футов, а также вытолкните эфирных и бестелесных существ на Материальный План.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

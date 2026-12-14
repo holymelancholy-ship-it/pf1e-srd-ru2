@@ -1,0 +1,40 @@
+{
+  "alias": "greaterReposition",
+  "name": "Перестановка++",
+  "engName": "Greater Reposition",
+  "description": "Когда вы переставляете противника, вы открываете его для атак вашим союзникам.",
+  "requirements": "Инт 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>, <a href=\"/feat/improvedReposition\" class=\"link\">Перестановка+</a>, БМА +6.",
+  "fullDescription": "Когда вы переставляете противника, вы открываете его для атак вашим союзникам.",
+  "prerequisites": "Инт 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>, <a href=\"/feat/improvedReposition\" class=\"link\">Перестановка+</a>, БМА +6.",
+  "benefit": "Вы получаете бонус +2 на проверки перестановки противников. Этот бонус складывается с бонусом от черты <a href=\"/feat/improvedReposition\" class=\"link\">Перестановка+</a>. Когда вы переставляете противника, его перемещение провоцирует внеочередные атаки от всех ваших союзников (но не от вас).",
+  "normal": "Существа, которых перемещают перестановкой, не провоцируют внеочередных атак.",
+  "special": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Перестановка+",
+    "alias": "improvedReposition"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "veryfnnice",
+      "alias": "https://vk.com/veryfnnice",
+      "isMain": true
+    },
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

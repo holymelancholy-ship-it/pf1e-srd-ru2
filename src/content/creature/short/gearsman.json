@@ -1,0 +1,32 @@
+{
+  "id": 1512,
+  "alias": "gearsman",
+  "name": "Механический человек",
+  "engName": "Gearsman",
+  "cr": 4,
+  "description": "Эта конструкция, сделанная из полированной латуни, напоминает доспехи со светящимся стеклянным шаром вместо глаза.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=robot\" class=\"link\">робот</a>).",
+  "names": "Механический человек",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

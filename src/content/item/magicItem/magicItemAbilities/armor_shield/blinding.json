@@ -1,0 +1,17 @@
+{
+  "alias": "blinding",
+  "name": "Ослепительный",
+  "engName": "Blinding",
+  "aura": "Среднее разрушение",
+  "cl": 7,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Щит с этим свойством может по команде владельца два раза в день вспыхивать ярким светом. Все в радиусе 20 футов, кроме владельца, должны пройти испытание Реакции со СЛ 14 и в случае провала ослепнуть на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/searingLight\" class=\"link\">палящий свет</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

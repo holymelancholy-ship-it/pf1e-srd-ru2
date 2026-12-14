@@ -1,0 +1,32 @@
+{
+  "id": 2850,
+  "alias": "mudlord",
+  "name": "Повелитель грязи",
+  "engName": "Mudlord",
+  "cr": 6,
+  "description": "Это текучее существо, похожее на гуманоида, полностью состоит из толстых комков сырой коричневой грязи.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потусторонний</a> (вода, земля, элементаль).",
+  "names": "Повелитель грязи",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

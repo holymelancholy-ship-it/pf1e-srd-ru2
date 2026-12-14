@@ -1,0 +1,20 @@
+{
+  "id": 746,
+  "name": "Устрашающая Отповедь",
+  "alias": "intimidatingBane",
+  "requirements": "Классовая черта Отповедь, <a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, уровень персонажа 8-й.",
+  "description": "Получите +2 бонус к <a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрации Силы</a>, пока действует отповедь",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

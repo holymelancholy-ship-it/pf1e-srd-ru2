@@ -1,0 +1,28 @@
+{
+  "alias": "camel",
+  "name": "Верблюд",
+  "engName": "Camel",
+  "equipmentSubType": "Рабочие И Фермерские Животные;Скакуны",
+  "cost": 150,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1500,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Из-за их невероятной двужильности эти крупные животные являются предпочтительными скакунами людей, живущих в пустыне. Они, как правило, звери со злым характером.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

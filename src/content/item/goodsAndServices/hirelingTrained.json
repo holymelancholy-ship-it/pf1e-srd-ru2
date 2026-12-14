@@ -1,0 +1,30 @@
+{
+  "alias": "hirelingTrained",
+  "name": "Наемник, обученный (за день)",
+  "engName": "Hireling, trained",
+  "equipmentSubType": null,
+  "cost": 0.3,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Обученный наемник - это каменщик, наемный боец, плотник, кузнец, повар, писец, маляр, возница и так далее.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": [
+    "Наемник"
+  ],
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

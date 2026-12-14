@@ -1,0 +1,63 @@
+{
+  "alias": "naturalRhythm",
+  "name": "Естественный Ритм",
+  "engName": "Natural Rhythm",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (горсть гальки падающей одна за другой на землю)",
+  "description": "Вы повышаете способность существа наносить вред противнику, исходя из того, сколько раз оно уже ранило этого противника естественной атакой. Каждый раз, когда существо успешно поражает противника естественной атакой, субъект получает кумулятивный бонус +1 к броскам урона, нанесенным этому противнику при совершении естественных атак (максимум +5 бонус). Если атака пропущена, бонус к урону для всех атак сбрасывается до +0.",
+  "shortDescription": "+1 к броскам урона с каждым ударом (максимум +5).",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

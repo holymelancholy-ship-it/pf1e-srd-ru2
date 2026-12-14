@@ -1,0 +1,37 @@
+{
+  "id": 355,
+  "alias": "sheikh",
+  "name": "Шейх",
+  "engName": "Sheikh",
+  "cr": 7,
+  "description": "Эта величественная фигура выглядит совсем как высокий, хорошо сложенный человек, но её глаза странно светятся.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное среднее потустороннее существо (местный).",
+  "names": "Шейх",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

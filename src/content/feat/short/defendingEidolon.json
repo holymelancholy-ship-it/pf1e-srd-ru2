@@ -1,0 +1,20 @@
+{
+  "id": 372,
+  "name": "Защитный Эйдолон",
+  "alias": "defendingEidolon",
+  "requirements": "Классовая черта Защита Союзника",
+  "description": "Ваш <a href=\"/bestiary/eidolon\" class=\"link\">эйдолон</a> жертвует своими атаками, чтобы защитить вас",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

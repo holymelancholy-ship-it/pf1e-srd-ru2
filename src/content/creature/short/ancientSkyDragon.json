@@ -1,0 +1,37 @@
+{
+  "id": 1626,
+  "alias": "ancientSkyDragon",
+  "name": "Древний небесный дракон",
+  "engName": "Ancient Sky Dragon",
+  "cr": 18,
+  "description": "Несмотря на отсутствие крыльев, этот дракон грациозно кружит по небу, а его чешуя отражает изменчивые оттенки неба.",
+  "exp": 153600,
+  "fullCreatureType": "Принципиальный добрый гигантский <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=air\" class=\"link\">воздушный</a>)",
+  "names": "Древний небесный дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

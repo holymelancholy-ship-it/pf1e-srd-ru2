@@ -1,0 +1,41 @@
+{
+  "id": 1043,
+  "alias": "ghlorofaex",
+  "name": "Глорофаэкс",
+  "engName": "Ghlorofaex",
+  "cr": 17,
+  "description": "",
+  "exp": 102400,
+  "fullCreatureType": "Старый <a href=\"/bestiary/beast/blueDragonBase\" class=\"link\">синий дракон</a>. Принципиальный злой гигантский дракон (земляной).",
+  "names": "Глорофаэкс",
+  "isUnique": true,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

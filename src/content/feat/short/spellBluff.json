@@ -1,0 +1,20 @@
+{
+  "id": 440,
+  "name": "Обманное Заклинание",
+  "alias": "spellBluff",
+  "requirements": "<a href=\"/skill/bluff\" class=\"link\">Блеф</a> 5 рангов, <a href=\"/skill/spellcraft\" class=\"link\">Колдовство</a> 5 рангов",
+  "description": "Обманывайте других заклинателей, увеличивая СЛ, необходимую для идентификации вашего заклинания",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "alias": "curseOfBarkflesh",
+  "name": "Проклятие дубовой кожи",
+  "engName": "Curse of Barkflesh",
+  "typeDescription": null,
+  "save": "Стойкости СЛ 20",
+  "onset": null,
+  "frequency": "1/день",
+  "effect": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>, когда <a href=\"/ability/dexterity\" class=\"link\">Ловкость</a> достигает 0, цель превращается в дерево",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": null,
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Ранение",
+    "alias": "injury"
+  },
+  "secondaryTypes": null,
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  }
+}

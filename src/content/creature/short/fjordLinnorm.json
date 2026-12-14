@@ -1,0 +1,37 @@
+{
+  "id": 1783,
+  "alias": "fjordLinnorm",
+  "name": "Фьордовый линнорм",
+  "engName": "Fjord linnorm",
+  "cr": 16,
+  "description": "У этого массивного, похожего на угря дракона есть две перепончатые когтистые лапы. Его хвост оканчивается большими и мощными на вид плавниками.",
+  "exp": 76800,
+  "fullCreatureType": "Хаотичный злой гигантский <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Фьордовый линнорм",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

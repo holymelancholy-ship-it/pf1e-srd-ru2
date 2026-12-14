@@ -1,0 +1,19 @@
+{
+  "alias": "amuletOfNaturalArmor1",
+  "name": "Амулет естественной брони +1",
+  "engName": "Amulet of natural armor +1",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "rhetoricalFlourish",
+  "name": "Цветистая Риторика",
+  "engName": "Rhetorical Flourish",
+  "description": "Используйте вербальное неверное направление при проверке <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>.",
+  "fullDescription": "Вы быстро меняете темы и используете непонятную риторику, чтобы отвлечь людей от ваших истинных намерений.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>.",
+  "benefit": "Используя навык <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a>, чтобы изменить отношение существа, вы можете использовать словесное перенаправление. Для этого сделайте проверку <a href=\"/skill/bluff\" class=\"link\">Блефа</a> против этого существа. Если вам это удастся, вы получите бонус +4 к следующей проверке <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> против этого существа, если проверка сделана в течение следующей минуты. Если ваш результат неудачен на 5 или более, вы вместо этого получаете штраф -2 к следующей проверке <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> против этого существа.\nКроме того, вы можете использовать эту черту, чтобы повторить одну неудачную проверку <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> против существа. Вы используете штраф -4 на проверку <a href=\"/skill/bluff\" class=\"link\">Блефа</a> при использовании Цветистой Риторики. Если вам это удастся, вместо получения обычного бонуса этой черты, вы можете повторить последнюю проверку <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> против существа, если эта проверка была сделана в последнюю минуту.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

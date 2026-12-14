@@ -1,0 +1,20 @@
+{
+  "id": 312,
+  "name": "Общительный",
+  "alias": "sociable",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/race/halfElf\" class=\"link\">полуэльф</a>",
+  "description": "Дайте собзникам +2 бонус к проверке <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1418,
+  "alias": "arbiter",
+  "name": "Вершитель",
+  "engName": "Arbiter",
+  "cr": 2,
+  "description": "Это крылатое существо выглядит как сфера из бронзы и меди с одним глазом и двумя когтистыми руками, одна из которых сжимает нож.",
+  "exp": 600,
+  "fullCreatureType": "Принципиальное нейтральное маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=inevitable\" class=\"link\">неизбежный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=lawful\" class=\"link\">принципиальный</a>).",
+  "names": "Вершитель;Арбитр",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

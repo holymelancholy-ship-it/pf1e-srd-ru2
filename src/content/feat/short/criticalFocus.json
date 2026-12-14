@@ -1,0 +1,24 @@
+{
+  "id": 49,
+  "name": "Критическая точность",
+  "alias": "criticalFocus",
+  "requirements": "БМА +9",
+  "description": "+4 к подтверждению критических ударов",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

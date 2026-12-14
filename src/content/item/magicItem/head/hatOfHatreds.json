@@ -1,0 +1,19 @@
+{
+  "alias": "hatOfHatreds",
+  "name": "Шляпа Вражды",
+  "engName": "Hat of Hatreds",
+  "slot": {
+    "name": "Голова",
+    "alias": "head"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

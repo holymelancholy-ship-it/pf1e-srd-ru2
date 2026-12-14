@@ -1,0 +1,88 @@
+{
+  "alias": "sunMetal",
+  "name": "Солнечный Металл",
+  "engName": "Sun Metal",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Выбранное оружие воспламеняется огнем, который не наносит вред ни оружию ни владельцу, но наносит урон тем, кто поражен оружием.\nКогда владелец оружия наносит урон этим оружием, он наносит дополнительно <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов урона от огня. Этот урон не умножается в случае критического удара. Этот эффект немедленно заканчивается, если оружие погружено в воду. Этот эффект не складывается с особой способностью оружия <a href=\"/magicItems/weapons?scroll=flaming\" class=\"link\">огненное</a> или <a href=\"/magicItems/weapons?scroll=flamingBurst\" class=\"link\">огненного взрыва</a> или любым другим эффектом, который дает оружию дополнительный урон от огня. Он не действует на оружие с особой способностью <a href=\"/magicItems/weapons?scroll=frost\" class=\"link\">ледяное</a> или <a href=\"/magicItems/weapons?scroll=icyBurst\" class=\"link\">ледяного взрыва</a> или любым другим эффектом, который дает оружию дополнительный холодный урон.",
+  "shortDescription": "Выбранное оружие воспламеняется огнем, который не наносит вред ни оружию ни владельцу, но наносит урон тем, кто поражен оружием.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно оружие ближнего боя",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ (см. текст)",
+  "savingThrow": "Стойкость отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": "огонь",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

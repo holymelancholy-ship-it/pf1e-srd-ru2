@@ -1,0 +1,20 @@
+{
+  "id": 565,
+  "name": "Кожа Шайтана",
+  "alias": "shaitanSkin",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 15, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/shaitanStyle\" class=\"link\">Стиль Шайтана</a>, БМА +11 или <a href=\"/class/monk\" class=\"link\">монах</a> 9-го уровня.",
+  "description": "Получите +1 к использованию <a href=\"/feat/elementalFist\" class=\"link\">Стихийного Кулака</a> в день и сопротивляемость кислоте",
+  "parentFeatId": 564,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

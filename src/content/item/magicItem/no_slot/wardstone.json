@@ -1,0 +1,16 @@
+{
+  "alias": "wardstone",
+  "name": "Охранный Камень",
+  "engName": "Wardstone",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "alias": "spellbook",
+  "name": "Книга Заклинаний",
+  "engName": "Spellbook",
+  "equipmentSubType": null,
+  "cost": 15,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 3,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эта книга сшита из сотни пергаментных страниц. Для записи заклинания требуется число страниц, равное кругу этого заклинания (для заклинаний 0 круга требуется 1 страница). Недавно купленная книга заклинаний не содержит заклинаний. Персонаж-<a href=\"/class/wizard\" class=\"link\">волшебник</a> начинает игру с книгой заклинаний, содержащей заклинания, которые он знает.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "travelingSpellbook",
+      "name": "Книга Заклинаний Мобильная",
+      "engName": "Traveling Spellbook",
+      "equipmentSubType": null,
+      "cost": 10,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 1,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Мобильная книга заклинаний менее громоздка, чем обычная, но содержит меньше заклинаний. В ней 50 страниц. Некоторые <a href=\"/class/wizard\" class=\"link\">волшебники</a> предпочитают путешествовать с небольшой книгой заклинаний, опуская специальные заклинания, которые редко используются в приключениях. Другие на всякий случай прячут мобильную книгу заклинаний, содержащую их самые важные заклинания.",
+      "type": {
+        "name": "Инструменты и ремесленное оборудование",
+        "alias": "toolsAndSkillKits",
+        "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+      },
+      "parents": [
+        "Книга Заклинаний"
+      ],
+      "book": {
+        "alias": "advancedPlayerGuide",
+        "name": "Advanced Player's Guide",
+        "order": 2,
+        "abbreviation": "APG"
+      },
+      "childs": null
+    }
+  ]
+}

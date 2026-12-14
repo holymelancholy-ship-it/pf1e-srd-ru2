@@ -1,0 +1,20 @@
+{
+  "id": 232,
+  "name": "Страхолюдина",
+  "alias": "enforcer",
+  "requirements": "1 пункт в <a href=\"/skill/intimidate\" class=\"link\">Запугивании</a>",
+  "description": "Деморализуйте противника как свободное дейтсвие, когда наносите несмертельный урон",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

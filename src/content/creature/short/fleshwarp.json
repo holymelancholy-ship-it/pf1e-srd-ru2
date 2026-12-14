@@ -1,0 +1,26 @@
+{
+  "id": 2565,
+  "alias": "fleshwarp",
+  "name": "Искажённый",
+  "engName": "Fleshwarp",
+  "cr": 0,
+  "description": "Формование плоти — это практика изменения физической формы и психического состояния существа посредством ужасного мистического и алхимического процесса.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Искажённый",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": null,
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": [
+    458,
+    2573
+  ]
+}

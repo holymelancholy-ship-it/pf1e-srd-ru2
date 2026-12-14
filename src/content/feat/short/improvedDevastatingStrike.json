@@ -1,0 +1,20 @@
+{
+  "id": 706,
+  "name": "Разрушительный Удар+",
+  "alias": "improvedDevastatingStrike",
+  "requirements": "<a href=\"/feat/devastatingStrike\" class=\"link\">Разрушительный Удар</a>, <a href=\"/feat/vitalStrike\" class=\"link\">Жестокий Удар</a>, БМА +13.",
+  "description": "Получите бонус к броскам, чтобы подтвердить критические попадания",
+  "parentFeatId": 705,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

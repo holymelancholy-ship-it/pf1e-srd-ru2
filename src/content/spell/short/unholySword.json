@@ -1,0 +1,29 @@
+{
+  "name": "Нечестивый Меч",
+  "alias": "unholySword",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Оружие становится +5, наносит +<a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона против добра.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 4
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

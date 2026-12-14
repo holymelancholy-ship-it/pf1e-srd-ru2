@@ -1,0 +1,20 @@
+{
+  "id": 490,
+  "name": "Талдорский дуэлянт",
+  "alias": "taldanDuelist",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, Обращение со щитом (баклер), Обращение с экзотическим оружием (фальката), <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a> (фальката).",
+  "description": "Получите +1 бонус щита к КБ, +2 к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

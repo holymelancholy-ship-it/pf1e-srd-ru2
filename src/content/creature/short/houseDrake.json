@@ -1,0 +1,32 @@
+{
+  "id": 1557,
+  "alias": "houseDrake",
+  "name": "Домашний дрейк",
+  "engName": "House Drake",
+  "cr": 2,
+  "description": "Глаза этого пурпурного чешуйчатого дракона блестят озорным умом, а жало хвоста имеет серебристый блеск.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичный добрый маленький <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a>.",
+  "names": "Домашний дрейк",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

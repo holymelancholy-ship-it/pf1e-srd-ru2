@@ -1,0 +1,32 @@
+{
+  "alias": "leapingShotDeed",
+  "name": "Подвиг Стрельба На Бегу",
+  "engName": "Leaping Shot Deed",
+  "description": "Можете увеличить вашу скорость и совершать атаки из огнестрельного оружия",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, Классовая черта Выдержка или черта <a href=\"/feat/amateurGunslinger\" class=\"link\">Стрелок-Любитель</a>, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, БМА +4.",
+  "fullDescription": "Вы перемещаетесь, стреляя на ходу.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, Классовая черта Выдержка или черта <a href=\"/feat/amateurGunslinger\" class=\"link\">Стрелок-Любитель</a>, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, БМА +4.",
+  "benefit": "Вы получаете бонус +2 к проверкам <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a>, выполненными в прыжке. В качестве действия полного хода вы можете двигаться со своей скоростью и проводить атаки огнестрельным оружием с использованием самого высокого базового модификатора атаки с каждым заряженным огнестрельным оружием, которым вы владеете. Вы можете делать эти атаки в любой момент во время движения, и если вы используете два экземпляра огнестрельного оружия, вы можете проводить атаки в разные точки во время движения. В конце этого движения вы падаете распластанным. Этот Подвиг стоит 1 выдержку за выполнение.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Черта выдержки",
+      "alias": "grit"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1717,
+  "alias": "sivitLadyOfTheLabyrinth",
+  "name": "Сивит, хозяйка Лабиринта",
+  "engName": "Sivit, Lady of the Labyrinth",
+  "cr": 10,
+  "description": null,
+  "exp": 9600,
+  "fullCreatureType": "Женщина темный сфинкс. Принципиальное злое крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>)",
+  "names": "Сивит, хозяйка Лабиринта",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

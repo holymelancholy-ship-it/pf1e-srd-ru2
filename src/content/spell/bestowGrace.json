@@ -1,0 +1,58 @@
+{
+  "alias": "bestowGrace",
+  "name": "Дарованая Грация",
+  "engName": "Bestow Grace",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "С помощью этого заклинания вы можете на короткое время даровать свою божественную милость другому доброму существу, наполняя это существо частью своей святой добродетели. Когда вы касаетесь объект заклинания, вы даете этому существу сакральный бонус к его испытаниям, равный его бонусу <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (если есть) на все испытания.",
+  "shortDescription": "Субъект получает бонус к испытаниям, равный модификатору <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно хорошее существо (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1844,
+  "alias": "zuvembie",
+  "name": "Зувемби",
+  "engName": "Zuvembie",
+  "cr": 4,
+  "description": "У этого иссохшего старого трупа дикий блеск в глазах, а в руках с жёлтыми ногтями сжат ржавый топор.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>",
+  "names": "Зувемби",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

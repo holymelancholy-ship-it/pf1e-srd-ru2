@@ -1,0 +1,31 @@
+{
+  "alias": "crimsonHood",
+  "name": "Алый колпак",
+  "engName": "Crimson Hood",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 16",
+  "onset": "4 часа",
+  "frequency": "1/час до 24 часов",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона Ловкости и <a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона Силы",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    }
+  ],
+  "book": {
+    "alias": "rubyPhoenixTournament",
+    "name": "The Ruby Phoenix Tournament",
+    "order": 1000,
+    "abbreviation": "RPT"
+  }
+}

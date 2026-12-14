@@ -1,0 +1,28 @@
+{
+  "alias": "boardGame",
+  "name": "Настольная Игра",
+  "engName": "Board Game",
+  "equipmentSubType": null,
+  "cost": null,
+  "costSpecial": "1 см-10 зм",
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 2,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Настольные игры имеют бесчисленное множество видов и вариаций. Осада, стратегическая игра, в которой игроки пытаются окружить друг друга, популярна среди пожилых людей, а более хаотичные игры, такие как Гонка на Вивьернах и Доппель, являются фаворитами таверн.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

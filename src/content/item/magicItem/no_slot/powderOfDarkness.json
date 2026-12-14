@@ -1,0 +1,16 @@
+{
+  "alias": "powderOfDarkness",
+  "name": "Порошок тьмы",
+  "engName": "Powder of darkness",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

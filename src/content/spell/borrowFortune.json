@@ -1,0 +1,68 @@
+{
+  "alias": "borrowFortune",
+  "name": "Заимствованная Удача",
+  "engName": "Borrow Fortune",
+  "castingTime": "1 прерывающее действие",
+  "components": "С",
+  "description": "Когда вы делаете бросок <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a>, вы можете сразу же наложить это заклинание до того, как станет известен успех или неудача, получая более благоприятный результат.\nВ течение следующих двух раундов, следующих за наложением заклинания, вы должны бросать по два кубика каждый раз, когда требуется бросок <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a>, получая менее благоприятный результат.",
+  "shortDescription": "Повторный бросок атаки или проверки, но удача отвернется от вас на следующие два раунда.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное; см. текст",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1306,
+  "alias": "carnivorousCrystal",
+  "name": "Плотоядный Кристалл",
+  "engName": "Carnivorous crystal",
+  "cr": 11,
+  "description": "Грани этого кристаллического образования смещаются и вибрируют, словно в предвкушении.",
+  "exp": 12800,
+  "fullCreatureType": "Нейтральная средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Плотоядный Кристалл",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

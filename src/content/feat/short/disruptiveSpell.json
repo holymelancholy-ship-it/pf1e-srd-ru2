@@ -1,0 +1,20 @@
+{
+  "id": 337,
+  "name": "Разрушительное Заклинание",
+  "alias": "disruptiveSpell",
+  "requirements": "-",
+  "description": "Цель заклинания должна выполнить проверку концентрации, чтобы наложить заклинание в следующем раунде",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

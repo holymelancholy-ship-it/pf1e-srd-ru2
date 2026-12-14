@@ -1,0 +1,20 @@
+{
+  "id": 270,
+  "name": "Железная Утроба",
+  "alias": "ironguts",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13; <a href=\"/race/dwarf\" class=\"link\">дварф</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/orc\" class=\"link\">орк</a>",
+  "description": "+2 к спасброскам против тошноты, дезориентации и проглатываемых ядов",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "alias": "anonymousInteraction",
+  "name": "Анонимное взаимодействие",
+  "engName": "Anonymous Interaction",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы заставляете цели забыть всю информацию о вас, кроме самой общей. Если они видели вас или общались с вами, они все еще помнят ваше присутствие и вашу общую форму (например, гуманоид), а также суть вашего взаимодействия с ними (например, «Она спрашивала о королеве»), но они не помнят конкретно, что вы сказали, детали вашего внешнего вида или любую идентифицирующую информацию о вас. Это заклинание нацелено на любые воспоминания о вас в минуту, предшествующую его произнесению, но в остальном является постоянным.",
+  "shortDescription": "Существа забывают подробности о вас и разговорах с вами.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо/1 УЗ; все в пределах 30 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "постоянное (см. текст)",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

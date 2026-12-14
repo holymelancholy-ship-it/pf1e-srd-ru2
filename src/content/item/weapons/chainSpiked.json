@@ -1,0 +1,37 @@
+{
+  "alias": "chainSpiked",
+  "name": "Шипастая цепь",
+  "engName": "Chain, spiked",
+  "type": "К",
+  "cost": 25,
+  "damageS": "1d6",
+  "damageM": "2d4",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 10,
+  "special": "разоружающее, сбивающее",
+  "description": "Эта цепь длиной около 4 футов усеяна изогнутыми шипами. Если у вас есть черта Фехтование, атакуя шипастой цепью подходящего размера, вы можете использовать модификатор Ловкости вместо модификатора Силы, даже несмотря на то, что цепь не является Одноручным оружием.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

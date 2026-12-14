@@ -1,0 +1,41 @@
+{
+  "id": 1631,
+  "alias": "underworldDragon",
+  "name": "Дракон подземного мира",
+  "engName": "Underworld Dragon",
+  "cr": 3,
+  "description": "У этого змеевидного дракона кожа цвета глубокого вулканического камня, огромные когти и зазубренные каменные рога и чешуя.",
+  "exp": 800,
+  "fullCreatureType": null,
+  "names": "Дракон подземного мира;Футсанглунг",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1633,
+    1632,
+    1634
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 364,
+  "name": "Критическое Увядание",
+  "alias": "blightedCritical",
+  "requirements": "УЗ 5",
+  "description": "С критическим ударом от заклинания или псевдозаклинания вы накладываете на цель низшую порчу",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

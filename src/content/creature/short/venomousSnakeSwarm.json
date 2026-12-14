@@ -1,0 +1,32 @@
+{
+  "id": 881,
+  "alias": "venomousSnakeSwarm",
+  "name": "Клубок ядовитых змей",
+  "engName": "Venomous snake swarm",
+  "cr": 4,
+  "description": "Ядовитые змеи ползают друг по другу, угрожающе шипя и посверкивая клыками, с которых капает яд.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное маленькое животное (стая).",
+  "names": "Клубок ядовитых змей",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

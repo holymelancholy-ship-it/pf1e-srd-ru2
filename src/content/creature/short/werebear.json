@@ -1,0 +1,32 @@
+{
+  "id": 1264,
+  "alias": "werebear",
+  "name": "Медведь-оборотень",
+  "engName": "Werebear",
+  "cr": 4,
+  "description": "Этот гуманоид покрыт лохматым мехом и держит в когтистой руке тяжелый топор.",
+  "exp": 1200,
+  "fullCreatureType": null,
+  "names": "Медведь-оборотень",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

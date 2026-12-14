@@ -1,0 +1,49 @@
+{
+  "alias": "firearmBullet",
+  "name": "Пуля",
+  "engName": "Firearm bullet",
+  "type": null,
+  "cost": 1,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": null,
+  "description": "Боеприпасы большинства полуторного и двуручного огнестрельного оружия. Как правило, пуля представляет собой маленький шарик из свинца или иного металла. Пролетевшая мимо цели пуля разрушается. Тридцать пуль весят полфунта.",
+  "proficientCategory": {
+    "name": "Боеприпас",
+    "alias": "ammunition"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": [
+    "Пистолет-Перечница",
+    "Пистолет",
+    "Мушкет",
+    "Баклер-Пушка",
+    "Пистолет, скрытый",
+    "Пистолет-Кинжал",
+    "Пистолет, двуствольный",
+    "Пистолет-Дракон",
+    "Пистолет-Меч трость",
+    "Мушкет-топор",
+    "Мушкетон",
+    "Двойная Аркебуза",
+    "Мушкет, двуствольный",
+    "Мушкет-боевой молот"
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

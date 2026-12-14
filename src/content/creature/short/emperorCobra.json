@@ -1,0 +1,32 @@
+{
+  "id": 1447,
+  "alias": "emperorCobra",
+  "name": "Императорская кобра",
+  "engName": "Emperor cobra",
+  "cr": 5,
+  "description": "Эта массивная зеленая кобра агрессивно поднимает голову вверх, её яркий чешуйчатый капюшон пылает как безошибочное предупреждение.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Императорская кобра",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 560,
+  "name": "Выпад Тигра",
+  "alias": "tigerPounce",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, <a href=\"/feat/tigerClaws\" class=\"link\">Когти Тигра</a>, <a href=\"/feat/tigerStyle\" class=\"link\">Стиль Тигра</a>, БМА +9 или <a href=\"/class/monk\" class=\"link\">монах</a> 8-го уровня.",
+  "description": "Может применить штраф от <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительного Удара</a> КБ",
+  "parentFeatId": 559,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

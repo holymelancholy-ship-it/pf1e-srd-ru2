@@ -1,0 +1,29 @@
+{
+  "alias": "arcaneArmorMastery",
+  "name": "Мистический доспех+",
+  "engName": null,
+  "description": "Вероятность провала заклинания из-за надетых доспехов уменьшается на 20%",
+  "requirements": "Мистический доспех, Ношение средней брони,УЗ 7",
+  "fullDescription": "Вы хорошо умеете колдовать в доспехах.",
+  "prerequisites": "<a href=\"/feat/arcaneArmorTraining\" class=\"link\">Мистический доспех</a>, <a href=\"/feat/armorProficiencyMedium\" class=\"link\">Ношение средней брони</a>, УЗ 7.",
+  "benefit": "Совершив быстрое действие, вы можете на один раунд снизить вероятность провала мистических заклинаний из-за доспеха на 20%. Этот эффект заменяет эффект от <a href=\"/feat/arcaneArmorTraining\" class=\"link\">Мистического доспеха</a>, а не складывается с ним.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Мистический доспех",
+    "alias": "arcaneArmorTraining"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

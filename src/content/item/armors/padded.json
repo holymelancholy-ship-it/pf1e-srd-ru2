@@ -1,0 +1,24 @@
+{
+  "alias": "padded",
+  "name": "Стеганый доспех",
+  "engName": "Padded",
+  "armorBonus": 1,
+  "maxDexBonus": 8,
+  "armorCheckPenalty": 0,
+  "cost": 5,
+  "arcaneSpellFailureChance": 5,
+  "speed30": 30,
+  "speed20": 20,
+  "weight": 10,
+  "description": "Этот доспех, по сути, просто набивная одежда из нескольких слоев ткани, способная обеспечить лишь самую минимальную защиту. Его обычно носят те, кто не собирается сражаться со смертельным исходом, или те, кто хочет, чтобы на их маневренность как можно меньше повлияли.",
+  "type": {
+    "name": "Легкая броня",
+    "alias": "lightArmor"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

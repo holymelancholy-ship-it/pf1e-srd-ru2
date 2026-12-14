@@ -1,0 +1,20 @@
+{
+  "id": 129,
+  "name": "Стрельба вблизи",
+  "alias": "pointBlankShot",
+  "requirements": null,
+  "description": "+1 к атакам и урону по целям в радиусе 30 футов от вас",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

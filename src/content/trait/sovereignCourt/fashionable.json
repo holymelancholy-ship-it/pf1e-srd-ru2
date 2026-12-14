@@ -1,0 +1,24 @@
+{
+  "alias": "fashionable",
+  "name": "Модный",
+  "engName": "Fashionable",
+  "benefit": "Вы провели ваше отрочество будучи клинком Оппары и научились с помощью стиля улучшать отношения с окружающими. До тех пор, пока вы носите одежду и украшения на 80 золотых, вы получаете бонус (штрих) +1 на проверки <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>, и один из этих навыков становится классовым для вас.",
+  "prerequisites": "",
+  "type": {
+    "name": "Суверенный двор",
+    "alias": "sovereignCourt",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

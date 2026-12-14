@@ -1,0 +1,58 @@
+{
+  "alias": "fireOfJudgment",
+  "name": "Огонь Правосудия",
+  "engName": "Fire of Judgment",
+  "castingTime": "1 быстрое действие",
+  "components": "С, Ж",
+  "description": "После прочтения этого заклинания следующее существо, на которое вы нападаете, используя свою классовую способность сокрушение зла, охвачено пламенем позитивной энергии.\nВ начале своего хода цель получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона и дополнительно <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона каждый раз, когда она атакует существо, отличное от вас.\nЕсли существо является потусторонним со злым подтипом, злым драконом или нежитью, этот урон увеличивается до <a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a>. При успешном испытании это заклинание воздействует на существо только в течение 1 раунда. Этот урон божественен по своей природе и обходит любой СУ, которым обладает существо.",
+  "shortDescription": "Атакованное существо получает урон, когда оно атакует.",
+  "shortDescriptionComponents": "",
+  "range": "специальная; см. текст",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воли ослабляет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

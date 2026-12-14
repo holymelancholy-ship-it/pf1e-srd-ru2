@@ -1,0 +1,32 @@
+{
+  "id": 2722,
+  "alias": "urannag",
+  "name": "Уранаг",
+  "engName": "Urannag",
+  "cr": 8,
+  "description": "То, что на первый взгляд казалось садистской клеткой с шипами, корчится в нечестивом подобии жизни, вытягивая острые шарнирные руки.",
+  "exp": 4800,
+  "fullCreatureType": "ХЗ Огромная конструкция (экстрапланарная).",
+  "names": "Уранаг",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

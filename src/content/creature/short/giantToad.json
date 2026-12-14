@@ -1,0 +1,34 @@
+{
+  "id": 1459,
+  "alias": "giantToad",
+  "name": "Гигантская Жаба",
+  "engName": "Giant toad",
+  "cr": 2,
+  "description": "Кожа коричневой жабы размером с лошадь покрыта толстыми бородавками. Её горло вздувается и дрожит, как будто вот-вот захлебнется.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Гигантская Жаба",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    2340
+  ]
+}

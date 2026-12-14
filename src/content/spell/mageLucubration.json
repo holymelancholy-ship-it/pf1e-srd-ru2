@@ -1,0 +1,57 @@
+{
+  "alias": "mageLucubration",
+  "name": "Память волшебника",
+  "engName": "Mage's Lucubration",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы мгновенно подготавливаете любое заклинание 5 или ниже круга, которым уже пользовались в течение последних часов. Заклинание оказывается у вас в голове, как если бы вы подготовили его обычным образом. Если для этого заклинания нужны реагенты, они понадобятся для его сотворения, как обычно.",
+  "shortDescription": "Позволяет вспомнить заклинание 5 или ниже круга.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

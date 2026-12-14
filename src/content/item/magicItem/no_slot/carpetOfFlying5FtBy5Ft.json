@@ -1,0 +1,16 @@
+{
+  "alias": "carpetOfFlying5FtBy5Ft",
+  "name": "Ковёр-самолет, 5x5 футов",
+  "engName": "Carpet of flying, 5 ft. by 5 ft.",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

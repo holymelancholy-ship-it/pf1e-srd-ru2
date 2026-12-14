@@ -1,0 +1,16 @@
+{
+  "alias": "talismanOfTheSphere",
+  "name": "Талисман сферы",
+  "engName": "Talisman of the sphere",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

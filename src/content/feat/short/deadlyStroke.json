@@ -1,0 +1,20 @@
+{
+  "id": 142,
+  "name": "Смертоносный взмах",
+  "alias": "deadlyStroke",
+  "requirements": "Неожиданный выпад, Неожиданный выпад, БМА +11",
+  "description": "Вы наносите двойной урон и вызываете кровотечение (1 пункт урона Выносливости)",
+  "parentFeatId": 141,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

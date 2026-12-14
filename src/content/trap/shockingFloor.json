@@ -1,0 +1,19 @@
+{
+  "alias": "shockingFloor",
+  "name": "Шоковый пол",
+  "engName": "Shocking floor",
+  "cr": 9,
+  "type": "магическая",
+  "dcPerception": 26,
+  "dcDisableDevice": 26,
+  "trigger": "приближение (<a href=\"/spell/alarm\" class=\"link\">сигнал тревоги</a>)",
+  "duration": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов",
+  "reset": "нет",
+  "effect": "аналогично заклинанию <a href=\"/spell/shockingGrasp\" class=\"link\">шоковое прикосновение</a>, атака касанием в ближнем бою +9 (<a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> урона от электричества); несколько целей (все в помещении 40х40 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

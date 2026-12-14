@@ -1,0 +1,108 @@
+{
+  "alias": "linebreaker",
+  "name": "Разрушение строя",
+  "engName": "Linebreaker",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы получаете бонус +20 футов к своей базовой скорости при совершении <a href=\"/specialAttacks?scroll=charge\" class=\"link\">атаки с разбега</a> и бонус +2 к броскам боевого маневра, совершаемым для <a href=\"/specialAttacks?scroll=bullRush\" class=\"link\">тарана</a> или <a href=\"/specialAttacks?scroll=overrun\" class=\"link\">вторжения</a>.",
+  "shortDescription": "Получите +20 футов к скорости при <a href=\"/specialAttacks?scroll=charge\" class=\"link\">атаке с разбега</a> и бонус +2 к <a href=\"/specialAttacks?scroll=bullRush\" class=\"link\">тарану</a> и <a href=\"/specialAttacks?scroll=overrun\" class=\"link\">вторжению</a>.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": [
+    {
+      "name": "Полуорк",
+      "alias": "halfOrc"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

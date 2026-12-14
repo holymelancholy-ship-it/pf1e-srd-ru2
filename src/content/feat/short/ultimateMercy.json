@@ -1,0 +1,20 @@
+{
+  "id": 402,
+  "name": "Избавление++",
+  "alias": "ultimateMercy",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 19, <a href=\"/feat/greaterMercy\" class=\"link\">Избавление+</a>, классовая черта Возложение Рук, классовая черта Избавление",
+  "description": "Потратьте 10 использований возложения рук, чтобы вернуть мертвое существо к жизни",
+  "parentFeatId": 401,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

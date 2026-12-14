@@ -1,0 +1,32 @@
+{
+  "id": 1039,
+  "alias": "svevenka",
+  "name": "Свевенка",
+  "engName": "Svevenka",
+  "cr": 16,
+  "description": "",
+  "exp": 76800,
+  "fullCreatureType": "Женщина, ледяная нимфа, <a href=\"/class/druid\" class=\"link\">друид</a> 8. Хаотичное нейтральное среднее потустороннее существо (водяной, изменённая фея, холодный, экстрапланарный, элементаль).",
+  "names": "Свевенка",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "underAndOver",
+  "name": "Руки Прочь",
+  "engName": "Under and over",
+  "description": "Неудачный захват против вас заставляет атакующего падать ничком",
+  "requirements": "<a href=\"/feat/agileManeuvers\" class=\"link\">Ловкий Маневр</a>, размер небольшой или меньше",
+  "fullDescription": "Вы можете проскользнуть под врага, пытающегося схватить вас, выбив его из равновесия.",
+  "prerequisites": "<a href=\"/feat/agileManeuvers\" class=\"link\">Ловкий маневр</a>, размер небольшой или меньше.",
+  "benefit": "Если оппонент крупнее вас пытается схватить вас и терпит неудачу, вы можете предпринять атаку в качестве прерывающего действия против этого оппонента с бонусом +2. Это не провоцирует внеочередных атак.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

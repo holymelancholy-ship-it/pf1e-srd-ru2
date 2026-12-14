@@ -1,0 +1,28 @@
+{
+  "alias": "powderedMilk",
+  "name": "Порошковое Молоко",
+  "engName": "Powdered Milk",
+  "equipmentSubType": null,
+  "cost": 0.1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Этот сухой порошок можно смешать с водой для получения обезжиренного молока. Его сушат, медленно добавляя пшенную муку в молоко, нагревая его, доводя до густоты и давая ему высохнуть. Сухое молоко продается в закрытых банках. Один фунт дает примерно 1 галлон молока.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

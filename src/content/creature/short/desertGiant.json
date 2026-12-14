@@ -1,0 +1,37 @@
+{
+  "id": 1722,
+  "alias": "desertGiant",
+  "name": "Пустынный великан",
+  "engName": "Desert giant",
+  "cr": 9,
+  "description": "Свободные одежды скрывают вытравленные песком черты этого долговязого великана. В каждой руке он держит по скимитару длиной почти с человека.",
+  "exp": 6400,
+  "fullCreatureType": "Принципиальный нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=giant\" class=\"link\">великан</a>)",
+  "names": "Пустынный великан",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

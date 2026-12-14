@@ -1,0 +1,68 @@
+{
+  "alias": "companionMindLink",
+  "name": "Ментальная Связь С Верным Зверем",
+  "engName": "Companion Mind Link",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Связь между вами и вашим <a href=\"/bestiary/animalCompanion\" class=\"link\">верным зверем</a> становится сильнее. Пока вы находитесь в пределах прямой видимости вашего зверя, вы можете телепатически общаться с ним, как если бы вы двое говорили на одном языке. Кроме того, если вы находитесь в пределах прямой видимости <a href=\"/bestiary/animalCompanion\" class=\"link\">верного зверя</a>, вы можете отдать зверю команду быстрым действием, а не сопутствующим действием, и вам не нужно добиваться успеха при проверках <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировки</a>, чтобы справиться с вашим <a href=\"/bestiary/animalCompanion\" class=\"link\">верным зверем</a>. Такие проверки автоматически завершаются успешно.",
+  "shortDescription": "Вы можете поговорить со своим <a href=\"/bestiary/animalCompanion\" class=\"link\">верным зверем</a> и отдать животному команду быстрым действием.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "ваш <a href=\"/bestiary/animalCompanion\" class=\"link\">верный зверь</a>",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "обольщения,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

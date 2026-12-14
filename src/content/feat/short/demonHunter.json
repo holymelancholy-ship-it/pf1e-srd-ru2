@@ -1,0 +1,20 @@
+{
+  "id": 480,
+  "name": "Охотник на демонов",
+  "alias": "demonHunter",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (планы) 6.",
+  "description": "Получите <a href=\"/skill/knowledge\" class=\"link\">Знания</a> и боевые бонусы против демонов",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

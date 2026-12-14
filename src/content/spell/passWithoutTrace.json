@@ -1,0 +1,72 @@
+{
+  "alias": "passWithoutTrace",
+  "name": "Бесследный шаг",
+  "engName": "Pass without Trace",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Под воздействием этого заклинания существа не оставляют следов - ни отпечатков, ни запаха. Их невозможно выследить без помощи магии.",
+  "shortDescription": "Позволяет одному существу/УЗ ходить, не оставляя следов.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно существо/1 УЗ",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/1 УЗ (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

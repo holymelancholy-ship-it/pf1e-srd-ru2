@@ -1,0 +1,19 @@
+{
+  "alias": "desctuction",
+  "name": "Уничтожение",
+  "engName": "Desctuction",
+  "cr": 20,
+  "type": "магическая",
+  "dcPerception": 34,
+  "dcDisableDevice": 34,
+  "trigger": "приближение (<a href=\"/spell/alarm\" class=\"link\">сигнал тревоги</a>)",
+  "duration": "",
+  "reset": "нет",
+  "effect": "аналогично заклинанию повышенное <a href=\"/spell/destruction\" class=\"link\">уничтожение</a>, 190 урона, испытание Стойкости (СЛ 23) снижает урон до <a href=\"/dice?notation=10d6&roll\" class=\"link\">10d6</a>.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

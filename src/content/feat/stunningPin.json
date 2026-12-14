@@ -1,0 +1,32 @@
+{
+  "alias": "stunningPin",
+  "name": "Шокирующее обездвиживание",
+  "engName": "Stunning Pin",
+  "description": "Используйте <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a> против прижатых противников",
+  "requirements": "<a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>.",
+  "fullDescription": "Вы можете временно вывести из строя прижатого врага.",
+  "prerequisites": "<a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>.",
+  "benefit": "Всякий раз, когда вы обездвиживаете противника, вы можете потратить быстрое действие, чтобы сделать попытку <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> против этого противника.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

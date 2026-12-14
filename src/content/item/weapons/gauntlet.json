@@ -1,0 +1,34 @@
+{
+  "alias": "gauntlet",
+  "name": "Латная рукавица",
+  "engName": "Gauntlet",
+  "type": "Д",
+  "cost": 2,
+  "damageS": "1d2",
+  "damageM": "1d3",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": null,
+  "description": "Эта металлическая рукавица позволяет вам безоружными атаками наносить смертельный урон вместо несмертельного. В остальном же удар рукой в латной рукавице по-прежнему считается безоружным. Указаны цена и вес одной рукавицы. Все виды средних и тяжелых доспехов (кроме нагрудников) идут в комплекте с латными рукавицами. Латные рукавицы нельзя сбить с рук маневром разоружения.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

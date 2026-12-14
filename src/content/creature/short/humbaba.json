@@ -1,0 +1,37 @@
+{
+  "id": 2354,
+  "alias": "humbaba",
+  "name": "Хумбаба",
+  "engName": "Humbaba",
+  "cr": 19,
+  "description": "Этот высокий рогатый великан с львиной мордой имеет длинные заплетённые в косы волосы и облачён в разномастные пластинчатые доспехи.",
+  "exp": 204800,
+  "fullCreatureType": "Хаотичное нейтральное <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>",
+  "names": "Хумбаба",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

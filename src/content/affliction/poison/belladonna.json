@@ -1,0 +1,31 @@
+{
+  "alias": "belladonna",
+  "name": "Белладонна",
+  "engName": "Belladonna",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 14",
+  "onset": "10 минут",
+  "frequency": "1/минута до 6 минут",
+  "effect": "1d2 урона <a href=\"/ability/strength\" class=\"link\">Силе</a>, цель может пройти одно испытание, чтобы избавиться от болезни <a href=\"/bestiary/appendix/acquiredTemplates\" class=\"link\">ликантропии</a>, которой заразилась в течение последнего часа.",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": 100,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "quickWildShape",
+  "name": "Быстрый Природный Облик",
+  "engName": "Quick Wild Shape",
+  "description": "Природный облик быстрее в менее мощную форму",
+  "requirements": "Классовая черта Природный Облик, УЗ 8",
+  "fullDescription": "Вы жертвуете силой за быстрое изменение формы.",
+  "prerequisites": "Классовая черта Природный Облик, УЗ 8.",
+  "benefit": "Вы можете использовать Природный Облик как сопутствующее действие или быстрое действие. Тем не менее, вы ограничены формами, доступными <a href=\"/class/druid\" class=\"link\">друиду</a> на два уровня ниже при смене формы как сопутствующее действие или на четыре уровня ниже как быстрое действие.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

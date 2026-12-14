@@ -1,0 +1,32 @@
+{
+  "id": 404,
+  "alias": "ankylosaurus",
+  "name": "Анкилозавр",
+  "engName": "Ankylosaurus",
+  "cr": 6,
+  "description": "Выгнутая спина этого четырёхногого динозавра покрыта мощной, тяжёлой бронёй, а его мускулистый хвост имеет костяное утолщение на конце, напоминающее палицу.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное огромное животное.",
+  "names": "Анкилозавр",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

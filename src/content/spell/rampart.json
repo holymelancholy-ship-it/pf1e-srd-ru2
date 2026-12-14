@@ -1,0 +1,89 @@
+{
+  "alias": "rampart",
+  "name": "Защитный Вал",
+  "engName": "Rampart",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (горсть земли)",
+  "description": "Вы создаете массивный вал из плотно утрамбованой земли и камня толщиной 5 футов. Вал не может быть сотворен так, чтобы он занимал то же пространство, что и другое существо или объект. Каждый 5-футовый участок вала имеет твердость 0 и 180 единиц здоровья. Участок вала, количество очков жизни которого падает до 0, разрушен. Если существо пытается прорваться через вал с помощью одной атаки, СЛ для проверки <a href=\"/ability/strength\" class=\"link\">Силы</a> - 60. Существо может перелезть через вал с помощью проверки <a href=\"/skill/climb\" class=\"link\">Лазания</a> СЛ 20.",
+  "shortDescription": "Создает земляной барьер толщиной 5 футов.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "",
+  "area": "",
+  "effect": "линия 10-футовой земляной стены, длиной до 10 футов/2 УЗ или круг радиусом до 3 футов + 1 фут/1 УЗ",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "созидание,земля",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 7
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "earth",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "wuXingEarth",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

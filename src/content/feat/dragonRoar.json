@@ -1,0 +1,35 @@
+{
+  "alias": "dragonRoar",
+  "name": "Рев Дракона",
+  "engName": "Dragon Roar",
+  "description": "Получите +1 к использованию <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> в день, и вы сможете издать сокрушительный рев",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/dragonStyle\" class=\"link\">Стиль Дракона</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 8 рангов.",
+  "fullDescription": "Дух дракона накапливается внутри вас и разряжается мощным ревом.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/dragonStyle\" class=\"link\">Стиль Дракона</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 8 рангов.",
+  "benefit": "Вы получаете одну дополнительную попытку использования <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> в день. При использовании Стиля Дракона в качестве основного действия вы можете расходовать две попытки <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> чтобы выпустить сокрушительный рев в 15-футовом конусе. Существа, попавшие в конус, получают урон от невооруженного удара и становятся потрясенными в течение <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов. Успешное испытание Воли (СЛ 10 + 1/2 уровня вашего персонажа + ваш модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>) уменьшает урон вдвое и предотвращает потрясение цели.",
+  "normal": "",
+  "special": "Если у вас есть черта <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, вы можете ежедневно расходовать его, чтобы нанести урон <a href=\"/feat/elementalFist\" class=\"link\">Стихийного Кулака</a> тем, кто попал в конус. Этот урон не уменьшается вдвое даже при успешном испытании.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стиль Дракона",
+    "alias": "dragonStyle"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

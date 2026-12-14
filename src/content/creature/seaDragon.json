@@ -1,0 +1,152 @@
+{
+  "id": 1619,
+  "isUnique": null,
+  "alias": "seaDragon",
+  "name": "Морской дракон",
+  "engName": "Sea dragon",
+  "description": "Длинное волнообразное тело этого змеевидного дракона перекатывается и изгибается, отливая чешуёй цвета океанских волн.",
+  "names": "Морской дракон;Цзяолунг",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель</p>\n<p class=\"indent\">Хаотичный добрый <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=water\" class=\"link\">водяной</a>).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 6; <b>Размер:</b> небольшой; <b>КЗ</b> <a href=\"/dice?notation=5d12&roll\" class=\"link\">5d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 40 футов, плавание 60 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +5;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> конус, <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона огнем.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 13, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 14, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 14, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 15, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 14.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Вода.</p>\n<p class=\"indent\"><b>Климат:</b> Умеренный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любая вода.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Дыхание потоком (Torrent Breath) (Св):</b> по достижении очень молодого возраста морской дракон может вместо конуса перегретого пара выдохнуть струю воды под давлением на расстояние, вдвое превышающее дистанцию конуса губительного дыхания. Эта линия наносит дробящий урон.</p>\n<p class=\"indent\"><b>Морской путь (Sea Strider) (Св):</b> по достижении пожилого возраста морской дракон может в качестве основного действия три раза в день перемещаться из одного водоёма в другой, как если бы он использовал заклинание <a href=\"/spell/teleport\" class=\"link\">телепортации</a> (только на себя).</p>\n<p class=\"indent\"><b>Приливная волна (Tidal Wave) (Св):</b> по достижении возраста великого змея морской дракон может раз в день в качестве основного действия обрушить на врагов массу воды. Эта способность охватывает побережье длиной 120 футов и действует на всех существ, находящихся в пределах 40 футов от кромки воды, - действие этой способности аналогично лавине, как если бы все существа были в её центральной зоне. Успешно пройденное испытание Реакции уменьшает получаемый урон вдвое (СЛ такая же, как у губительного дыхания этого дракона). Существа, провалившие испытание, получают полный урон, и в следующем после обрушения волны раунде их уносит на 60 футов от берега и погружает на 20 футов под воду.</p>\n<p class=\"indent\"><b>Свободный пловец (Unfettered Swimmer) (Св):</b> юный морской дракон получает 10 футовый бонус к скорости плавания. Скорость плавания морского дракона продолжает увеличиваться на дополнительные 10 футов каждые две возрастные категории. Кроме того, во время плавания морской дракон считается находящимся под действием заклинания <a href=\"/spell/freedomOfMovement\" class=\"link\">свобода движений</a>.</p>\n<p class=\"indent\"><b>Смена формы (Change Shape) (Св):</b> по достижении молодого возраста морской дракон три раза в день может принимать форму любого гуманоида аналогично <a href=\"/spell/polymorph\" class=\"link\">полиморфу</a>.</p>\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Возрастная категория</td>\n                <td>Особые способности</td>\n                <td>УЗ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Змеёныш</td>\n                <td><a href=\"/bestiary/appendix/universalMonsterRules?scroll=waterBreathing\" class=\"link\">Дыхание под водой</a>, невосприимчивость к электричеству</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Очень молодой</td>\n                <td>Дыхание потоком</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Молодой</td>\n                <td>Смена формы, <a href=\"/spell/createWater\" class=\"link\">создание воды</a></td>\n                <td>1</td>\n            </tr>\n            <tr>\n                <td>Юный</td>\n                <td>Пугающее присутствие, <a href=\"/spell/hydraulicPush\" class=\"link\">гидравлический толчок</a>, свободный пловец</td>\n                <td>3</td>\n            </tr>\n            <tr>\n                <td>Подросток</td>\n                <td>СУ 5/магия, устойчивость к магии</td>\n                <td>5</td>\n            </tr>\n            <tr>\n                <td>Взрослый</td>\n                <td><a href=\"/spell/callLightning\" class=\"link\">Вызов молний</a></td>\n                <td>7</td>\n            </tr>\n            <tr>\n                <td>Зрелый</td>\n                <td>СУ 10/магия</td>\n                <td>9</td>\n            </tr>\n            <tr>\n                <td>Пожилой</td>\n                <td><a href=\"/spell/controlWater\" class=\"link\">Власть над водой</a>, морской путь</td>\n                <td>11</td>\n            </tr>\n            <tr>\n                <td>Старый</td>\n                <td>СУ 15/магия</td>\n                <td>13</td>\n            </tr>\n            <tr>\n                <td>Древний</td>\n                <td><a href=\"/spell/waterWalk\" class=\"link\">Хождение по воде</a></td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Змей</td>\n                <td>СУ 20/магия</td>\n                <td>17</td>\n            </tr>\n            <tr>\n                <td>Великий змей</td>\n                <td>Приливная волна, <a href=\"/spell/vortex\" class=\"link\">водоворот</a></td>\n                <td>19</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "cr": 4,
+  "exp": 1200,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Имперский дракон",
+    "alias": "imperialDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой морской дракон",
+      "alias": "youngSeaDragon"
+    },
+    {
+      "name": "Взрослый морской дракон",
+      "alias": "adultSeaDragon"
+    },
+    {
+      "name": "Древний морской дракон",
+      "alias": "ancientSeaDragon"
+    }
+  ]
+}

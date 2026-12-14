@@ -1,0 +1,41 @@
+{
+  "id": 444,
+  "alias": "greenDragonAdult",
+  "name": "Взрослый зелёный дракон",
+  "engName": "Adult green dragon",
+  "cr": 12,
+  "description": "Этот свирепый дракон покрыт чешуёй изумрудного цвета, а на носу у него растёт одинокий острый рог.",
+  "exp": 19200,
+  "fullCreatureType": "Принципиальный злой огромный дракон (воздушный).",
+  "names": "Взрослый зелёный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

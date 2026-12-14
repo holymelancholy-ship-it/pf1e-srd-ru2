@@ -1,0 +1,37 @@
+{
+  "alias": "bayonet",
+  "name": "Штык",
+  "engName": "Bayonet",
+  "type": "К",
+  "cost": 5,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "",
+  "description": "Штыки - это оружие ближнего боя, предназначенное для вставки в пазы или дуло арбалетов и огнестрельного оружия. Они позволяют вам совершать атаки в ближнем бою с помощью этого оружия, но сделать их временно бесполезными, как оружие дальнего боя. Прикрепление или удаление штыка - это сопутствующее действие.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

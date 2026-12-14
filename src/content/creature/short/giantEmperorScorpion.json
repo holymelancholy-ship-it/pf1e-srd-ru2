@@ -1,0 +1,32 @@
+{
+  "id": 1473,
+  "alias": "giantEmperorScorpion",
+  "name": "Императорский скорпион",
+  "engName": "Giant emperor scorpion",
+  "cr": 11,
+  "description": "Этот массивный скорпион вырывается из песка, его гигантские клешни щёлкают, а хвостовое жало угрожающе раскачивается.",
+  "exp": 12800,
+  "fullCreatureType": "Нейтральный гигантский вредитель.",
+  "names": "Императорский скорпион",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

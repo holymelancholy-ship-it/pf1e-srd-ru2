@@ -1,0 +1,16 @@
+{
+  "alias": "cauldronOfSeeingWithSeeInvisibility",
+  "name": "Котел Всевидения (увидеть невидимое)",
+  "engName": "Cauldron of seeing With See Invisibility",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "alias": "wolfsbane",
+  "name": "Аконит",
+  "engName": "Wolfsbane",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 16",
+  "onset": "10 минут",
+  "frequency": "1/минута до 6 минут",
+  "effect": "1d3 урона <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": 500,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

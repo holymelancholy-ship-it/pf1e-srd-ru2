@@ -1,0 +1,37 @@
+{
+  "alias": "urgroshDwarven",
+  "name": "Дварфийский ургрош",
+  "engName": "Urgrosh, dwarven",
+  "type": "К/Р",
+  "cost": 50,
+  "damageS": "1d6/1d4",
+  "damageM": "1d8/1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 12,
+  "special": "упираемое, двустороннее",
+  "description": "Длинное древко этого двустороннего оружия увенчано топором с одного конца и копейным наконечником - с другого. Топор - режущее оружие, которое наносит 1d8 урона. Копье - колющее оружие, которое наносит 1d6 урона. В качестве основного можно использовать любой из концов этого оружия. Другой конец при этом становится неведущим. Если вы используете это оружие как упираемое, то урон наносит «копейный» конец ургроша. Для дварфов ургроши считаются особым оружием.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

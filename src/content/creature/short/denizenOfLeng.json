@@ -1,0 +1,39 @@
+{
+  "id": 871,
+  "alias": "denizenOfLeng",
+  "name": "Обитатель Ленга",
+  "engName": "Denizen of Leng",
+  "cr": 8,
+  "description": "Чем дольше смотришь на этого странного гуманоида, укутанного в рваные кожаные одеяния, тем более чуждо и страшно он выглядит.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичное злое среднее потустороннее существо (злой, хаотичный, экстрапланарный).",
+  "names": "Обитатель Ленга",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    957
+  ]
+}

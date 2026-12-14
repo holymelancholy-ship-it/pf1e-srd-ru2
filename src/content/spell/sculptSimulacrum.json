@@ -1,0 +1,73 @@
+{
+  "alias": "sculptSimulacrum",
+  "name": "Слепить Симулякр",
+  "engName": "Sculpt Simulacrum",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы создаете косметические изменения в симулякре, похожие на <a href=\"/spell/disguiseSelf\" class=\"link\">изменение облика</a>, за исключением того, что изменения являются физическими, а не иллюзорными. Это не меняет никаких способностей симулякра.",
+  "shortDescription": "Измените внешний вид симулякра.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "симулякр (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкость отменяет",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

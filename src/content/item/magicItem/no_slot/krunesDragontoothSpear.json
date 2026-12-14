@@ -1,0 +1,16 @@
+{
+  "alias": "krunesDragontoothSpear",
+  "name": "Копьё из драконьего зуба Круна",
+  "engName": "Krune’s dragon-tooth spear",
+  "slot": null,
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "pathfinderSocietyScenario4_26",
+    "name": "Pathfinder Society Scenario #4-26: The Waking Rune",
+    "order": 1000,
+    "abbreviation": "PSS4_26"
+  }
+}

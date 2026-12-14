@@ -1,0 +1,20 @@
+{
+  "id": 321,
+  "name": "Мощный Призыв",
+  "alias": "summonerCall",
+  "requirements": "Классовая способность Эйдолон",
+  "description": "Ваш эйдолон получает бонус при вызове",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

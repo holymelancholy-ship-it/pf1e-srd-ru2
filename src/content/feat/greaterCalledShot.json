@@ -1,0 +1,35 @@
+{
+  "alias": "greaterCalledShot",
+  "name": "Прицельный Удар++",
+  "engName": "Greater Called Shot",
+  "description": "Вы можете сделать несколько ударов, когда другие могут только один",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedCalledShot\" class=\"link\">Прицельный Удар+</a>, БМА +6",
+  "fullDescription": "Вы можете сделать несколько ударов, когда другие могут только один.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedCalledShot\" class=\"link\">Прицельный Удар+</a>, БМА +6",
+  "benefit": "Всякий раз, когда вы совершаете атаку, вы можете заменить эту атаку <a href=\"/variantRules/calledShots\" class=\"link\">прицельным ударом</a>. Вы можете сделать несколько <a href=\"/variantRules/calledShots\" class=\"link\">прицельных ударов</a> за один раунд. Каждый дополнительный <a href=\"/variantRules/calledShots\" class=\"link\">прицельный удар</a> после первого, сделанного в том же раунде, имеет штраф -5. Кроме того, <a href=\"/variantRules/calledShots\" class=\"link\">прицельный удар</a>, который наносит урон, равный половине здоровья существа (минимум 40), является массированным уроном.",
+  "normal": "В качестве действия полного хода вы можете совершить только один <a href=\"/variantRules/calledShots\" class=\"link\">прицельный удар</a> за раунд. <a href=\"/variantRules/calledShots\" class=\"link\">Прицельный удар</a>, наносящий 50 единиц урона, является массированным уроном.",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Прицельный Удар+",
+    "alias": "improvedCalledShot"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

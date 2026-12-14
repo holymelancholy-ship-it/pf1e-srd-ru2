@@ -1,0 +1,35 @@
+{
+  "id": 676,
+  "alias": "purpleWorm",
+  "name": "Пурпурный червь",
+  "engName": "Purple worm",
+  "cr": 12,
+  "description": "Этот огромный червь покрыт бронёй из тёмно-пурпурных хитиновых пластин. В его огромный зубастый зев с лёгкостью поместится бык.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральный гигантский волшебный зверь.",
+  "names": "Пурпурный червь",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1759,
+    677
+  ]
+}

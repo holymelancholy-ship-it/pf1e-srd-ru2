@@ -1,0 +1,16 @@
+{
+  "alias": "dustOfSneezingAndChoking",
+  "name": "Удушливая пыль",
+  "engName": "Dust of sneezing and choking",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

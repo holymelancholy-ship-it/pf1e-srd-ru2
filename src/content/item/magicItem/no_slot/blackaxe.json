@@ -1,0 +1,16 @@
+{
+  "alias": "blackaxe",
+  "name": "Чёрный Топор",
+  "engName": "Blackaxe",
+  "slot": null,
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

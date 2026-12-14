@@ -1,0 +1,39 @@
+{
+  "id": 512,
+  "alias": "yeti",
+  "name": "Йети",
+  "engName": "Yeti",
+  "cr": 4,
+  "description": "Это прямоходящее существо покрыто густым белым мехом, а рост его в полтора раза превышает человеческий.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное крупное гуманоидное чудовище (холодный).",
+  "names": "Йети",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    837
+  ]
+}

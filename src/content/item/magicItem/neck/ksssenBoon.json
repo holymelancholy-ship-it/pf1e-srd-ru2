@@ -1,0 +1,19 @@
+{
+  "alias": "ksssenBoon",
+  "name": "Дар Кассена",
+  "engName": "Kassen's Boon",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "cryptOfTheEverflame",
+    "name": "Crypt of the Everflame",
+    "order": 30,
+    "abbreviation": "CE"
+  }
+}

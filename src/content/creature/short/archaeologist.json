@@ -1,0 +1,32 @@
+{
+  "id": 855,
+  "alias": "archaeologist",
+  "name": "Археолог",
+  "engName": "Archaeologist",
+  "cr": 6,
+  "description": "Этот исследователь древних текстов и руин столь же искусен в различных областях знаний, сколь и в обращении с клинком, арбалетом и кнутом.",
+  "exp": 2400,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/rogue\" class=\"link\">плут</a> 7. Нейтральный средний гуманоид.",
+  "names": "Археолог",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

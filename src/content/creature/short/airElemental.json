@@ -1,0 +1,39 @@
+{
+  "id": 905,
+  "alias": "airElemental",
+  "name": "Элементаль воздуха",
+  "engName": "Air elemental",
+  "cr": null,
+  "description": "В теле этого облакоподобного существа видны провалы, напоминающие глаза и рот, а порывы ревущего ветра придают этому созданию зловещие очертания.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Элементаль воздуха",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    770,
+    771,
+    772,
+    773,
+    774,
+    775
+  ]
+}

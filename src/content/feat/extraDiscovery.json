@@ -1,0 +1,32 @@
+{
+  "alias": "extraDiscovery",
+  "name": "Дополнительные Открытия",
+  "engName": "Extra discovery",
+  "description": "Получите одно дополнительное открытие",
+  "requirements": "Классовая способность Открытие",
+  "fullDescription": "Вы сделали новое алхимическое открытие.",
+  "prerequisites": "Классовая способность Открытие.",
+  "benefit": "Вы получаете еще одно открытие. Вы должны выполнить все предпосылки для этого открытия.",
+  "normal": "",
+  "special": "Вы можете получить <a href=\"/feat/extraDiscovery\" class=\"link\">Дополнительное Открытие</a> несколько раз.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

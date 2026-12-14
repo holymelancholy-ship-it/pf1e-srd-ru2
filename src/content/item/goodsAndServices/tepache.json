@@ -1,0 +1,28 @@
+{
+  "alias": "tepache",
+  "name": "Тепаче (чашка)",
+  "engName": "Tepache",
+  "equipmentSubType": null,
+  "cost": 0.05,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 0.5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Этот слабоалкогольный напиток сделан из пива, ананаса (или других тропических фруктов), сахара и корицы, затем ферментируется несколько дней и подается холодным с порошком чили. Он сладкий и приятный, но распространен только в более теплом климате.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "ringOfDelayedDoom",
+  "name": "Кольцо Задержаной Судьбы",
+  "engName": "Ring Of Delayed doom",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

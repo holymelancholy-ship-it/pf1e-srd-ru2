@@ -1,0 +1,29 @@
+{
+  "id": 1543,
+  "alias": "tane",
+  "name": "Тане",
+  "engName": "Tane",
+  "cr": null,
+  "description": "Это категория могущественных существ, чьи формы и типы охватывают всю гамму возможностей - группа, известная под общим названием «Тане».",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Тане",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": null,
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1544,
+    1545,
+    1546,
+    1640,
+    1773
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "alias": "shadow",
+  "name": "Теневой",
+  "engName": "Shadow",
+  "aura": "Слабая иллюзия",
+  "cl": 5,
+  "bonusPrice": null,
+  "moneyPrice": 3750,
+  "description": "Доспех помогает владельцу прятаться, приглушая звуки вокруг него, размывая очертания и давая бонус +5 (мастерство) к проверкам <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>. Штраф за доспехи при этом работает обычным образом.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/invisibility\" class=\"link\">невидимость</a>, <a href=\"/spell/silence\" class=\"link\">тишина</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

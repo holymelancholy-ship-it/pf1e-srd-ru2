@@ -1,0 +1,31 @@
+{
+  "alias": "mindfire",
+  "name": "Воспаление мозга",
+  "engName": "Mindfire",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 12",
+  "onset": "1 день",
+  "frequency": "1/день",
+  "effect": "1d4 урона Интеллекту",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Дыхание",
+      "alias": "inhaled"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

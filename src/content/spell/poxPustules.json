@@ -1,0 +1,62 @@
+{
+  "alias": "poxPustules",
+  "name": "Сыпь оспы",
+  "engName": "Pox Pustules",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (листья ядовитого растения)",
+  "description": "Вы заражаете существо болезненной, зудящей сыпью. Цель заболевает и получает штраф -4 к Ловкости (этот штраф не может снизить Ловкость ниже 0). Цель может потратить действие перемещения, яростно царапая сыпь, чтобы снять болезненное состояние (но не штраф к Ловкости) до начала своего следующего хода.",
+  "shortDescription": "Субъект болен и получает -4 к Ловкости.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./уровень",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

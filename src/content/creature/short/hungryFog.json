@@ -1,0 +1,34 @@
+{
+  "id": 1278,
+  "alias": "hungryFog",
+  "name": "Голодный Туман",
+  "engName": "Hungry Fog",
+  "cr": 6,
+  "description": "В этом приторном зеленом тумане, который время от времени пульсирует и кажется прожорливым, образуются ужасные формы.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральная огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a>.",
+  "names": "Голодный Туман",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1279
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "halflightCharm",
+  "name": "Оберег сумрака",
+  "engName": "Halflight Charm",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "shatteredStarTheAsylumStone",
+    "name": "Shattered Star - The Asylum Stone",
+    "order": 1000,
+    "abbreviation": "SSAS"
+  }
+}

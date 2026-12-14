@@ -1,0 +1,32 @@
+{
+  "id": 852,
+  "alias": "scanderig",
+  "name": "Скандериг",
+  "engName": "Scanderig",
+  "cr": 10,
+  "description": "Огромная огненная пасть открывается в чреве этой громоздкой железнокожей бестии, чьи короткие руки заканчиваются бритвенно острыми когтями.",
+  "exp": 9600,
+  "fullCreatureType": "Принципиальное злое крупное потустороннее существо (земляной, экстрапланарный).",
+  "names": "Скандериг",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

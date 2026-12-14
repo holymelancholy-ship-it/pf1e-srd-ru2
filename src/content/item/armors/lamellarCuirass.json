@@ -1,0 +1,24 @@
+{
+  "alias": "lamellarCuirass",
+  "name": "Ламеллярная Кираса",
+  "engName": "Lamellar cuirass",
+  "armorBonus": 2,
+  "maxDexBonus": 4,
+  "armorCheckPenalty": 0,
+  "cost": 15,
+  "arcaneSpellFailureChance": 5,
+  "speed30": 30,
+  "speed20": 20,
+  "weight": 8,
+  "description": "Этот доспех состоит из легкого нагрудника и наплечников из пластин из лакированной кожи, связанных между собой и надетых на шелковую рубашку.",
+  "type": {
+    "name": "Легкая броня",
+    "alias": "lightArmor"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

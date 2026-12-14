@@ -1,0 +1,32 @@
+{
+  "id": 849,
+  "alias": "hungerer",
+  "name": "Голодомонстр",
+  "engName": "Hungerer",
+  "cr": 15,
+  "description": "Это куча содрогающейся плоти, покрытой нарывами. Пасть твари полна жутких зубов.",
+  "exp": 51200,
+  "fullCreatureType": "Хаотичное злое огромное гуманоидное чудовище.",
+  "names": "Голодомонстр",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

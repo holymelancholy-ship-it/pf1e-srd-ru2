@@ -1,0 +1,32 @@
+{
+  "id": 1566,
+  "alias": "dreamSpider",
+  "name": "Паук грёз",
+  "engName": "Dream Spider",
+  "cr": 0.5,
+  "description": "У этого мерцающего паука размером с человеческого ребенка сине-фиолетовый полосатый живот.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральный небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>.",
+  "names": "Паук грёз",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

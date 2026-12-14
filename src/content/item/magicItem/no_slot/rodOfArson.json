@@ -1,0 +1,16 @@
+{
+  "alias": "rodOfArson",
+  "name": "Скипетр Пожога",
+  "engName": "Rod of Arson",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

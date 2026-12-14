@@ -1,0 +1,20 @@
+{
+  "id": 536,
+  "name": "Свирепость Дракона",
+  "alias": "dragonFerocity",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/dragonStyle\" class=\"link\">Стиль Дракона</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 5 рангов.",
+  "description": "Увеличьте бонус <a href=\"/ability/strength\" class=\"link\">Силы</a> при атаках без оружия и вы можете потрясти противников",
+  "parentFeatId": 534,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

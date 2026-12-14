@@ -1,0 +1,34 @@
+{
+  "id": 2687,
+  "alias": "yaenit",
+  "name": "Яенит",
+  "engName": "Yaenit",
+  "cr": 6,
+  "description": "Кусочки меха украшают болезненное тело этого долговязого, но мускулистого гуманоида с головой гиены.",
+  "exp": 2400,
+  "fullCreatureType": "Хаотичное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (хаотичный, демон, злой, экстрапланарный).",
+  "names": "Яенит",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

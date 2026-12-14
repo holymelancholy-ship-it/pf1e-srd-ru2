@@ -1,0 +1,19 @@
+{
+  "alias": "hailOfArrows",
+  "name": "Град стрел",
+  "engName": "Hail of arrows",
+  "cr": 9,
+  "type": "механическая",
+  "dcPerception": 25,
+  "dcDisableDevice": 25,
+  "trigger": "видимость (<a href=\"/spell/arcaneEye\" class=\"link\">мистический глаз</a>)",
+  "duration": "",
+  "reset": "ремонт",
+  "effect": "дистанционная атака +20 (<a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a>); несколько целей (все на линии длиной 20 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

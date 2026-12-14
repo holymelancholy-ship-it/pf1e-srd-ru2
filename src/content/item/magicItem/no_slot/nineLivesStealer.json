@@ -1,0 +1,16 @@
+{
+  "alias": "nineLivesStealer",
+  "name": "Вор девяти жизней",
+  "engName": "Nine lives stealer",
+  "slot": null,
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

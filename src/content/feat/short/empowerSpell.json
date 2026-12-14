@@ -1,0 +1,20 @@
+{
+  "id": 174,
+  "name": "Мощное заклинание",
+  "alias": "empowerSpell",
+  "requirements": null,
+  "description": "Переменные в заклинании увеличиваются на 50%",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

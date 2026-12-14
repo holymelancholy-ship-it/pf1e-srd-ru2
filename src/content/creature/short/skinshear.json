@@ -1,0 +1,32 @@
+{
+  "id": 1689,
+  "alias": "skinshear",
+  "name": "Шкурорез",
+  "engName": "Skinshear",
+  "cr": null,
+  "description": null,
+  "exp": null,
+  "fullCreatureType": "<a href=\"/bestiary/animalCompanion?menu=animalCompanion&menu2=А&scroll=shark\" class=\"link\">Верный зверь акула</a>. Нейтральное небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Шкурорез",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

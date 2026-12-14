@@ -1,0 +1,35 @@
+{
+  "alias": "snappingTurtleClutch",
+  "name": "Захват Черепахи",
+  "engName": "Snapping Turtle Clutch",
+  "description": "Ваш бонус щита применяется к вашему ЗБМ и КБ касания",
+  "requirements": "<a href=\"/feat/snappingTurtleStyle\" class=\"link\">Стиль Черепахи</a>, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +3 или <a href=\"/class/monk\" class=\"link\">монах</a> 3-го уровня.",
+  "fullDescription": "Ваш безоружный стиль позволяет вам превратить атаку противника в собственный боевой маневр.",
+  "prerequisites": "<a href=\"/feat/snappingTurtleStyle\" class=\"link\">Стиль Черепахи</a>, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +3 или <a href=\"/class/monk\" class=\"link\">монах</a> 3-го уровня.",
+  "benefit": "Пока вы используете черту <a href=\"/feat/snappingTurtleStyle\" class=\"link\">Стиль Черепахи</a>, бонус щита, который дается к вашему КБ, применяется к вашему ЗБМ и КБ касания. Всякий раз, когда противник промахивается по вам с помощью рукопашной атаки, когда вы используете черту <a href=\"/feat/snappingTurtleStyle\" class=\"link\">Стиль Черепахи</a>, вы можете использовать прерывающее действие, чтобы предпринять боевой маневр захват против этого противника, но со штрафом -2.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стиль Черепахи",
+    "alias": "snappingTurtleStyle"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

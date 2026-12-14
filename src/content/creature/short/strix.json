@@ -1,0 +1,32 @@
+{
+  "id": 1129,
+  "alias": "strix",
+  "name": "Стрикс",
+  "engName": "Strix",
+  "cr": 0.333,
+  "description": "Этот гибкий мускулистый гуманоид с черной как уголь кожей укрывается оперёнными крыльями, словно плащом.",
+  "exp": 135,
+  "fullCreatureType": "Стрикс, <a href=\"/npc/warrior\" class=\"link\">боец</a> 1. Нейтральный средний гуманоид (стрикс)",
+  "names": null,
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "childs": null
+}

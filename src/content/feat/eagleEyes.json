@@ -1,0 +1,32 @@
+{
+  "alias": "eagleEyes",
+  "name": "Глаз Как У Орла",
+  "engName": "Eagle eyes",
+  "description": "Игнорировать до -5 из-за расстояния при визуальных проверках восприятия <a href=\"/skill/perception\" class=\"link\">Внимания</a>",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, расовый штрих Острые чувства",
+  "fullDescription": "Ваше зрение особенно острое.",
+  "prerequisites": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, расовый штрих Острые чувства.",
+  "benefit": "Вы игнорируете штрафы до -5 из-за расстояния на визуальных проверках <a href=\"/skill/perception\" class=\"link\">Внимания</a>, что позволяет вам видеть точно на гораздо больших расстояниях, чем большинству.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

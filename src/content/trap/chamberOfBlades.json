@@ -1,0 +1,19 @@
+{
+  "alias": "chamberOfBlades",
+  "name": "Комната лезвий",
+  "engName": "Chamber of blades",
+  "cr": 10,
+  "type": "механическая",
+  "dcPerception": 25,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда; ",
+  "reset": "ремонт",
+  "effect": "атака в ближнем бою +20 (<a href=\"/dice?notation=3d8&roll\" class=\"link\">3d8</a>+3 урона); несколько целей (все в помещении 20x20 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

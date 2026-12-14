@@ -1,0 +1,72 @@
+{
+  "alias": "speakWithPlants",
+  "name": "Разговор с растениями",
+  "engName": "Speak with Plants",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы можете общаться с обычными растениями и растениями-чудовищами, задавая им вопросы и получая ответы. Восприятие растений ограничено, обычно они не могут опознать детали чьей-то внешности или ответить на вопросы о событиях, случившихся слишком далеко от них. Заклинание не делает растения дружелюбнее, чем они были. Осторожные растения могут быть неразговорчивы, а недалекие будут говорить глупости. Если растение к вам относится дружелюбно, то оно может вам чем-нибудь помочь.",
+  "shortDescription": "Позволяет говорить с растениями, включая растения-чудовища.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

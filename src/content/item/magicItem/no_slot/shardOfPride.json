@@ -1,0 +1,16 @@
+{
+  "alias": "shardOfPride",
+  "name": "Осколок гордыни",
+  "engName": "Shard of Pride",
+  "slot": null,
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  }
+}

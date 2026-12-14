@@ -1,0 +1,59 @@
+{
+  "alias": "direBatRiding",
+  "name": "Свирепая Летучая Мышь, Ездовая",
+  "engName": "Dire Bat, Riding",
+  "equipmentSubType": "Скакуны",
+  "cost": 300,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 400,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "<a href=\"/bestiary/beast/direBat\" class=\"link\">Свирепые летучие мыши</a>, считающиеся самым быстрым немагическим транспортом в пещеристых подземельях, одомашнены в неволе, чтобы служить скаковым животным. Тренировочные арены, в которых обитают эти массивные существа, обычно встречаются только в городах, построенных в подземных пещерах, из-за большего пространства, необходимого для тренировок и упражнений, хотя верховая езда некоторых подземных рас запускает их почти на поверхность. Этим существам требуется экзотическое седло для верховой езды.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "direBatRidingCombatTrained",
+      "name": "Свирепая Летучая Мышь, Ездовая, Боевая",
+      "engName": "Dire Bat, Riding, Combat Trained",
+      "equipmentSubType": "Скакуны",
+      "cost": 450,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 450,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Эти животные используются разведчиками и военными для ведения войны.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Свирепая Летучая Мышь, Ездовая"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    }
+  ]
+}

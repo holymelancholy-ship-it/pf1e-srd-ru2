@@ -1,0 +1,32 @@
+{
+  "id": 1730,
+  "alias": "ashwingGargoyle",
+  "name": "Пепельнокрылая гаргулья",
+  "engName": "Ashwing Gargoyle",
+  "cr": 5,
+  "description": null,
+  "exp": 1600,
+  "fullCreatureType": "Усиленная <a href=\"/bestiary/beast/gargoyle\" class=\"link\">гаргулья</a>. Хаотичное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>)",
+  "names": "Пепельнокрылая гаргулья",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

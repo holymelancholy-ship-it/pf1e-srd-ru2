@@ -1,0 +1,34 @@
+{
+  "id": 2718,
+  "alias": "lilitu",
+  "name": "Лилиту",
+  "engName": "Lilitu",
+  "cr": 17,
+  "description": "Хотя у этой соблазнительной женщины козлиные рога и копыта, а также змеиный хвост, её самая беспокоющая черта — это безглазое лицо.",
+  "exp": 102400,
+  "fullCreatureType": "ХЗ Среднее потустороннее существо (демон, злой, хаотичный, экстрапланарный, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">меняющий облик</a>).",
+  "names": "Лилиту",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

@@ -1,0 +1,29 @@
+{
+  "id": 2706,
+  "alias": "irnakurse",
+  "name": "Искажённый, Ирнакурс",
+  "engName": "Irnakurse",
+  "cr": 9,
+  "description": "Сумасшедшая мешанина деформированных конечностей, находящихся не на своих местах особенностей строения и торчащих наружу костей тащится под какофонию шлепающейся плоти.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Искажённый, Ирнакурс",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

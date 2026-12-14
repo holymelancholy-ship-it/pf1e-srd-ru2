@@ -1,0 +1,20 @@
+{
+  "id": 625,
+  "name": "Лунный Охотник",
+  "alias": "moonlightStalker",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/blindFight\" class=\"link\">Бой Вслепую</a>, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/skill/bluff\" class=\"link\">Блеф</a> 3 ранга, особенность народа ночное зрение или сумеречное зрение.",
+  "description": "Получите +2 к броскам урона и атаки, когда вы скрываетесь от врага",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

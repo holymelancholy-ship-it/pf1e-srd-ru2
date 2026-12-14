@@ -1,0 +1,20 @@
+{
+  "id": 35,
+  "name": "Жестокий удар+",
+  "alias": "improvedVitalStrike",
+  "requirements": "Жестокий удар, БМА +11",
+  "description": "Вы наносите одной атакой тройной базовый урон",
+  "parentFeatId": 34,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

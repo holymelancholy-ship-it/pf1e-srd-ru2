@@ -1,0 +1,43 @@
+{
+  "id": 1515,
+  "alias": "wysp",
+  "name": "Висп",
+  "engName": "Wysp",
+  "cr": null,
+  "description": "Эта сфера элементальной материи издаёт странный гул, который резонирует элементальной силой.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Висп",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": [
+    1516,
+    1517,
+    1518,
+    1519,
+    1520
+  ]
+}

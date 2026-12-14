@@ -1,0 +1,35 @@
+{
+  "alias": "teamUp",
+  "name": "В Команде",
+  "engName": "Team up",
+  "description": "Помощь союзнику как сопутствующее действие с двумя соседними союзниками",
+  "requirements": "<a href=\"/feat/gangUp\" class=\"link\">В банде</a>, БМА +6",
+  "fullDescription": "Когда вы объединяетесь против врага, вы можете помочь союзнику с быстрым финтом.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>, <a href=\"/feat/gangUp\" class=\"link\">В Банде</a>, БМА +6.",
+  "benefit": "Когда вы и как минимум два ваших союзника примыкаете к противнику, вы можете попытаться помочь друг другу сопутствующим действием.",
+  "normal": "Помощь другому - это основное действие.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "В Банде",
+    "alias": "gangUp"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

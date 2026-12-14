@@ -1,0 +1,20 @@
+{
+  "id": 438,
+  "name": "Призыватель Скелетов",
+  "alias": "skeletonSummoner",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/necromancy\" class=\"link\">Некромантия</a>), умение разыгрывать призыв чудовища",
+  "description": "Призывайте скелетов вместо живых существ с помощью призыва чудовища",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

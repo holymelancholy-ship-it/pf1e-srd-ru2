@@ -1,0 +1,24 @@
+{
+  "id": 604,
+  "name": "Демонстрация Героя",
+  "alias": "heroDisplay",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> и мастерство с выбранным оружием.",
+  "description": "Получите +2 на проверки боевого выступления; можете деморализовать противников",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта выступления",
+      "alias": "performance"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

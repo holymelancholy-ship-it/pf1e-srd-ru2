@@ -1,0 +1,34 @@
+{
+  "id": 1327,
+  "alias": "protean",
+  "name": "Протеанин",
+  "engName": "Protean",
+  "cr": null,
+  "description": "Существа чистого Хаоса, змеевидные протеане скользят сквозь анархические невероятности Лимба, переделывая реальность согласно своим прихотям.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Протеанин",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1328,
+    1584,
+    1585,
+    1586
+  ]
+}

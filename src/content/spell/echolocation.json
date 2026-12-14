@@ -1,0 +1,108 @@
+{
+  "alias": "echolocation",
+  "name": "Эхолокация",
+  "engName": "Echolocation",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы можете воспринимать мир, создавая высоковолновые шумы и слушая их эхо. Это дает вам слепое зрение с дистанциией 40 футов. Шумы, производящие эхо, слишком высокие, чтобы быть услышанными большинством существ, и могут быть обнаружены только драконами, другими существами с этой способностью (например, летучими мышами) и существами со слепыми чувствами или слепым зрением. Вы не можете использовать эту способность, если вы глухи, и не можете обнаружить что-либо в области <a href=\"/spell/silence\" class=\"link\">тишины</a>.",
+  "shortDescription": "Дает вам слепое зрение 40 футов.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": "вы",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/1 УЗ",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 4
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

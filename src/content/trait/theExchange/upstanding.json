@@ -1,0 +1,24 @@
+{
+  "alias": "upstanding",
+  "name": "Честный",
+  "engName": "Upstanding",
+  "benefit": "Вы предпочитаете завоевывать доверие и хорошее отношение клиентов честными сделками. Вы получаете бонус (штрих) +1 на проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>, и один из этих навыков (на ваш выбор) становится для вас классовым.",
+  "prerequisites": "",
+  "type": {
+    "name": "Торговый союз",
+    "alias": "theExchange",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

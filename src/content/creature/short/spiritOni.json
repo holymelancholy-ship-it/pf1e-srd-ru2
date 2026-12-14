@@ -1,0 +1,37 @@
+{
+  "id": 2081,
+  "alias": "spiritOni",
+  "name": "Дух они",
+  "engName": "Spirit oni",
+  "cr": 2,
+  "description": "На этой зловещей анимированной маске изображена морда рогатой бестии с выпученными глазами и ухмылкой, полной клыков.",
+  "exp": 600,
+  "fullCreatureType": "Принципиальное злое маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=oni\" class=\"link\">о́ни</a>)",
+  "names": "Дух они",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "ultimateResolve",
+  "name": "Окончательная Решимость",
+  "engName": "Ultimate Resolve",
+  "description": "Аура Решимости расширяется и не заканчивается, когда вы без сознания",
+  "requirements": "Классовая черта Аура Решимости",
+  "fullDescription": "Ваша аура решимости не заканчивается если вы падаете без сознания.",
+  "prerequisites": "Классовая черта Аура Решимости.",
+  "benefit": "Ваша аура решимости - это 20-футовая эманация, и она не заканчивается, если вы падаете без сознания.",
+  "normal": "Аура решимости влияет на каждого союзника в пределах 10 футов и заканчивается, когда вы падаете без сознания.",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

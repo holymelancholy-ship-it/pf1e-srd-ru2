@@ -1,0 +1,88 @@
+{
+  "alias": "imbueWithAddiction",
+  "name": "Вызвать зависимость",
+  "engName": "Imbue With Addiction",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (порция вызывающего привыкание наркотика или вещества)",
+  "description": "Цель моментально становится зависимой от наркотика, использованного в качестве реагента для этого заклинания. Если цель уже была когда-либо зависима от этого наркотика в течении жизни, она получает штраф -4 к испытанию против него.",
+  "shortDescription": "Цель моментально становится зависимой от наркотика.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно живое существо",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "blackMarkets",
+    "name": "Black Markets",
+    "order": 1000,
+    "abbreviation": "BM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 425,
+  "name": "Быстрая Божественная Сила",
+  "alias": "quickChannel",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (религия) 5 рангов, классовая черта Божественная Сила",
+  "description": "Божественная сила быстрее, если тратить больше использований",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

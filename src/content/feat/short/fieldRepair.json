@@ -1,0 +1,20 @@
+{
+  "id": 688,
+  "name": "Полевой Ремонт",
+  "alias": "fieldRepair",
+  "requirements": "<a href=\"/skill/craft\" class=\"link\">Ремесло</a> 4 ранга.",
+  "description": "Вы не получаете никаких штрафов за ремонт из подручных материалов",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

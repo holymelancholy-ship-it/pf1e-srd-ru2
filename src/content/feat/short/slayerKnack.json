@@ -1,0 +1,20 @@
+{
+  "id": 724,
+  "name": "Сноровка Убийцы",
+  "alias": "slayerKnack",
+  "requirements": "Классовая черта Заклятый Враг, БМА +6.",
+  "description": "Удвойте дальность угрозы всего оружия против одного заклятого врага",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

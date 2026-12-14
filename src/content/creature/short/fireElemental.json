@@ -1,0 +1,39 @@
+{
+  "id": 907,
+  "alias": "fireElemental",
+  "name": "Элементаль огня",
+  "engName": "Fire elemental",
+  "cr": null,
+  "description": "Это существо похоже на оживший костёр, языки пламени которого выстреливают вокруг в поисках топлива.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Элементаль огня",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    787,
+    782,
+    783,
+    784,
+    785,
+    786
+  ]
+}

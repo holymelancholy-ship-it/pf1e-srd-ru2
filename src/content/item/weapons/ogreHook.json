@@ -1,0 +1,37 @@
+{
+  "alias": "ogreHook",
+  "name": "Оргский клюк",
+  "engName": "Ogre hook",
+  "type": "К",
+  "cost": 24,
+  "damageS": "1d8",
+  "damageM": "1d10",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 10,
+  "special": "сбивающее",
+  "description": "Этот большой крюк обостренного металла облегчает опрокидывать и ловить бегущих противников. Изобретенный ограми, крюк большое и грубое оружие - часто из металла, оторванного от оружия и брони предыдущих жертв. Несмотря на их слабое мастерство, редкость и опасность оргских крюков, делают такие вещи довольно ценными. Зачастую он крупного размера, и большинству гуманоидов неудобно его использовать.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,71 @@
+{
+  "alias": "blowgun",
+  "name": "Духовая трубка",
+  "engName": "Blowgun",
+  "type": "К",
+  "cost": 2,
+  "damageS": "1",
+  "damageM": "1d2",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "20",
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": null,
+  "description": "При помощи таких трубок во врагов мечут небольшие стрелки, обычно смазанные ядом, иногда парализующим, реже - смертельным. Выстрел из духовой трубки практически беззвучен.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "dartsBlowgun10",
+      "name": "Стрелки (10)",
+      "engName": "Darts, blowgun (10)",
+      "type": null,
+      "cost": 0.5,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": null,
+      "special": null,
+      "description": "Тонкие и легкие стрелки, используемые в духовой трубке, обычно изготавливаются из твердой древесины со стабилизирующим оперением из пуха или меха. Стрелка обычно заряжается с задней стороны непосредственно перед выстрелом.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Духовая трубка"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

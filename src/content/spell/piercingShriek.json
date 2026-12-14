@@ -1,0 +1,68 @@
+{
+  "alias": "piercingShriek",
+  "name": "Пронзительный Визг",
+  "engName": "Piercing Shriek",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы издаете пронзительный вопль, который может быть услышан только целью этого заклинания; все остальные наблюдатели просто видят, как вы кричите молча. Цель испытывает мучительную боль от крика, получая состояние ошеломление. Это заклинание не имеет эффект на глухих существах и не может проникнуть в область <a href=\"/spell/silence\" class=\"link\">тишины</a>.",
+  "shortDescription": "Цель - ошеломлена болезненным звуком.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "боль,звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

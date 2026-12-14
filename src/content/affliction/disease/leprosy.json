@@ -1,0 +1,39 @@
+{
+  "alias": "leprosy",
+  "name": "Проказа",
+  "engName": "Leprosy",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 12 отменяет, испытание Стойкости со СЛ 20 разово отменяет воздействие",
+  "onset": "2d4 недели",
+  "frequency": "1/неделя",
+  "effect": "1d2 урона Харизме",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Дыхание",
+      "alias": "inhaled"
+    },
+    {
+      "name": "Контакт",
+      "alias": "contact"
+    },
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

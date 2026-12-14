@@ -1,0 +1,26 @@
+{
+  "alias": "animalAffinity",
+  "name": "Друг животных",
+  "engName": null,
+  "description": "+2 к проверкам Дрессировки и Верховой езды",
+  "requirements": null,
+  "fullDescription": "Вы умеете обращаться с животными.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +2 к проверкам <a href=\"/skill/handleAnimal\" class=\"link\">Дрессировки</a> и <a href=\"/skill/ride\" class=\"link\">Верховой езды</a>. Если у вас 10 или более пунктов в одном из этих навыков, бонус к нему возрастает до +4.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

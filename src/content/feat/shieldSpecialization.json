@@ -1,0 +1,32 @@
+{
+  "alias": "shieldSpecialization",
+  "name": "Специализация На Щите",
+  "engName": "Shield specialization",
+  "description": "+2 бонус к КБ против критических ударов с одним типом щита",
+  "requirements": "<a href=\"/feat/shieldFocus\" class=\"link\">Уверенное Владение Щитом</a>, 4 уровень <a href=\"/class/fighter\" class=\"link\">воина</a>",
+  "fullDescription": "Вы освоили использование одного типа щита.",
+  "prerequisites": "<a href=\"/feat/shieldProficiency\" class=\"link\">Обращение со щитом</a> (выбранным), <a href=\"/feat/shieldFocus\" class=\"link\">Уверенное владение щитом</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 4-го уровня.",
+  "benefit": "Выберите один тип щита (баклер, легкий, тяжелый или башенный щит). С выбранным щитом вы получаете бонус +2 к вашему классу брони против бросков подтверждения критического удара. Кроме того, вы можете добавить свой базовый бонус щита (включая бонус от <a href=\"/feat/shieldFocus\" class=\"link\">Уверенного владения щитом</a>, но не включая бонусы улучшения) к своему ЗБМ.",
+  "normal": "",
+  "special": "Вы можете получить эту черту несколько раз. Его эффекты не складываются. Каждый раз, когда вы берете черту, она применяется к новому типу щита.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

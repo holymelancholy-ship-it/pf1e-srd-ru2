@@ -1,0 +1,88 @@
+{
+  "alias": "bowstaff",
+  "name": "Лук-Посох",
+  "engName": "Bowstaff",
+  "castingTime": "1 быстрое действие",
+  "components": "С",
+  "description": "Зачарованный данным заклинанием лук принимает жесткость и твердость кованой стали, что позволяет использовать его в качестве оружия ближнего боя. Заклинание позволяет использовать короткий лук как дубину или длинный лук как боевой посох, хотя лук сохраняет свои обычные пункты здоровья и твердости. Бонус лука, если таковой имеется, применяется к броскам атаки ближнего боя и к урону. Дополнительные свойства оружия, также применяются к атакам ближнего боя, если такие качества могут быть добавлены к оружию ближнего боя.",
+  "shortDescription": "Короткий лук может стать дубинкой, а длинный лук - посохом.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "одно оружие (лук)",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": "Воля отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

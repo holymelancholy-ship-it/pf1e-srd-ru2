@@ -1,0 +1,20 @@
+{
+  "id": 566,
+  "name": "Взрыв Земли Шайтана",
+  "alias": "shaitanEarthblast",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 17, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/shaitanSkin\" class=\"link\">Кожа Шайтана</a>, <a href=\"/feat/shaitanStyle\" class=\"link\">Стиль Шайтана</a>, БМА +13 или <a href=\"/class/monk\" class=\"link\">монах</a> 11-го уровня.",
+  "description": "Выпустите 20-футовый столб кислоты",
+  "parentFeatId": 565,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

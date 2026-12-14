@@ -1,0 +1,32 @@
+{
+  "alias": "bindingThrow",
+  "name": "Сковывающий Бросок",
+  "engName": "Binding Throw",
+  "description": "После успешного <a href=\"/feat/kiThrow\" class=\"link\">Броска Ци</a> вы можете попытаться схватиться противника",
+  "requirements": "<a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/kiThrow\" class=\"link\">Бросок Ци</a>.",
+  "fullDescription": "Вы можете ударить своего врага и использовать этот удар чтобы внеочередно схватить и удерживать его.",
+  "prerequisites": "<a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/kiThrow\" class=\"link\">Бросок Ци</a>.",
+  "benefit": "После того, как вы успешно применили черту <a href=\"/feat/kiThrow\" class=\"link\">Бросок Ци</a> на противнике, вы можете использовать быстрое действие, чтобы предпринять боевой маневр захват против этого противника.",
+  "normal": "Боевой маневр захвата является основным действием.",
+  "special": "<a href=\"/class/monk\" class=\"link\">Монах</a> может получить <a href=\"/feat/bindingThrow\" class=\"link\">Сковывающий Бросок</a> как дополнительную черту, начиная с 14-го уровня.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

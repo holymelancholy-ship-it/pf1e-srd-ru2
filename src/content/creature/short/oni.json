@@ -1,0 +1,35 @@
+{
+  "id": 629,
+  "alias": "oni",
+  "name": "Они",
+  "engName": "Oni",
+  "cr": 0,
+  "description": "Они - народ злых духов, родом с Материального Плана, которые проявляют физические тела, основанные на формах и желаниях гуманоидных смертных.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Они",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1873,
+    2079,
+    2081,
+    2139,
+    2177,
+    630,
+    1872,
+    1871
+  ]
+}

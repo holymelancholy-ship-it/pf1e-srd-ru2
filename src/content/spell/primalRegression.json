@@ -1,0 +1,72 @@
+{
+  "alias": "primalRegression",
+  "name": "Первичная регрессия",
+  "engName": "Primal Regression",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Это заклинание блокирует способности цели для более высокого мышления, позволяя их темным импульсам выйти на первый план. Пострадавшая цель становится хищным монстром - диким, кровожадным и жестоким. Пока заклинание не закончится, цели имеют все следующие преимущества и недостатки.\n<ul>\n    <li>Показатели <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> и <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> целей падают до 3 (если показатели были выше), и они не могут использовать навыки, основанные на <a href=\"/ability/intelligence\" class=\"link\">Интеллекте</a> или <a href=\"/ability/charisma\" class=\"link\">Харизме</a>, произносить заклинания, понимать язык или связно общаться.</li>\n    <li>Цели получают -4 штрафа на испытания Воли.</li>\n    <li>Цели получают бонус улучшения +6 к <a href=\"/ability/strength\" class=\"link\">Силе</a>, бонус естественной брони +2 к КБ и временные ПЗ <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a>. Эти временные очки жизни исчезают по истечении срока действия заклинания.</li>\n</ul>\nКогда заклинание заканчивается, каждое затронутое существо должно преуспеть в испытании Воли, иначе оно получит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пункта вытягивания <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> и <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пункта урона <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>.",
+  "shortDescription": "Сделайте существо жестоким и неразумным.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо/2 УЗ, все в пределах 30 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 7
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 5
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 6
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 508,
+  "name": "Адепт Чемпион",
+  "alias": "adeptChampion",
+  "requirements": "классовая черта Сокрушение Зла, БМА +5.",
+  "description": "Обменяйте урон от Сокрушения Зла на бонус к проверкам боевого маневра",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

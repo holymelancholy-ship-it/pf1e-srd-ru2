@@ -1,0 +1,20 @@
+{
+  "id": 130,
+  "name": "Быстрый выстрел",
+  "alias": "rapidShot",
+  "requirements": "Стрельба вблизи, Лвк 13",
+  "description": "Дополнительная дистанционная атака",
+  "parentFeatId": 129,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

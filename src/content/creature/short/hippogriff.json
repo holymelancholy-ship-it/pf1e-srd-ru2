@@ -1,0 +1,32 @@
+{
+  "id": 1412,
+  "alias": "hippogriff",
+  "name": "Гиппогриф",
+  "engName": "Hippogriff",
+  "cr": 2,
+  "description": "Это большое коричневое, похожее на лошадь существо имеет ястребиные крылья, когти и крючковатый клюв.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Гиппогриф",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

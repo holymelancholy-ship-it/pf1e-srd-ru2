@@ -1,0 +1,20 @@
+{
+  "id": 849,
+  "name": "Магистр дерро",
+  "alias": "derroMagister",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 20, <a href=\"/bestiary/beast/derro\" class=\"link\">дерро</a>.",
+  "description": "Увеличьте УкМ и получите псевдозаклинания.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  }
+}

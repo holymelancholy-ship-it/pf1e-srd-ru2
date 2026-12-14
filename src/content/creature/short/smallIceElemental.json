@@ -1,0 +1,37 @@
+{
+  "id": 1245,
+  "alias": "smallIceElemental",
+  "name": "Небольшой Элементаль Льда",
+  "engName": "Small Ice Elemental",
+  "cr": 1,
+  "description": "От талии это ледяное существо является гуманоидным, но под его телом находится змеиный скользящий хвост.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное небольшое потустороннее существо (воздушный‚ холодный, элементаль, экстрапланарный, водный).",
+  "names": "Небольшой Элементаль Льда",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

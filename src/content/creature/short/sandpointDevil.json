@@ -1,0 +1,32 @@
+{
+  "id": 878,
+  "alias": "sandpointDevil",
+  "name": "Сэндпоинтский дьявол",
+  "engName": "Sandpoint devil",
+  "cr": 8,
+  "description": "Эта облезлая тварь, похожая на лошадь, неуклюже ходит на задних ногах. Довершают образ крылья, драконий хвост и пасть, полная острых зубов.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное злое крупное потустороннее существо (местный).",
+  "names": "Сэндпоинтский дьявол",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "childs": null
+}

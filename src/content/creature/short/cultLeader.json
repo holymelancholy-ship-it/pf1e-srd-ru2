@@ -1,0 +1,32 @@
+{
+  "id": 1301,
+  "alias": "cultLeader",
+  "name": "Лидер Культа",
+  "engName": "Cult Leader",
+  "cr": 11,
+  "description": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/cleric\" class=\"link\">жрец</a> 10/<a href=\"/class/rogue\" class=\"link\">плут</a> 2. Нейтральный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "exp": 12800,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/cleric\" class=\"link\">жрец</a> 10/<a href=\"/class/rogue\" class=\"link\">плут</a> 2. Нейтральный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Лидер Культа",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

@@ -1,0 +1,24 @@
+{
+  "alias": "lightWoodenQuickdrawShield",
+  "name": "Быстросъёмный легкий деревянный щит",
+  "engName": "Light wooden quickdraw shield",
+  "armorBonus": 1,
+  "maxDexBonus": null,
+  "armorCheckPenalty": -2,
+  "cost": 53,
+  "arcaneSpellFailureChance": 5,
+  "speed30": null,
+  "speed20": null,
+  "weight": 6,
+  "description": "Этот легкий щит специально изготовлен с помощью серии ремней, позволяющих персонажу, владеющему щитами, быстро или легко подготовить, или уложить его за спину. Если у вас есть базовый модификатор атаки +1 или выше, вы можете надеть или убрать щит как быстрое действие в сочетании с обычным движением. Если у вас есть черта <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное оружие</a>, вы можете достать легкое или одноручное оружие одной рукой и быстросъемный щит другой, в то время, как обычно требуется для доставания щита две руки. Если у вас есть черта <a href=\"/feat/quickDraw\" class=\"link\">Быстрое выхватывание</a>, вы можете надеть или убрать этот щит в качестве свободного действия.",
+  "type": {
+    "name": "Щит",
+    "alias": "shield"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "alias": "improvedShieldBash",
+  "name": "Удар щитом+",
+  "engName": null,
+  "description": "При атаке щитом вы сохраняете бонус щита",
+  "requirements": "Обращение со щитом",
+  "fullDescription": "Вы не забываете прикрываться щитом, даже когда применяете его для атаки.",
+  "prerequisites": "<a href=\"/feat/shieldProficiency\" class=\"link\">Обращение со щитом</a>.",
+  "benefit": "Нанося удар щитом, вы сохраняете его модификатор к своему КБ.",
+  "normal": "Персонаж, наносящий удар щитом, теряет его модификатор к КБ до начала своего следующего хода.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Обращение со щитом",
+    "alias": "shieldProficiency"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

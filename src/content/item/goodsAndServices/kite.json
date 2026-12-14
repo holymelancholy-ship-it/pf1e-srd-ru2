@@ -1,0 +1,28 @@
+{
+  "alias": "kite",
+  "name": "Воздушный Змей",
+  "engName": "Kite",
+  "equipmentSubType": null,
+  "cost": null,
+  "costSpecial": "1 см-2000 зм",
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": "1-5 фунтов",
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Воздушные змеи варьируются от холстиновых игрушек до декоративных, шелковых произведений искусства.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "combatPatrol",
+  "name": "Боевой Патруль",
+  "engName": "Combat patrol",
+  "description": "Увеличение контролируемой зоны для внеочередных атак",
+  "requirements": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, БМА +5",
+  "fullDescription": "Вы проходите через поле битвы, сталкиваясь с угрозами, где бы они ни возникали.",
+  "prerequisites": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые рефлексы</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, БМА +5.",
+  "benefit": "В качестве полного действия вы можете, увеличить свою зону угрозы на 5 футов за каждые 5 пунктов своего БМА. До начала вашего следующего хода вы можете совершать внеочередные атаки против любого противника в этой области, который вызывает внеочередные атаки. Вы можете двигаться как часть этих атак, если ваше общее движение до следующего хода не превысит вашу скорость. Любое ваше движение провоцирует внеочередные атаки как обычно.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

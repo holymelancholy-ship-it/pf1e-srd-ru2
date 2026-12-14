@@ -1,0 +1,164 @@
+{
+  "id": 373,
+  "isUnique": false,
+  "alias": "goblin",
+  "name": "Гоблин",
+  "engName": "Goblin",
+  "description": "Это существо ростом всего три фута, а его щуплое тельце выглядит совсем маленьким по сравнению с несуразно массивной головой.",
+  "names": "Гоблин",
+  "rootPageDescription": null,
+  "cr": 0.333,
+  "exp": 135,
+  "fullCreatureType": "<a href=\"/race/goblin\" class=\"link\">Гоблин</a>, <a href=\"/npc/warrior\" class=\"link\">боец</a> 1. Нейтральный злой небольшой гуманоид (гоблиноид).",
+  "initiative": 6,
+  "senses": "ночное зрение 60 футов",
+  "perception": -1,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 11,
+  "dexterity": 15,
+  "constitution": 12,
+  "intelligence": 10,
+  "wisdom": 9,
+  "charisma": 6,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": 2,
+  "acShield": 1,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 6,
+  "hitPointsDescription": "<a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a>+1",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 3,
+  "reflex": 2,
+  "will": -1,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": "30 футов",
+  "meleeAttacks": "короткий меч +2 (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>/19-20)",
+  "rangedAttacks": "короткий лук +4 (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>/×3)",
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 1,
+  "combatManeuverBonus": 0,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 12,
+  "combatManeuverDefenseComment": null,
+  "feats": "<a href=\"/feat/improvedInitiative\" class=\"link\">Улучшенная инициатива</a>",
+  "skills": "<a href=\"/skill/ride\" class=\"link\">Верховая езда</a> +10, <a href=\"/skill/swim\" class=\"link\">Плавание</a> +4, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> +10",
+  "skillsRacialModifiers": "+4 к <a href=\"/skill/ride\" class=\"link\">Верховой езде</a>, +4 к <a href=\"/skill/stealth\" class=\"link\">Скрытности</a>",
+  "languages": "гоблинский",
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": "умеренные леса и равнины (обычно в прибрежных регионах)",
+  "organization": "банда (4-9), отряд (10-16 наездников на <a href=\"/bestiary/beast/goblinDog\" class=\"link\">гоблиновых собаках</a>) или племя (17 или более плюс 100% не участвующих в бою, 1 сержант 3 уровня на 20 взрослых, 1 или 2 лейтенанта 4 или 5 уровня, 1 лидер 6-8 уровня и 10-40 <a href=\"/bestiary/beast/goblinDog\" class=\"link\">гоблиновых собак</a>, <a href=\"/bestiary/beast/wolf\" class=\"link\">волков</a> или <a href=\"/bestiary/beast/worg\" class=\"link\">варгов</a>)",
+  "treasure": "снаряжение ПВ (кожаный доспех, лёгкий деревянный щит, короткий меч, короткий лук с 20 стрелами, другие сокровища)",
+  "specialAbilities": null,
+  "fullDescription": "<p class=\"indent\">Гоблины предпочитают жить в пещерах, среди высоких и густых зарослей чертополоха и колючих кустарников или в заброшенных зданиях, построенных другими существами, - у самих гоблинов редко возникает желание строить что-то самостоятельно. Гоблины любят побережье - вода приносит много хлама и обломков, в которых они самозабвенно копаются, надеясь найти сокровища в мусоре, оставленном более цивилизованными народами.</p>\n<p class=\"indent\">Гоблины ненавидят практически всё, но особенно <a href=\"/race/gnome\" class=\"link\">гномов</a> (которые издавна сражались с гоблинами), лошадей (которые пугают гоблинов до чёртиков) и обычных собак (которые, по мнению гоблинов, представляют собой жалкую пародию на <a href=\"/bestiary/beast/goblinDog\" class=\"link\">гоблиновых собак</a>).</p>\n<p class=\"indent\">Гоблины очень суеверны и испытывают к магии раболепную смесь страха и восхищения. Они имеют привычку приписывать магические свойства самым обычным вещам, например огню и письменности, которые в глазах гоблинов обладают мистической силой. Огонь гоблины любят, ведь он способен причинять огромный вред и не требует для обращения с ним ни особой силы, ни размера, а вот письменность терпеть не могут. Гоблины уверены, что письмо крадёт слова из головы, и в результате этого суеверия все гоблины сплошь безграмотны.</p>\n<p class=\"indent\">Эти существа прожорливы и способны каждый день съедать столько же, сколько весят сами, при этом не толстея, так что в логове гоблинов обязательно найдётся множество кладовок и погребов. Гоблины предпочитают мясо людей и <a href=\"/race/gnome\" class=\"link\">гномов</a>, но едят всё что угодно, за исключением, пожалуй, овощей.</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Небольшой",
+    "alias": "small"
+  },
+  "parent": null,
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Гоблин-певчий",
+      "alias": "goblinWarchanter"
+    },
+    {
+      "name": "Гоблин-диверсант",
+      "alias": "goblinCommando"
+    },
+    {
+      "name": "Корувус",
+      "alias": "koruvus"
+    },
+    {
+      "name": "Гогмурт",
+      "alias": "gogmurt"
+    },
+    {
+      "name": "Вождь Златохват",
+      "alias": "warchiefRipnugget"
+    },
+    {
+      "name": "Вождь гоблинов",
+      "alias": "goblinWarchief"
+    }
+  ]
+}

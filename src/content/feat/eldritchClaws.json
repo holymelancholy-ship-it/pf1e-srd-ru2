@@ -1,0 +1,32 @@
+{
+  "alias": "eldritchClaws",
+  "name": "Призрачные Когти",
+  "engName": "Eldritch claws",
+  "description": "Естественное оружие рассматривается как магия и серебро",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, естественное оружие, БМА +6",
+  "fullDescription": "Кому нужно волшебное оружие? Уловки призраков не проходят с вашей зверской свирепости.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, естественное оружие, БМА +6.",
+  "benefit": "Ваше естественное оружие считается магией и серебром с целью преодоления уменьшения урона.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

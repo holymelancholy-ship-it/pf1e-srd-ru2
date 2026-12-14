@@ -1,0 +1,20 @@
+{
+  "id": 553,
+  "name": "Движения Обезьяны",
+  "alias": "monkeyMoves",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/monkeyStyle\" class=\"link\">Стиль Обезьяны</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 8 рангов, <a href=\"/skill/climb\" class=\"link\">Лазание</a> 8 рангов.",
+  "description": "Добавьте бонус <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> к проверкам <a href=\"/skill/climb\" class=\"link\">Лазания</a> и поднимайтесь и ползайте с половинной скоростью",
+  "parentFeatId": 552,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1222,
+  "alias": "lightningElementalGreater",
+  "name": "Высший элементаль молнии",
+  "engName": "Lightning elemental, Greater",
+  "cr": 9,
+  "description": "Это существо похоже на тёмное грозовое облако с искрами, напоминающими глаза, и длинными размашистыми руками, заряженными молниями.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральное огромное потустороннее существо (воздушный‚ экстрапланарный, элементаль).",
+  "names": "Высший элементаль молнии",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

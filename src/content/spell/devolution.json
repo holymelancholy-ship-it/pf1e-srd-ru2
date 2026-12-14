@@ -1,0 +1,83 @@
+{
+  "alias": "devolution",
+  "name": "Деэволюция",
+  "engName": "Devolution",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (чешуйка хамелеона)",
+  "description": "Это заклинание приводит к тому, что эйдолон теряет одну эволюцию плюс одну дополнительную эволюцию на каждые пять уровней заклинателя. Эволюции с самой высокой общей стоимостью теряются первыми. Если есть связь, случайным образом определите, какая из них потеряна. Если это заклинание приводит к тому, что эйдолон не может выполнить предварительные условия для других эволюций или способностей, эти эволюции или способности теряются, пока это заклинание действует.",
+  "shortDescription": "Целевой эйдолон временно теряет 1 эволюцию + 1/5 УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один эйдолон",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 3
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

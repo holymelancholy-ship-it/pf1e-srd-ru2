@@ -1,0 +1,19 @@
+{
+  "alias": "javelin",
+  "name": "Пилум",
+  "engName": "Javelin",
+  "cr": 2,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "нет",
+  "effect": "дистанционная атака +15 (<a href=\"/dice?notation=d6&roll\" class=\"link\">d6</a>+6).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 368,
+  "name": "Божественная Стена Щитов",
+  "alias": "channeledShieldWall",
+  "requirements": "Божественная сила <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a>, обращение со щитом",
+  "description": "Усильте свой щит и щиты соседних с вами союзников",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

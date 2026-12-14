@@ -1,0 +1,93 @@
+{
+  "alias": "detectMetal",
+  "name": "Обнаружение металла",
+  "engName": "Detect Metal",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (намагниченный гвоздь или самородок руды)",
+  "description": "Вы чувствуете любые металлические объекты или металлических существ в 60-футовом конусе. Вы можете выделить все металлические объекты или 1 или больше типов металла (таких как серебро, холодное железо или тип небесного металла), когда применяете данное заклинание; в последнем случае, вы будете ощущать только объекты или существ, состоящих из данных типов металла.",
+  "shortDescription": "Вы чувствуете любые металлические объекты.",
+  "shortDescriptionComponents": "",
+  "range": "60 футов",
+  "target": null,
+  "area": "эманация в форме конуса",
+  "effect": null,
+  "duration": "концентрация, до 1 минуту/УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "peopleOfTheRiver",
+    "name": "People of the River",
+    "order": 1000,
+    "abbreviation": "PR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

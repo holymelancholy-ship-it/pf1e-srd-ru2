@@ -1,0 +1,37 @@
+{
+  "id": 1628,
+  "alias": "youngSovereignDragon",
+  "name": "Молодой верховный дракон",
+  "engName": "Young Sovereign Dragon",
+  "cr": 11,
+  "description": "Этот величественный дракон покрыт великолепной золотой чешуей, а голову венчают рога подобно короне.",
+  "exp": 12800,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a>",
+  "names": "Молодой верховный дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

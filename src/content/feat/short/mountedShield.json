@@ -1,0 +1,20 @@
+{
+  "id": 286,
+  "name": "Конный Щит",
+  "alias": "mountedShield",
+  "requirements": "<a href=\"/feat/mountedCombat\" class=\"link\">Бой Верхом</a>, <a href=\"/feat/shieldFocus\" class=\"link\">Уверенное Владение Щитом</a>",
+  "description": "Примените бонус щита к КБ скакуна",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

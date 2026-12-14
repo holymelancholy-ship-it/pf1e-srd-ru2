@@ -1,0 +1,24 @@
+{
+  "id": 199,
+  "name": "Обход с фланга",
+  "alias": "outflank",
+  "requirements": "БМА +4",
+  "description": "Получаете +4 бонус к броскам атаки при фланкировании",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

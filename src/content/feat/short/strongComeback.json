@@ -1,0 +1,20 @@
+{
+  "id": 714,
+  "name": "Сильное Возвращение",
+  "alias": "strongComeback",
+  "requirements": "",
+  "description": "Добавьте бонус +2 на все перебросы",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

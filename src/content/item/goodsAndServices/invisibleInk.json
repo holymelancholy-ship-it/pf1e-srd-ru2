@@ -1,0 +1,149 @@
+{
+  "alias": "invisibleInk",
+  "name": "Невидимые Чернила",
+  "engName": "Invisible Ink",
+  "equipmentSubType": null,
+  "cost": null,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Невидимые чернила повсюду используются шпионами, повстанцами и тайными обществами. Сообщения, написанные невидимыми чернилами, становятся видимыми только при определенных обстоятельствах. Раскрытие секретного сообщения с помощью проявляющего реагента - это действие полного хода для страницы текста. Успешная проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) обнаруживает сообщение без надлежащего реагента и занимает 1 час (СЛ зависит от качества чернил).",
+  "type": {
+    "name": "Алхимические Инструменты",
+    "alias": "alchemicalTools",
+    "description": "Алхимические инструменты - это предметы, которые могут оказаться чрезвычайно полезными в самых разных ситуациях, включая сражения, исследования подземелий или создание других алхимических предметов. Все эти инструменты может изготовить персонаж с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "invisibleInkGood",
+      "name": "Невидимые Чернила, хорошие",
+      "engName": "Invisible Ink, good",
+      "equipmentSubType": null,
+      "cost": 25,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": 20,
+      "description": "Эти чернила связаны либо с двумя необычными реагентами, либо с одним редким реагентом, например, с определенным вином или с особой кровью монстра (СЛ 30 обнаружения без реагента).",
+      "type": {
+        "name": "Алхимические Инструменты",
+        "alias": "alchemicalTools",
+        "description": "Алхимические инструменты - это предметы, которые могут оказаться чрезвычайно полезными в самых разных ситуациях, включая сражения, исследования подземелий или создание других алхимических предметов. Все эти инструменты может изготовить персонаж с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+      },
+      "parents": [
+        "Невидимые Чернила"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    },
+    {
+      "alias": "invisibleInkSuperior",
+      "name": "Невидимые Чернила, превосходные",
+      "engName": "Invisible Ink, superior",
+      "equipmentSubType": null,
+      "cost": 75,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": 25,
+      "description": "Эти чернила связаны либо с двумя редкими реагентами, либо с одним уникальным реагентом, например, с кровью определенного человека (СЛ 35 обнаружения без реагента).",
+      "type": {
+        "name": "Алхимические Инструменты",
+        "alias": "alchemicalTools",
+        "description": "Алхимические инструменты - это предметы, которые могут оказаться чрезвычайно полезными в самых разных ситуациях, включая сражения, исследования подземелий или создание других алхимических предметов. Все эти инструменты может изготовить персонаж с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+      },
+      "parents": [
+        "Невидимые Чернила"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    },
+    {
+      "alias": "invisibleInkSimple",
+      "name": "Невидимые Чернила, простые",
+      "engName": "Invisible Ink, simple",
+      "equipmentSubType": null,
+      "cost": 2,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": 15,
+      "description": "Эти чернила привязаны к одному довольно распространенному реагенту, например, нагреванию или уксусу (СЛ 20 обнаружения без реагента).",
+      "type": {
+        "name": "Алхимические Инструменты",
+        "alias": "alchemicalTools",
+        "description": "Алхимические инструменты - это предметы, которые могут оказаться чрезвычайно полезными в самых разных ситуациях, включая сражения, исследования подземелий или создание других алхимических предметов. Все эти инструменты может изготовить персонаж с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+      },
+      "parents": [
+        "Невидимые Чернила"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    },
+    {
+      "alias": "invisibleInkAverage",
+      "name": "Невидимые Чернила, средние",
+      "engName": "Invisible Ink, average",
+      "equipmentSubType": null,
+      "cost": 10,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": 20,
+      "description": "Эти чернила связаны либо с двумя обычными реагентами, либо с одним необычным реагентом, таким как кровь или кислота (СЛ 25 обнаружения без реагента).",
+      "type": {
+        "name": "Алхимические Инструменты",
+        "alias": "alchemicalTools",
+        "description": "Алхимические инструменты - это предметы, которые могут оказаться чрезвычайно полезными в самых разных ситуациях, включая сражения, исследования подземелий или создание других алхимических предметов. Все эти инструменты может изготовить персонаж с навыком <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик)."
+      },
+      "parents": [
+        "Невидимые Чернила"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    }
+  ]
+}

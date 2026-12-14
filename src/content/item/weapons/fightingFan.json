@@ -1,0 +1,37 @@
+{
+  "alias": "fightingFan",
+  "name": "Боевой Веер",
+  "engName": "Fighting Fan",
+  "type": "К",
+  "cost": 5,
+  "damageS": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "damageM": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": "отвлекающее, монашеское",
+  "description": "Это устройство, напоминающее придворный веер, состоит из шелковой бумаги, натянутой и свернутой на складной каркас из закаленной стали. Боевые веера обычно используются парами, используя технику, которая отвлекает противника. У веера острые наконечники, которые можно обмазать ядом. Список соответствующих ядов смотрите в разделе <a href=\"/afflictions\" class=\"link\">Яды</a>.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

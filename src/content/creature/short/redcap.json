@@ -1,0 +1,40 @@
+{
+  "id": 823,
+  "alias": "redcap",
+  "name": "Красный колпак",
+  "engName": "Redcap",
+  "cr": 6,
+  "description": "Как какой-то крохотный злой старик, этот рычащий маленький гуманоид носит металлические сапоги и кроваво-красный остроконечный колпак.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральная злая небольшая фея.",
+  "names": "Красный колпак",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    2486,
+    2492
+  ]
+}

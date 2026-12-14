@@ -1,0 +1,20 @@
+{
+  "id": 75,
+  "name": "Гнев медузы",
+  "alias": "nedusasWrath",
+  "requirements": "Кулак горгоны, БМА +11",
+  "description": "Две дополнительные атаки по противнику в негативном состоянии",
+  "parentFeatId": 74,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

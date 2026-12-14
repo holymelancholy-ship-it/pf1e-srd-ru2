@@ -1,0 +1,32 @@
+{
+  "id": 1853,
+  "alias": "clockworkSoldier",
+  "name": "Механический солдат",
+  "engName": "Clockwork soldier",
+  "cr": 6,
+  "description": "В щелях доспехов этого металлического существа видны зубья и шестерёнки. Он вооружён древковым оружием, когда стоит наготове по стойке смирно.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральная средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=clockwork\" class=\"link\">механический</a>)",
+  "names": "Механический солдат",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

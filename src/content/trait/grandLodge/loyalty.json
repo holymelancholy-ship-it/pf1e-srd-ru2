@@ -1,0 +1,24 @@
+{
+  "alias": "loyalty",
+  "name": "Лояльность",
+  "engName": "Loyalty",
+  "benefit": "Вы сопротивляетесь попыткам отговорить вас от подчинения Децемвирату. Вы получаете бонус (штрих) +1 к испытаниям против заклинаний и эффектов <a href=\"/spell/schools\" class=\"link\">очарования</a>.",
+  "prerequisites": "",
+  "type": {
+    "name": "Великая ложа",
+    "alias": "grandLodge",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

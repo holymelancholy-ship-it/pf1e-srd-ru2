@@ -1,0 +1,16 @@
+{
+  "alias": "bottleOfAir",
+  "name": "Бутыль бесконечного воздуха",
+  "engName": "Bottle of air",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

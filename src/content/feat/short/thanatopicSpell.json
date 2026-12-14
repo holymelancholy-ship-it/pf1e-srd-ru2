@@ -1,0 +1,20 @@
+{
+  "id": 450,
+  "name": "Танатопическое Заклинание",
+  "alias": "thanatopicSpell",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (религия) 6 рангов, <a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/necromancy\" class=\"link\">Некромантия</a>)",
+  "description": "Смертельные эффекты затронутого заклинания, вытягивание жизни и отрицательные уровни влияют на нежить",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "alias": "pata",
+  "name": "Пата",
+  "engName": "Pata",
+  "type": "К",
+  "cost": 14,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": "постановочное ",
+  "description": "Эволюция ударного кинжала, пата - это короткий меч, оканчивающийся полной латной рукояткой без пальцев. Вы бьете, а не колете оружием, что позволяет наносить больше урона за каждый удар. Пока вы носите пата, вы не можете использовать эту руку ни для чего другого. Пата дает бонус +10 к вашему ЗБМ против попыток разоружения.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

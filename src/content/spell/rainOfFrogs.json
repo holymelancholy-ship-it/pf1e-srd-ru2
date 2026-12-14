@@ -1,0 +1,113 @@
+{
+  "alias": "rainOfFrogs",
+  "name": "Дождь Из Лягушек",
+  "engName": "Rain Of Frogs",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р/СФ (кусок красной ткани)",
+  "description": "Вы призываете стаю ядовитых лягушек. Этот рой имеет статистику <a href=\"/bestiary/beast/centipedeSwarm\" class=\"link\">стаи многоножек</a>, за исключением того, что он имеет тип животного и его яд наносит урон <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> вместо урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>\nСущества, составляющие стаю, кусают всех, кто оказывается в его пределах.\nВы можете призвать лягушек прямо на клетки, уже занятые другими существами.\nЕсли в пределы стаи лягушек никто не попал, она движется и бросается на ближайшее живое существо. Вы не можете управлять ее движением или назначать цели.",
+  "shortDescription": "Призвать стаю ядовитых лягушек.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": null,
+  "area": null,
+  "effect": "одна стая ядовитых лягушек",
+  "duration": "концентрация + 2 раунда",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "призывание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

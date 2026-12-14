@@ -1,0 +1,20 @@
+{
+  "id": 12,
+  "name": "Удар на скаку",
+  "alias": "rideByAttack",
+  "requirements": "Бой верхом",
+  "description": "Атака в процессе перемещения верхом",
+  "parentFeatId": 8,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

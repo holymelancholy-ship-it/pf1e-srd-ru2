@@ -1,0 +1,32 @@
+{
+  "id": 848,
+  "alias": "skullRipper",
+  "name": "Потрошитель черепов",
+  "engName": "Skull ripper",
+  "cr": 9,
+  "description": "Это стрекочущее скорпионоподобное громоздкое чудовище, кажется, слеплено из жуткой смеси покрытых хитином конечностей и человеческих черепов.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичная нейтральная крупная конструкция.",
+  "names": "Потрошитель черепов",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

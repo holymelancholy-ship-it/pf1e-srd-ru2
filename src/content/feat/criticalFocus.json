@@ -1,0 +1,30 @@
+{
+  "alias": "criticalFocus",
+  "name": "Критическая точность",
+  "engName": null,
+  "description": "+4 к подтверждению критических ударов",
+  "requirements": "БМА +9",
+  "fullDescription": "Вы умеете бить в уязвимые места.",
+  "prerequisites": "БМА +9.",
+  "benefit": "Вы получаете +4 (ситуативный) ко всем попыткам подтверждения критических ударов.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "maximizedFireball",
+  "name": "Максимизированный огненный шар",
+  "engName": "Maximized fireball",
+  "cr": 13,
+  "type": "магическая",
+  "dcPerception": 31,
+  "dcDisableDevice": 31,
+  "trigger": "приближение (<a href=\"/spell/alarm\" class=\"link\">сигнал тревоги</a>)",
+  "duration": "",
+  "reset": "нет",
+  "effect": "аналогично заклинанию <a href=\"/spell/fireball\" class=\"link\">огненный шар</a>, 60 урона огнем, испытание Реакции (СЛ 14) 1/2 урона; несколько целей (все в области взрыва радиусом 20 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

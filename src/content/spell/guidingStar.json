@@ -1,0 +1,92 @@
+{
+  "alias": "guidingStar",
+  "name": "Путеводная звезда",
+  "engName": "Guiding Star",
+  "castingTime": "1 минута",
+  "components": "С, Ж, Р (катушка ниток)",
+  "description": "Вы формируете связь со своим окружением, когда произносите это заклинание. Пока заклинание дейтсвует вы всегда можете в качестве основного действия определить приблизительное расстояние до области, где использовали это заклинание, а также направление, куда нужно идти, чтобы достичь его. Вы не можете определить местоположение области, если вы находитесь на другом плане. Область считается «очень знакомой» для целей телепорта или подобных заклинаний. Вы можете настроить заклинание только на одно место одновременно. Если вы используете заклинание в другом месте, вы теряете способность определять местонахождение первой области.",
+  "shortDescription": "Вы знаете приблизительное расстояние до места, где использовали это заклинание.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 день/уровень (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

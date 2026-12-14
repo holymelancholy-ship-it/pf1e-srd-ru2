@@ -1,0 +1,32 @@
+{
+  "alias": "sidestep",
+  "name": "Шаг В Сторону",
+  "engName": "Sidestep",
+  "description": "Сделайте 5-футовый шаг сразу после промаха соперника",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>",
+  "fullDescription": "Вы можете изменить свое положение после пропущенного удара противника.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>.",
+  "benefit": "Всякий раз, когда противник промахивается по вам с помощью рукопашной атаки, вы можете двигаться на 5 футов в качестве прерывающего действия, пока вы остаетесь в зоне угрозы противника. Это движение не провоцирует внеочередные атаки. Если вы сделаете этот шаг, вы не сможете сделать 5-футовый шаг во время вашего следующего хода. Если вы предпримете какое-либо действие, чтобы двигаться во время вашего следующего хода, вычтите 5 футов из вашего общего движения.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

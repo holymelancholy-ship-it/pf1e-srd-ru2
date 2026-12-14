@@ -1,0 +1,19 @@
+{
+  "alias": "iounStoneCrimsonSphere",
+  "name": "Камень иуна, алый шарик",
+  "engName": "Ioun stone, crimson sphere",
+  "slot": {
+    "name": "Камень Иуна",
+    "alias": "iounStone"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "seekersOfSecrets",
+    "name": "Seekers of Secrets",
+    "order": 1000,
+    "abbreviation": "SOS"
+  }
+}

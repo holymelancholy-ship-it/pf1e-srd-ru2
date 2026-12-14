@@ -1,0 +1,16 @@
+{
+  "alias": "ropeOfEntanglement",
+  "name": "Веревка-путанка",
+  "engName": "Rope of entanglement",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

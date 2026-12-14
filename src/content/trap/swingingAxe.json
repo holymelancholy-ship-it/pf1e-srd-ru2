@@ -1,0 +1,19 @@
+{
+  "alias": "swingingAxe",
+  "name": "Топор-маятник",
+  "engName": "Swinging axe",
+  "cr": 1,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "атака в ближнем бою +10 (<a href=\"/dice?notation=d8&roll\" class=\"link\">d8</a>+1/хЗ); несколько целей (все существа на прямой линии длиной 10 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

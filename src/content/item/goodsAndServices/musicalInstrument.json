@@ -1,0 +1,59 @@
+{
+  "alias": "musicalInstrument",
+  "name": "Музыкальный Инструмент",
+  "engName": "Musical Instrument",
+  "equipmentSubType": null,
+  "cost": 5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 3,
+  "weightSpecial": null,
+  "weightDescription": "*",
+  "craftDc": null,
+  "description": "Если вы хотите совершить выступление, используя навык <a href=\"/skill/perform\" class=\"link\">Исполнение</a>, связанный с музыкальным инструментом (клавишные, ударные, струнные или духовые), у вас должен быть соответствующий музыкальный инструмент; иначе вы не сможете использовать навык. Стоимость и вес указаны для типичного небольшого инструмента, который можно носить в руке, например барабана, лиры, колокольчика, арфы или флейты; крупный инструмент, такой как виолончель или фортепиано, конечно же крупнее и дороже.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "musicalInstrumentMasterwork",
+      "name": "Музыкальный Инструмент, искусно сделанный",
+      "engName": "Musical Instrument, masterwork",
+      "equipmentSubType": null,
+      "cost": 100,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 3,
+      "weightSpecial": null,
+      "weightDescription": "*",
+      "craftDc": null,
+      "description": "Искусно сделанные музыкальные инструменты при использовании дают +2 (ситуативный) к проверкам <a href=\"/skill/perform\" class=\"link\">Исполнения</a>.",
+      "type": {
+        "name": "Инструменты и ремесленное оборудование",
+        "alias": "toolsAndSkillKits",
+        "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+      },
+      "parents": [
+        "Музыкальный Инструмент"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

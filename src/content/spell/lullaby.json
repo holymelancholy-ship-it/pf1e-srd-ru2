@@ -1,0 +1,67 @@
+{
+  "alias": "lullaby",
+  "name": "Колыбельная",
+  "engName": "Lullaby",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Любое существо в области действия заклинания, провалившее испытание Воли, становится сонным и невнимательным, получая штраф -5 к Вниманию и -2 к испытаниям против сна на все время действия заклинания. Колыбельная длится, пока вы концентрируетесь и еще 1 раунд за единицу УЗ после этого.",
+  "shortDescription": "Навевает сонливость: -5 к проверкам Внимания, -2 к испытаниям Воли против сна.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "",
+  "area": "живые существа в радиусе 10 футов (взрыв)",
+  "effect": "",
+  "duration": "концентрация + 1 раунд/1 УЗ (П)",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 0
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 0
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 0
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

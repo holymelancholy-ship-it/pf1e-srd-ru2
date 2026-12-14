@@ -1,0 +1,32 @@
+{
+  "alias": "fellingEscape",
+  "name": "Валящий Выход",
+  "engName": "Felling Escape",
+  "description": "Сбейте с ног противника, когда выходите из захвата",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>.",
+  "fullDescription": "Благодаря использованию гибкости и боевых искусств, вы можете бросить своего противника на землю после выхода из захвата.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>.",
+  "benefit": "Когда вы вышли из захвата противника с помощью проверки боевого маневра или <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a>, вы можете провести быстрое действие, чтобы совершить попытку сбить с ног против этого противника.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

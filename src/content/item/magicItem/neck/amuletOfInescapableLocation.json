@@ -1,0 +1,19 @@
+{
+  "alias": "amuletOfInescapableLocation",
+  "name": "Амулет неизбежного обнаружения",
+  "engName": "Amulet of inescapable location",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

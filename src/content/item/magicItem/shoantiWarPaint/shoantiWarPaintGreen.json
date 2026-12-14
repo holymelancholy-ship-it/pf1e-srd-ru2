@@ -1,0 +1,19 @@
+{
+  "alias": "shoantiWarPaintGreen",
+  "name": "Боевая Краска Шоанти, Зеленая",
+  "engName": "Shoanti War Paint, Green",
+  "slot": {
+    "name": "Боевая Краска Шоанти",
+    "alias": "shoantiWarPaint"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  }
+}

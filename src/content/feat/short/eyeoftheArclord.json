@@ -1,0 +1,20 @@
+{
+  "id": 477,
+  "name": "Око Верховного Владыки",
+  "alias": "eyeoftheArclord",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) 4, способность творить мистические заклинания.",
+  "description": "Получите третий глаз с магическими способностями",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

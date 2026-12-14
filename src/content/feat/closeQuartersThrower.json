@@ -1,0 +1,32 @@
+{
+  "alias": "closeQuartersThrower",
+  "name": "Метатель Ближнего Боя",
+  "engName": "Close-Quarters Thrower",
+  "description": "Атаки с выбранным оружием не провоцируют внеочередных атак",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> с выбранным метательным оружием.",
+  "fullDescription": "Вы достаточно проворны, чтобы избежать атак ближнего боя во время использования метательного оружия или бомб.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> с выбранным метательным оружием.",
+  "benefit": "Выберите тип метательного оружия. Вы не провоцируете внеочередные атаки для проведения дальних атак с использованием выбранного оружия. Если вы <a href=\"/class/alchemist\" class=\"link\">алхимик</a>, и вы выбираете эту черту и выбираете алхимические бомбы, вы не провоцируете внеочередные атаки в процессе подготовки компонентов, создания и метания бомб.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": 1511,
+  "alias": "robot",
+  "name": "Робот",
+  "engName": "Robot",
+  "cr": null,
+  "description": "Конструкции, называемые роботами, являются продуктом передовых научных технологий, они созданы не магией, а инженерией и передовой наукой.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Робот;Автоматон;Металлический человек",
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": [
+    1512,
+    1513,
+    1514
+  ]
+}

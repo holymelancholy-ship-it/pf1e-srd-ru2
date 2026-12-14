@@ -1,0 +1,20 @@
+{
+  "id": 102,
+  "name": "Двойной удар",
+  "alias": "twoWeaponRend",
+  "requirements": "Сила двух рук, Парное оружие+, БМА +11",
+  "description": "Вы наносите дополнительный урон, если успешны две атаки сразу",
+  "parentFeatId": 101,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

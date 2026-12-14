@@ -1,0 +1,11 @@
+{
+  "alias": "adept",
+  "name": "Адепт",
+  "description": "",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "maceOfBlood",
+  "name": "Кровавая булава",
+  "engName": "Mace of blood",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

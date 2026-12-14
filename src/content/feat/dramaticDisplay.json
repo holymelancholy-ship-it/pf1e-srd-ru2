@@ -1,0 +1,36 @@
+{
+  "alias": "dramaticDisplay",
+  "name": "Драматическая Демонстрация",
+  "engName": "Dramatic Display",
+  "description": "Получите +2 к проверкам <a href=\"/skill/perform\" class=\"link\">Исполнения</a>, броскам атаки и проверкам боевого маневра",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>.",
+  "fullDescription": "Ваши навыки владения оружием очевидны как для врагов, так и для зрителей.",
+  "prerequisites": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>.",
+  "benefit": "Когда вы проводите быстрое действие, чтобы выполнить проверку боевого выступления, вы излучаете ауру внушающего страх навыка. Вы получаете бонус +2 к проверке выступления и бонус +2 ко всем броскам атаки и проверкам боевых маневров до конца вашего следующего хода.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта выступления",
+      "alias": "performance"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

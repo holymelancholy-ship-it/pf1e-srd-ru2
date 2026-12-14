@@ -1,0 +1,32 @@
+{
+  "alias": "streetSmarts",
+  "name": "Уличная смекалка",
+  "engName": "Street Smarts",
+  "description": "Бонус +2 на проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (краеведение) и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>.",
+  "requirements": null,
+  "fullDescription": "Вы можете перемещаться по улицам и среди личностей любого сорта.",
+  "prerequisites": null,
+  "benefit": "Вы получаете бонус +2 на проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (краеведение) и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>, и <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (краеведение) всегда является для вас классовым навыком. Если у вас есть 10 или более пунктов в одном из этих навыков, бонус для него увеличивается до +4. Бонус к проверкам <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> не складывается с <a href=\"/feat/alertness\" class=\"link\">Бдительностью</a>.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 0,
+    "abbreviation": "UI"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

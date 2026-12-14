@@ -1,0 +1,32 @@
+{
+  "id": 1197,
+  "alias": "goliathStagBeetle",
+  "name": "Жук-Олень-Голиаф",
+  "engName": "Goliath Stag Beetle",
+  "cr": 8,
+  "description": "Этот массивный жук размером с небольшой дом. Его огромные, похожие на рога мандибулы сталкиваются с голодным рвением.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный огромный вредитель.",
+  "names": "Жук-Олень-Голиаф",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

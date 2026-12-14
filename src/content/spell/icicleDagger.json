@@ -1,0 +1,87 @@
+{
+  "alias": "icicleDagger",
+  "name": "Кинжал-сосулька",
+  "engName": "Icicle dagger",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы создаете мастерский кинжал из льда. Кинжал наносит 1 очко урона от холода в дополнение к обычному урону от кинжала. Если кинжал покидает вашу руку более чем на 1 раунд, он тает и заклинание заканчивается. На 6-м уровне кинжал функционирует как ледяной кинжал +1. На 11-м уровне он приобретает возвращающееся свойство, когда его бросают, тая и трансформируясь в вашей руке непосредственно перед вашим следующим ходом.",
+  "shortDescription": "Мастерский кинжал из льда наносит +1 урона от холода.",
+  "shortDescriptionComponents": "",
+  "range": "0 футов",
+  "target": "",
+  "area": "",
+  "effect": "одна сосулька",
+  "duration": "1 минута/уровень",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "созидание,холод",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

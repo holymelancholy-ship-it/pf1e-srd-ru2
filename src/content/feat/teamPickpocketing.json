@@ -1,0 +1,32 @@
+{
+  "alias": "teamPickpocketing",
+  "name": "Командная Кража",
+  "engName": "Team Pickpocketing",
+  "description": "Когда союзник делает проверку <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, вы можете прерывающим действием обчистить карман оппонента",
+  "requirements": "<a href=\"/skill/bluff\" class=\"link\">Блеф</a> 1 ранг, <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкость рук</a> 1 ранг.",
+  "fullDescription": "Вы отвлекаете внимание дружеской беседой, пока ваш партнер грабит неподозревающую жертву.",
+  "prerequisites": "<a href=\"/skill/bluff\" class=\"link\">Блеф</a> 1 ранг, <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкость рук</a> 1 ранг.",
+  "benefit": "Всякий раз, когда союзник с этой чертой проходит проверку <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, чтобы обмануть противника, если вы находитесь рядом с этим существом, вы можете потратить прерывающее действие, чтобы выполнить проверку <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкости рук</a>, чтобы украсть у противника и получить бонус +4 к этой попытке.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

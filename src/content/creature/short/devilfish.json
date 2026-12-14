@@ -1,0 +1,39 @@
+{
+  "id": 1240,
+  "alias": "devilfish",
+  "name": "Рыба-дьявол",
+  "engName": "Devilfish",
+  "cr": 4,
+  "description": "Это пурпурный, семиконечный чудовищный осьминог размером с лошадь с крючками на щупальцах и холодными голубыми глазами.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный злой крупный волшебный зверь (подводный).",
+  "names": "Рыба-дьявол",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    2768
+  ]
+}

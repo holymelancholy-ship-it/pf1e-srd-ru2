@@ -1,0 +1,29 @@
+{
+  "alias": "greaterTwoWeaponFighting",
+  "name": "Парное оружие++",
+  "engName": null,
+  "description": "Вы способны трижды атаковать неведущей рукой",
+  "requirements": "Парное оружие+, Лвк 19, БМА +11",
+  "fullDescription": "Вы великолепно деретесь парным оружием.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 19, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное оружие</a>, <a href=\"/feat/improvedTwoWeaponFighting\" class=\"link\">Парное оружие+</a>, БМА +11.",
+  "benefit": "Вы получаете третью атаку в раунд оружием в неведущей руке, но со штрафом -10.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Парное оружие+",
+    "alias": "improvedTwoWeaponFighting"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

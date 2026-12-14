@@ -1,0 +1,32 @@
+{
+  "id": 1637,
+  "alias": "giantAntLion",
+  "name": "Гигантский муравьиный лев",
+  "engName": "Giant Ant Lion",
+  "cr": 5,
+  "description": "У этого гигантского роющего насекомого очень большое брюшко. Ужасающая пара длинных крючковатых челюстей торчит из его головы.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>",
+  "names": "Гигантский муравьиный лев",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

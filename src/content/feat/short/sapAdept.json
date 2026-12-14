@@ -1,0 +1,20 @@
+{
+  "id": 642,
+  "name": "Адепт Гири",
+  "alias": "sapAdept",
+  "requirements": "Атака исподтишка +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>.",
+  "description": "Получите дополнительный урон от несмертельных атак",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

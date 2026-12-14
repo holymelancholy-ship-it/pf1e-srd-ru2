@@ -1,0 +1,82 @@
+{
+  "alias": "magicStone",
+  "name": "Волшебный камень",
+  "engName": "Magic Stone",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы заколдовываете до трех камешков размером с ядра для пращи, так что они сильнее бьют, если их метнуть. Их можно метать руками (шаг дистанции 20 футов) или из пращи, используя их в качестве ядер (шаг дистанции 50 футов). Это заклинание дает камешкам бонус +1 (усиление) к атакам и урону; при попадании каждый из них наносит 1d6+1 урона (включая бонус усиления), или 2d6+2 урона нежити.",
+  "shortDescription": "Три камня получают +1 к атакам и наносят 1d6+1 урона.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "до трех камешков (которых коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "30 минут или пока не сработает",
+  "savingThrow": "Воли отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 1
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

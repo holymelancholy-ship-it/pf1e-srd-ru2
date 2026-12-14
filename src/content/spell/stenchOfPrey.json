@@ -1,0 +1,67 @@
+{
+  "alias": "stenchOfPrey",
+  "name": "Смрад жертвы",
+  "engName": "Stench of Prey",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Цель источает сильный запах, который большинство хищников распознает как запах беспомощной добычи. Каждое из ближайших <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1 хищных существ в пределах 30 футов должно преуспеть в испытании Воли или начать атаковать цель (животные со способностью <a href=\"/bestiary/appendix/universalMonsterRules?scroll=scent\" class=\"link\">нюх</a> подвергаются эффекту, если находятся в пределах 60 футов). Если хищником является животное, дрессировщик может отозвать его от цели, используя команду <a href=\"/skill/handleAnimal\" class=\"link\">«Фу»</a> или любой эффект, который приостанавливает или рассеивает эффекты эмоций или ярости.\nЭто заклинание не действует на конструкции, нежить или существ с неестественной аурой или эффектами, отталкивающими животных.",
+  "shortDescription": "Хищные животные должны пройти испытание или атаковать цель.",
+  "shortDescriptionComponents": null,
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо (см. текст)",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/1 УЗ",
+  "savingThrow": "Стойкости отменяет (см. текст)",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

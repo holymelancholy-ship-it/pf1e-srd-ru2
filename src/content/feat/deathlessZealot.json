@@ -1,0 +1,35 @@
+{
+  "alias": "deathlessZealot",
+  "name": "Бессмертный Фанатик",
+  "engName": "Deathless Zealot",
+  "description": "Противники должны перебросить подтверждение критических атак",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/ability/constitution\" class=\"link\">Вын</a> 17, <a href=\"/race/orc\" class=\"link\">орк</a> или <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>, <a href=\"/feat/deathlessInitiate\" class=\"link\">Бессмертный Посвященный</a>, <a href=\"/feat/deathlessMaster\" class=\"link\">Бессмертный Мастер</a>, <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, <a href=\"/feat/ironhide\" class=\"link\">Железношкурый</a>, БМА +12.",
+  "fullDescription": "Только самые серьезные раны могут остановить тебя.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/ability/constitution\" class=\"link\">Вын</a> 17, <a href=\"/race/orc\" class=\"link\">орк</a> или <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>, <a href=\"/feat/deathlessInitiate\" class=\"link\">Бессмертный Посвященный</a>, <a href=\"/feat/deathlessMaster\" class=\"link\">Бессмертный Мастер</a>, <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, <a href=\"/feat/ironhide\" class=\"link\">Железношкурый</a>, БМА +12.",
+  "benefit": "Всякий раз, когда существо делает бросок, чтобы подтвердить критический удар по вам, оно должно бросить дважды и получить самый низкий результат.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Бессмертный Мастер",
+    "alias": "deathlessMaster"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

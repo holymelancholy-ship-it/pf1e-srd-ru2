@@ -1,0 +1,29 @@
+{
+  "alias": "greaterPenetratingStrike",
+  "name": "Пронзающий удар+",
+  "engName": null,
+  "description": "Вы игнорируете 10 пунктов СУ",
+  "requirements": "Пронзающий удар, 16 уровень воина",
+  "fullDescription": "Ваши атаки пробивают защиты большинства врагов.",
+  "prerequisites": "<a href=\"/feat/penetratingStrike\" class=\"link\">Пронзающий удар</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a>, 16 уровень <a href=\"/class/fighter\" class=\"link\">воина</a>.",
+  "benefit": "Ваши атаки оружием, для которого вы взяли черту <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a>, преодолевают до 10 пунктов снижения урона.\nЕсли у противника СУ без типа (например, СУ 10/-), они преодолевают только 5 пунктов.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Пронзающий удар",
+    "alias": "penetratingStrike"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

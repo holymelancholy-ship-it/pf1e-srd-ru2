@@ -1,0 +1,10 @@
+{
+  "alias": "sylph",
+  "name": "Сильф",
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 0,
+    "abbreviation": "ARG"
+  }
+}

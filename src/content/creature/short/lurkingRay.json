@@ -1,0 +1,27 @@
+{
+  "id": 2305,
+  "alias": "lurkingRay",
+  "name": "Потаёнщик",
+  "engName": "Lurking Ray",
+  "cr": null,
+  "description": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Потаёнщик",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": null,
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": [
+    2307,
+    2304,
+    2310
+  ]
+}

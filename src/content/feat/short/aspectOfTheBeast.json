@@ -1,0 +1,20 @@
+{
+  "id": 204,
+  "name": "Аспект зверя",
+  "alias": "aspectOfTheBeast",
+  "requirements": "Классовая особенность природный облик",
+  "description": "Получите одно из четырех звериных преимуществ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

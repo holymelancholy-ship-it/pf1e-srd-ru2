@@ -1,0 +1,37 @@
+{
+  "id": 2666,
+  "alias": "gathlain",
+  "name": "Гатлейн",
+  "engName": "Gathlain",
+  "cr": 0.5,
+  "description": "Из тела этой гибкой феи вырастают крылья, состоящие из веток и лиан.",
+  "exp": 200,
+  "fullCreatureType": "Хаотичная нейтральная небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>.",
+  "names": "Гатлейн",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

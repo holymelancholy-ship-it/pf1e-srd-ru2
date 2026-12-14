@@ -1,0 +1,87 @@
+{
+  "alias": "weaponOfAwe",
+  "name": "Оружие трепета",
+  "engName": "Weapon of Awe",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Оружие, превращённое этим заклинанием, вызывает у врагов страх и трепет. Оружие получает бонус +2 (сакральный) к проверкам урона, и если им наносят критический удар, цель этого удара становится потрясённой на 1 раунд (без испытаний). Это эффект ужаса, воздействующий на разум. Если применить это заклинание к дистанционному оружию, бонус получат боеприпасы. Оружие трепета нельзя применять к естественному оружию, но можно к безоружному удару.",
+  "shortDescription": "Оружие получает +2 к проверкам урона.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "оружие (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 минута/1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

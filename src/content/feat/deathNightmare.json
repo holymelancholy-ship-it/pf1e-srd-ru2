@@ -1,0 +1,32 @@
+{
+  "alias": "deathNightmare",
+  "name": "Кошмар Смерти",
+  "engName": "Death's Nightmare",
+  "description": "Неразумная нежить подвержена страху.",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 14",
+  "fullDescription": "Даже неразумные мертвецы боятся твоего прихода.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 14.",
+  "benefit": "Неразумная нежить с количеством КЗ, равным или меньшим, чем ваше количество КЗ + модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>, уязвима для ваших классовых способностей, навыков и заклинаний, которые вызывают состояния <a href=\"/conditions?scroll=frightened\" class=\"link\">испуга</a>, <a href=\"/conditions?scroll=panicked\" class=\"link\">паники</a> и <a href=\"/conditions?scroll=shaken\" class=\"link\">потрясения</a>.\nЭто включает в себя навык <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a>, который вы можете использовать, чтобы деморализовать подходящую неразумную нежить.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Техника охотника на вампиров",
+      "alias": "vampireHunterTechnique"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 0,
+    "abbreviation": "VHD"
+  },
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

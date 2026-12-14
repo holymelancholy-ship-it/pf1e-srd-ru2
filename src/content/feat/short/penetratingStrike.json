@@ -1,0 +1,20 @@
+{
+  "id": 145,
+  "name": "Пронзающий удар",
+  "alias": "penetratingStrike",
+  "requirements": "Уверенное владение оружием, 12 уровень воина",
+  "description": "Вы игнорируете 5 пунктов СУ",
+  "parentFeatId": 139,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

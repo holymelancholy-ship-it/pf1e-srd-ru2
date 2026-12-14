@@ -1,0 +1,72 @@
+{
+  "alias": "explodeHead",
+  "name": "Взорвать голову",
+  "engName": "Explode Head",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы создаете невероятное давление в голове цели; это заклинание действует только на существо, у которого есть голова и которое погибло бы от потери головы. Заклинание убивает любую такую цель с 20 ПЗ или меньше, взрывая ее голову и разбрасывая обломки в радиусе 10 футов. Каждое существо в этой области должно преуспеть в испытании реакции или получить <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов рубящего урона от летящих обломков.\nЦель с более чем 20 ПЗ получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> единиц урона за уровень заклинателя (максимум <a href=\"/dice?notation=20d6&roll\" class=\"link\">20d6</a>), но может пройти испытание Стойкости, чтобы получить только половину урона. Если это повреждение приведет к тому, что цель станет едва живой или умрет, цель умирает, а ее голова взрывается, как описано выше.",
+  "shortDescription": "Взорвите голову существа с 20 HP или меньше и нанесите урон в радиусе 10 футов вокруг него.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое телесное существо",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "особая; см. текст",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

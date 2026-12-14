@@ -1,0 +1,19 @@
+{
+  "alias": "arrow",
+  "name": "Стрела",
+  "engName": "Arrow",
+  "cr": 1,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "нет",
+  "effect": "дистанционная атака +15 (<a href=\"/dice?notation=d8&roll\" class=\"link\">d8</a>+1/xЗ).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

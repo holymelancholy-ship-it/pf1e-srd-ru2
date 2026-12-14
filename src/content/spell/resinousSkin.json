@@ -1,0 +1,98 @@
+{
+  "alias": "resinousSkin",
+  "name": "Смолистая Кожа",
+  "engName": "Resinous Skin",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы покрываете свое тело смолистым веществом, защищающим вас от атак и сковывая оружие, которое поражает вас. Вы получаете СУ 5/колющее, а также +4 ситуативный бонус к вашему ЗБМ от попыток разоружения и от испытаний против эффектов, которые заставляют вас бросать что-то, что вы держите. Кроме того, вы получаете +2 ситуативный бонус при проверках боевого маневра, чтобы инициировать захват, удерживать захват и обездвижить противника. Любой враг, которого вы схватили, получает -2 штраф за попытки вырваться из захвата, используя <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливость</a>. Любое оружие, которое поражает вас, застревает, если его владелец не преуспевает в проверке Реакции. Такое оружие можно вытащить из вас только с успешной проверкой <a href=\"/ability/strength\" class=\"link\">Силы</a> (СЛ = ваша проверка испытаний СЛ для этого заклинания). Это заклинание не действует на безоружные удары или естественное оружие.",
+  "shortDescription": "Вы получаете СУ 5/колющее и +4 к ЗБМ против попыток разоружения.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "см. текст",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

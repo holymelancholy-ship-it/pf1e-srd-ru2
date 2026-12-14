@@ -1,0 +1,20 @@
+{
+  "id": 419,
+  "name": "Необыкновенно Одаренный",
+  "alias": "prodigy",
+  "requirements": "-",
+  "description": "Получите +2 бонус к двум навыкам из <a href=\"/skill/craft\" class=\"link\">Ремесло</a>, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> или <a href=\"/skill/profession\" class=\"link\">Профессия</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

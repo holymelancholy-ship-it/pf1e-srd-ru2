@@ -1,0 +1,19 @@
+{
+  "alias": "frozenDoorTrap",
+  "name": "Морозная Дверь",
+  "engName": "Frozen Door Trap",
+  "cr": 4,
+  "type": "магическая",
+  "dcPerception": 27,
+  "dcDisableDevice": 27,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "нет",
+  "effect": "взрыв холода радиусом 10 футов, <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> урона холодом, испытание Реакции со СЛ 13 уменьшает урон вдвое.",
+  "book": {
+    "alias": "masksOfTheLivingGod",
+    "name": "Masks of the Living God",
+    "order": 30,
+    "abbreviation": "MLG"
+  }
+}

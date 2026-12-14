@@ -1,0 +1,29 @@
+{
+  "name": "Сосуд Оракула",
+  "alias": "oraclesVessel",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Цель получает выгоду от вашего проклятия <a href=\"/class/oracle\" class=\"link\">оракула</a>.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

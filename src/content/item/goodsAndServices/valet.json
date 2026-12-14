@@ -1,0 +1,28 @@
+{
+  "alias": "valet",
+  "name": "Камердинер",
+  "engName": "Valet",
+  "equipmentSubType": null,
+  "cost": 1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "В это звание входят камердинеры, дворецкие, горничные, фрейлины, секретари, стюарды, консьержи, мажордомы, слуги, телохранители и другие квалифицированные, доверенные слуги и сотрудники, которые работают в тесном сотрудничестве с работодателем или ведут домашнее хозяйство или бизнес, иногда без непосредственного надзора. Цена указана за сутки.",
+  "type": {
+    "name": "Жилье И Услуги",
+    "alias": "lodgingAndServices",
+    "description": "Иногда лучшее решение проблемы - нанять того, кто решит ее за тебя. Цены на проживание и услуги указаны в типичном городе или поселке."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

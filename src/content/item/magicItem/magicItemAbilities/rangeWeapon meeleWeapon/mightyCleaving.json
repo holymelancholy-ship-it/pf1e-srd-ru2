@@ -1,0 +1,17 @@
+{
+  "alias": "mightyCleaving",
+  "name": "Выкашивающее",
+  "engName": "Mighty cleaving",
+  "aura": "Среднее разрушение",
+  "cl": 8,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Такое оружие позволяет владельцу, применяющему черту <a href=\"/feat/cleave\" class=\"link\">Бойня</a>, совершать еще одну дополнительную атаку, если первая успешна, по следующему противнику, находящемуся рядом с первым и в зоне досягаемости (но не по первому существу, в которое попали). Выкашивающим может быть только оружие ближнего боя.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/divinePower\" class=\"link\">божественная мощь</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

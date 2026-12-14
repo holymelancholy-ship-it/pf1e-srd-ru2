@@ -1,0 +1,41 @@
+{
+  "id": 1375,
+  "alias": "adultCloudDragon",
+  "name": "Взрослый Облачный дракон",
+  "engName": "Adult Cloud Dragon",
+  "cr": 13,
+  "description": "Сине-белая чешуя этого четырехрогого дракона источает клочья тумана. Морда дракона короткая, но заполнена острыми зубами.",
+  "exp": 25600,
+  "fullCreatureType": "Хаотичный нейтральный огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=air\" class=\"link\">воздушный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>).",
+  "names": "Взрослый Облачный дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

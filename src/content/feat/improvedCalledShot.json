@@ -1,0 +1,32 @@
+{
+  "alias": "improvedCalledShot",
+  "name": "Прицельный Удар+",
+  "engName": "Improved Called Shot",
+  "description": "Вы умеете наносить удары прямо туда, куда хотите",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>",
+  "fullDescription": "Вы умеете наносить удары прямо туда, куда хотите.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>",
+  "benefit": "Вы получаете бонус +2 к броскам атаки при выполнении <a href=\"/variantRules/calledShots\" class=\"link\">прицельных ударов</a>. При выполнении действия полного хода или основного действия, которое дает вам несколько атак, вы можете заменить одну атаку прицельным ударом. Вы можете делать только один прицельный удар за раунд.",
+  "normal": "Вы можете делать один <a href=\"/variantRules/calledShots\" class=\"link\">прицельный удар</a> за раунд как действие полного хода.",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

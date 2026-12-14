@@ -1,0 +1,162 @@
+{
+  "id": 417,
+  "isUnique": false,
+  "alias": "dragon",
+  "name": "Дракон",
+  "engName": "Dragon",
+  "description": "Истинные драконы подразделяются на обширные категории: цветные, металлические, первобытные, имперские и эзотерические. Практически все цветные драконы - злые, все их мысли заняты поисками пищи, накоплением сокровищ и желанием убивать. Металлические драконы в основном добрые и зачастую становятся защитниками земель, в которых обитают. Первобытные драконы - могущественные существа, пришедшие с планов элементалей и плана теней. Пять имперских драконов - царственные хранители древних земель и служители космического равновесия. Эзотерические драконы либо живут в отдалённых уголках Эзотерических Планов, либо занимаются тёмными делами на Материальном плане.",
+  "names": "Дракон",
+  "rootPageDescription": "<h2 class=\"commonPage\">Возрастные категории</h2>\n<p class=\"indent\">Многие способности, атаки и параметры истинного дракона улучшаются, когда он взрослеет. Улучшения делятся на 12 возрастных категорий: основные параметры дракона изменяются в зависимости от его возраста согласно таблице «Возрастные категории драконов».</p>\n<div class=\"tableBlock\"><div class=\"tableHeader\">Возрастные категории драконов</div><table class=\"commonTable\"><thead><tr><td>Возрастная категория</td><td>Возраст, лет</td><td>КО</td><td>Размер</td><td>КЗ</td><td>Естественная броня</td><td>Губительное дыхание</td></tr></thead><tbody><tr><td>1 Змеёныш</td><td>0-5</td><td>Базовый</td><td>Базовый</td><td>Базовые</td><td>Базовая</td><td>Базовое</td></tr><tr><td>2 Очень молодой</td><td>6-15</td><td>Базовый + 2</td><td>Базовый + 1</td><td>Базовые + 2</td><td>Базовая + 3</td><td>Базовое × 2</td></tr><tr><td>3 Молодой</td><td>16-25</td><td>Базовый + 4</td><td>Базовый + 2</td><td>Базовые + 4</td><td>Базовая + 6</td><td>Базовое × 3</td></tr><tr><td>4 Юный</td><td>26-50</td><td>Базовый + 5</td><td>Базовый + 2</td><td>Базовые + 6</td><td>Базовая + 9</td><td>Базовое × 4</td></tr><tr><td>5 Подросток</td><td>51-100</td><td>Базовый + 7</td><td>Базовый + 3</td><td>Базовые + 8</td><td>Базовая + 12</td><td>Базовое × 5</td></tr><tr><td>6 Взрослый</td><td>101-200</td><td>Базовый + 8</td><td>Базовый + 3</td><td>Базовые + 10</td><td>Базовая + 15</td><td>Базовое × 6</td></tr><tr><td>7 Зрелый</td><td>201-400</td><td>Базовый + 9</td><td>Базовый + 3</td><td>Базовые + 12</td><td>Базовая + 18</td><td>Базовое × 7</td></tr><tr><td>8 Пожилой</td><td>401-600</td><td>Базовый + 11</td><td>Базовый + 4</td><td>Базовые + 14</td><td>Базовая + 21</td><td>Базовое × 8</td></tr><tr><td>9 Старый</td><td>601-800</td><td>Базовый + 12</td><td>Базовый + 4</td><td>Базовые + 16</td><td>Базовая + 24</td><td>Базовое × 9</td></tr><tr><td>10 Древний</td><td>801-1 000</td><td>Базовый + 13</td><td>Базовый + 4</td><td>Базовые + 18</td><td>Базовая + 27</td><td>Базовое × 10</td></tr><tr><td>11 Змей</td><td>1 001-1 200</td><td>Базовый + 14</td><td>Базовый + 4</td><td>Базовые + 20</td><td>Базовая + 30</td><td>Базовое × 11</td></tr><tr><td>12 Великий змей</td><td>1 201+</td><td>Базовый + 16</td><td>Базовый + 5</td><td>Базовые + 22</td><td>Базовая + 33</td><td>Базовое × 12</td></tr></tbody></table></div>\n<p class=\"indent\"><b>Возрастная категория:</b> здесь указано название дракона, достигшего определённого возраста.</p>\n<p class=\"indent\"><b>Возраст, лет:</b> здесь указан возраст дракона.</p>\n<p class=\"indent\"><b>КО:</b> здесь указан модификатор КО дракона.</p>\n<p class=\"indent\"><b>Размер:</b> здесь указано, на сколько категорий изменяется базовый размер дракона в зависимости от его возраста (с маленького на небольшой, с небольшого до среднего и так далее). Истинный дракон не получает обычных модификаторов, когда его размер увеличивается: параметры истинного дракона увеличиваются с его возрастом согласно таблице «Значения характеристик драконов».</p>\n<p class=\"indent\"><b>КЗ:</b> здесь указано, сколько дополнительных КЗ получает дракон, когда взрослеет. Вместе с КЗ драконы получают дополнительные пункты здоровья, черты, пункты навыков и увеличивают базовые модификаторы атаки и испытаний. Драконы имеют пункты навыков в количестве, равном 6 + модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> за каждую КЗ. В таблице «Значения характеристик драконов» изменение параметров указано с учётом их увеличения за полученные КЗ.</p>\n<p class=\"indent\"><b>Естественная броня:</b> здесь указано, как изменяется значение модификатора естественной брони дракона в зависимости от его возраста.</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> у каждого дракона есть губительное дыхание (см. ниже), наносящее базовый урон. Указанный множитель увеличивает количество костей наносимого урона: так, например, зрелый дракон, чьё дыхание базово наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона кислотой, нанесёт <a href=\"/dice?notation=14d6&roll\" class=\"link\">14d6</a> урона кислотой (поскольку множитель равен 7).</p>\n<div class=\"tableBlock\"><div class=\"tableHeader\">Значения характеристик драконов</div><table class=\"commonTable\"><thead><tr><td>Возрастная категория</td><td><a href=\"/ability/strength\" class=\"link\">Сил</a></td><td><a href=\"/ability/dexterity\" class=\"link\">Лвк</a></td><td><a href=\"/ability/constitution\" class=\"link\">Вын</a></td><td><a href=\"/ability/intelligence\" class=\"link\">Инт</a></td><td><a href=\"/ability/wisdom\" class=\"link\">Мдр</a></td><td><a href=\"/ability/charisma\" class=\"link\">Хар</a></td></tr></thead><tbody><tr><td>1 Змеёныш</td><td>Базовая</td><td>Базовая</td><td>Базовая</td><td>Базовый</td><td>Базовая</td><td>Базовое</td></tr><tr><td>2 Очень молодой</td><td>Базовая + 4</td><td>Базовая - 2</td><td>Базовая + 2</td><td>Базовый + 2</td><td>Базовая + 2</td><td>Базовое + 2</td></tr><tr><td>3 Молодой</td><td>Базовая + 8</td><td>Базовая - 2</td><td>Базовая + 4</td><td>Базовый + 2</td><td>Базовая + 2</td><td>Базовое + 2</td></tr><tr><td>4 Юный</td><td>Базовая + 10</td><td>Базовая - 2</td><td>Базовая + 6</td><td>Базовый + 4</td><td>Базовая + 4</td><td>Базовое + 4</td></tr><tr><td>5 Подросток</td><td>Базовая + 12</td><td>Базовая - 4</td><td>Базовая + 6</td><td>Базовый + 4</td><td>Базовая + 4</td><td>Базовое + 4</td></tr><tr><td>6 Взрослый</td><td>Базовая + 14</td><td>Базовая - 4</td><td>Базовая + 8</td><td>Базовый + 6</td><td>Базовая + 6</td><td>Базовое + 6</td></tr><tr><td>7 Зрелый</td><td>Базовая + 16</td><td>Базовая - 4</td><td>Базовая + 8</td><td>Базовый + 6</td><td>Базовая + 6</td><td>Базовое + 6</td></tr><tr><td>8 Пожилой</td><td>Базовая + 18</td><td>Базовая - 6</td><td>Базовая + 10</td><td>Базовый + 8</td><td>Базовая + 8</td><td>Базовое + 8</td></tr><tr><td>9 Старый</td><td>Базовая + 20</td><td>Базовая - 6</td><td>Базовая + 10</td><td>Базовый + 8</td><td>Базовая + 8</td><td>Базовое + 8</td></tr><tr><td>10 Древний</td><td>Базовая + 22</td><td>Базовая - 6</td><td>Базовая + 12</td><td>Базовый + 10</td><td>Базовая + 10</td><td>Базовое + 10</td></tr><tr><td>11 Змей</td><td>Базовая + 24</td><td>Базовая - 8</td><td>Базовая + 12</td><td>Базовый + 10</td><td>Базовая + 10</td><td>Базовое + 10</td></tr><tr><td>12 Великий змей</td><td>Базовая + 26</td><td>Базовая - 8</td><td>Базовая + 14</td><td>Базовый + 12</td><td>Базовая + 12</td><td>Базовое + 12</td></tr></tbody></table></div>\n<h2 class=\"commonPage\">Бой</h2>\n<p class=\"indent\">В таблице «Атаки и скорости драконов» перечислены атаки, которые дракон может применять, и наносимый ими урон (прочерк означает, что дракон этого размера не обладает указанной атакой). Прочие указанные здесь способности драконы получают, достигнув определённого возраста.</p>\n<div class=\"tableBlock\"><div class=\"tableHeader\">Атаки и скорости драконов</div><table class=\"commonTable\"><thead><tr><td rowspan=\"2\">Размер</td><td rowspan=\"2\">Скорость полёта (маневренность)</td><td rowspan=\"2\">1 укус</td><td rowspan=\"2\">2 удара когтями</td><td rowspan=\"2\">2 удара крыльями</td><td rowspan=\"2\">1 удар хвостом</td><td rowspan=\"2\">1 сокрушение</td><td rowspan=\"2\">1 взмах хвостом</td><td colspan=\"2\">Губительное дыхание, футов</td></tr><tr><td>Линия</td><td>Конус</td></tr></thead><tbody><tr><td>Маленький</td><td>100 футов (средняя)</td><td><a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a></td><td><a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a></td><td>-</td><td>-</td><td>-</td><td>-</td><td>30</td><td>15</td></tr><tr><td>Небольшой</td><td>150 футов (средняя)</td><td><a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a></td><td><a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a></td><td>-</td><td>-</td><td>-</td><td>-</td><td>40</td><td>20</td></tr><tr><td>Средний</td><td>150 футов (средняя)</td><td><a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a></td><td><a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a></td><td><a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a></td><td>-</td><td>-</td><td>-</td><td>60</td><td>30</td></tr><tr><td>Крупный</td><td>200 футов (плохая)</td><td><a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a></td><td><a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a></td><td><a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a></td><td><a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a></td><td>-</td><td>-</td><td>80</td><td>40</td></tr><tr><td>Огромный</td><td>200 футов (плохая)</td><td><a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a></td><td><a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a></td><td><a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a></td><td><a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a></td><td><a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a></td><td>-</td><td>100</td><td>50</td></tr><tr><td>Гигантский</td><td>250 футов (скверная)</td><td><a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a></td><td><a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a></td><td><a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a></td><td><a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a></td><td><a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a></td><td><a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a></td><td>120</td><td>60</td></tr><tr><td>Колоссальный</td><td>250 футов (скверная)</td><td><a href=\"/dice?notation=4d8&roll\" class=\"link\">4d8</a></td><td><a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a></td><td><a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a></td><td><a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a></td><td><a href=\"/dice?notation=4d8&roll\" class=\"link\">4d8</a></td><td><a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a></td><td>140</td><td>70</td></tr></tbody></table></div>\n<p class=\"indent\"><b>Скорость полёта:</b> здесь указана скорость полёта для драконов всех размеров.</p>\n<p class=\"indent\"><b>Укус:</b> это основная атака, наносящая указанный урон плюс 1,5 модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> дракона (хотя у него и больше одной атаки). Атака укусом имеет увеличенную зону досягаемости: при её определении размер дракона считается на одну категорию больше, чем на самом деле (+10 футов для драконов колоссального размера).</p>\n<p class=\"indent\"><b>Удары когтями:</b> эти основные атаки наносят указанный урон плюс модификатор <a href=\"/ability/strength\" class=\"link\">Силы</a> дракона.</p>\n<p class=\"indent\"><b>Удары крыльями:</b> дракон может ударить противника крыльями даже во время полёта. Удары крыльями - вспомогательные атаки и наносят указанный урон плюс 1/2 модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> дракона.</p>\n<p class=\"indent\"><b>Удар хвостом:</b> раз за раунд дракон может ударить одного противника своим хвостом. Это вспомогательная атака, наносящая указанный урон плюс 1,5 модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> дракона (эта атака является исключением из правил проведения вспомогательных атак).</p>\n<p class=\"indent\"><b>Сокрушение (Экс):</b> прыгнувший или летящий дракон огромного или большего размера может в качестве основного действия приземлиться прямо на врагов, обрушив на них всё тело. Сокрушение эффективно только против врагов, которые как минимум на три категории меньше самого дракона. Атака распространяется на всех существ, оказавшихся в занимаемом драконом пространстве. Они должны пройти испытание Реакции (СЛ такая же, как и у губительного дыхания этого дракона) или быть обездвиженными и автоматически получить дробящий урон в следующем раунде, если дракон с них не сойдёт. Если дракон решит оставить врагов обездвиженными, он должен успешно пройти проверку боевого манёвра согласно обычным правилам. Обездвиженные враги получают указанный урон плюс 1,5 модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> дракона каждый раунд до тех пор, пока им не удастся выбраться.</p>\n<p class=\"indent\"><b>Взмах хвостом (Экс):</b> эта способность позволяет драконам гигантского или большего размера в качестве основного действия взмахнуть хвостом. Хвост описывает полукруг радиусом 30 футов (или 40 футов для драконов колоссального размера), начиная с одного из пересечений границ клеток на краю занимаемого драконом пространства. Взмах эффективен только против врагов, которые как минимум на четыре категории меньше самого дракона. Существа в области действия получают указанный урон плюс 1,5 модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> (округляя вниз), успешное испытание Реакции уменьшает получаемый урон вдвое (СЛ такая же, как и у губительного дыхания этого дракона).</p>\n<p class=\"indent\"><b>Губительное дыхание (Св):</b> использование этой способности требует основного действия. Дракон может использовать губительное дыхание один раз в <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда, даже если у него несколько таких способностей. Дыхание начинается с пересечения границ клеток рядом с драконом и распространяется в выбранном им направлении. Область действия дыхания бывает двух видов: линия и конус. Размер области зависит от размера дракона. Если губительное дыхание наносит урон, существа в области действия могут пройти испытание Реакции, чтобы снизить получаемый урон вдвое. СЛ данного испытания равна 10 + 1/2 КЗ дракона + модификатор <a href=\"/ability/constitution\" class=\"link\">Вын</a> дракона. Испытания против разных видов губительного дыхания имеют одинаковую сложность, а тип испытания указывается в описании. Дракон может использовать эту способность, когда схватил кого-то или схвачен сам.</p>\n<h2 class=\"commonPage\">Дополнительные особенности драконов</h2>\n<p class=\"indent\"><b>Драконье чутьё (Экс):</b> у драконов есть ночное зрение 120 футов и слепое чутьё 60 футов. При тусклом освещении они видят в четыре раза лучше, чем люди, а при среднем уровне освещённости - в два раза лучше.</p>\n<p class=\"indent\"><b>Заклинания:</b> дракон знает и творит мистические заклинания как <a href=\"/class/sorcerer\" class=\"link\">чародей</a>. УЗ указан в описании и зависит от возраста дракона.</p>\n<p class=\"indent\"><b>Невосприимчивость (Экс):</b> все драконы невосприимчивы к сну и параличу. Кроме этого, вне зависимости от своего возраста дракон невосприимчив к одному или более видам атак, указанных в его описании.</p>\n<p class=\"indent\"><b>Псевдозаклинания:</b> УЗ дракона для псевдозаклинаний равен общему количеству его КЗ.</p>\n<p class=\"indent\"><b>Пугающее присутствие (Экс):</b> радиус действия пугающего присутствия - 30 футов за каждую возрастную категорию дракона. В остальном способность работает как описано в <a href=\"/bestiary/appendix/universalMonsterRules?scroll=frightfulPresence\" class=\"link\">Общих правилах для чудовищ</a>.</p>\n<p class=\"indent\"><b>Снижение урона:</b> по мере взросления драконы получают снижение урона, указанное в описании каждого дракона. Естественное оружие дракона при преодолении СУ считается волшебным.</p>\n<p class=\"indent\"><b>Устойчивость к магии (Экс):</b> по мере взросления драконы становятся всё более устойчивыми к магии и псевдозаклинаниям, как указано в их описании. УкМ дракона равна его КО + 11.</p>",
+  "cr": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Лунный дракон",
+      "alias": "lunarDragon"
+    },
+    {
+      "name": "Солнечный дракон",
+      "alias": "solarDragon"
+    },
+    {
+      "name": "Вихревой дракон",
+      "alias": "vortexDragon"
+    },
+    {
+      "name": "Астральный дракон",
+      "alias": "astralDragon"
+    },
+    {
+      "name": "Первобытный Дракон",
+      "alias": "primalDragon"
+    },
+    {
+      "name": "Цветной Дракон",
+      "alias": "chromaticDragon"
+    },
+    {
+      "name": "Металлический Дракон",
+      "alias": "metallicDragon"
+    },
+    {
+      "name": "Имперский дракон",
+      "alias": "imperialDragon"
+    },
+    {
+      "name": "Эзотерический Дракон",
+      "alias": "esotericDragon"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "alias": "jitterbugs",
+  "name": "Джиттербаги",
+  "engName": "Jitterbugs",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы заставляете цель ощущать себя покрытой ползающими, жалящими насекомыми. Из-за этого цель нервничает и не может оставаться на месте, это заставляет ее постоянно двигаться и дергаться. Цель получает -4 штраф ко всем проверкам <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и основанным на <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> проверкам навыков, и не может предпринимать действия выжидания, подготовки действия или глухой обороны.",
+  "shortDescription": "Заставьте цель ощущать себя покрытой ползающими, жалящими насекомыми.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/уровень",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "фикция,разум",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": [
+    {
+      "name": "Гном",
+      "alias": "gnome"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

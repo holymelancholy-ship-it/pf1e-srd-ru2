@@ -1,0 +1,20 @@
+{
+  "id": 559,
+  "name": "Когти Тигра",
+  "alias": "tigerClaws",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/tigerStyle\" class=\"link\">Стиль Тигра</a>, БМА +6 или <a href=\"/class/monk\" class=\"link\">монах</a> 5-го уровня.",
+  "description": "Сделайте одиночную атаку двумя руками и объедините результаты",
+  "parentFeatId": 558,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

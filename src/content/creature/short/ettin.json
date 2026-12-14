@@ -1,0 +1,40 @@
+{
+  "id": 762,
+  "alias": "ettin",
+  "name": "Эттин",
+  "engName": "Ettin",
+  "cr": 6,
+  "description": "Этот громадный двухголовый великан крайне грязен и вонюч. Он облачён в изодранные лохмотья, которые, по всей видимости, когда-то были кожаным доспехом, а в каждой руке сжимает по большому цепу.",
+  "exp": 2400,
+  "fullCreatureType": "Хаотичный злой крупный гуманоид (великан).",
+  "names": "Эттин;Двухголовый великан",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2510,
+    936
+  ]
+}

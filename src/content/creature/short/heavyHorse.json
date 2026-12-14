@@ -1,0 +1,32 @@
+{
+  "id": 565,
+  "alias": "heavyHorse",
+  "name": "Тяжеловоз",
+  "engName": "Heavy horse",
+  "cr": 2,
+  "description": "Некоторые лошади крупнее и крепче сложены, такие породы называются тяжеловозами или «тяжелыми» и выведены специально для тяжёлых работ: их впрягают в плуги и упряжки.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Тяжеловоз;Тяжелая лошадь",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

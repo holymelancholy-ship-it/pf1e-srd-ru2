@@ -1,0 +1,26 @@
+{
+  "alias": "mountedCombat",
+  "name": "Бой верхом",
+  "engName": null,
+  "description": "Уклонение от атак проверкой Верховой езды",
+  "requirements": "1 пункт в Верховой езде",
+  "fullDescription": "Вы умеете управлять в бою своим скакуном.",
+  "prerequisites": "<a href=\"/skill/ride\" class=\"link\">Верховая езда</a> 1 пункт.",
+  "benefit": "Один раз в раунд, когда атака по вашему скакуну успешна, вы можете пройти проверку <a href=\"/skill/ride\" class=\"link\">Верховой езды</a> (в качестве прерывающего действия), чтобы отменить попадание. Попадание отменяется, если результат этой проверки выше, чем результат проверки атаки противника.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

@@ -1,0 +1,29 @@
+{
+  "alias": "shatterDefenses",
+  "name": "Неожиданный выпад",
+  "engName": null,
+  "description": "Вы застигаете врасплох противников в негативном состоянии",
+  "requirements": "Демонстрация силы, БМА +6",
+  "fullDescription": "Вы умеете пользоваться уязвимым состоянием противника.",
+  "prerequisites": "<a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a>, <a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация силы</a>, БМА +6, Обращение с оружием.",
+  "benefit": "Когда вы попадаете по потрясенному, напуганному или впавшему в панику противнику, он считается застигнутым врасплох по отношению к вам до конца вашего следующего хода. Это относится ко всем вашим следующим атакам в этом раунде.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Демонстрация силы",
+    "alias": "dazzlingDisplay"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

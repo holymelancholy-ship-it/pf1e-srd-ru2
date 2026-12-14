@@ -1,0 +1,32 @@
+{
+  "id": 411,
+  "alias": "triceratops",
+  "name": "Трицератопс",
+  "engName": "Triceratops",
+  "cr": 8,
+  "description": "На морде этого зверя расположены три острых рога, а из затылка растёт большой костяной воротник, прикрывающий шею.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное огромное животное.",
+  "names": "Трицератопс",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

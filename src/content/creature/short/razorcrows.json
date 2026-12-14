@@ -1,0 +1,32 @@
+{
+  "id": 885,
+  "alias": "razorcrows",
+  "name": "Бритворона",
+  "engName": "Razorcrows",
+  "cr": 0.333,
+  "description": "",
+  "exp": 135,
+  "fullCreatureType": "Нейтральное маленькое животное.",
+  "names": "Бритворона",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "hollowLastHope",
+    "name": "Hollow's Last Hope",
+    "order": 30,
+    "abbreviation": "HLH"
+  },
+  "childs": null
+}

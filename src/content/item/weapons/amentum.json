@@ -1,0 +1,34 @@
+{
+  "alias": "amentum",
+  "name": "Аментум",
+  "engName": "Amentum",
+  "type": "К",
+  "cost": null,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "50",
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "постановочное",
+  "description": "Аментум - это длинные кожаные ремешки, которые крепятся к стандартному пилуму. Перед метанием аментум наматывается на стержень. Затем вы бросаете пилум, удерживая аментум, придавая вращение оружию и значительно улучшая его дальность. Прикрепление аммента к пилуму - это сопутствующее действие, а наматывание - полное действие. Пилумы можно хранить с уже намотанными на них аментумами. Пилум с аметумом считается особым оружием.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

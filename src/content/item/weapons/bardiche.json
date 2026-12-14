@@ -1,0 +1,37 @@
+{
+  "alias": "bardiche",
+  "name": "Бердыш",
+  "engName": "Bardiche",
+  "type": "Р",
+  "cost": 13,
+  "damageS": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "damageM": "<a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a>",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 14,
+  "special": "упираемое, длинное, см. текст",
+  "description": "Серповидный топор этого древка прикреплен к рукоятке в двух точках: центр лезвия прикреплен к гнезду наверху рукоятки, а нижняя точка лезвия прикреплена к вторичной точке крепления. Клинок часто очень длинный, иногда почти такой же длины, как и рукоять. Вы получаете бонус +2 к МБМ, чтобы противостоять попыткам раскола против бердыша.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

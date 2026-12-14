@@ -1,0 +1,19 @@
+{
+  "alias": "threeWishes",
+  "name": "Кольцо трех желаний",
+  "engName": "Three wishes",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

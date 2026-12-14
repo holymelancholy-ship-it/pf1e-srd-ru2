@@ -1,0 +1,11 @@
+{
+  "alias": "investigator",
+  "name": "Следователь",
+  "description": "Благодаря хитрости плута, дополненной магическим талантом алхимика, следователь несравненно решает проблемы.",
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 0,
+    "abbreviation": "ACG"
+  }
+}

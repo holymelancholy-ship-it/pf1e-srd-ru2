@@ -1,0 +1,37 @@
+{
+  "id": 1507,
+  "alias": "unfetteredPhantom",
+  "name": "Освобождённый фантом",
+  "engName": "Unfettered phantom",
+  "cr": 4,
+  "description": "Это странное призрачное существо, кажется, корчится от каких-то неконтролируемых эмоций.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=phantom\" class=\"link\">фантом</a>)",
+  "names": "Освобождённый фантом",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

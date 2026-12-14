@@ -1,0 +1,32 @@
+{
+  "id": 1148,
+  "alias": "angazhani",
+  "name": "Ангажани",
+  "engName": "Angazhani",
+  "cr": 9,
+  "description": "У этой рогатой обезьяны-альбиноса четыре руки и густой белый мех, оплетённый костяными фетишами и трофеями. С собой у неё есть метательный топор странной формы.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичный злой крупный волшебный зверь.",
+  "names": "Ангажани;Высший гираллон",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  },
+  "childs": null
+}

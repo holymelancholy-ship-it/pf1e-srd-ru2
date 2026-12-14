@@ -1,0 +1,29 @@
+{
+  "name": "Благословение оружия",
+  "alias": "blessWeapon",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Оружие наносит больше урона злым врагам.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1797,
+  "alias": "baluchitherium",
+  "name": "Балухитерий",
+  "engName": "Baluchitherium",
+  "cr": 8,
+  "description": "Это высокое бронированное травоядное напоминает безрогого носорога, но с более длинными ногами и более длинной шеей.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Балухитерий",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

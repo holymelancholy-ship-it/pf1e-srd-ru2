@@ -1,0 +1,32 @@
+{
+  "id": 1322,
+  "alias": "crocotta",
+  "name": "Крокотта",
+  "engName": "Crocotta",
+  "cr": 3,
+  "description": "Эти вырожденные ответвления леукротт обладают интеллектом животного уровня, но чувствуют родство с леукроттами и инстинктивно им подчиняются.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Крокотта",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

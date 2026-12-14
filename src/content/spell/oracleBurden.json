@@ -1,0 +1,63 @@
+{
+  "alias": "oracleBurden",
+  "name": "Бремя Оракула",
+  "engName": "Oracle's Burden",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы умоляете силы судьбы наложить ваше Проклятие оракула на другое существо. Это существо страдает от всех недостатков, но не получает никаких преимуществ вашего проклятия оракула. Вы сами по-прежнему страдаете от всех последствий вашего проклятия оракула.\nЕсли у вас нет классовой способности Проклятие Оракула, это заклинание не действует.",
+  "shortDescription": "Цель подвержена негативным эффектам проклятия оракула.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

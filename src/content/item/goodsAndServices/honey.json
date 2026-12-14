@@ -1,0 +1,28 @@
+{
+  "alias": "honey",
+  "name": "Мед (банка)",
+  "engName": "Honey",
+  "equipmentSubType": null,
+  "cost": 1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 0.5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эта золотистая жидкость используется как подсластитель. Он естественным образом устойчив к порче, и, если хранить его в герметичной деревянной, стеклянной или керамической посуде, его можно использовать для хранения фруктов, орехов, мяса или даже кожи на десятилетия.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

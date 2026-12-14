@@ -1,0 +1,152 @@
+{
+  "id": 1623,
+  "isUnique": null,
+  "alias": "skyDragon",
+  "name": "Небесный дракон",
+  "engName": "Sky Dragon",
+  "description": "Несмотря на отсутствие крыльев, этот дракон грациозно кружит по небу, а его чешуя отражает изменчивые оттенки неба.",
+  "names": "Небесный дракон;Тяньлунг",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель</p>\n<p class=\"indent\">Принципиальный добрый <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=air\" class=\"link\">воздушный</a>).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 5; <b>Размер:</b> небольшой; <b>КЗ</b> <a href=\"/dice?notation=6d12&roll\" class=\"link\">6d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 40 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +6;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> конус, <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> урона электричеством.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 13, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 14, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 14, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 15, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 14.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Небо.</p>\n<p class=\"indent\"><b>Климат:</b> Умеренный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> горы с умеренным или теплым климатом.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Небесный Эмиссар (Celestial Emissary) (Св):</b> три раза в день великий змей небесный дракон может наполнить других небесным аспектом заклинания оракула <a href=\"/spell/divineVessel\" class=\"link\">божественный сосуд</a>, но его можно сотворить только на другое согласное существо доброго мировоззрения.</p>\n<p class=\"indent\"><b>Облачное зрение (Cloud Sight) (Св):</b> по достижении очень молодого возраста взгляду небесного дракона не мешают облака или туман, или заклинания, создающие области тумана.</p>\n<p class=\"indent\"><b>Первобытная молния (Primal Lightning) (Св):</b> по достижении пожилого возраста губительное дыхание небесного дракона может воздействовать на существ, обычно невосприимчивых или устойчивых к урону электричеством. Существо, невосприимчивое к урону электричеством, получает половину урона от губительного дыхания (никакого урона при успешном испытании). У существ, устойчивых к урону электричеством, устойчивость считается на 10 меньше, чем обычно.</p>\n<p class=\"indent\"><b>Приземляющее дыхание (Grounding Breath) (Св):</b> любое летающее существо, получившее урон от губительного дыхания древнего или более старого небесного дракона, должно пройти испытание Стойкости с той же СЛ, что и у губительного дыхания, и при провале оно теряет способность летать на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда.</p>\n<p class=\"indent\"><b>Рожденный в воздухе (Borne Aloft) (Св):</b> до пожилого возраста включительно у небесного дракона хорошая манёвренность при полёте, а у более старых небесных драконов - превосходная.</p>\n<p class=\"indent\"><b>Смена формы (Change Shape) (Св):</b> по достижении молодого возраста небесный дракон три раза в день может принимать форму любого гуманоида аналогично <a href=\"/spell/polymorph\" class=\"link\">полиморфу</a>.</p>\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Возрастная категория</td>\n                <td>Особые способности</td>\n                <td>УЗ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Змеёныш</td>\n                <td>Рожденный в воздухе, невосприимчивость к электричеству</td>\n                <td-</td>\n            </tr>\n            <tr>\n                <td>Очень молодой</td>\n                <td>Облачное зрение</td>\n                <td-</td>\n            </tr>\n            <tr>\n                <td>Молодой</td>\n                <td>Смена формы, <a href=\"/spell/detectEvil\" class=\"link\">определение мировоззрения (зло)</a></td>\n                <td>1</td>\n            </tr>\n            <tr>\n                <td>Юный</td>\n                <td><a href=\"/spell/featherFall\" class=\"link\">Плавное падение</a>, пугающее присутствие</td>\n                <td>3</td>\n            </tr>\n            <tr>\n                <td>Подросток</td>\n                <td>СУ 5/магия, устойчивость к магии</td>\n                <td>5</td>\n            </tr>\n            <tr>\n                <td>Взрослый</td>\n                <td><a href=\"/spell/gustOfWind\" class=\"link\">Порыв ветра</a></td>\n                <td>7</td>\n            </tr>\n            <tr>\n                <td>Зрелый</td>\n                <td>СУ 10/магия</td>\n                <td>9</td>\n            </tr>\n            <tr>\n                <td>Пожилой</td>\n                <td><a href=\"/spell/callLightningStorm\" class=\"link\">Вызов грозы</a>, первобытная молния</td>\n                <td>11</td>\n            </tr>\n            <tr>\n                <td>Старый</td>\n                <td>СУ 15/магия</td>\n                <td>13</td>\n            </tr>\n            <tr>\n                <td>Древний</td>\n                <td><a href=\"/spell/controlWinds\" class=\"link\">Управление ветрами</a>, приземляющее дыхание</td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Змей</td>\n                <td>СУ 20/магия</td>\n                <td>17</td>\n            </tr>\n            <tr>\n                <td>Великий змей</td>\n                <td>Небесный эмиссар, <a href=\"/spell/stormbolts\" class=\"link\">удар бури</a></td>\n                <td>19</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "cr": 5,
+  "exp": 1600,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Имперский дракон",
+    "alias": "imperialDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой небесный дракон",
+      "alias": "youngSkyDragon"
+    },
+    {
+      "name": "Взрослый небесный дракон",
+      "alias": "adultSkyDragon"
+    },
+    {
+      "name": "Древний небесный дракон",
+      "alias": "ancientSkyDragon"
+    }
+  ]
+}

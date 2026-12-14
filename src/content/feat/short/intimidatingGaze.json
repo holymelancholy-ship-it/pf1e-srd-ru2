@@ -1,0 +1,20 @@
+{
+  "id": 407,
+  "name": "Пугающий Взгляд",
+  "alias": "intimidatingGaze",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13+, Классовая черта Непреклонный Взор, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 5 рангов",
+  "description": "Когда используете <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a>, бросьте дважды и возьмите лучший результат",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

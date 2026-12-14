@@ -1,0 +1,83 @@
+{
+  "alias": "resonatingWord",
+  "name": "Резонирующее Слово",
+  "engName": "Resonating Word",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы произносите страшное слово силы, устанавливая потенциально смертельные вибрации в выбранной цели. Цель должна пройти испытание один раз в каждом раунде на вашем ходу, и эффекты усиливаются с каждым испытанием, когда существо проваливается.\nВ первом раунде цель получает <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> пунктов урона от звука и является ошеломление на 1 раунд. Успешное испытание уменьшает вдвое урон и отменяет эффект ошеломления.\nВо втором раунде цель получает <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> единиц урона и получает шок на 1 раунд. Успешное испытание уменьшает вдвое урон и отменяет эффект шокирующий.\nВ третьем раунде цель получает <a href=\"/dice?notation=10d6&roll\" class=\"link\">10d6</a> единиц урона и получает шок на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> + 1 раунд. Успешное испытание уменьшает вдвое урон и отменяет эффект шока.\nРезонирующее слово не имеет силы после третьего раунда, даже если длительность заклинания увеличена.",
+  "shortDescription": "Цель повреждена, ошеломлена и шокирована.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "3 раунда",
+  "savingThrow": "Стойкость частично",
+  "spellResistance": 1,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 7
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 7
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

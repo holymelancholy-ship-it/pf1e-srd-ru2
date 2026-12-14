@@ -1,0 +1,20 @@
+{
+  "id": 481,
+  "name": "Пляска дервиша",
+  "alias": "dervishDance",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (танец) 2, <a href=\"/feat/weaponFinesse\" class=\"link\">Фехтование</a>, обращение со скимитаром.",
+  "description": "Используйте модификатор <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> вместо <a href=\"/ability/strength\" class=\"link\">Сил</a> со скимитаром",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "staffOfTheMagi",
+  "name": "Посох мага",
+  "engName": "Staff of the magi",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 203,
+  "name": "Мистический Талант",
+  "alias": "arcaneTalent",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 10; <a href=\"/race/elf\" class=\"link\">эльф</a>, <a href=\"/race/halfElf\" class=\"link\">полуэльф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>",
+  "description": "Использование заклинание 0 уровня 3 раза в день как псевдозаклинание",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

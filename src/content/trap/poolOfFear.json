@@ -1,0 +1,19 @@
+{
+  "alias": "poolOfFear",
+  "name": "Пугающий Бассейн",
+  "engName": "Pool of fear",
+  "cr": 1,
+  "type": "магическая",
+  "dcPerception": 26,
+  "dcDisableDevice": 26,
+  "trigger": "приближение (в пределах 5 футов от бассейна)",
+  "duration": "",
+  "reset": "автоматически",
+  "effect": "аналогично заклинанию <a href=\"/spell/causeFear\" class=\"link\">устрашение</a> (испуг на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда, испытание Воли со СЛ 11 отменяет).",
+  "book": {
+    "alias": "cryptOfTheEverflame",
+    "name": "Crypt of the Everflame",
+    "order": 30,
+    "abbreviation": "CE"
+  }
+}

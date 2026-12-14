@@ -1,0 +1,19 @@
+{
+  "alias": "beltOfPhysicalMight6",
+  "name": "Пояс телесной мощи +6",
+  "engName": "Belt of physical might +6",
+  "slot": {
+    "name": "Пояс",
+    "alias": "belts"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

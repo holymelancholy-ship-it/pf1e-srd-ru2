@@ -1,0 +1,37 @@
+{
+  "id": 360,
+  "alias": "malik",
+  "name": "Малик",
+  "engName": "Malik",
+  "cr": 10,
+  "description": "У этого мускулистого великана есть маленькие чёрные рога, глаза напоминают тлеющие угли, а от алой кожи поднимаются струйки дыма.",
+  "exp": 9600,
+  "fullCreatureType": "Принципиальное злое крупное потустороннее существо (огненный, экстрапланарный).",
+  "names": "Малик",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "skilledDriver",
+  "name": "Опытный Водитель",
+  "engName": "Skilled Driver",
+  "description": "Получите +4 бонуса к проверкам вождения с одним транспортным средством",
+  "requirements": "",
+  "fullDescription": "Выберите тип транспортного средства (воздушный, наземный или водный). Вы более опытны в управлении этим транспортным средством.",
+  "prerequisites": "",
+  "benefit": "Вы получаете бонус +4 на проверки с выбранным вами транспортным средством.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

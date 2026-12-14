@@ -1,0 +1,16 @@
+{
+  "alias": "bloodstonesOfArazni",
+  "name": "Кровавики Аразни",
+  "engName": "Bloodstones of Arazni",
+  "slot": null,
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "artifactsAndLegends",
+    "name": "Artifacts and Legends",
+    "order": 1000,
+    "abbreviation": "AAL"
+  }
+}

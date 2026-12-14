@@ -1,0 +1,368 @@
+{
+  "name": "Умелец",
+  "alignment": "Любое",
+  "hitDie": 8,
+  "skillRanksPerLevel": 6,
+  "tableFeatures": "<div class=\"tableBlock\">\n    <div class=\"tableHeader\">Умелец<a href=\"#\" class=\"changeFraction\">показать дробные бонусы</a></div>\n    <table class=\"fullPageTable commonTable\">\n        <thead>\n            <tr>\n                <td>Уровень</td>\n                <td>БМА</td>\n                <td>Стойкость</td>\n                <td>Реакция</td>\n                <td>Воля</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>1</td>\n                <td>+0<span class=\"fraction hidden\">,75</span></td>\n                <td>+0<span class=\"fraction hidden\">,33</span></td>\n                <td>+0<span class=\"fraction hidden\">,33</span></td>\n                <td>+2<span class=\"fraction hidden\">,5</span></td>\n            </tr>\n            <tr>\n                <td>2</td>\n                <td>+1<span class=\"fraction hidden\">,5</span></td>\n                <td>+0<span class=\"fraction hidden\">,66</span></td>\n                <td>+0<span class=\"fraction hidden\">,66</span></td>\n                <td>+3</td>\n            </tr>\n            <tr>\n                <td>3</td>\n                <td>+2<span class=\"fraction hidden\">,25</span></td>\n                <td>+1</td>\n                <td>+1</td>\n                <td>+3<span class=\"fraction hidden\">,5</span></td>\n            </tr>\n            <tr>\n                <td>4</td>\n                <td>+3</td>\n                <td>+1<span class=\"fraction hidden\">,33</span></td>\n                <td>+1<span class=\"fraction hidden\">,33</span></td>\n                <td>+4</td>\n            </tr>\n            <tr>\n                <td>5</td>\n                <td>+3<span class=\"fraction hidden\">,75</span></td>\n                <td>+1<span class=\"fraction hidden\">,66</span></td>\n                <td>+1<span class=\"fraction hidden\">,66</span></td>\n                <td>+4<span class=\"fraction hidden\">,5</span></td>\n            </tr>\n            <tr>\n                <td>6</td>\n                <td>+4<span class=\"fraction hidden\">,5</span></td>\n                <td>+2</td>\n                <td>+2</td>\n                <td>+5</td>\n            </tr>\n            <tr>\n                <td>7</td>\n                <td>+5<span class=\"fraction hidden\">,25</span></td>\n                <td>+2<span class=\"fraction hidden\">,33</span></td>\n                <td>+2<span class=\"fraction hidden\">,33</span></td>\n                <td>+5<span class=\"fraction hidden\">,5</span></td>\n            </tr>\n            <tr>\n                <td>8</td>\n                <td>+6/+1</td>\n                <td>+2<span class=\"fraction hidden\">,66</span></td>\n                <td>+2<span class=\"fraction hidden\">,66</span></td>\n                <td>+6</td>\n            </tr>\n            <tr>\n                <td>9</td>\n                <td>+6<span class=\"fraction hidden\">,75</span>/+1<span class=\"fraction hidden\">,75</span></td>\n                <td>+3</td>\n                <td>+3</td>\n                <td>+6<span class=\"fraction hidden\">,5</span></td>\n            </tr>\n            <tr>\n                <td>10</td>\n                <td>+7<span class=\"fraction hidden\">,5</span>/+2<span class=\"fraction hidden\">,5</span></td>\n                <td>+3<span class=\"fraction hidden\">,33</span></td>\n                <td>+3<span class=\"fraction hidden\">,33</span></td>\n                <td>+7</td>\n            </tr>\n            <tr>\n                <td>11</td>\n                <td>+8<span class=\"fraction hidden\">,25</span>/+3<span class=\"fraction hidden\">,25</span></td>\n                <td>+3<span class=\"fraction hidden\">,66</span></td>\n                <td>+3<span class=\"fraction hidden\">,66</span></td>\n                <td>+7<span class=\"fraction hidden\">,5</span></td>\n            </tr>\n            <tr>\n                <td>12</td>\n                <td>+9/4</td>\n                <td>+4</td>\n                <td>+4</td>\n                <td>+8</td>\n            </tr>\n            <tr>\n                <td>13</td>\n                <td>+9<span class=\"fraction hidden\">,75</span>/+4<span class=\"fraction hidden\">,75</span></td>\n                <td>+4<span class=\"fraction hidden\">,33</span></td>\n                <td>+4<span class=\"fraction hidden\">,33</span></td>\n                <td>+8<span class=\"fraction hidden\">,5</span></td>\n            </tr>\n            <tr>\n                <td>14</td>\n                <td>+10<span class=\"fraction hidden\">,5</span>/+5<span class=\"fraction hidden\">,5</span></td>\n                <td>+4<span class=\"fraction hidden\">,66</span></td>\n                <td>+4<span class=\"fraction hidden\">,66</span></td>\n                <td>+9</td>\n            </tr>\n            <tr>\n                <td>15</td>\n                <td>+11<span class=\"fraction hidden\">,25</span>/+6<span class=\"fraction hidden\">,25</span>/+1<span class=\"fraction hidden\">,25</span></td>\n                <td>+5</td>\n                <td>+5</td>\n                <td>+9<span class=\"fraction hidden\">,5</span></td>\n            </tr>\n            <tr>\n                <td>16</td>\n                <td>+12/+7/+2</td>\n                <td>+5<span class=\"fraction hidden\">,33</span></td>\n                <td>+5<span class=\"fraction hidden\">,33</span></td>\n                <td>+10</td>\n            </tr>\n            <tr>\n                <td>17</td>\n                <td>+12<span class=\"fraction hidden\">,75</span>/+7<span class=\"fraction hidden\">,75</span>/+2<span class=\"fraction hidden\">,75</span></td>\n                <td>+5<span class=\"fraction hidden\">,66</span></td>\n                <td>+5<span class=\"fraction hidden\">,66</span></td>\n                <td>+10<span class=\"fraction hidden\">,5</span></td>\n            </tr>\n            <tr>\n                <td>18</td>\n                <td>+13<span class=\"fraction hidden\">,5</span>/+8<span class=\"fraction hidden\">,5</span>/+3<span class=\"fraction hidden\">,5</span></td>\n                <td>+6</td>\n                <td>+6</td>\n                <td>+11</td>\n            </tr>\n            <tr>\n                <td>19</td>\n                <td>+14<span class=\"fraction hidden\">,25</span>/+9<span class=\"fraction hidden\">,25</span>/+4<span class=\"fraction hidden\">,25</span></td>\n                <td>+6<span class=\"fraction hidden\">,33</span></td>\n                <td>+6<span class=\"fraction hidden\">,33</span></td>\n                <td>+11<span class=\"fraction hidden\">,5</span></td>\n            </tr>\n            <tr>\n                <td>20</td>\n                <td>+15/+10/+5</td>\n                <td>+6<span class=\"fraction hidden\">,66</span></td>\n                <td>+6<span class=\"fraction hidden\">,66</span></td>\n                <td>+12</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "tableSpellCount": "",
+  "features": "<p class=\"indent\"><b>Ношение брони и обращение с оружием:</b> Умельцы знают, как обращаться со всеми видами простого оружия и легких доспехов, но не умеют пользоваться щитами.</p>",
+  "skills": [
+    {
+      "name": "Акробатика",
+      "alias": "acrobatics",
+      "ability": {
+        "name": "Ловкость",
+        "alias": "dexterity",
+        "shortName": "Лвк",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Блеф",
+      "alias": "bluff",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Верховая езда",
+      "alias": "ride",
+      "ability": {
+        "name": "Ловкость",
+        "alias": "dexterity",
+        "shortName": "Лвк",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Внимание",
+      "alias": "perception",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Выживание",
+      "alias": "survival",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Дипломатия",
+      "alias": "diplomacy",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Дрессировка",
+      "alias": "handleAnimal",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Запугивание",
+      "alias": "intimidate",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (высший свет)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (география)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (инженерное дело)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (история)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (краеведение)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (магия)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (планы)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (подземелья)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (природа)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (религия)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Изворотливость",
+      "alias": "escapeArtist",
+      "ability": {
+        "name": "Ловкость",
+        "alias": "dexterity",
+        "shortName": "Лвк",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Исполнение",
+      "alias": "perform",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Использование магических устройств",
+      "alias": "useMagicDevice",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Колдовство",
+      "alias": "spellcraft",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Лазание",
+      "alias": "climb",
+      "ability": {
+        "name": "Сила",
+        "alias": "strength",
+        "shortName": "Сил",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Лечение",
+      "alias": "heal",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Ловкость рук",
+      "alias": "sleightOfHand",
+      "ability": {
+        "name": "Ловкость",
+        "alias": "dexterity",
+        "shortName": "Лвк",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Маскировка",
+      "alias": "disguise",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Механика",
+      "alias": "disableDevice",
+      "ability": {
+        "name": "Ловкость",
+        "alias": "dexterity",
+        "shortName": "Лвк",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Оценка",
+      "alias": "appraise",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Плавание",
+      "alias": "swim",
+      "ability": {
+        "name": "Сила",
+        "alias": "strength",
+        "shortName": "Сил",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Полет",
+      "alias": "fly",
+      "ability": {
+        "name": "Ловкость",
+        "alias": "dexterity",
+        "shortName": "Лвк",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Проницательность",
+      "alias": "senseMotive",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Профессия",
+      "alias": "profession",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Ремесло",
+      "alias": "craft",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Скрытность",
+      "alias": "stealth",
+      "ability": {
+        "name": "Ловкость",
+        "alias": "dexterity",
+        "shortName": "Лвк",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Языкознание",
+      "alias": "linguistics",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "metamagicExtendGreater",
+  "name": "Метаскипетр длительных заклинаний, великий",
+  "engName": "Metamagic, Extend, greater",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

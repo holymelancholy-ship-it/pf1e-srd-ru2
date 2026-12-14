@@ -1,0 +1,28 @@
+{
+  "alias": "veterinarianKit",
+  "name": "Набор Ветеринара",
+  "engName": "Veterinarian's Kit",
+  "equipmentSubType": null,
+  "cost": 25,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Этот продукт эквивалентен аптечке лечащего врача, за исключением того, что его реагенты особенно подходят для лечения обычных животных (кошек, собак, коз, быков, овец и т. д.). Он предоставляет +3 ситуативный бонус на проверки <a href=\"/skill/heal\" class=\"link\">Лечения</a> для лечения животных, но только +1 ситуативный бонус на проверки <a href=\"/skill/heal\" class=\"link\">Лечения</a> других существ. Аптечка ветеринара заканчивается после 10 применений.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

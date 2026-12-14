@@ -1,0 +1,32 @@
+{
+  "id": 2633,
+  "alias": "bullShark",
+  "name": "Бычья акула",
+  "engName": "Bull Shark",
+  "cr": 2,
+  "description": "Этот гладкий серый хищник с дикой грацией петляет взад и вперёд по воде.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">водное</a>).",
+  "names": "Бычья акула",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

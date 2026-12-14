@@ -1,0 +1,32 @@
+{
+  "id": 2492,
+  "alias": "larlaClankypump",
+  "name": "Ларла Шумтруба",
+  "engName": "Larla Clankypump",
+  "cr": 9,
+  "description": "Женщина, <a href=\"/bestiary/beast/redcap\" class=\"link\">красный колпак</a>, <a href=\"/class/bard\" class=\"link\">бард</a> 6.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральная злая небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>.",
+  "names": "Ларла Шумтруба",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  },
+  "childs": null
+}

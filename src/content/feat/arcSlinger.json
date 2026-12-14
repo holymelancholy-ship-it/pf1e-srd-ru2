@@ -1,0 +1,32 @@
+{
+  "alias": "arcSlinger",
+  "name": "Дуговой Пращник",
+  "engName": "Arc Slinger",
+  "description": "Уменьшает штрафы за дальнюю атаку из-за дальности на 2",
+  "requirements": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, обращение с пращей или полуросличим посохом-пращей.",
+  "fullDescription": "Вы можете вращать свою пращу таким образом, чтобы максимизировать ее эффективность.",
+  "prerequisites": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, обращение с пращей или полуросличим посохом-пращей.",
+  "benefit": "При использовании пращи или посоха-пращи вы уменьшаете штраф на дальние броски атаки из-за дальности на 2. Бонус к урону от черты <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a> применяется на первом шаге дистанции вашей пращи (50 футов) или пращи-посоха (80 футов).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

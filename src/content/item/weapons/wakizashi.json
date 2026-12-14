@@ -1,0 +1,37 @@
+{
+  "alias": "wakizashi",
+  "name": "Вакидзаси",
+  "engName": "Wakizashi",
+  "type": "К или Р",
+  "cost": 35,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": "18-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": "смертельный",
+  "description": "Эти короткие, тонкие лезвия имеют длину от 1 до 2 футов. В основном они используются в качестве резервного оружия, чтобы обезглавить убитых врагов или совершить сеппуку (ритуальное самоубийство) в качестве дела чести. Эти лезвия специально носят самураи и предназначены для использования с катаной. Вместе этот набор лезвий называется дайсё.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

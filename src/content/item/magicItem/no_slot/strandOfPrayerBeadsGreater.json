@@ -1,0 +1,16 @@
+{
+  "alias": "strandOfPrayerBeadsGreater",
+  "name": "Молитвенные четки, великие",
+  "engName": "Strand of prayer beads, greater",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

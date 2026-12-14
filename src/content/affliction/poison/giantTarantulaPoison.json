@@ -1,0 +1,31 @@
+{
+  "alias": "giantTarantulaPoison",
+  "name": "Яд гигантского тарантула",
+  "engName": "Giant Tarantula poison",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 24",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона <a href=\"/ability/strength\" class=\"link\">Сил</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": "",
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  }
+}

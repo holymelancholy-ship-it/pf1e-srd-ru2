@@ -1,0 +1,20 @@
+{
+  "id": 643,
+  "name": "Мастер Гири",
+  "alias": "sapMaster",
+  "requirements": "Атака исподтишка +<a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a>, <a href=\"/feat/sapAdept\" class=\"link\">Адепт Гири</a>.",
+  "description": "При нанесении несмертельного урона наносите удвоенный урон от атаки исподтишка",
+  "parentFeatId": 642,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

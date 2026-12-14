@@ -1,0 +1,37 @@
+{
+  "id": 1788,
+  "alias": "olethros",
+  "name": "Олетрос",
+  "engName": "Olethros",
+  "cr": 17,
+  "description": "Эта женщина с крыльями мотылька носит спиральную маску и белое шёлковое платье, мерцающее крошечными бронзовыми зеркалами.",
+  "exp": 102400,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=psychopomp\" class=\"link\">психопомп</a>)",
+  "names": "Олетрос",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

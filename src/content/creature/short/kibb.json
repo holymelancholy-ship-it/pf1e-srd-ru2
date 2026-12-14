@@ -1,0 +1,32 @@
+{
+  "id": 978,
+  "alias": "kibb",
+  "name": "Кибб",
+  "engName": "Kibb",
+  "cr": 0,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": "Огнешкурый <a href=\"/bestiary/beast/cougar\" class=\"link\">кугуар</a> (некрупная кошка), верный зверь. Нейтральное среднее животное.",
+  "names": "Кибб",
+  "isUnique": true,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,97 @@
+{
+  "alias": "cloakOfDreams",
+  "name": "Плащ снов",
+  "engName": "Cloak of Dreams",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, Р (лепесток розы и капля духов)",
+  "description": "Вы окружаете себя снотворным ароматом, который заставляет живых существ, которые начинают свой ход или заканчивают свое движение в пределах 5 футов от вас, засыпать на 1 минуту. Существа должны проходить испытание каждый раз, когда они начинают свой ход или заканчивают свое движение в плаще снов, даже если они ранее уже проходили испытание от этого эффекта. Спящие существа беспомощны, но могут быть разбужены основным действием или в результате ранения. Существа со способностью нюх получают штраф -4 к проверкам испытаний.",
+  "shortDescription": "Живые существа в радиусе 5 футов засыпают.",
+  "shortDescriptionComponents": "",
+  "range": "5 футов",
+  "target": "",
+  "area": "эманация радиусом 5 футов с центром на вас",
+  "effect": "",
+  "duration": "1 раунд/уровень (П)",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 5
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 7
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Оглушительный Поющий Болт",
+  "alias": "deafeningSongBolt",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Взрыв песни наносит <a href=\"/dice?notation=3d10&roll\" class=\"link\">3d10</a> урона и оглушает цели.",
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

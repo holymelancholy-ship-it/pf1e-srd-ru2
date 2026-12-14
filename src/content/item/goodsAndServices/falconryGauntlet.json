@@ -1,0 +1,28 @@
+{
+  "alias": "falconryGauntlet",
+  "name": "Сокольничья Рукавица",
+  "engName": "Falconry Gauntlet",
+  "equipmentSubType": "Снаряжение Для Животных",
+  "cost": 10,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эта рукавица, сделанная из слоев толстой кожи, надевается на левую руку для удобства удержания сокола, до и после охоты. У рукавицы также есть кисточка и кольцо для крепления к соколиной привязи.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

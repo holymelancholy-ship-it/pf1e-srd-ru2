@@ -1,0 +1,32 @@
+{
+  "id": 1663,
+  "alias": "iguanodon",
+  "name": "Игуанодон",
+  "engName": "Iguanodon",
+  "cr": 6,
+  "description": "Этому динозавру, кажется, удобно и на двух, и на четырёх ногах. Каждая передняя конечность украшена устрашающим шипом, похожим на большой палец.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Игуанодон",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

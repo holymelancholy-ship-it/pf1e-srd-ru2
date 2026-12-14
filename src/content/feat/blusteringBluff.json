@@ -1,0 +1,32 @@
+{
+  "alias": "blusteringBluff",
+  "name": "Бушующий блеф",
+  "engName": "Blustering Bluff",
+  "description": "Заставьте окружающих поверить в ваш блеф.",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 13, <a href=\"/skill/bluff\" class=\"link\">Блеф</a> 1 ранг, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 1 ранг",
+  "fullDescription": "Вы можете словесно запугивать других, заставляя их поверить в маловероятную или возмутительную ложь.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 13, <a href=\"/skill/bluff\" class=\"link\">Блеф</a> 1 ранг, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 1 ранг.",
+  "benefit": "При использовании <a href=\"/skill/bluff\" class=\"link\">Блефа</a>, чтобы одурачить врага, вы можете надавить на него, чтобы уменьшить штраф за неправдоподобную или очень неправдоподобную ложь на 5. Если вы сделаете так и проверка без этого не удалась бы, через <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>x10 минут обманутый понимает, что вы заставили его поверить в ложь, его отношение к вам становится недружелюбным, и он может сообщить о вас или предпринять другие действия против вас.",
+  "normal": "Штраф за неправдоподобную ложь равен -5, а за очень неправдоподобную ложь - -10.",
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 0,
+    "abbreviation": "UI"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

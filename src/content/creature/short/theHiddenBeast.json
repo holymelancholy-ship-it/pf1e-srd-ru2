@@ -1,0 +1,32 @@
+{
+  "id": 1041,
+  "alias": "theHiddenBeast",
+  "name": "Потаённый зверь",
+  "engName": "The hidden beast",
+  "cr": 15,
+  "description": "",
+  "exp": 51200,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/vampire\" class=\"link\">вампир</a>, <a href=\"/bestiary/beast/decapus\" class=\"link\">головоногий</a>, <a href=\"/class/sorcerer\" class=\"link\">чародей</a> 10. Хаотичная злая крупная нежить (изменённая аберрация).",
+  "names": "Потаённый зверь",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

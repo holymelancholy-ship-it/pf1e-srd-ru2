@@ -1,0 +1,128 @@
+{
+  "alias": "ghostlyDisguise",
+  "name": "Призрачная Маскировка",
+  "engName": "Ghostly Disguise",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы заставляете себя - включая одежду, доспехи, оружие и снаряжение - казаться прозрачными, как призрак. Иллюзия также влияет на любую мирскую или магическую маскировку на вас; например, если вы маскируетесь как король или <a href=\"/bestiary/beast/sahuagin\" class=\"link\">сахваджин</a>, вы похожи на призрачную версию короля или <a href=\"/bestiary/beast/sahuagin\" class=\"link\">сахваджина</a>. Ваша призрачная форма может иметь бледно-зеленую, синюю или фиолетовую окраску или прозрачную цветную версию вашей внешности.\nЗаклинание фактически не делает вас призрачными и не дает никаких бестелесных способностей. Если вы желаете, иллюзия может заставить вас, плавать немного над землей, хотя вы на самом деле все еще на земле. Существо, которое взаимодействует с мороком, получает испытание Воли, чтобы распознать заклинание как иллюзию.",
+  "shortDescription": "Ты выглядишь как призрак.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": "вы",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/1 УЗ (П)",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

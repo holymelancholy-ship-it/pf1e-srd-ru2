@@ -1,0 +1,152 @@
+{
+  "id": 1615,
+  "isUnique": null,
+  "alias": "forestDragon",
+  "name": "Лесной дракон",
+  "engName": "Forest Dragon",
+  "description": "У этого массивного змеевидного, бескрылого существа нефритовые чешуйки и рога. Когда крадётся он издаёт звуки, напоминающие шлифовальные камни.",
+  "names": "Лесной дракон;Дилунг",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель</p>\n<p class=\"indent\">Хаотичный злой <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 6; <b>Размер:</b> небольшой; <b>КЗ</b> <a href=\"/dice?notation=7d12&roll\" class=\"link\">7d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 40 футов, рытьё 20 футов, лазание 20 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +6;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> конус, <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> колющего урона.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 15, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 14, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 14, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 10, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 11, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 10.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Лес/джунгли.</p>\n<p class=\"indent\"><b>Климат:</b> Умеренный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любые леса.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>В лесу как дома (Woodland Stride) (Экс):</b> действует как одноименная способность <a href=\"/class/druid\" class=\"link\">друида</a>.</p>\n<p class=\"indent\"><b>Имитация звуков (Sound Imitation) (Экс):</b> по достижении очень молодого возраста лесной дракон может имитировать любой голос или звук, который слышал, сделав успешную проверку <a href=\"/skill/bluff\" class=\"link\">Блефа</a> против проверки <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> слушателя.</p>\n<p class=\"indent\"><b>Каменная смерть (Stony Death) (Св):</b> любое существо, чьи ПЗ уменьшились до 0 или меньше из-за губительного дыхания великого змея лесного дракона, также должно пройти испытание Стойкости (та же СЛ, что и у губительного дыхания лесного дракона) и при провале окаменеть, аналогично заклинанию <a href=\"/spell/fleshToStone\" class=\"link\">превращение плоти в камень</a>. Это смертельный эффект.</p>\n<p class=\"indent\"><b>Разрушительное сокрушение (Destructive Crush) (Св):</b> по достижении пожилого возраста, когда лесной дракон совершает сокрушение, удар подбрасывает обломки вверх, и они падают в радиусе 20 футов в течение <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов. Обломки затмевают обзор существам в поле обломков и дают плохую видимость этим существам. Лесной дракон может нормально видеть внутри и сквозь поле обломков.</p>\n<p class=\"indent\"><b>Смена формы (Change Shape) (Св):</b> по достижении взрослого возраста лесной дракон три раза в день может принимать форму любого гуманоида аналогично <a href=\"/spell/polymorph\" class=\"link\">полиморфу</a>.</p>\n<p class=\"indent\"><b>Стихийное дыхание (Elemental Breath) (Св):</b> один раз в день, когда древний или более старый лесной дракон использует губительное дыхание, он может призвать <a href=\"/bestiary/beast/earthElementalGreater\" class=\"link\">высшего элементаля земли</a> внутри конуса. Уровень заклинателя для этих эффектов равен уровню заклинателя дракона.</p>\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Возрастная категория</td>\n                <td>Особые способности</td>\n                <td>УЗ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Змеёныш</td>\n                <td>В лесу как дома, невосприимчивость к яду</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Очень молодой</td>\n                <td><a href=\"/bestiary/appendix/universalMonsterRules?scroll=tremorsense\" class=\"link\">Виброчувствительность</a>, имитация звуков</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Молодой</td>\n                <td><a href=\"/spell/passWithoutTrace\" class=\"link\">Бесследный шаг</a></td>\n                <td>1</td>\n            </tr>\n            <tr>\n                <td>Юный</td>\n                <td>Пугающее присутствие, <a href=\"/spell/entangle\" class=\"link\">опутывание</a></td>\n                <td>3</td>\n            </tr>\n            <tr>\n                <td>Подросток</td>\n                <td>СУ 2/адамантин, устойчивость к магии</td>\n                <td>5</td>\n            </tr>\n            <tr>\n                <td>Взрослый</td>\n                <td>Смена формы, <a href=\"/spell/blight\" class=\"link\">увядание</a></td>\n                <td>7</td>\n            </tr>\n            <tr>\n                <td>Зрелый</td>\n                <td>СУ 5/адамантин</td>\n                <td>9</td>\n            </tr>\n            <tr>\n                <td>Пожилой</td>\n                <td>Разрушительное сокрушение, <a href=\"/spell/treeStride\" class=\"link\">древесный путь</a></td>\n                <td>11</td>\n            </tr>\n            <tr>\n                <td>Старый</td>\n                <td>СУ 10/адамантин</td>\n                <td>13</td>\n            </tr>\n            <tr>\n                <td>Древний</td>\n                <td>Стихийное дыхание, <a href=\"/spell/animatePlants\" class=\"link\">оживить растения</a></td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Змей</td>\n                <td>СУ 15/адамантин</td>\n                <td>17</td>\n            </tr>\n            <tr>\n                <td>Великий змей</td>\n                <td>Каменная смерть, <a href=\"/spell/earthquake\" class=\"link\">землетрясение</a></td>\n                <td>19</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "cr": 6,
+  "exp": 2400,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Имперский дракон",
+    "alias": "imperialDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой лесной дракон",
+      "alias": "youngForestDragon"
+    },
+    {
+      "name": "Взрослый лесной дракон",
+      "alias": "adultForestDragon"
+    },
+    {
+      "name": "Древний лесной дракон",
+      "alias": "ancientForestDragon"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Призыв лягумота",
+  "alias": "summonFroghemoth",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Призвать <a href=\"/bestiary/beast/froghemoth\" class=\"link\">лягумота</a>.",
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 9
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

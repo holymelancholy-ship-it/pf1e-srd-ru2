@@ -1,0 +1,32 @@
+{
+  "id": 2114,
+  "alias": "snallygaster",
+  "name": "Сналлигастер",
+  "engName": "Snallygaster",
+  "cr": 3,
+  "description": "С жутким визгом тощий чещуйчатый зверь спускается с неба на огромных тёмных крыльях. На злобной морде сверкает единственный глаз, а из острого зубастого клюва торчат щупальца.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Сналлигастер",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "feralCombatTraining",
+  "name": "Дикая Боевая Тренировка",
+  "engName": "Feral Combat Training",
+  "description": "Используйте <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a> с естественным оружием",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> с выбранным естественным оружием.",
+  "fullDescription": "Вас учили стилю боевых искусств, которое опирается на естественное оружие из ваших расовых способностей или классовой черты.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> с выбранным естественным оружием.",
+  "benefit": "Выберите одно из ваших естественных оружий. При использовании выбранного оружия вы можете применять эффекты черты, для которых <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a> является обязательным условием.",
+  "normal": "",
+  "special": "Если вы <a href=\"/class/monk\" class=\"link\">монах</a>, вы можете использовать выбранное естественное оружие со своей классовой чертой Град Ударов.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

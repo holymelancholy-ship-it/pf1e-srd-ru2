@@ -1,0 +1,32 @@
+{
+  "id": 1086,
+  "alias": "pentosh",
+  "name": "Пентош",
+  "engName": "Pentosh",
+  "cr": 6,
+  "description": "",
+  "exp": 2400,
+  "fullCreatureType": "Женщина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/alchemist\" class=\"link\">алхимик</a> 7. Принципиальный злой средний гуманоид (человек).",
+  "names": "Пентош",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

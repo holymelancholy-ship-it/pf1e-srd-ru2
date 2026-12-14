@@ -1,0 +1,20 @@
+{
+  "id": 547,
+  "name": "Удар Кирина",
+  "alias": "kirinStrike",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/kirinStyle\" class=\"link\">Стиль Кирина</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) 9 рангов, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (подземелье, краеведение, природа, планы или религия) 3 ранга.",
+  "description": "Получите +2 интуитивный бонус, чтобы идентифицировать существо",
+  "parentFeatId": 546,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

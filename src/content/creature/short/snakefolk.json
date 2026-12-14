@@ -1,0 +1,37 @@
+{
+  "id": 1095,
+  "alias": "snakefolk",
+  "name": "Змеелюд",
+  "engName": "Snakefolk",
+  "cr": 4,
+  "description": "Змеелюды существовали на земле задолго до дварфов, эльфов и людей. Этот древний народ винит «низшие расы» в похищении его магических знаний и издавна готовит отмщение всем, кто вынудил змеелюдов перебраться в глухие джунгли.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный злой средний гуманоид (гоблиноид).",
+  "names": "Змеелюд",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "starter",
+    "name": "Starter",
+    "order": 30,
+    "abbreviation": "S"
+  },
+  "childs": null
+}

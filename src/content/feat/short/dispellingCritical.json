@@ -1,0 +1,20 @@
+{
+  "id": 630,
+  "name": "Критическое Рассеивание",
+  "alias": "dispellingCritical",
+  "requirements": "<a href=\"/feat/arcaneStrike\" class=\"link\">Волшебный Удар</a>, БМА +11, способность использовать заклинание <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>.",
+  "description": "После критического удара вы можете использовать <a href=\"/spell/dispelMagic\" class=\"link\">рассеивание магии</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

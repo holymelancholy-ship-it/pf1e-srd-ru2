@@ -1,0 +1,19 @@
+{
+  "alias": "glowingGlove",
+  "name": "Перчатка Свеча",
+  "engName": "Glowing glove",
+  "slot": {
+    "name": "Руки",
+    "alias": "hands"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": 595,
+  "alias": "saltMephit",
+  "name": "Солевой мефит",
+  "engName": "Salt mephit",
+  "cr": 3,
+  "description": "Солевые мефиты обычно встречаются на плане Земли. Они жестоки и отчуждённы. ",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное небольшое потустороннее существо (земляной).",
+  "names": "Солевой мефит",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

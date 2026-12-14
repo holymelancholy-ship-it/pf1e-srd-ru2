@@ -1,0 +1,32 @@
+{
+  "alias": "vampireHunterTradition",
+  "name": "Традиции охотников на вампиров",
+  "engName": "Vampire Hunter Tradition",
+  "description": "Получите бонус против воздействующих на разум эффектов.",
+  "requirements": null,
+  "fullDescription": "Вы выросли в окружении историй и инструментов охотников на вампиров — и каким-то образом выжили, чтобы использовать их.",
+  "prerequisites": null,
+  "benefit": "Вы получаете бонус +2 к проверкам <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (краеведение) и <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (религия), чтобы узнать что-то о вампирах - как о конкретных индивидах, так и об их общих способностях. В дополнение, вы можете выбирать <a href=\"/feat?menu=type&menu2=vampireHunterTechnique\" class=\"link\">черты-техники охотников на вампиров</a>, как если бы имели класс <a href=\"/class/vampireHunter\" class=\"link\">охотник на вампиров</a>.",
+  "normal": null,
+  "special": "Если у вас есть черта <a href=\"/feat/vampireScholar\" class=\"link\">Знающий о вампирах</a>, вы так же получаете бонус +2 к проверкам <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (высший свет), чтобы получить информацию о вампирах.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 0,
+    "abbreviation": "VHD"
+  },
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1113,
+  "alias": "terrorWolve",
+  "name": "Волк Ужаса",
+  "engName": "Terror Wolve",
+  "cr": 1,
+  "description": "",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное злое среднее животное.",
+  "names": "Волк Ужаса",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "cityOfGoldenDeath",
+    "name": "City of Golden Death",
+    "order": 30,
+    "abbreviation": "CGD"
+  },
+  "childs": null
+}

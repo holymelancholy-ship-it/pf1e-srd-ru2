@@ -1,0 +1,32 @@
+{
+  "id": 1448,
+  "alias": "giantAnaconda",
+  "name": "Гигантская анаконда",
+  "engName": "Giant anaconda",
+  "cr": 10,
+  "description": "Огромный клубок мускулов и чешуек, эта гигантская змея щёлкает языком длиной с вытянутую руку в воздухе, обыскивая местность в поисках добычи.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральное гигантское <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Гигантская анаконда",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

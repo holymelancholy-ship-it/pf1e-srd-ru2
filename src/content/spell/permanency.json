@@ -1,0 +1,67 @@
+{
+  "alias": "permanency",
+  "name": "Постоянство",
+  "engName": "Permanency",
+  "castingTime": "2 раунда",
+  "components": "С, Ж, Р (см. таблицы ниже)",
+  "description": "Это заклинание делает постоянной длительность ряда других чар, если сотворить его сразу после соответствующего заклинания в зависимости от заклинания вам надо иметь соответствующий минимальный УЗ и алмазную пыль на определенную сумму в качестве реагента.\nСледующие заклинания можно сделать постоянно действующими для себя лично.\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Заклинание</td>\n                <td>Минимальны УЗ</td>\n                <td>Цена (зм)</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Мистическое зрение</td>\n                <td>11</td>\n                <td>7 500 зм</td>\n            </tr>\n            <tr>\n                <td>Ночное зрение</td>\n                <td>10</td>\n                <td>5 000 зм</td>\n            </tr>\n            <tr>\n                <td>Обнаружение магии</td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td>Полиглот</td>\n                <td>11</td>\n                <td>7 500 зм</td>\n            </tr>\n            <tr>\n                <td>Понимание языков</td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td>Увидеть невидимое</td>\n                <td>10</td>\n                <td>5 000 зм</td>\n            </tr>\n            <tr>\n                <td>Чтение магических текстов</td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td><a href=\"/spell/auraSight\" class=\"link\">Зрение ауры</a></td>\n                <td>11</td>\n                <td>7 500 зм</td>\n            </tr>\n            <tr>\n                <td><a href=\"/spell/createMindscape\" class=\"link\">Создание пространства разума</a></td>\n                <td>12</td>\n                <td>10 000 зм</td>\n            </tr>\n            <tr>\n                <td><a href=\"/spell/createMindscapeGreater\" class=\"link\">Высшее создание пространства разума</a></td>\n                <td>15</td>\n                <td>17 500 зм</td>\n            </tr>\n        </tbody>\n    </table>\n</div>\nВы не можете сделать эти заклинания постоянными для других существ. Рассеять такие чары способен только заклинатель более высокого уровня, чем были вы в момент сотворения заклинания.\nКроме того, при помощи постоянства можно сделать следующие чары постоянными для вас самих, другого существа или предмета.\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Заклинание</td>\n                <td>Минимальны УЗ</td>\n                <td>Цена (зм)</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Волшебный клык</td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td>Волшебный клык, высший</td>\n                <td>11</td>\n                <td>7 500 зм</td>\n            </tr>\n            <tr>\n                <td>Сопротивляемость</td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td>Телепатическая связь*</td>\n                <td>13</td>\n                <td>12 500 зм</td>\n            </tr>\n            <tr>\n                <td>Увеличение гуманоида</td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td>Уменьшение гуманоида</td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td>Антропоморфное Животное</td>\n                <td>11</td>\n                <td>7 500 зм</td>\n            </tr>\n            <tr>\n                <td>Освящение Трупа</td>\n                <td>9</td>\n                <td>500 зм</td>\n            </tr>\n        </tbody>\n        <tbody>\n            <tr>\n                <td colspan=\"3\">* Соединяет только двух существ за каждое применение постоянства.</td>\n            </tr>\n        </tbody>\n    </table>\n</div>\nНаконец, следующие заклинания можно сделать постоянными для мест и предметов.\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Заклинание</td>\n                <td>Минимальны УЗ</td>\n                <td>Цена (зм)</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Волшебный рот</td>\n                <td>10</td>\n                <td>5 000 зм</td>\n            </tr>\n            <tr>\n                <td>Кабинет волшебника</td>\n                <td>13</td>\n                <td>12 500 зм</td>\n            </tr>\n            <tr>\n                <td>Невидимость</td>\n                <td>10</td>\n                <td>5 000 зм</td>\n            </tr>\n            <tr>\n                <td>Огненная стена</td>\n                <td>12</td>\n                <td>10 000 зм</td>\n            </tr>\n            <tr>\n                <td>Оживить предметы</td>\n                <td>14</td>\n                <td>15 000 зм</td>\n            </tr>\n            <tr>\n                <td>Паутина</td>\n                <td>10</td>\n                <td>5 000 зм</td>\n            </tr>\n            <tr>\n                <td>Плотный туман</td>\n                <td>12</td>\n                <td>10 000 зм</td>\n            </tr>\n            <tr>\n                <td>Пляшущие огоньки</td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td>Порыв ветра</td>\n                <td>11</td>\n                <td>7 500 зм</td>\n            </tr>\n            <tr>\n                <td>Призрачный звук</td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td><a href=\"/spell/decrepitDisguise\" class=\"link\">Ветхая маскировка</a></td>\n                <td>9</td>\n                <td>500 зм</td>\n            </tr>\n            <tr>\n                <td>Радужная стена</td>\n                <td>16</td>\n                <td>20 000 зм</td>\n            </tr>\n            <tr>\n                <td>Радужная сфера</td>\n                <td>17</td>\n                <td>22 500 зм</td>\n            </tr>\n            <tr>\n                <td>Сигнал тревоги</td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td><a href=\"/spell/invisibilityAlarm\" class=\"link\">Сигнал тревоги невидимости</a></td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td>Силовая стена</td>\n                <td>13</td>\n                <td>12 500 зм</td>\n            </tr>\n            <tr>\n                <td>Символ безумия</td>\n                <td>16</td>\n                <td>20 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ боли</td>\n                <td>13</td>\n                <td>12 500 зм</td>\n            </tr>\n            <tr>\n                <td>Символ обольщения</td>\n                <td>14</td>\n                <td>15 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ слабости</td>\n                <td>15</td>\n                <td>17 500 зм</td>\n            </tr>\n            <tr>\n                <td>Символ смерти</td>\n                <td>16</td>\n                <td>20 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ сна</td>\n                <td>16</td>\n                <td>20 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ ужаса</td>\n                <td>14</td>\n                <td>15 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ шока</td>\n                <td>15</td>\n                <td>17 500 зм</td>\n            </tr>\n            <tr>\n                <td>Смрадное облако</td>\n                <td>11</td>\n                <td>7 500 зм</td>\n            </tr>\n            <tr>\n                <td>Стена света</td>\n                <td>13</td>\n                <td>11 000 зм</td>\n            </tr>\n            <tr>\n                <td>Телепортирующий круг</td>\n                <td>17</td>\n                <td>22 500 зм</td>\n            </tr>\n            <tr>\n                <td>Уменьшение предмета</td>\n                <td>11</td>\n                <td>7 500 зм</td>\n            </tr>\n            <tr>\n                <td>Эфирная дверь</td>\n                <td>15</td>\n                <td>17 500 зм</td>\n            </tr>\n            <tr>\n                <td>Танцующий фонарь</td>\n                <td>9</td>\n                <td>2 500 зм</td>\n            </tr>\n            <tr>\n                <td>Отвратительная Вуаль</td>\n                <td>10</td>\n                <td>7 500 зм</td>\n            </tr>\n            <tr>\n                <td>Символ Замедления</td>\n                <td>11</td>\n                <td>10 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ Зеркала</td>\n                <td>10</td>\n                <td>5 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ Излечения</td>\n                <td>10</td>\n                <td>10 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ Откровения</td>\n                <td>12</td>\n                <td>10 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ Раздора</td>\n                <td>18</td>\n                <td>25 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ Тайновидения</td>\n                <td>13</td>\n                <td>10 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ Уязвимости</td>\n                <td>18</td>\n                <td>25 000 зм</td>\n            </tr>\n            <tr>\n                <td>Создание Демиплана, Меньшее</td>\n                <td>15</td>\n                <td>17 500 зм</td>\n            </tr>\n            <tr>\n                <td>Создание Демиплана, Великое</td>\n                <td>17</td>\n                <td>22 500 зм</td>\n            </tr>\n            <tr>\n                <td>Создание Демиплана</td>\n                <td>16</td>\n                <td>20 000 зм</td>\n            </tr>\n            <tr>\n                <td>Телепортационная Ловушка</td>\n                <td>13</td>\n                <td>7 000 зм</td>\n            </tr>\n            <tr>\n                <td>Символ Удара</td>\n                <td>13</td>\n                <td>10 000 зм</td>\n            </tr>\n            <tr>\n                <td><a href=\"/spell/symbolOfLaughter\" class=\"link\">Символ смеха</a></td>\n                <td>10</td>\n                <td>5 000 зм</td>\n            </tr>\n        </tbody>\n    </table>\n</div>\nЗаклинания, наложенные на всех, кроме вас, уязвимы к рассеиванию магии по обычным правилам. Ведущий может разрешить делать постоянными также и другие заклинания.",
+  "shortDescription": "Делает заклинания постоянными.",
+  "shortDescriptionComponents": "Р",
+  "range": "см. тексты",
+  "target": "см. текст",
+  "area": "",
+  "effect": "",
+  "duration": "постоянное; см. текст",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа универсализма",
+    "alias": "universalist",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа универсализма",
+      "alias": "universalist",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

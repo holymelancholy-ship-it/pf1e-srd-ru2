@@ -1,0 +1,27 @@
+{
+  "id": 2484,
+  "alias": "thriae",
+  "name": "Фрии",
+  "engName": "Thriae",
+  "cr": 0,
+  "description": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Фрии",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": null,
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    2495,
+    2490,
+    2498
+  ]
+}

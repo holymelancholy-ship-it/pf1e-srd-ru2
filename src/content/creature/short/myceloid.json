@@ -1,0 +1,37 @@
+{
+  "id": 1800,
+  "alias": "myceloid",
+  "name": "Мицелоид",
+  "engName": "Myceloid",
+  "cr": 4,
+  "description": "Это шаркающее грибовидное существо очень похоже на пухлого человека, но с грибной шляпкой вместо головы.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a>",
+  "names": "Мицелоид",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 509,
+  "name": "Артистичный Боец",
+  "alias": "performingCombatant",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>, любая одна черта Выступления.",
+  "description": "Можете совершать проверки боевого выступления в любом бою",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

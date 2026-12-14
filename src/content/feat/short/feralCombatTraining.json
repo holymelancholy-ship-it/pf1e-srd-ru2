@@ -1,0 +1,20 @@
+{
+  "id": 671,
+  "name": "Дикая Боевая Тренировка",
+  "alias": "feralCombatTraining",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> с выбранным естественным оружием.",
+  "description": "Используйте <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a> с естественным оружием",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

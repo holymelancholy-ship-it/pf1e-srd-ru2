@@ -1,0 +1,32 @@
+{
+  "id": 888,
+  "alias": "tatzlwyrm",
+  "name": "Татцельвурм",
+  "engName": "Tatzlwyrm",
+  "cr": 2,
+  "description": "Небольшой бескрылый родственник истинных драконов. У этого подобного большой змее создания голова дракона и пара когтистых лап, помогающих передвигаться и хватать добычу. Ядовитый зеленоватый дым струится из его пасти.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный средний дракон.",
+  "names": "Татцельвурм",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

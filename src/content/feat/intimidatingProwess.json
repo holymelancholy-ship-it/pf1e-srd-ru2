@@ -1,0 +1,26 @@
+{
+  "alias": "intimidatingProwess",
+  "name": "Внушительный вид",
+  "engName": null,
+  "description": "Добавление модификатора Силы к проверкам Запугивания",
+  "requirements": null,
+  "fullDescription": "Ваша физическая мощь вызывает ужас.",
+  "prerequisites": "",
+  "benefit": "К проверкам <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> вы добавляете не только модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>, но и <a href=\"/ability/strength\" class=\"link\">Силы</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

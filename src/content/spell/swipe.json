@@ -1,0 +1,72 @@
+{
+  "alias": "swipe",
+  "name": "Кража",
+  "engName": "Swipe",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Указав пальцем в нужном направлении и заявив о праве собственности, вы пытаетесь магически отнять у противника предмет, который тот держит в руке, и призвать его себе в руку. Чтобы потребовать предмет из руки противника, вы должны сделать проверку МБМ; у этой проверки бонус, равный вашему уровню заклинателя + модификатор вашего <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>, <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> или <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (смотря что выше). Если вы проваливаете проверку, цель продолжает держать предмет в руках и заклинание не срабатывает. Если проверка успешна, предмет тепепортируется в вашу свободную руку или опускается к вашим ногам.",
+  "shortDescription": "Телепортация предмета из руки противника.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 предмет в руках",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "телепортация",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

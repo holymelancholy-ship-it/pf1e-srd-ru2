@@ -1,0 +1,34 @@
+{
+  "name": "Нечестивая аура",
+  "alias": "unholyAura",
+  "shortDescriptionComponents": "Ф",
+  "shortDescription": "+4 к КБ, +4 к испытаниям, УкМ 25 от добрых заклинаний.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 8
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 8
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

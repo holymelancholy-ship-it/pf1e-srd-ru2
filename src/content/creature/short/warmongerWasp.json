@@ -1,0 +1,34 @@
+{
+  "id": 2721,
+  "alias": "warmongerWasp",
+  "name": "Разжигающая войны оса",
+  "engName": "Warmonger Wasp",
+  "cr": 7,
+  "description": "Это похожее на осу существо, кажется, частично сделано из металла. Его крылья создают переливающееся свечение во время полёта.",
+  "exp": 3200,
+  "fullCreatureType": "Хаотичная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a> (экстрапланарный).",
+  "names": "Разжигающая войны оса",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 256,
+  "name": "Бой Вслепую+",
+  "alias": "improvedBlindFight",
+  "requirements": "10 пунктов навыка <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/feat/blindFight\" class=\"link\">Бой Вслепую</a>",
+  "description": "Игнорировать шанс промаха для укрытия меньше, чем полное сокрытие",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

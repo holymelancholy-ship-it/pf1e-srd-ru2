@@ -1,0 +1,26 @@
+{
+  "alias": "greatFortitude",
+  "name": "Внушительная стойкость",
+  "engName": null,
+  "description": "+2 к испытаниям Стойкости",
+  "requirements": null,
+  "fullDescription": "У вас повышенная сопротивляемость к отравлению ядами, болезням и иным недомоганиям.",
+  "prerequisites": "",
+  "benefit": "Вы получаете +2 к испытаниям Стойкости.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

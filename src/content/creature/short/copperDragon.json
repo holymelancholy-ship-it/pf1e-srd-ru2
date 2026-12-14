@@ -1,0 +1,45 @@
+{
+  "id": 430,
+  "alias": "copperDragon",
+  "name": "Медный дракон",
+  "engName": "Copper dragon",
+  "cr": 4,
+  "description": "Сверкающая медная чешуя покрывает всё тело этого длиннокрылого дракона, от увенчанной рогами головы до самого кончика рельефного хвоста.",
+  "exp": 1200,
+  "fullCreatureType": null,
+  "names": "Медный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    431,
+    432,
+    433
+  ]
+}

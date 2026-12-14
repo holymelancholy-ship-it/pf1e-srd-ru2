@@ -1,0 +1,19 @@
+{
+  "alias": "swordmasterShirt",
+  "name": "Рубашка мастера меча",
+  "engName": "Swordmaster's Shirt",
+  "slot": {
+    "name": "Торс",
+    "alias": "chest"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "meleeTacticsToolbox",
+    "name": "Melee Tactics Toolbox",
+    "order": 1000,
+    "abbreviation": "MeTT"
+  }
+}

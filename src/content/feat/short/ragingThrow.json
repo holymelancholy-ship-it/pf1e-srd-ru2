@@ -1,0 +1,20 @@
+{
+  "id": 757,
+  "name": "Яростный Бросок",
+  "alias": "ragingThrow",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, классовая черта Ярость, <a href=\"/feat/improvedBullRush\" class=\"link\">Таран+</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, БМА +6.",
+  "description": "Добавьте бонус <a href=\"/ability/constitution\" class=\"link\">Вын</a> к проверкам тарана",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

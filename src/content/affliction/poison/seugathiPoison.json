@@ -1,0 +1,31 @@
+{
+  "alias": "seugathiPoison",
+  "name": "Яд сеугати",
+  "engName": "Seugathi Poison",
+  "typeDescription": null,
+  "save": "Стойкости СЛ 17",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> и <a href=\"/conditions?scroll=deafened\" class=\"link\">глухота</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": "Глухота остаётся, пока не снят урон характеристике от яда.",
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  }
+}

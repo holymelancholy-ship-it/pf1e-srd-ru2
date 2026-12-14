@@ -1,0 +1,37 @@
+{
+  "id": 1525,
+  "alias": "vespergaunt",
+  "name": "Веспергонт",
+  "engName": "Vespergaunt",
+  "cr": 12,
+  "description": "Эта аморфная масса глаз, щупалец и протоплазмы источает густые клубящиеся облака зеленого пара.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральная злая средня <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a>.",
+  "names": "Веспергонт;Жижа ереси",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

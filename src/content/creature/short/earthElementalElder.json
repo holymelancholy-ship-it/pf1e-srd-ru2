@@ -1,0 +1,37 @@
+{
+  "id": 781,
+  "alias": "earthElementalElder",
+  "name": "Древний элементаль земли",
+  "engName": "Earth elemental, elder",
+  "cr": 11,
+  "description": "Из-под земли вырастает массивное, отдалённо напоминающее гуманоида существо из камней и грязи, на лице которого нет ничего, кроме двух светящихся самоцветных глаз.",
+  "exp": 12800,
+  "fullCreatureType": "Нейтральное огромное потустороннее существо (земляной, экстрапланарный, элементаль).",
+  "names": "Древний элементаль земли",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

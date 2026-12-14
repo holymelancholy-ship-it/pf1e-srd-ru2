@@ -1,0 +1,20 @@
+{
+  "id": 329,
+  "name": "Сбивающий Удар",
+  "alias": "trippingStrike",
+  "requirements": "<a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, БМА +9",
+  "description": "Попытка сбить с ног при успешном критическом ударе",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

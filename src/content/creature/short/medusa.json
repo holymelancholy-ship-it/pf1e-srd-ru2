@@ -1,0 +1,39 @@
+{
+  "id": 583,
+  "alias": "medusa",
+  "name": "Медуза",
+  "engName": "Medusa",
+  "cr": 7,
+  "description": "Глаза этой стройной и привлекательной женщины излучают странное свечение, а вместо волос у неё клубок извивающихся змей.",
+  "exp": 3200,
+  "fullCreatureType": "Принципиальное злое среднее гуманоидное чудовище.",
+  "names": "Медуза",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2530
+  ]
+}

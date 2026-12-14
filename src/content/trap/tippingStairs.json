@@ -1,0 +1,19 @@
+{
+  "alias": "tippingStairs",
+  "name": "Переворачивающиеся ступеньки",
+  "engName": "Tipping stairs",
+  "cr": 5,
+  "type": "механическая",
+  "dcPerception": 27,
+  "dcDisableDevice": 25,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "50-футовое падение (<a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> урона от падения); испытание Реакции со СЛ 20 для избегания урона.",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

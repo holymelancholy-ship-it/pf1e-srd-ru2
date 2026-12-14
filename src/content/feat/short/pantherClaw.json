@@ -1,0 +1,20 @@
+{
+  "id": 556,
+  "name": "Коготь Пантеры",
+  "alias": "pantherClaw",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 15, <a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/pantherStyle\" class=\"link\">Стиль Пантеры</a>.",
+  "description": "Ответный удар как свободное действие, а не как быстрое действие",
+  "parentFeatId": 555,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

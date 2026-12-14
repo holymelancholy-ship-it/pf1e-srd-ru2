@@ -1,0 +1,34 @@
+{
+  "alias": "hungaMunga",
+  "name": "Хунга Мунга",
+  "engName": "Hunga Munga",
+  "type": "К",
+  "cost": 4,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "15",
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": null,
+  "description": "Этот трехглавый кинжал, также называемый мамбеле, даниско, гольео, нжига, или любое из многих менее известных имен, предназначен для метания, но может использоваться как оружие ближнего боя. Хотя основной дизайн с тремя лезвиями является наиболее распространенным, Хунга Мунга может принимать самые разные формы.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

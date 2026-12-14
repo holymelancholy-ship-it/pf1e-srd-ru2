@@ -1,0 +1,37 @@
+{
+  "id": 1438,
+  "alias": "shoggti",
+  "name": "Шоггти",
+  "engName": "Shoggti",
+  "cr": 7,
+  "description": "У этого бледного существа четыре руки с присосками, которые заканчиваются клешнями. Скрежещущая зубами пасть зияет в голове между двумя пристальными глазами.",
+  "exp": 3200,
+  "fullCreatureType": "Хаотичное злое крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=chaotic\" class=\"link\">хаотичный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=qlippoth\" class=\"link\">клипот</a>).",
+  "names": "Шоггти",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

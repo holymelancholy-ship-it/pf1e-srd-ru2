@@ -1,0 +1,37 @@
+{
+  "id": 1674,
+  "alias": "morrigna",
+  "name": "Морринья",
+  "engName": "Morrigna",
+  "cr": 13,
+  "description": "Эта красивая женщина носит маску и полностью обёрнута паучьим шёлком. Волшебные фетиши украшают её одежду и посох.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=psychopomp\" class=\"link\">психопомп</a>)",
+  "names": "Морринья",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

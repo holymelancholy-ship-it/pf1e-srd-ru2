@@ -1,0 +1,17 @@
+{
+  "alias": "dastard",
+  "name": "Подлый",
+  "engName": "Dastard",
+  "aura": "Слабое преграждение",
+  "cl": 5,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Это свойство доспехов работает только для злых существ со способностью вызова (например, <a href=\"/class/cavalier\" class=\"link\">кавалеристы</a>) или способностью поражать добром (таких как <a href=\"/class/antipaladin\" class=\"link\">антипаладины</a>, <a href=\"/bestiary/beast/halfFiend\" class=\"link\">полубестии</a> и существа с <a href=\"/bestiary/appendix/simpleTemplates\" class=\"link\">шаблоном бестия</a>). При ношении таким существом, которое использует способность «Вызов» или «Сокрушение», владелец получает +2 нечистый бонус к КБ против атак выбранного противника.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/protectionFromEvil\" class=\"link\">Защита От Зла</a> или <a href=\"/spell/protectionFromGood\" class=\"link\">Защита От Добра</a>",
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 246,
+  "name": "Шаг Вперед И Удар",
+  "alias": "stepUpAndStrike",
+  "requirements": "<a href=\"/feat/followingStep\" class=\"link\">Следующий Шаг</a>, БМА +6",
+  "description": "Проследуйте за соседним существом и атакуйте прерывающим действием",
+  "parentFeatId": 245,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

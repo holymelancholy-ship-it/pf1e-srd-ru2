@@ -1,0 +1,32 @@
+{
+  "id": 2630,
+  "alias": "kaprosuchus",
+  "name": "Капрозух",
+  "engName": "Kaprosuchus",
+  "cr": 5,
+  "description": "У этого массивного приземистого крокодила обращённые вперёд глаза, торчащие зубы и ярко выраженная морда.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Капрозух",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

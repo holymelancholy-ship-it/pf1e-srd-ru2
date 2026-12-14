@@ -1,0 +1,32 @@
+{
+  "id": 530,
+  "alias": "giantCrab",
+  "name": "Гигантский краб",
+  "engName": "Giant crab",
+  "cr": 2,
+  "description": "Этот краб высотой с дварфа угрожающе размахивает огромными клешнями.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный средний вредитель (подводный).",
+  "names": "Гигантский краб",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

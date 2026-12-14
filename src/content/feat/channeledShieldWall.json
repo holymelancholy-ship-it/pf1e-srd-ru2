@@ -1,0 +1,32 @@
+{
+  "alias": "channeledShieldWall",
+  "name": "Божественная Стена Щитов",
+  "engName": "Channeled Shield Wall",
+  "description": "Усильте свой щит и щиты соседних с вами союзников",
+  "requirements": "Божественная сила <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a>, обращение со щитом",
+  "fullDescription": "Вы используете свою божественную силу, чтобы усилить защитные способности своего щита и союзников.",
+  "prerequisites": "Божественная сила <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a>, обращение со щитом.",
+  "benefit": "В качестве быстрого действия вы можете использовать свою божественную силу, чтобы получить бонус отражения +2 при использовании щита. Этот бонус длится 1 минуту за уровень <a href=\"/class/cleric\" class=\"link\">жреца</a> или эффективный уровень <a href=\"/class/cleric\" class=\"link\">жреца</a>. Хотя вы получаете преимущества от этого бонуса, союзники с щитами также получают +2 бонус отражения, когда они находятся рядом с вами.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 267,
+  "name": "Кража++",
+  "alias": "greaterSteal",
+  "requirements": "Инт 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>, <a href=\"/feat/improvedSteal\" class=\"link\">Кража+</a>, БМА +6.",
+  "description": "Вы хорошо приноровились снимать предметы с противников в разгаре битвы.",
+  "parentFeatId": 266,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

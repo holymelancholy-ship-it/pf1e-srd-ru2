@@ -1,0 +1,32 @@
+{
+  "alias": "improvedStonecunning",
+  "name": "Знание Камня+",
+  "engName": "Improved stonecunning",
+  "description": "+4 бонус к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы заметить необычную каменную кладку",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/race/dwarf\" class=\"link\">дварф</a>, расовый штрих Знание камня",
+  "fullDescription": "Ваше чувство к каменной кладке странно.",
+  "prerequisites": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/race/dwarf\" class=\"link\">дварф</a>, расовый штрих Знание камня.",
+  "benefit": "Вы получаете +4 бонус на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы заметить необычную каменную кладку. Этот бонус заменяет обычный бонус способности Знание Камня к проверкам <a href=\"/skill/perception\" class=\"link\">Внимания</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

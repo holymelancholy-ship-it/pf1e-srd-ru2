@@ -1,0 +1,16 @@
+{
+  "alias": "pearlOfPower2ndLevelSpell",
+  "name": "Жемчужина магической силы, 2 круг",
+  "engName": "Pearl of power, 2nd-level spell",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

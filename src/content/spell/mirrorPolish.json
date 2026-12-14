@@ -1,0 +1,72 @@
+{
+  "alias": "mirrorPolish",
+  "name": "Зеркальная полировка",
+  "engName": "Mirror Polish",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (мягкая ткань)",
+  "description": "Вы полируете металлический предмет до тех пор, пока он не станет достаточно отражающим, чтобы его можно было использовать как зеркало. Это заклинание не защищает предмет от повреждений или коррозии, которые могут испортить зеркальную поверхность. Заклинание можно наложить только на металлический предмет с довольно гладкой и непрерывной поверхностью, такой как нагрудник, шлем, щит или меч, но не на булаву, кольчугу или чешуйчатый доспех.",
+  "shortDescription": "Полируйте металлический предмет, пока он не станет зеркалом.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один металлический предмет площадью до 1 кв. фута",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "да (объект)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

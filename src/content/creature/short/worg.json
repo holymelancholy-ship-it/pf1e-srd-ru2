@@ -1,0 +1,39 @@
+{
+  "id": 333,
+  "alias": "worg",
+  "name": "Варг",
+  "engName": "Worg",
+  "cr": 2,
+  "description": "В зловещем взгляде красных глаз этого необычайно крупного волка читается интеллект.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный злой средний волшебный зверь.",
+  "names": "Варг",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    334
+  ]
+}

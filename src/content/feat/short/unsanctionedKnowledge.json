@@ -1,0 +1,20 @@
+{
+  "id": 460,
+  "name": "Запретное Знание",
+  "alias": "unsanctionedKnowledge",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, умение использовать заклинания <a href=\"/class/paladin\" class=\"link\">паладина</a> 1-го уровня",
+  "description": "Добавьте заклинания в ваш <a href=\"/spell/list/paladin\" class=\"link\">список заклинаний паладина</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

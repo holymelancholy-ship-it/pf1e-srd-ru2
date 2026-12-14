@@ -1,0 +1,39 @@
+{
+  "id": 2696,
+  "alias": "vortexDragon",
+  "name": "Вихревой дракон",
+  "engName": "Vortex Dragon",
+  "cr": 6,
+  "description": "Этот дракон крутится и перемещается с почти неуловимой скоростью. Его рога, гребни на шее и крылья излучают свечение, подобное звёздному свету.",
+  "exp": 2400,
+  "fullCreatureType": null,
+  "names": "Вихревой дракон",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": [
+    2698,
+    2699,
+    2697
+  ]
+}

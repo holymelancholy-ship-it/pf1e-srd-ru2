@@ -1,0 +1,32 @@
+{
+  "alias": "groundling",
+  "name": "Земляной",
+  "engName": "Groundling",
+  "description": "<a href=\"/spell/speakWithAnimals\" class=\"link\">Разговор с животными</a> (роющие) как псевдозаклинание",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/race/gnome\" class=\"link\">гном</a>, штрих народа Гномья магия",
+  "fullDescription": "Вы можете говорить с роющими животными.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/race/gnome\" class=\"link\">гном</a>, штрих народа Гномья магия.",
+  "benefit": "Вы можете использовать <a href=\"/spell/speakWithAnimals\" class=\"link\">разговор с животными</a> как псевдозаклинание по желанию, но только для общения с роющими животными, такими как суслики, кроты и тому подобное. Вы по-прежнему можете использовать способность <a href=\"/spell/speakWithAnimals\" class=\"link\">разговор с животными</a>, как обычно, один раз в день, чтобы говорить с любым животным.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "kassenBlades",
+  "name": "Мечи Кассена",
+  "engName": "Kassen's Blades",
+  "cr": 2,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "атака в ближнем бою +10 (х2) (<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>+1/19-20); несколько целей (все, кто стоит между парами статуй).",
+  "book": {
+    "alias": "cryptOfTheEverflame",
+    "name": "Crypt of the Everflame",
+    "order": 30,
+    "abbreviation": "CE"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "robeOfEyes",
+  "name": "Глазастая мантия",
+  "engName": "Robe of eyes",
+  "slot": {
+    "name": "Одежда",
+    "alias": "body"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

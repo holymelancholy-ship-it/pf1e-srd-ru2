@@ -1,0 +1,34 @@
+{
+  "id": 846,
+  "alias": "scarletWalker",
+  "name": "Багряный паук",
+  "engName": "Scarlet Walker",
+  "cr": 12,
+  "description": "Это багряное чудовище передвигается на шести длинных тонких лапах. Его морда являет собой кошмарную смесь черепа и паучьей головы.",
+  "exp": 19200,
+  "fullCreatureType": "Принципиальное злое огромное потустороннее существо (злой, принципиальный, экстрапланарный).",
+  "names": "Багряный паук",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": [
+    2769
+  ]
+}

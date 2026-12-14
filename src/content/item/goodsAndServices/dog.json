@@ -1,0 +1,119 @@
+{
+  "alias": "dog",
+  "name": "Собака",
+  "engName": "Dog",
+  "equipmentSubType": "Животные И Фамильяры;Скакуны;Животные-Защитники И Охотники",
+  "cost": null,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Большинство собак попадают в одну из следующих категорий.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "dog",
+      "name": "Собака, сторожевая",
+      "engName": "Dog",
+      "equipmentSubType": "Животные-Защитники И Охотники",
+      "cost": 25,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 25,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Эта небольшая боевая <a href=\"/bestiary/beast/dog\" class=\"link\">собака</a> выведена для боя; заводчики предпочитают силу, плотную шкуру и низкий центр тяжести. Сторожевые <a href=\"/bestiary/beast/dog\" class=\"link\">собаки</a> продаются в большинстве крупных городов, а некоторые культуры используют их для спортивных боев или в специальной пехоте некоторых армий. Более подробную информацию о <a href=\"/bestiary/beast/dog\" class=\"link\">собаках</a> можно найти на <a href=\"/bestiary/beast/dog\" class=\"link\">странице</a>.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Собака"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    },
+    {
+      "alias": "dog",
+      "name": "Собака, декоративная",
+      "engName": "Dog",
+      "equipmentSubType": "Животные И Фамильяры",
+      "cost": 15,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 5,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Эти маленькие собаки обычно содержатся как домашние животные. Их нельзя обучить бою, но они могут служить шумными, но пугливыми сторожами. У болонок такая же статистика, как и у лис.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Собака"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    },
+    {
+      "alias": "dog",
+      "name": "Собака, ездовая",
+      "engName": "Dog",
+      "equipmentSubType": "Скакуны",
+      "cost": 150,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 20,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Эта средняя собака предназначена служить скакуном гуманоиду небольшого размера и обучена боевым действиям. Заводчики отбирают собак с сильной спиной, двужильных и с добрым нравом и тренируют их для езды и боевого искусства перед продажей. Авторитетных заводчиков можно найти в крупных городах. Как и боевая лошадь, это животное способно постоять за себя в бою. Благодаря невысокой посадке вы не получаете урона, когда падаете с <a href=\"/bestiary/beast/ridingDog\" class=\"link\">ездовой собаки</a>. Более подробную информацию о <a href=\"/bestiary/beast/ridingDog\" class=\"link\">ездовой собаке</a> можно найти на <a href=\"/bestiary/beast/ridingDog\" class=\"link\">старнице</a>.",
+      "type": {
+        "name": "Животные и упряжь",
+        "alias": "mountsAndRelatedGear",
+        "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+      },
+      "parents": [
+        "Собака"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

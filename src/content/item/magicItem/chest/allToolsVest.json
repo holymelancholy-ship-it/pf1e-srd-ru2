@@ -1,0 +1,19 @@
+{
+  "alias": "allToolsVest",
+  "name": "Все Инструментный Жилет",
+  "engName": "All tools vest",
+  "slot": {
+    "name": "Торс",
+    "alias": "chest"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

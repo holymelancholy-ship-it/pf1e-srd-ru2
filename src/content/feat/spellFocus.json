@@ -1,0 +1,26 @@
+{
+  "alias": "spellFocus",
+  "name": "Любимая школа магии",
+  "engName": null,
+  "description": "+1 к сложности испытаний против чар одной школы",
+  "requirements": null,
+  "fullDescription": "Выберите <a href=\"/spell/schools\" class=\"link\">школу магии</a>. Вашим заклинаниям этой школы теперь труднее противостоять.",
+  "prerequisites": "",
+  "benefit": "Добавьте +1 к сложности всех испытаний против ваших заклинаний выбранной <a href=\"/spell/schools\" class=\"link\">школы магии</a>.",
+  "normal": "",
+  "special": "Вы можете брать эту черту несколько раз. Ее эффекты не складываются. Каждый раз, когда вы ее берете, она применяется к новой <a href=\"/spell/school\" class=\"link\">школе магии</a>.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

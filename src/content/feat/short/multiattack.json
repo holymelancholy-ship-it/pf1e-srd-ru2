@@ -1,0 +1,20 @@
+{
+  "id": 186,
+  "name": "Мультиатака",
+  "alias": "multiattack",
+  "requirements": "Три и более естественных атаки.",
+  "description": "Существо хорошо умеет сражаться естественным оружием.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  }
+}

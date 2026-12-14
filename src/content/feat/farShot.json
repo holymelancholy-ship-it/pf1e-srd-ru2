@@ -1,0 +1,29 @@
+{
+  "alias": "farShot",
+  "name": "Дальний выстрел",
+  "engName": null,
+  "description": "Снижение штрафа за шаг дистанции",
+  "requirements": "Стрельба вблизи",
+  "fullDescription": "Вы точнее стреляете и метаете оружие на дальние дистанции.",
+  "prerequisites": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>.",
+  "benefit": "Штраф к дистанционным атакам составдяет для вас -1 за каждый полный шаг дистанции.",
+  "normal": "Штраф -2 к дистанционным атакам за каждый полный шаг дистанции.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стрельба вблизи",
+    "alias": "pointBlankShot"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

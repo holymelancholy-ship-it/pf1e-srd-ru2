@@ -1,0 +1,73 @@
+{
+  "alias": "litanyOfRighteousness",
+  "name": "Литания Праведности",
+  "engName": "Litany Of Righteousness",
+  "castingTime": "1 быстрое действие",
+  "components": "С, Ж, СФ",
+  "description": "Произнеся эту короткую молитву, вы делаете зло более восприимчивым к атакам добрых существ. Если цель злая, она получает двойной урон от атак существ, обладающих доброй аурой (из классовой черты или существа с добрым подтипом). Если цель также имеет подтип зла; когда на него попадают атаки, сделанные существами с доброй аурой, цель также растерянна на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раунда. Если это заклинание предназначено для не злого существа (или для того, у которого нет подтипа зло), оно не имеет эффекта, и заклинание теряется.\nНаходясь под воздействием этого заклинания, цель не может быть целью другого заклинания, в названии которого есть слово «литания».",
+  "shortDescription": "Одно злое существо получает больше урона от существ с доброй аурой.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд",
+  "savingThrow": "Воля отменяет",
+  "spellResistance": 1,
+  "subSchool": "добро,язык",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

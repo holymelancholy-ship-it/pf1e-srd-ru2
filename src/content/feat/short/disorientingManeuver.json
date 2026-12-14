@@ -1,0 +1,20 @@
+{
+  "id": 609,
+  "name": "Дезориентирующий Маневр",
+  "alias": "disorientingManeuver",
+  "requirements": "<a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 5 рангов.",
+  "description": "После успешного кувыркания через клетку противника, получите +2 к броскам атаки против этого противника",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

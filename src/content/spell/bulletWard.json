@@ -1,0 +1,117 @@
+{
+  "alias": "bulletWard",
+  "name": "Защита от пуль",
+  "engName": "Bullet Ward",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (от одной до четырех адамантиновых пуль, каждая стоит 61 зм)",
+  "description": "Вы подбрасываете в воздух несколько адамантиновых пуль, которые затем защитно парят поблизости и перехватывают атаки огнестрельного оружия, нацеленные на вас. Количество защищающих вас пуль равно половине вашего уровня заклинателя (максимум 4). Когда противник стреляет в вас из огнестрельного оружия, в качестве прерывающего действия вы можете назначить парящую пулю, которая попытается заблокировать атаку, увеличив ваш КБ против этой атаки на 10. Это уничтожит адамантиновую пулю вне зависимости от того, попала атака или нет. Заклинание заканчивается, когда все используемые адамантиновые пули уничтожены или отняты у вас. Каждая адамантиновая пуля имеет КБ 24, 20 ПЗ и твердость 20.",
+  "shortDescription": "Адамантиновые пули перехватывают атаки огнестрельного оружия.",
+  "shortDescriptionComponents": "Ф",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут/УЗ или пока не сработает",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 2
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

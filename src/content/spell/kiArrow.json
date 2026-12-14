@@ -1,0 +1,88 @@
+{
+  "alias": "kiArrow",
+  "name": "Ци Стрела",
+  "engName": "Ki Arrow",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Вы наполняете стрелу своей силой и бросаете ее в цель: на расстоянии до 100 футов. Сделайте дальний бросок атаки. Если попадете, цель получает урон от стрелы, как если бы вы ударили ее одним рукопашным ударом (включая ваш бонус <a href=\"/ability/strength\" class=\"link\">Силы</a>).",
+  "shortDescription": "Стрела наносит урон как ваш урон мастера кулачного боя.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "1 стрела (которую коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкость (предмет)",
+  "spellResistance": 1,
+  "subSchool": null,
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

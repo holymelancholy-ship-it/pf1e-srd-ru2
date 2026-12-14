@@ -1,0 +1,32 @@
+{
+  "alias": "crossbowMastery",
+  "name": "Мастер Арбалета",
+  "engName": "Crossbow mastery",
+  "description": "Перезаряжайте арбалет как свободное действие и совершайте полные атаки",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/rapidReload\" class=\"link\">Быстрая Перезарядка</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый Выстрел</a>",
+  "fullDescription": "Вы можете заряжать арбалеты с ослепительной скоростью и даже стрелять в ближнем бою, практически не опасаясь расправы.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>, <a href=\"/feat/rapidReload\" class=\"link\">Быстрая перезарядка</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый выстрел</a>.",
+  "benefit": "Время, необходимое для перезарядки любого типа арбалета, сводится к свободному действию, независимо от типа используемого арбалета. Вы можете стрелять из арбалета столько раз, сколько сможете атаковать. Перезарядка арбалета для типа арбалета, который вы выбрали, когда вы взяли <a href=\"/feat/rapidReload\" class=\"link\">Быструю перезарядку</a>, больше не провоцирует внеочередные атаки.",
+  "normal": "",
+  "special": "Начиная с 6-го уровня, <a href=\"/class/ranger\" class=\"link\">следопыт</a> с боевым стилем стрельбы из лука может выбрать <a href=\"/feat/crossbowMastery\" class=\"link\">Мастер Арбалета</a> в качестве черты боевого стиля.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1965,
+  "alias": "natalyaVancaskerkin",
+  "name": "Наталия Ванкаскеркин",
+  "engName": "Natalya Vancaskerkin",
+  "cr": 2,
+  "description": "Наталия Ванкаскеркин — дважды предательница, ведь она пошла не только против сестёр из банды Скарни, но и против своих коллег из Общества Искателей.",
+  "exp": 600,
+  "fullCreatureType": "Женщина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/rogue\" class=\"link\">плут</a> (<a href=\"/class/archetype/rogue/acrobat\" class=\"link\">акробат</a>) 1 / <a href=\"/class/sorcerer\" class=\"link\">чародей</a> 2.\nХаотичный нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (человек)",
+  "names": "Наталия Ванкаскеркин",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  },
+  "childs": null
+}

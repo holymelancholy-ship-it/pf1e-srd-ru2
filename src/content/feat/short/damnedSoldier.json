@@ -1,0 +1,20 @@
+{
+  "id": 843,
+  "name": "Проклятый солдат",
+  "alias": "damnedSoldier",
+  "requirements": "<a href=\"/feat/fiendishObedience\" class=\"link\">Бестиальное послушание</a>",
+  "description": "Вы можете выбрать дар стража или возвышенный дар.",
+  "parentFeatId": 841,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "bookOfTheDamned",
+    "name": "Book of the Damned",
+    "order": 100,
+    "abbreviation": "BOTD"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 2744,
+  "alias": "corpseOrgy",
+  "name": "Оргия трупов",
+  "engName": "Corpse Orgy",
+  "cr": 13,
+  "description": null,
+  "exp": 25600,
+  "fullCreatureType": "Хаотичная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (Tome of Horrors Complete 121).",
+  "names": "Оргия трупов",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

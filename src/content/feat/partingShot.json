@@ -1,0 +1,32 @@
+{
+  "alias": "partingShot",
+  "name": "Прощальный Выстрел",
+  "engName": "Parting shot",
+  "description": "Сделайте дальнюю атаку при отступлении",
+  "requirements": "<a href=\"/feat/shotOnTheRun\" class=\"link\">Выстрел На Бегу</a>, БМА +6",
+  "fullDescription": "Вы опытный стрелок, способный обстреливать своих врагов, приближаясь или отступая.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>, <a href=\"/feat/shotOnTheRun\" class=\"link\">Выстрел на бегу</a>, БМА +6.",
+  "benefit": "Один раз за столкновение, используя действие Отступление, вы можете проводить одиночную дистанционную атаку в любой точке во время вашего движения.",
+  "normal": "Вы не можете атаковать при использовании действия Отступление.",
+  "special": "Начиная с 6-го уровня, <a href=\"/class/ranger\" class=\"link\">следопыт</a> с боевым стилем стрельбы из лука может выбрать <a href=\"/feat/partingShot\" class=\"link\">Прощальный Выстрел</a> в качестве боевого стиля черта.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

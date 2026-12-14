@@ -1,0 +1,32 @@
+{
+  "alias": "criminalReputation",
+  "name": "Криминальная репутация",
+  "engName": "Criminal Reputation",
+  "description": "Влиять на преступников становится легче.",
+  "requirements": "<a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> 5 пунктов, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 5 пунктов",
+  "fullDescription": "Ваши акты дерзкого воровства привлекли внимание преступного мира.",
+  "prerequisites": "<a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> 5 пунктов, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 5 пунктов.",
+  "benefit": "Вы получаете бонус +2 на проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> и <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a> при взаимодействии с преступниками, будь то отдельные воры и мошенники или преступные организации. Если у вас 10 или более пунктов в одном из этих навыков, бонус к нему увеличивается до +4.\nЭти бонусы не складываются с бонусами от <a href=\"/feat/persuasive\" class=\"link\">Убедительности</a>, но эта черта считается <a href=\"/feat/persuasive\" class=\"link\">Убедительностью</a> для выполнения требований черт и других элементов правил, у которых <a href=\"/feat/persuasive\" class=\"link\">Убедительность</a> указана в качестве требования.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 0,
+    "abbreviation": "UI"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

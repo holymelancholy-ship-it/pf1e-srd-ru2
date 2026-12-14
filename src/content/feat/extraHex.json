@@ -1,0 +1,32 @@
+{
+  "alias": "extraHex",
+  "name": "Дополнительные Наговоры",
+  "engName": "Extra hex",
+  "description": "Получите один дополнительный наговор",
+  "requirements": "Классовая способность Наговор",
+  "fullDescription": "Вы узнали секреты нового наговора",
+  "prerequisites": "Классовая способность Наговор.",
+  "benefit": "Вы получаете один дополнительный наговор. Вы должны выполнить все предпосылки для этого наговора.",
+  "normal": "",
+  "special": "Вы можете получить <a href=\"/feat/extraHex\" class=\"link\">Дополнительные Наговоры</a> несколько раз.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

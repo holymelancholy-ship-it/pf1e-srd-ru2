@@ -1,0 +1,92 @@
+{
+  "alias": "hiddenSpeech",
+  "name": "Скрытая речь",
+  "engName": "Hidden Speech",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (шифр, написанный на куске пергамента)",
+  "description": "Вы значительно расширяете способность субъектов сообщать друг другу скрытые сообщения. Каждая цель получает бонус +10 (компетенция) при проверке Блефа, чтобы отправить секретное сообщение другим получателям. Другие существа, использующие встречную проверку Проницательности для расшифровки этих сообщений, получают штраф -5. Все субъекты, затронутые заклинанием, должны знать общий язык, чтобы иметь возможность передавать сообщения.",
+  "shortDescription": "+10 к проверкам Блефа при отправке секретные сообщения.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "на себя и одно существо/уровень на расстоянии не более 30 футов друг от друга",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./уровень (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 1,
+  "subSchool": "язык",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

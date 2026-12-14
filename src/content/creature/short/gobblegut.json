@@ -1,0 +1,32 @@
+{
+  "id": 1556,
+  "alias": "gobblegut",
+  "name": "Прожорливое брюшко",
+  "engName": "Gobblegut",
+  "cr": 2,
+  "description": null,
+  "exp": 600,
+  "fullCreatureType": "Аллигатор (средний <a href=\"/bestiary/beast/crocodile\" class=\"link\">крокодил</a>).",
+  "names": "Прожорливое брюшко",
+  "isUnique": true,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

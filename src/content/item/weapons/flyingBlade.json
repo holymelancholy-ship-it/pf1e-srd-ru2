@@ -1,0 +1,37 @@
+{
+  "alias": "flyingBlade",
+  "name": "Летящее Лезвие",
+  "engName": "Flying Blade",
+  "type": "Р",
+  "cost": 40,
+  "damageS": "<a href=\"/dice?notation=1d10&roll\" class=\"link\">1d10</a>",
+  "damageM": "<a href=\"/dice?notation=1d12&roll\" class=\"link\">1d12</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 12,
+  "special": "постановочное, длинное",
+  "description": "Летящее лезвие - это крупный клинок в форме полумесяца, прикрепленный к 10-футовой цепи. Вы сражаетесь с летающим клинком, вращая его вокруг своей головы или атакуя им противника. Поскольку летающий клинок является неуклюжим оружием, вы получаете штраф -2 к броскам атаки с ним, но когда вы делаете внеочередную атаку, спровоцированную движением, вы получаете бонус +2 к броскам атаки вместо штрафа.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

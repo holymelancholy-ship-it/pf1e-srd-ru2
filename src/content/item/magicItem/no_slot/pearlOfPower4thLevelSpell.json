@@ -1,0 +1,16 @@
+{
+  "alias": "pearlOfPower4thLevelSpell",
+  "name": "Жемчужина магической силы, 4 круг",
+  "engName": "Pearl of power, 4th-level spell",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 146,
+  "name": "Пронзающий удар+",
+  "alias": "greaterPenetratingStrike",
+  "requirements": "Пронзающий удар, 16 уровень воина",
+  "description": "Вы игнорируете 10 пунктов СУ",
+  "parentFeatId": 145,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

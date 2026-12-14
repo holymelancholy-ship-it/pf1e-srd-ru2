@@ -1,0 +1,34 @@
+{
+  "id": 377,
+  "alias": "clayGolem",
+  "name": "Глиняный голем",
+  "engName": "Clay golem",
+  "cr": 10,
+  "description": "Эта огромная конструкция вылеплена из мягкой глины. Она облачена в грязные лохмотья и грубые украшения, а её лицо лишь отдалённо похоже на гуманоидное.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральная крупная конструкция.",
+  "names": "Глиняный голем",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    947
+  ]
+}

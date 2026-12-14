@@ -1,0 +1,11 @@
+{
+  "alias": "cleric",
+  "name": "Жрец",
+  "description": "Верный последователь божества, умеющий исцелять ранения, воскрешать мертвых и призывать гнев богов.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

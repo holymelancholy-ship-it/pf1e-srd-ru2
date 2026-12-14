@@ -1,0 +1,39 @@
+{
+  "id": 973,
+  "alias": "revenant",
+  "name": "Ревенант",
+  "engName": "Revenant",
+  "cr": 6,
+  "description": "Этот неуклюжий труп перекручен и изуродован. Когти из заостренных костей тянутся к вам со злобой.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральная злая средняя нежить.",
+  "names": "Ревенант",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    974
+  ]
+}

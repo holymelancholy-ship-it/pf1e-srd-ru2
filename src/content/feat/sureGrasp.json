@@ -1,0 +1,32 @@
+{
+  "alias": "sureGrasp",
+  "name": "Уверенная Хватка",
+  "engName": "Sure Grasp",
+  "description": "При лазании дважды бросьте кости и получите наивысший результат",
+  "requirements": "<a href=\"/skill/climb\" class=\"link\">Лазание</a> 1 ранг.",
+  "fullDescription": "Ваша быстрая Реакция и навык <a href=\"/skill/climb\" class=\"link\">Лазания</a> помогут вам не упасть.",
+  "prerequisites": "<a href=\"/skill/climb\" class=\"link\">Лазание</a> 1 ранг.",
+  "benefit": "Бросайте дважды, когда вы лазаете, или когда проходите испытание Реакции, чтобы избежать падения, и используйте более высокий результат.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

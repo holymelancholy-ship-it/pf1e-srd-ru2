@@ -1,0 +1,83 @@
+{
+  "alias": "reloadingHands",
+  "name": "Перезаряжающие Руки",
+  "engName": "Reloading Hands",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Один раз за раунд фантомные руки заряжают одно оружие дальнего боя или огнестрельное оружие созданными боеприпасами. Этот боеприпас считается магическим для преодоления снижения урона и атакуют бестелесных существ, но является стандартными для своего типа (обычная пуля или шарики и черный порошок в случае огнестрельного оружия). Сотворенные боеприпасы перестают существовать через 1 раунд после того, как они разряжены с оружия, или по истечении срока действия, в зависимости от того, что наступит раньше.",
+  "shortDescription": "Заряжает один выстрел в ваше оружие каждый раунд.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "метательное оружие которого коснулись",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": "Воля отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": "создание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

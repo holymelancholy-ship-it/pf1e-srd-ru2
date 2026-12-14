@@ -1,0 +1,31 @@
+{
+  "id": 2730,
+  "alias": "skeletalNightmare",
+  "name": "Мара-скелет",
+  "engName": "Skeletal Nightmare",
+  "cr": 6,
+  "description": null,
+  "exp": 2400,
+  "fullCreatureType": "Нейтральная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (злой, экстрапланарный).",
+  "names": "Мара-скелет",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

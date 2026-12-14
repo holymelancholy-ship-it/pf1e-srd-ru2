@@ -1,0 +1,32 @@
+{
+  "id": 503,
+  "alias": "kingCobra",
+  "name": "Королевская кобра",
+  "engName": "King cobra",
+  "cr": 3,
+  "description": "Ярко окрашенная змея занимает активную оборону и шипит, демонстрируя ядовитые зубы.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Королевская кобра",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

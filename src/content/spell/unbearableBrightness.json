@@ -1,0 +1,87 @@
+{
+  "alias": "unbearableBrightness",
+  "name": "Невыносимая яркость",
+  "engName": "Unbearable Brightness",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Ваше тело светится ужасающим светом. Существа в пределах 30 футов от вас, которые видят вас, становятся растеряны (без испытания). Существа со светочувствительностью должны преуспеть в испытании Реакции, иначе будут ослеплены. Этот свет считается <a href=\"/spell/daylight\" class=\"link\">дневным светом</a> с целью воздействия на эффекты темноты (и наоборот). Если излучение входит в область под действием магической тьмы (или наоборот), оба эффекта временно отменяются, так что преобладающие в остальном условия освещения существуют в перекрывающихся областях воздействия. Состояния растерянности и слепоты от вашего света заканчиваются, когда заклинание заканчивается или когда существо находится вне поля зрения.",
+  "shortDescription": "Ваше сияющее тело вводит в растерянность или ослепляет других.",
+  "shortDescriptionComponents": "",
+  "range": "на себя и 30 футов (см. текст)",
+  "target": null,
+  "area": "эманация радиусом 30 футов с центром на вас",
+  "effect": null,
+  "duration": "1 раунд/уровень",
+  "savingThrow": "нет и Реакции частично (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "свет",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

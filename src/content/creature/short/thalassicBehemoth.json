@@ -1,0 +1,32 @@
+{
+  "id": 1644,
+  "alias": "thalassicBehemoth",
+  "name": "Талассический бегемот",
+  "engName": "Thalassic Behemoth",
+  "cr": 20,
+  "description": "Две массивные конечности вытаскивают большую часть тела этого китоподобного зверя из бурлящих морских вод.",
+  "exp": 307200,
+  "fullCreatureType": "Нейтральный колоссальный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=behemoth\" class=\"link\">бегемот</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=water\" class=\"link\">водяной</a>)",
+  "names": "Талассический бегемот",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

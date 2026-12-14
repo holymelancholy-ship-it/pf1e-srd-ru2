@@ -1,0 +1,37 @@
+{
+  "id": 1010,
+  "alias": "cinderma",
+  "name": "Киндерма",
+  "engName": "Cinderma",
+  "cr": 12,
+  "description": "",
+  "exp": 19200,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/beast/taigaGiant\" class=\"link\">таёжный великан</a>. Хаотичный нейтральный огромный гуманоид (великан).",
+  "names": "Киндерма",
+  "isUnique": true,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,31 @@
+{
+  "alias": "blackscourTaint",
+  "name": "Чёрная порча",
+  "engName": "Blackscour taint",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 14",
+  "onset": "1d3 дня",
+  "frequency": "1/день",
+  "effect": "1d2 урона Выносливости",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    }
+  ],
+  "book": {
+    "alias": "hollowLastHope",
+    "name": "Hollow's Last Hope",
+    "order": 30,
+    "abbreviation": "HLH"
+  }
+}

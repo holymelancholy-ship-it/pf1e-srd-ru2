@@ -1,0 +1,26 @@
+{
+  "alias": "dodge",
+  "name": "Уворот",
+  "engName": null,
+  "description": "+1 (уклонение) к КБ",
+  "requirements": "Лвк 13",
+  "fullDescription": "Вы умеете быстро уворачиваться от вражеских атак.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13.",
+  "benefit": "Вы получаете +1 (уклонение) к КБ. В случаях, когда ваш модификатор <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> не добавляется к КБ, вы теряете и преимущество этой черты.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 486,
+  "alias": "darkwoodCobra",
+  "name": "Кобра из сумеречного дерева",
+  "engName": "Darkwood cobra",
+  "cr": 2,
+  "description": "Это существо представляет собой небольшую кобру из сумеречного дерева. Её тело создано из пластин сумеречного дерева, наслаивающихся друг на друга, а на месте глаз горят два красных огонька.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральная небольшая конструкция.",
+  "names": "Кобра из сумеречного дерева",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

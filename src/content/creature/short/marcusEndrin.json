@@ -1,0 +1,32 @@
+{
+  "id": 1817,
+  "alias": "marcusEndrin",
+  "name": "Маркус Эндрин",
+  "engName": "Marcus Endrin",
+  "cr": 13,
+  "description": null,
+  "exp": 25600,
+  "fullCreatureType": "<a href=\"https://pathfinder.family/vitalStatistics\" class=\"link\">Зрелый</a> мужчина <a href=\"/race/human\" class=\"link\">человек</a> <a href=\"/class/aristocrat\" class=\"link\">аристократ</a> 1/<a href=\"https://pathfinder.family/class/ranger\" class=\"link\">следопыт</a> 13. Принципиальный добрый средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>)",
+  "names": "Маркус Эндрин",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

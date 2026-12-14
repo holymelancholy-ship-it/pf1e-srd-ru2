@@ -1,0 +1,32 @@
+{
+  "id": 407,
+  "alias": "velociraptor",
+  "name": "Велоцираптор",
+  "engName": "Velociraptor",
+  "cr": 2,
+  "description": "У этого маленького изящного динозавра свирепые щёлкающие челюсти и лапы, оканчивающиеся большими когтями для потрошения добычи.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Велоцираптор",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

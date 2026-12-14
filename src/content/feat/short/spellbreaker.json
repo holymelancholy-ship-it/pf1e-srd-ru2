@@ -1,0 +1,20 @@
+{
+  "id": 105,
+  "name": "Разрушитель заклинаний",
+  "alias": "spellbreaker",
+  "requirements": "Помеха для заклинаний, 10 уровень воина",
+  "description": "Заклинатели рядом с вами провоцируют внеочередные атаки",
+  "parentFeatId": 104,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

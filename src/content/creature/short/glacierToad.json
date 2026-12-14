@@ -1,0 +1,37 @@
+{
+  "id": 1460,
+  "alias": "glacierToad",
+  "name": "Ледяная Жаба",
+  "engName": "Glacier toad",
+  "cr": 6,
+  "description": "Эта невероятно большая жаба имеет бледно-голубую плоть и тело, покрытое зазубренными ледяными наростами.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=cold\" class=\"link\">холодный</a>).",
+  "names": "Ледяная Жаба",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

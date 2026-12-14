@@ -1,0 +1,20 @@
+{
+  "id": 133,
+  "name": "Дальний выстрел",
+  "alias": "farShot",
+  "requirements": "Стрельба вблизи",
+  "description": "Снижение штрафа за шаг дистанции",
+  "parentFeatId": 129,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

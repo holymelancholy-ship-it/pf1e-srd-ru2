@@ -1,0 +1,20 @@
+{
+  "id": 190,
+  "name": "Создание конструкций",
+  "alias": "craftConstruct",
+  "requirements": "УЗ 5, Создание волшебного оружия и доспехов, Создание волшебных вещиц.",
+  "description": "Вы умеете создавать конструкции, например големов.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  }
+}

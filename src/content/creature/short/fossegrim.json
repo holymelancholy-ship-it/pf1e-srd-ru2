@@ -1,0 +1,37 @@
+{
+  "id": 1830,
+  "alias": "fossegrim",
+  "name": "Фоссегрим",
+  "engName": "Fossegrim",
+  "cr": 4,
+  "description": "Этот поразительный голубоглазый мужчина со сияющей кожей и распущенными белыми волосами держит в руках эфирную арфу.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Фоссегрим",
+  "isUnique": null,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

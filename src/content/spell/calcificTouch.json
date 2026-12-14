@@ -1,0 +1,94 @@
+{
+  "alias": "calcificTouch",
+  "name": "Кальцевое Касание",
+  "engName": "Calcific Touch",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Ваше касание постепенно превращает вещество существ, которое вы касаете, в камень. Один раз за раунд вы можете проводить касательную атаку, которая наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и замедляет цель (как заклинание) на 1 раунд. Успешное испытание Стойкости отменяет эффект замедления, но не урон характеристике. Цель, уменьшенная до 0 пунктов <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>, окаменевает на постоянно. <a href=\"/spell/breakEnchantment\" class=\"link\">Разрушение чар</a>, <a href=\"/spell/restoration\" class=\"link\">восстановление</a> или <a href=\"/spell/stoneToFlesh\" class=\"link\">превращение камня в плоть</a> может обратить вспять эффекты Кальцевого Касания.",
+  "shortDescription": "Атака касанием замедляет цель и наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона <a href=\"/ability/dexterity\" class=\"link\">Лвк</a>.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо или существа, которых коснулись (до одного на уровень)",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Стойкости ослабляет",
+  "spellResistance": 1,
+  "subSchool": "земля",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "earth",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "wuXingEarth",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

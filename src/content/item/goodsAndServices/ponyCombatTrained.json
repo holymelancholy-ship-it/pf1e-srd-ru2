@@ -1,0 +1,30 @@
+{
+  "alias": "ponyCombatTrained",
+  "name": "Пони, боевая",
+  "engName": "Pony, combat trained",
+  "equipmentSubType": "Скакуны",
+  "cost": 45,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 900,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "<a href=\"/bestiary/beast/pony\" class=\"link\">Пони</a> можно обучить войне так же эффективно, как и их более зрелых собратьев. Такие кони часто служат небольшим всадникам, ожидающим битвы.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": [
+    "Лошадь"
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

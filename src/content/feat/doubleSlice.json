@@ -1,0 +1,29 @@
+{
+  "alias": "doubleSlice",
+  "name": "Сила двух рук",
+  "engName": null,
+  "description": "Вы добавляете свой модификатор Силы к атакам неведущей рукой",
+  "requirements": "Парное оружие",
+  "fullDescription": "Вы бьете обеими руками с одинаковой силой.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное оружие</a>.",
+  "benefit": "Вы добавляете свой модификатор <a href=\"/ability/strength\" class=\"link\">Силы</a> к урону от оружия, которое держите в неведущей руке.",
+  "normal": "Вы добавляете только половину своего модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> к урону от оружия, которое держите в неведушей руке.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Парное оружие",
+    "alias": "twoWeaponFighting"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

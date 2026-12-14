@@ -1,0 +1,20 @@
+{
+  "id": 99,
+  "name": "Парное оружие++",
+  "alias": "greaterTwoWeaponFighting",
+  "requirements": "Парное оружие+, Лвк 19, БМА +11",
+  "description": "Вы способны трижды атаковать неведущей рукой",
+  "parentFeatId": 98,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

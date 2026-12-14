@@ -1,0 +1,20 @@
+{
+  "id": 741,
+  "name": "Удар Сферы",
+  "alias": "domainStrike",
+  "requirements": "Классовая черта <a href=\"/god/domain\" class=\"link\">Сфера</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "description": "Используйте силу <a href=\"/god/domain\" class=\"link\">сферы</a> через невооруженный удар",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

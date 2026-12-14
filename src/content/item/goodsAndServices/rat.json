@@ -1,0 +1,28 @@
+{
+  "alias": "rat",
+  "name": "Крыса",
+  "engName": "Rat",
+  "equipmentSubType": "Животные И Фамильяры",
+  "cost": 0.01,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти маленькие грызуны живут повсюду и едят почти все. Несмотря на репутацию зараженных болезнями падальщиков, домашние <a href=\"/bestiary/beast/rat\" class=\"link\">крысы</a> - чистые, преданные существа, из которых получаются отличные фамильяры. Более подробную информацию о <a href=\"/bestiary/beast/rat\" class=\"link\">крысах</a> можно найти на <a href=\"/bestiary/beast/rat\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

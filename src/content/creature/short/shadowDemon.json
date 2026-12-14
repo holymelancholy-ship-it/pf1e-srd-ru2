@@ -1,0 +1,37 @@
+{
+  "id": 400,
+  "alias": "shadowDemon",
+  "name": "Теневой демон",
+  "engName": "Shadow demon",
+  "cr": 7,
+  "description": "Лишь когти и зубы этого покрытого тенью демона кажутся настоящими - всё остальное будто растворено во тьме.",
+  "exp": 3200,
+  "fullCreatureType": "Хаотичное злое среднее потустороннее существо (бестелесный, демон, злой, хаотичный, экстрапланарный).",
+  "names": "Теневой демон",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

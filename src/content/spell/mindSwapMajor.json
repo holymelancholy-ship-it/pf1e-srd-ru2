@@ -1,0 +1,52 @@
+{
+  "alias": "mindSwapMajor",
+  "name": "Обмен разумом, высший",
+  "engName": "Mind Swap, Major",
+  "castingTime": "принуждение,разум",
+  "components": "1 минута",
+  "description": "Заклинание действует как <a href=\"/spell/mindSwap\" class=\"link\">обмен разумом</a>, за исключением отмеченного выше. Кроме того, через 24 часа, вместо того, чтобы использовать ПЗ друг друга, каждый из вас возвращается к своим первоначальным ПЗ, измененным вашими новыми модификаторами <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>. Это заклинание может быть отменено только <a href=\"/spell/miracle\" class=\"link\">чудом</a>, <a href=\"/spell/wish\" class=\"link\">желанием</a> или другим высшим обмено разума.",
+  "shortDescription": "Поменяйтесь разумом с другим существом навсегда.",
+  "shortDescriptionComponents": "Р",
+  "range": "С, Ж, Р (бриллианты стоимостью 10 000 зм)",
+  "target": "одно существо того же народа",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 9
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

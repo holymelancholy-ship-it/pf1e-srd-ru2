@@ -1,0 +1,20 @@
+{
+  "id": 136,
+  "name": "Тщательное прицеливание",
+  "alias": "pinpointTargeting",
+  "requirements": "Прицельная стрельба+, БМА +16",
+  "description": "От выстрела не защищают доспехи и щиты",
+  "parentFeatId": 135,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

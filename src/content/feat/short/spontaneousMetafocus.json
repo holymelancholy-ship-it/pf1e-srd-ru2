@@ -1,0 +1,20 @@
+{
+  "id": 446,
+  "name": "Спонтанный Метафокус",
+  "alias": "spontaneousMetafocus",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, одна метамагическая черта, способность спонтанно читать заклинания",
+  "description": "Примените метамагию к одному заклинанию и сохраните стандартное время произнесения",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

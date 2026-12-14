@@ -1,0 +1,20 @@
+{
+  "id": 209,
+  "name": "Атака с разбега с вторжением",
+  "alias": "chargeThrough",
+  "requirements": "<a href=\"/feat/improvedOverrun\" class=\"link\">Вторжение+</a>, БМА +1",
+  "description": "Совершите Вторжение как свободное действие при атаке с разбега",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

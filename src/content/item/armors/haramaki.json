@@ -1,0 +1,24 @@
+{
+  "alias": "haramaki",
+  "name": "Харамаки",
+  "engName": "Haramaki",
+  "armorBonus": 1,
+  "maxDexBonus": null,
+  "armorCheckPenalty": 0,
+  "cost": 3,
+  "arcaneSpellFailureChance": 0,
+  "speed30": 30,
+  "speed20": 20,
+  "weight": 1,
+  "description": "Харамаки, также называемый грелкой для живота, представляет собой простой шелковый пояс, выстланный кольчужными или сочлененными металлическими пластинами и привязанный к животу, чтобы защитить его.",
+  "type": {
+    "name": "Легкая броня",
+    "alias": "lightArmor"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

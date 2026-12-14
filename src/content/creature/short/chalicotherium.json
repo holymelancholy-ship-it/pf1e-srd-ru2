@@ -1,0 +1,32 @@
+{
+  "id": 2631,
+  "alias": "chalicotherium",
+  "name": "Халикотерий",
+  "engName": "Chalicotherium",
+  "cr": 6,
+  "description": "У этого огромного, довольно медлительного и ленивого существа длинные когтистые передние конечности и короткие задние.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Халикотерий",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

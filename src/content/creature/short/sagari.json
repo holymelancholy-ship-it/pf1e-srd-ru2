@@ -1,0 +1,37 @@
+{
+  "id": 2421,
+  "alias": "sagari",
+  "name": "Сагари",
+  "engName": "Sagari",
+  "cr": 0.5,
+  "description": "У этого пугающего существа голова клыкастой зеленоглазой лошади, а тело представляет собой всего-лишь извивающееся щупальце.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральная злая маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Сагари",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

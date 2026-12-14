@@ -1,0 +1,24 @@
+{
+  "id": 561,
+  "name": "Стиль Черепахи",
+  "alias": "snappingTurtleStyle",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +1 или <a href=\"/class/monk\" class=\"link\">монах</a> 1-го уровня.",
+  "description": "Получите +1 бонус щита к КБ, когда хотя бы одна рука свободна",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

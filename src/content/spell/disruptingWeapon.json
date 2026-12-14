@@ -1,0 +1,77 @@
+{
+  "alias": "disruptingWeapon",
+  "name": "Разрушительное оружие",
+  "engName": "Disrupting Weapon",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание делает одно оружие ближнего боя особенно опасным для нежити. Любая нежить с количеством КЗ, равным вашему УЗ или меньшим, которую ударили таким оружием, должна пройти испытание Воли и в случае провала немедленно рассыпаться в прах. УкМ нежити при этом не применяется.",
+  "shortDescription": "Позволяет оружию ближнего боя уничтожать нежить.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один предмет оружия ближнего боя (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно, предмет); см. текст",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 5
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 5
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 5
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 5
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 5
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,29 @@
+{
+  "alias": "greaterTrip",
+  "name": "Сбивание с ног++",
+  "engName": null,
+  "description": "Внеочередные атаки по сбитым с ног противникам",
+  "requirements": "Сбивание с ног+, БМА +6",
+  "fullDescription": "Вы получаете дополнительный шанс атаковать врага, которого сбили с ног.",
+  "prerequisites": "<a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание с ног+</a>, БМА +6, <a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13.",
+  "benefit": "Вы получаете бонус +2 к проверкам попыток сбить противника с ног. Он складывается с бонусом, полученным от черты <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание с ног+</a>. Когда вы удачно сбиваете противника с ног, он провоцирует внеочередную атаку.",
+  "normal": "Сбитое с ног существо не провоцирует внеочередных атак.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Сбивание с ног+",
+    "alias": "improvedTrip"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

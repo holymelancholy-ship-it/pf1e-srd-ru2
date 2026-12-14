@@ -1,0 +1,20 @@
+{
+  "id": 736,
+  "name": "Вращающий Бросок",
+  "alias": "spinningThrow",
+  "requirements": "<a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedBullRush\" class=\"link\">Таран+</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/kiThrow\" class=\"link\">Бросок Ци</a>.",
+  "description": "Проведите быстрое действие, чтобы атаковать противника, переместите его, а затем сбейте с ног",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

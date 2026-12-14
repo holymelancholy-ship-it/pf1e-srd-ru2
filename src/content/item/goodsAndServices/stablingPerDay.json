@@ -1,0 +1,28 @@
+{
+  "alias": "stablingPerDay",
+  "name": "Конюшня (За День)",
+  "engName": "Stabling (Per Day)",
+  "equipmentSubType": "Снаряжение Для Животных",
+  "cost": 0.5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Это сумма, на содержание одного существа крупного или меньшего размера в течение одного дня в типичной конюшне или стойле. Особо модные конюшни могут стоить дороже, а более крупные или экзотические существа - вдвое.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

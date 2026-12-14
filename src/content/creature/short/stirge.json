@@ -1,0 +1,32 @@
+{
+  "id": 539,
+  "alias": "stirge",
+  "name": "Кровосос",
+  "engName": "Stirge",
+  "cr": 0.5,
+  "description": "У этой насекомоподобной твари тонкие лапки, крылья как у летучей мыши и острый, как игла, хоботок.",
+  "exp": 200,
+  "fullCreatureType": "Нейтральный маленький волшебный зверь.",
+  "names": "Кровосос",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

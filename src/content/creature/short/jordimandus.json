@@ -1,0 +1,32 @@
+{
+  "id": 1035,
+  "alias": "jordimandus",
+  "name": "Джордимандус",
+  "engName": "Jordimandus",
+  "cr": 15,
+  "description": "",
+  "exp": 51200,
+  "fullCreatureType": "Мужчина, ацланти, <a href=\"/class/wizard\" class=\"link\">волшебник</a> (школа <a href=\"/spell/school/conjuration\" class=\"link\">воплощения</a>) 15. Хаотичный злой средний гуманоид (человек).",
+  "names": "Джордимандус",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

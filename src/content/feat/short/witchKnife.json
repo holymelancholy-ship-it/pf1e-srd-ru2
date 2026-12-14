@@ -1,0 +1,20 @@
+{
+  "id": 466,
+  "name": "Ведьмин Кинжал",
+  "alias": "witchKnife",
+  "requirements": "<a href=\"/class/witch\" class=\"link\">Ведьма</a>",
+  "description": "Используйте кинжал как фокус для заклинаний покровителей",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

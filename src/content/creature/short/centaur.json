@@ -1,0 +1,37 @@
+{
+  "id": 523,
+  "alias": "centaur",
+  "name": "Кентавр",
+  "engName": "Centaur",
+  "cr": 3,
+  "description": "Верхняя часть туловища этого существа выглядит как загорелый мускулистый воин, а нижняя - как холёный боевой конь.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное гуманоидное чудовище.",
+  "names": "Кентавр",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

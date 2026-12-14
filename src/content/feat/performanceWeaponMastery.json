@@ -1,0 +1,32 @@
+{
+  "alias": "performanceWeaponMastery",
+  "name": "Мастер Постановочного Оружия",
+  "engName": "Performance Weapon Mastery",
+  "description": "Все оружие, которым вы владеете, действует так, как если бы оно имело качество постановочное",
+  "requirements": "",
+  "fullDescription": "Вы владеете всем своим оружием с особым талантом.",
+  "prerequisites": "",
+  "benefit": "Вы относитесь ко всему оружию, которым владеете, так, как если бы оно имело качество постановочное.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

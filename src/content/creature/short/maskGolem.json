@@ -1,0 +1,32 @@
+{
+  "id": 1108,
+  "alias": "maskGolem",
+  "name": "Голем Масок",
+  "engName": "Mask Golem",
+  "cr": 4,
+  "description": "",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная средняя конструкция.",
+  "names": "Голем Масок",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "masksOfTheLivingGod",
+    "name": "Masks of the Living God",
+    "order": 30,
+    "abbreviation": "MLG"
+  },
+  "childs": null
+}

@@ -1,0 +1,67 @@
+{
+  "alias": "repressMemory",
+  "name": "Подавление памяти",
+  "engName": "Repress Memory",
+  "castingTime": "1 раунд",
+  "components": "С, Ж",
+  "description": "Это заклинание позволяет сохранить важные знания даже от себя. Разыгрывая это заклинание, вы пересчитываете одну часть знаний, которой обладаете (до 50 слов). Это знание полностью исчезает из вашего разума, и вы можете не осознавать, что что-то забыли. Магия заклинания скрывает упущения в вашей памяти невнятной дымкой. Подавление памяти защищает от <a href=\"/spell/detectThoughts\" class=\"link\">чтения мыслей</a>, <a href=\"/spell/discernLies\" class=\"link\">выявления лжи</a>, <a href=\"/spell/zoneOfTruth\" class=\"link\">места истины</a> и подобных заклинаний, хотя тщательный опрос может выявить пробелы в вашей памяти или то, что заклинание повлияло на вашу память.\nПодавленная память может быть восстановлена ​​только с помощью <a href=\"/spell/breakEnchantment\" class=\"link\">разрушения чар</a>, <a href=\"/spell/psychicSurgery\" class=\"link\">экстрасенсорной хирургии</a>, <a href=\"/spell/limitedWish\" class=\"link\">ограниченного желания</a>, <a href=\"/spell/miracle\" class=\"link\">чуда</a> или <a href=\"/spell/wish\" class=\"link\">желания</a>. Если вы используете это заклинание, чтобы свести на нет память о магическом принуждении, оно не снимает принуждение и не удаляет процедурные воспоминания, которые могут повлиять на ваши навыки или способности класса.\nПо усмотрению ведущего, многократное применение этого заклинания может стереть воспоминания о более длительном событии или все воспоминания о месте или человеке из вашей памяти.",
+  "shortDescription": "Удалите часть знаний из своей головы.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 5
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 5
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

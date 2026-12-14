@@ -1,0 +1,37 @@
+{
+  "alias": "kukri",
+  "name": "Кукри",
+  "engName": "Kukri",
+  "type": "Р",
+  "cost": 8,
+  "damageS": "1d3",
+  "damageM": "1d4",
+  "criticalRoll": "18-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": null,
+  "description": "Толстый изогнутый клинок около фута длиной.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1172,
+  "alias": "aurumvorax",
+  "name": "Златояд",
+  "engName": "Aurumvorax",
+  "cr": 9,
+  "description": "Мощные мускулы дрожат под золотым мехом этого маленького, но грозного восьминогого зверя.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральный небольшой волшебный зверь.",
+  "names": "Златояд",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,87 @@
+{
+  "alias": "buoyancy",
+  "name": "Плавучесть",
+  "engName": "Buoyancy",
+  "castingTime": "1 прерывающее действие",
+  "components": "С",
+  "description": "Пораженные цели становятся невероятно плавучими, естественным образом плавая в любой воде глубиной не менее 1 фута. Пораженное существо, которое преднамеренно пытается погрузиться под воду, должно каждый раунд успешно проходить проверку <a href=\"/skill/swim\" class=\"link\">Плавания</a> со СЛ 20, чтобы оставаться под водой. Если цель проводит хотя бы 1 раунд на суше, заклинание оканчивается только для этого существа.",
+  "shortDescription": "Цели легко плавают на воде.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один средний или более маленький объект или существо/УЗ, все в пределах 20 футов друг от друга",
+  "area": null,
+  "effect": null,
+  "duration": "до 1 раунда/УЗ (см. текст)",
+  "savingThrow": "Воли отменяет (безвредно) или Воли отменяет (объект)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

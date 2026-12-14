@@ -1,0 +1,37 @@
+{
+  "id": 2643,
+  "alias": "casamirAzmeren",
+  "name": "Казамир Азмерен",
+  "engName": "Casamir Azmeren",
+  "cr": 7,
+  "description": "Казамир много лет прослужил в монастыре Песни Ветра, а теперь, выжив после чудовищной катастрофы, отчаянно нуждается в помощи!",
+  "exp": 3200,
+  "fullCreatureType": "Мужчина, <a href=\"/vitalStatistics\" class=\"link\">зрелый</a> <a href=\"/race/halfElf\" class=\"link\">полуэльф</a>, <a href=\"/class/cleric\" class=\"link\">жрец</a> <a href=\"/god?menu=type_core&scroll=desna\" class=\"link\">Дезны</a> 8.</p>\n<p class=\"indent\">Хаотичный добрый средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=elf\" class=\"link\">эльф</a>).",
+  "names": "Казамир Азмерен",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  },
+  "childs": null
+}

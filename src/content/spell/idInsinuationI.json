@@ -1,0 +1,52 @@
+{
+  "alias": "idInsinuationI",
+  "name": "Инсинуация ид I",
+  "engName": "Id Insinuation I",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Вторгаясь в разум существа своим психическим присутствием, вы можете изолировать части его разума, не позволяя цели функционировать связным образом. Цель находится в замешательстве, пока вы концентрируетесь на ней плюс 1 дополнительный раунд. Успешное испытание Воли отменяет этот эффект.",
+  "shortDescription": "Ввести одно существо в замешательство на время вашей концентрации + 1 раунд.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "концентрация + 1 раунд",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 774,
+  "name": "Божественное послушание",
+  "alias": "deificObedience",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (религия) 3 ранга, должен поклоняться божеству",
+  "description": "Получите псевдозаклинания и другие способности в обмен на выполнение ежедневного послушания",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaGods",
+    "name": "Inner Sea Gods",
+    "order": 30,
+    "abbreviation": "ISG"
+  }
+}

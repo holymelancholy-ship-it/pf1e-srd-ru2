@@ -1,0 +1,16 @@
+{
+  "alias": "earthAndStone",
+  "name": "Посох земли и камня",
+  "engName": "Earth and stone",
+  "slot": null,
+  "type": {
+    "name": "Посох",
+    "alias": "stave"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

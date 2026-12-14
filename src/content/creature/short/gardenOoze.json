@@ -1,0 +1,32 @@
+{
+  "id": 1846,
+  "alias": "gardenOoze",
+  "name": "Садовая жижа",
+  "engName": "Garden ooze",
+  "cr": 2,
+  "description": "То, что кажется массой больных волокон, растущих на растении, внезапно начинает двигаться и скользить независимо от болезненного носителя.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральная небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a>",
+  "names": "Садовая жижа;Жижа-крысолов;Компостная жижа",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

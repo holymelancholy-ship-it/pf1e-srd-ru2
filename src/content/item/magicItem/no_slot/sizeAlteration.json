@@ -1,0 +1,16 @@
+{
+  "alias": "sizeAlteration",
+  "name": "Посох всех размеров",
+  "engName": "Size alteration",
+  "slot": null,
+  "type": {
+    "name": "Посох",
+    "alias": "stave"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

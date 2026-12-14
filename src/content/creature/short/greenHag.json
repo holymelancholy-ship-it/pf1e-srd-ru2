@@ -1,0 +1,37 @@
+{
+  "id": 520,
+  "alias": "greenHag",
+  "name": "Болотная карга",
+  "engName": "Green hag",
+  "cr": 5,
+  "description": "Лицо этой тощей зеленокожей старухи скрыто тёмными спутанными волосами, покрытыми плесенью.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичное злое среднее гуманоидное чудовище.",
+  "names": "Болотная карга",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1277,
+  "alias": "voonith",
+  "name": "Вунит",
+  "engName": "Voonith",
+  "cr": 4,
+  "description": "У этой ярко окрашенной амфибии с длинной шеей шесть ног, клыкастая морда и многочисленные плавники, идущие вдоль позвоночника.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичный нейтральный небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Вунит",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

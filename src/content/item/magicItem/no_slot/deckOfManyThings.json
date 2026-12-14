@@ -1,0 +1,16 @@
+{
+  "alias": "deckOfManyThings",
+  "name": "Колода чудес",
+  "engName": "Deck of many things",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

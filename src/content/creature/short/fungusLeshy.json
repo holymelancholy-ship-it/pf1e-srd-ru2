@@ -1,0 +1,37 @@
+{
+  "id": 1606,
+  "alias": "fungusLeshy",
+  "name": "Грибной леший",
+  "engName": "Fungus leshy",
+  "cr": 2,
+  "description": "Смотрящие в разные стороны глаза усеивают толстую грибовидную шляпку этого растительного существа, под которой расположена огромная пасть с бледными грибовидными зубами.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное небольшое <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=leshy\" class=\"link\">леший</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>)",
+  "names": "Грибной леший",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

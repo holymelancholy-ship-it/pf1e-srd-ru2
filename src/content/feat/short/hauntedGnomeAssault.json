@@ -1,0 +1,20 @@
+{
+  "id": 694,
+  "name": "Нападение Призрачного Гнома",
+  "alias": "hauntedGnomeAssault",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, особенность народа гномья магия, <a href=\"/feat/hauntedGnome\" class=\"link\">Призрачный Гном</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) 3 ранга.",
+  "description": "Получите независимое использование магии гномов",
+  "parentFeatId": 693,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 95,
+  "name": "Мастер щита",
+  "alias": "shieldMaster",
+  "requirements": "Таран щитом, БМА +11",
+  "description": "Нет штрафов за бой парным оружием при атаке щитом",
+  "parentFeatId": 94,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

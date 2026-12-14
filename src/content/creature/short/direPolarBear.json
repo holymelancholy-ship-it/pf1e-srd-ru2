@@ -1,0 +1,32 @@
+{
+  "id": 2632,
+  "alias": "direPolarBear",
+  "name": "Свирепый белый медведь",
+  "engName": "Dire Polar Bear",
+  "cr": 8,
+  "description": "Устрашающие костяные наросты торчат из нескольких мест на белоснежном меху этого массивного животного.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Свирепый белый медведь",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

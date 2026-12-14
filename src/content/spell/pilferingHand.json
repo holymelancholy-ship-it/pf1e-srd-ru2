@@ -1,0 +1,128 @@
+{
+  "alias": "pilferingHand",
+  "name": "Ворующая Рука",
+  "engName": "Pilfering Hand",
+  "castingTime": "1 основное действие",
+  "components": "Ж",
+  "description": "Вы создаете и контролируете невидимую телекинетическую силу, манипулируя ею либо с поразительной внезапностью, либо с осторожностью, позволяя вам захватить предмет у противника или дистанционно манипулировать предметом. Вы можете использовать эту силу одним из двух способов.\n<dfn>Резкий маневр:</dfn> вы мгновенно предпринимаете попытку боевого манёвра разоружения или кражи против цели в пределах досягаемости. Используйте свой уровень заклинателя в качестве модификатора боевого маневра, добавив вместо модификатора <a href=\"/ability/strength\" class=\"link\">Силы</a> или <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> модификатор <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (<a href=\"/class/bard\" class=\"link\">бард</a>, <a href=\"/class/oracle\" class=\"link\">оракул</a>, <a href=\"/class/sorcerer/\" class=\"link\">чародей</a>), модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> (<a href=\"/class/magus\" class=\"link\">колдун</a>, <a href=\"/class/wizard\" class=\"link\">волшебник</a>) или модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> (<a href=\"/class/cleric\" class=\"link\">жрец</a>).\nЭта попытка боевого маневра не провоцирует внеочередную атаку от цели, но провоцирует использование этого заклинания. Если вы добились успеха, вы перетаскиваете целевой объект к себе, и если у вас будет достаточно свободных рук, вы можете его поймать. В противном случае предмет приземлится в ваш квадрат, как если бы вы его уронили.\n<dfn>Осторожный маневр:</dfn> вы совершаете проверку <a href=\"/skill/disableDevice\" class=\"link\">Механики</a> или <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкости рук</a>, чтобы забрать цель в пределах досягаемости. Это заклинание длится до тех пор, пока вам нужно выполнить задачу, требуя полной концентрации в течение этого времени. Как только вы совершите проверку навыка, заклинание заканчивается. Если вы добились успеха в проверке <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкости рук</a>, вы подтяните целевой объект к себе, как при резком маневре. Цель получает бонус +2 к своей проверке <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы заметить успешную попытку воровства.",
+  "shortDescription": "Вы можете захватить объект или манипулировать им издалека.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один предмет",
+  "area": null,
+  "effect": null,
+  "duration": "см. текст",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "сила",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

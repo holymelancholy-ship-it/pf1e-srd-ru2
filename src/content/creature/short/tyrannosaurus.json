@@ -1,0 +1,32 @@
+{
+  "id": 412,
+  "alias": "tyrannosaurus",
+  "name": "Тираннозавр",
+  "engName": "Tyrannosaurus",
+  "cr": 9,
+  "description": "По сравнению с большими задними конечностями передние лапы этого двуногого хищника совсем небольшие, но его гигантская пасть полна острых и длинных зубов.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральное гигантское животное.",
+  "names": "Тираннозавр",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

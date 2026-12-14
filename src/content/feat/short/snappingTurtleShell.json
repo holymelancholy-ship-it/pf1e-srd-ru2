@@ -1,0 +1,20 @@
+{
+  "id": 563,
+  "name": "Панцирь Черепахи",
+  "alias": "snappingTurtleShell",
+  "requirements": "<a href=\"/feat/snappingTurtleClutch\" class=\"link\">Захват Черепахи</a>, <a href=\"/feat/snappingTurtleStyle\" class=\"link\">Стиль Черепахи</a>, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +5 или <a href=\"/class/monk\" class=\"link\">монах</a> 5-го уровня.",
+  "description": "Бонус к КБ увеличивается на 2, и противники получают -4 при критических подтверждениях.",
+  "parentFeatId": 562,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

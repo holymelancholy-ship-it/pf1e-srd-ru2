@@ -1,0 +1,19 @@
+{
+  "alias": "floorSaws",
+  "name": "Пила в полу",
+  "engName": "Floor saws",
+  "cr": 3,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 25,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "пилы (атака в ближнем бою +14, <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a>+7); несколько целей.",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

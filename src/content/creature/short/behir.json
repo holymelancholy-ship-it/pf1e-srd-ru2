@@ -1,0 +1,37 @@
+{
+  "id": 326,
+  "alias": "behir",
+  "name": "Бехир",
+  "engName": "Behir",
+  "cr": 8,
+  "description": "Жуткую голову этой извивающейся многоногой рептилии украшают два больших закрученных рога.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный огромный волшебный зверь.",
+  "names": "Бехир",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

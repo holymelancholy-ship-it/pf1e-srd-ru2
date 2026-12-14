@@ -1,0 +1,32 @@
+{
+  "alias": "siegeEngineer",
+  "name": "Осадный Инженер",
+  "engName": "Siege Engineer",
+  "description": "Считается, что вы владеете всем осадным оружием",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (инженерное дело) 5 рангов или <a href=\"/skill/profession\" class=\"link\">Профессия</a> (осадный инженер) 5 рангов, мастерство с одним осадным орудием.",
+  "fullDescription": "Вы хорошо владеете всем осадным оружием.",
+  "prerequisites": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (инженерное дело) 5 рангов или <a href=\"/skill/profession\" class=\"link\">Профессия</a> (осадный инженер) 5 рангов, мастерство с одним осадным орудием.",
+  "benefit": "Вы считаетесь опытным со всем осадным оружием. Кроме того, когда вы возглавляете экипаж осадного оружия, вы не создаете неудач при броске естественной 1.",
+  "normal": "Каждое осадное орудие - это экзотическое оружие.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

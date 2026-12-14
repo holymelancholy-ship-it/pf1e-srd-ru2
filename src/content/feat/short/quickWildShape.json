@@ -1,0 +1,20 @@
+{
+  "id": 426,
+  "name": "Быстрый Природный Облик",
+  "alias": "quickWildShape",
+  "requirements": "Классовая черта Природный Облик, УЗ 8",
+  "description": "Природный облик быстрее в менее мощную форму",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

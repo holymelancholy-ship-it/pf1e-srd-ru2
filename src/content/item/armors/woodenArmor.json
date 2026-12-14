@@ -1,0 +1,24 @@
+{
+  "alias": "woodenArmor",
+  "name": "Деревянная броня",
+  "engName": "Wooden armor",
+  "armorBonus": 3,
+  "maxDexBonus": 3,
+  "armorCheckPenalty": -1,
+  "cost": 20,
+  "arcaneSpellFailureChance": 15,
+  "speed30": 30,
+  "speed20": 20,
+  "weight": 25,
+  "description": "Этот костюм из кожаной брони имеет пластины из обработанной огнем древесины, сшитые над жизненно важными областями. Хотя он не так эффективен, как металлическая броня, он обеспечивает лучшую защиту, чем одна кожа. В отличие от металлической брони, дерево слегка плавучее, и штраф за проверку <a href=\"/skill/swim\" class=\"link\">Плавания</a> в броне равен 0.",
+  "type": {
+    "name": "Легкая броня",
+    "alias": "lightArmor"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 597,
+  "name": "Двойная Отповедь",
+  "alias": "doubleBane",
+  "requirements": "Классовая черта Отповедь, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>.",
+  "description": "Примените свою отповедь ко второму оружию",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

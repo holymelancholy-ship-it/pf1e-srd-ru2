@@ -1,0 +1,30 @@
+{
+  "alias": "loadedDiceSuperior",
+  "name": "Шулерские Кости, отличные",
+  "engName": "Loaded Dice, superior",
+  "equipmentSubType": null,
+  "cost": 50,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Кубики более высокого качества (например, деревянные кубики, вырезанные вокруг естественно тяжелого включения) имеют СЛ от 20 до 30.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": [
+    "Шулерские Кости"
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

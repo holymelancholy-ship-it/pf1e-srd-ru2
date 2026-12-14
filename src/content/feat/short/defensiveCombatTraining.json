@@ -1,0 +1,20 @@
+{
+  "id": 116,
+  "name": "Самооборона",
+  "alias": "defensiveCombatTraining",
+  "requirements": null,
+  "description": "Для расчета ЗБМ ваш БМА считается равным количеству ваших КЗ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

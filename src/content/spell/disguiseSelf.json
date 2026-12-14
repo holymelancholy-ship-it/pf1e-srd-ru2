@@ -1,0 +1,122 @@
+{
+  "alias": "disguiseSelf",
+  "name": "Изменение облика",
+  "engName": "Disguise Self",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы мгновенно меняете свой внешний вид, включая одежду, доспехи, оружие и прочее снаряжение. Вы можете выглядеть на 1 фут выше или ниже, казаться тоньше или толще. Вы не можете изменить свой тип существа (но вы можете выглядеть как другой подтип). В остальном выбор деталей за вами: вы можете просто скрыть какую-то важную мелочь или изобразить совсем другое существо.\nЭто заклинание не предоставляет вам способностей или манер принятой формы, а также ничего не делает со звуками и тактильными характеристиками. Если вы используете это заклинание как подспорье в применении навыка Маскировки, то получаете +10 к проверке навыка. Существо, взаимодействующее с вашей иллюзией, получает шанс пройти испытание Воли, чтобы распознать морок.",
+  "shortDescription": "Меняет внешность.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./1 УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 2,
+  "subSchool": "морок",
+  "school": {
+    "name": "Школа иллюзии",
+    "alias": "illusion",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 1
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 1
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа иллюзии",
+      "alias": "illusion",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,39 @@
+{
+  "id": 398,
+  "alias": "nalfeshnee",
+  "name": "Нальфешни",
+  "engName": "Nalfeshnee",
+  "cr": 14,
+  "description": "У этого громадного и жирного чудовища голова кабана, а на толстых руках лишь по четыре пальца.",
+  "exp": 38400,
+  "fullCreatureType": "Хаотичное злое огромное потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Нальфешни",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    948
+  ]
+}

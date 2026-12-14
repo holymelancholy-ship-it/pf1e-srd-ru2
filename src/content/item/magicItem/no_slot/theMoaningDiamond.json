@@ -1,0 +1,16 @@
+{
+  "alias": "theMoaningDiamond",
+  "name": "Стонущий Бриллиант",
+  "engName": "The Moaning Diamond",
+  "slot": null,
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

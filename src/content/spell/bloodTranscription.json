@@ -1,0 +1,83 @@
+{
+  "alias": "bloodTranscription",
+  "name": "Кровавый Перевод",
+  "engName": "Blood Transcription",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Потребив 1 пинту крови от заклинателя, убитого в течение последних 24 часов, вы можете попытаться выучить заклинание, которое знал заклинатель. Выберите одно заклинание, доступное для мертвого заклинателя (это должно быть заклинание в вашем списке заклинаний); вы получаете знание этого заклинания на 24 часа. В течение этого времени вы можете записать его (или научить ему своего <a href=\"/bestiary/familiar\" class=\"link\">фамильяра</a>, если вы <a href=\"/class/witch\" class=\"link\">ведьма</a>), используя обычные правила для копирования заклинания из другого источника. Как только вы выучите его, вы можете подготовить заклинание как обычно.",
+  "shortDescription": "Изучите заклинание из крови цели.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один мертвый заклинатель",
+  "area": null,
+  "effect": null,
+  "duration": "24 часа",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "зло",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

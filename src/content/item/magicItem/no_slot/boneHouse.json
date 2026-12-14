@@ -1,0 +1,16 @@
+{
+  "alias": "boneHouse",
+  "name": "Костяной дом",
+  "engName": "Bone House",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "artifactsAndLegends",
+    "name": "Artifacts and Legends",
+    "order": 1000,
+    "abbreviation": "AAL"
+  }
+}

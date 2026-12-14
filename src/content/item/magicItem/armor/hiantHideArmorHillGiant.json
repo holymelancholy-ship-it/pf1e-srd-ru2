@@ -1,0 +1,19 @@
+{
+  "alias": "hiantHideArmorHillGiant",
+  "name": "Сыромятный Доспех Великана (холмовой великан)",
+  "engName": "Giant-hide armor (hill giant)",
+  "slot": {
+    "name": "Броня",
+    "alias": "armor"
+  },
+  "type": {
+    "name": "Доспех",
+    "alias": "armor"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

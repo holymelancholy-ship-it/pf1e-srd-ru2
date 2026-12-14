@@ -1,0 +1,24 @@
+{
+  "id": 632,
+  "name": "Круг Убийцы",
+  "alias": "murdererCircle",
+  "requirements": "<a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 4 ранга.",
+  "description": "Когда вы совершаете проверку боевого выступления после критического удара, двигайтесь на 5 футов",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта выступления",
+      "alias": "performance"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

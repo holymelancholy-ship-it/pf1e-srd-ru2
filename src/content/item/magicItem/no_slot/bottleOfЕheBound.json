@@ -1,0 +1,16 @@
+{
+  "alias": "bottleOfЕheBound",
+  "name": "Бутылка Оков",
+  "engName": "Bottle of the Bound",
+  "slot": null,
+  "type": {
+    "name": "Великий артефакт",
+    "alias": "majorArtifact"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

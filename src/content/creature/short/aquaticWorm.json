@@ -1,0 +1,32 @@
+{
+  "id": 677,
+  "alias": "aquaticWorm",
+  "name": "Подводный червь",
+  "engName": "Aquatic worm",
+  "cr": 12,
+  "description": "В глубоких подземных озёрах и тропических морях живут гладкие пятнистые сине-зелёные подводные черви.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральный гигантский волшебный зверь.",
+  "names": "Подводный червь",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

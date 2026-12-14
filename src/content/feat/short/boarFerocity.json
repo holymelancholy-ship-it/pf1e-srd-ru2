@@ -1,0 +1,20 @@
+{
+  "id": 544,
+  "name": "Свирепость Кабана",
+  "alias": "boarFerocity",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/boarStyle\" class=\"link\">Стиль Кабана</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 6 рангов.",
+  "description": "Добавьте колющий урон невооруженным атакам и деморализуйте противников",
+  "parentFeatId": 543,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "alias": "teaCeremonySet",
+  "name": "Набор Для Чайных Церемоний",
+  "engName": "Tea Ceremony Set",
+  "equipmentSubType": null,
+  "cost": 25,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Сюда входят поднос, чайник, венчик, миска для смешивания чая, четыре маленьких чашки и декоративная коробка, в которой можно хранить все эти предметы. Церемония заваривания чая является частью классической чайной церемонии. Знание правильных шагов для приготовления чая и участия в чайной церемонии требует успешной проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (высший свет) со СЛ 15.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

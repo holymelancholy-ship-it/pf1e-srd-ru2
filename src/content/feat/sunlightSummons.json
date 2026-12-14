@@ -1,0 +1,32 @@
+{
+  "alias": "sunlightSummons",
+  "name": "Призыв Солнечного Света",
+  "engName": "Sunlight Summons",
+  "description": "Призванные существа светятся и невосприимчивы к ослепляющим эффектам.",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/conjuration\" class=\"link\">Воплощение</a>), способность сотворить призыв природного союзника",
+  "fullDescription": "Ваши призванные миньоны сияют силой солнца.",
+  "prerequisites": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/conjuration\" class=\"link\">Воплощение</a>), способность сотворить призыв природного союзника.",
+  "benefit": "Существа, которых вы вызываете, проливают свет как заклинание <a href=\"/spell/light\" class=\"link\">свет</a>. Они невосприимчивы к ослепляющим или ослеплению светом эффектам, и их естественное оружие считается магическим для преодоления снижения урона.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

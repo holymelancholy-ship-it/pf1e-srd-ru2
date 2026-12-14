@@ -1,0 +1,32 @@
+{
+  "id": 672,
+  "alias": "direApe",
+  "name": "Свирепый примат",
+  "engName": "Dire ape",
+  "cr": 3,
+  "description": "Рот этого дикого примата полон острых зубов, а его длинные мускулистые руки царапают землю острыми загнутыми когтями.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Свирепый примат;Гигантопитек",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,24 @@
+{
+  "alias": "forceForGood",
+  "name": "Сила добра",
+  "engName": "Force for Good",
+  "benefit": "Ваши добрые заклинания особенно сильны и действуют словно ваш уровень заклинателя на 1 уровень выше. Этот штрих делает вашу ауру более сильной (на 1 шаг).",
+  "prerequisites": "",
+  "type": {
+    "name": "Серебряный поход",
+    "alias": "silverCrusade",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

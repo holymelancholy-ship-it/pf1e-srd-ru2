@@ -1,0 +1,19 @@
+{
+  "alias": "helmOfFearsomeMien",
+  "name": "Шлем Ужасной Наружности",
+  "engName": "Helm of fearsome mien",
+  "slot": {
+    "name": "Голова",
+    "alias": "head"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

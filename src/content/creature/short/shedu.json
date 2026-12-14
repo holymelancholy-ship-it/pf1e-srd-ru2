@@ -1,0 +1,37 @@
+{
+  "id": 2479,
+  "alias": "shedu",
+  "name": "Шеду",
+  "engName": "Shedu",
+  "cr": 9,
+  "description": "Это благородное существо сильное и высокое, с телом могучего быка и головой мудреца.",
+  "exp": 6400,
+  "fullCreatureType": "Принципиальный добрый крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Шеду",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

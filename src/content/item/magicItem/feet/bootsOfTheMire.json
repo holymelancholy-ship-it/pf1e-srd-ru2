@@ -1,0 +1,19 @@
+{
+  "alias": "bootsOfTheMire",
+  "name": "Сапоги хождения по трясине",
+  "engName": "Boots of the mire",
+  "slot": {
+    "name": "Ноги",
+    "alias": "feet"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

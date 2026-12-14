@@ -1,0 +1,39 @@
+{
+  "id": 1869,
+  "alias": "direCorby",
+  "name": "Свирепый Корби",
+  "engName": "Dire Corby",
+  "cr": 1,
+  "description": "Это существо похоже на гуманоидную ворону с маслянистыми чёрными перьями, блестящими глазами и острым клювом.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>",
+  "names": "Свирепый Корби",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1870
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1120,
+  "alias": "shiningSentinel",
+  "name": "Сверкающий Часовой",
+  "engName": "Shining Sentinel",
+  "cr": 4,
+  "description": "Золотокожая <a href=\"/bestiary/beast/caryatidColumn\" class=\"link\">кариатида</a>.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Сверкающий Часовой",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "cityOfGoldenDeath",
+    "name": "City of Golden Death",
+    "order": 30,
+    "abbreviation": "CGD"
+  },
+  "childs": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": 1190,
+  "alias": "mobat",
+  "name": "Мобат",
+  "engName": "Mobat",
+  "cr": 3,
+  "description": "Эта летучая мышь имеет размах крыльев длиной в два человека, огромные уши и приземистую, перевернутую морду с рядами иглоподобных зубов.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный крупный волшебный зверь.",
+  "names": "Мобат",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

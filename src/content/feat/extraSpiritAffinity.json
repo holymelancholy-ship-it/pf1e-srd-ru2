@@ -1,0 +1,26 @@
+{
+  "alias": "extraSpiritAffinity",
+  "name": "Дополнительное сродство к духу",
+  "engName": "Extra Spirit Affinity",
+  "description": "Вы получаете дополнительное свойство к духу.",
+  "requirements": "Классовая особенность Сродство к духу",
+  "fullDescription": "Вы научились контактировать с духами еще одним способом.",
+  "prerequisites": "Классовая особенность Сродство к духу.",
+  "benefit": "Вы получаете дополнительное свойство к духу.",
+  "normal": null,
+  "special": "Эту черту можно выбирать больше 1 раза.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "legendaryMediums",
+    "name": "Legendary mediums",
+    "order": 0,
+    "abbreviation": "LM"
+  },
+  "helpers": null
+}

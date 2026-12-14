@@ -1,0 +1,32 @@
+{
+  "id": 894,
+  "alias": "borealAnnisHag",
+  "name": "Чёрная карга, арктическая",
+  "engName": "Boreal Annis hag",
+  "cr": 7,
+  "description": "Эта омерзительная горбатая старуха имеет мертвенно-бледную кожу с коричневыми и желтыми пятнами, похожими на синяки. Несмотря на ее горб, она выглядит намного выше человека.",
+  "exp": 3200,
+  "fullCreatureType": "Хаотичное злое большое гуманоидное чудовище (холод).",
+  "names": "Чёрная карга, арктическая",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": null
+}

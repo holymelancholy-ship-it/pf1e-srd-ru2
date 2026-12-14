@@ -1,0 +1,20 @@
+{
+  "id": 538,
+  "name": "Крылья Журавля",
+  "alias": "craneWing",
+  "requirements": "<a href=\"/feat/craneStyle\" class=\"link\">Стиль Журавля</a>, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +5 или <a href=\"/class/monk\" class=\"link\">монах</a> 5-го уровня.",
+  "description": "Получите +4 бонус к КБ при атаке в обороне или отражайте одну атаку за раунд, используя полную защиту",
+  "parentFeatId": 537,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "ringOfClumsiness",
+  "name": "Кольцо неуклюжести",
+  "engName": "Ring of clumsiness",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

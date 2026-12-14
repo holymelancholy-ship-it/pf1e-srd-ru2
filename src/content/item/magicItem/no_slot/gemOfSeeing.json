@@ -1,0 +1,16 @@
+{
+  "alias": "gemOfSeeing",
+  "name": "Кристалл истинного прозрения",
+  "engName": "Gem of seeing",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

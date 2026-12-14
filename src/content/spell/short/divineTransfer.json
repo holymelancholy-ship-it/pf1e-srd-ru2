@@ -1,0 +1,29 @@
+{
+  "name": "Божественный перенос",
+  "alias": "divineTransfer",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Перенесите очки жизни и дайте СУ/зло целевому существу.",
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

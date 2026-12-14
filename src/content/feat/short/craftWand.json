@@ -1,0 +1,20 @@
+{
+  "id": 163,
+  "name": "Создание жезлов",
+  "alias": "craftWand",
+  "requirements": "УЗ 5",
+  "description": "Позволяет создавать волшебные жезлы",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

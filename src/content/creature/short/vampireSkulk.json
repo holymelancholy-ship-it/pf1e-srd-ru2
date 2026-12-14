@@ -1,0 +1,32 @@
+{
+  "id": 839,
+  "alias": "vampireSkulk",
+  "name": "Скрытник-вампир",
+  "engName": "Vampire skulk",
+  "cr": 9,
+  "description": null,
+  "exp": 6400,
+  "fullCreatureType": "<a href=\"/bestiary/beast/vampire\" class=\"link\">Вампир</a>, <a href=\"/bestiary/beast/skulk\" class=\"link\">скрытник</a>, <a href=\"/class/rogue\" class=\"link\">плут</a> 5. Хаотичная злая средняя нежить (изменённый гуманоид, <a href=\"/bestiary/beast/skulk\" class=\"link\">скрытник</a>).",
+  "names": "Скрытник-вампир",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "rebuffingReduction",
+  "name": "Отпор Снижения",
+  "engName": "Rebuffing Reduction",
+  "description": "Тараньте противника, который не может пробить ваше СУ",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, снижение урона, <a href=\"/feat/improvedBullRush\" class=\"link\">Таран+</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, БМА +1.",
+  "fullDescription": "Ваше снижение урона может повернуть силу ударов в ваших врагов.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, снижение урона, <a href=\"/feat/improvedBullRush\" class=\"link\">Таран+</a>, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, БМА +1.",
+  "benefit": "Всякий раз, когда противник, который находится рядом с вами, не может пробить ваш СУ с помощью рукопашной атаки, вы можете провести прерывающее действие, чтобы предпринять боевой маневр Таран против этого противника. Если вам это удастся, вы не можете двигаться с противником.",
+  "normal": "Боевой маневр таран является основным действием.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

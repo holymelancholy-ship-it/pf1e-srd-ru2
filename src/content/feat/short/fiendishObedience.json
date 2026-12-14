@@ -1,0 +1,20 @@
+{
+  "id": 841,
+  "name": "Бестиальное послушание",
+  "alias": "fiendishObedience",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знания</a> (религия) 3 ранга; должен поклоняться божеству-бестии, полубогу",
+  "description": "Получите выгоду и дары от бестии, которой поклоняетесь.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "bookOfTheDamned",
+    "name": "Book of the Damned",
+    "order": 100,
+    "abbreviation": "BOTD"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": 856,
+  "alias": "bandit",
+  "name": "Бандит",
+  "engName": "Bandit",
+  "cr": 0.5,
+  "description": "Грабят на тракте как толстосумов, так и бедняков. Бандиты обирают невинных путешественников, угоняют караваны поскупившихся на охрану купцов, требуют платы за проход по отдалённым мостам или попросту грабят изолированные от остального мира фермы и деревушки.",
+  "exp": 200,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/npc/warrior\" class=\"link\">боец</a> 2. Хаотичный нейтральный средний гуманоид.",
+  "names": "Бандит",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

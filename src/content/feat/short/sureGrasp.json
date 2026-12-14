@@ -1,0 +1,20 @@
+{
+  "id": 739,
+  "name": "Уверенная Хватка",
+  "alias": "sureGrasp",
+  "requirements": "<a href=\"/skill/climb\" class=\"link\">Лазание</a> 1 ранг.",
+  "description": "При лазании дважды бросьте кости и получите наивысший результат",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

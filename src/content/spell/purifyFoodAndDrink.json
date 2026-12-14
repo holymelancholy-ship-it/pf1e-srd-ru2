@@ -1,0 +1,92 @@
+{
+  "alias": "purifyFoodAndDrink",
+  "name": "Очищение еды и питья",
+  "engName": "Purify Food and Drink",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание очищает подпорченную, подгнившую, зараженную, отравленную или загрязненную пищу и воду, делая ее пригодной для употребления. От последующей порчи заклинание не защищает. Нечестивая вода и тому подобные субстанции от этого заклинания портятся, но оно не действует на существ любого типа, а также на волшебные зелья. Галлон воды весит 8 фунтов. Один кубический фут воды содержит примерно 8 галлонов и весит около 60 фунтов.",
+  "shortDescription": "Очищает 1 куб. фут/УЗ пищи или питья.",
+  "shortDescriptionComponents": "",
+  "range": "10 футов",
+  "target": "1 куб. фут/1 УЗ загрязненной воды и пищи",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Адепт",
+      "alias": "adept",
+      "level": 0
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 0
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 0
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 0
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 0
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 0
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 0
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 0
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

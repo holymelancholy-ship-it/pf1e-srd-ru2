@@ -1,0 +1,32 @@
+{
+  "id": 2349,
+  "alias": "cleaningConstructSwarm",
+  "name": "Стая конструкций-чистильщиков",
+  "engName": "Cleaning Construct Swarm",
+  "cr": 4,
+  "description": null,
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная маленькая <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=swarm\" class=\"link\">стая</a>).",
+  "names": "Стая конструкций-чистильщиков",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarTheAsylumStone",
+    "name": "Shattered Star - The Asylum Stone",
+    "order": 1000,
+    "abbreviation": "SSAS"
+  },
+  "childs": null
+}

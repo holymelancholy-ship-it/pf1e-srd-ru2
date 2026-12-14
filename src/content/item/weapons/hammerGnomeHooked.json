@@ -1,0 +1,37 @@
+{
+  "alias": "hammerGnomeHooked",
+  "name": "Гномий чекан",
+  "engName": "Hammer, gnome hooked",
+  "type": "Д/К",
+  "cost": 20,
+  "damageS": "1d6/1d4",
+  "damageM": "1d8/1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x3/x4",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 6,
+  "special": "двустороннее, сбивающее",
+  "description": "Двустороннее оружие, которое называется гномьим чеканом, - весьма оригинальный инструмент с молотком на одном конце рукояти и длинным загнутым клевцом на другом. Молоток - дробящее оружие, которое наносит 1d6 урона (критический множитель xЗ). Клевец - колющее оружие, которое наносит 1d4 урона (критический множитель x4). В качестве основного можно использовать любой из концов этого оружия. Для гномов чеканы считаются особым оружием.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

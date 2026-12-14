@@ -1,0 +1,38 @@
+{
+  "id": 2679,
+  "alias": "veiledMaster",
+  "name": "Альгольту, Скрытый владыка",
+  "engName": "Veiled Master",
+  "cr": 14,
+  "description": "У этого чудовища шесть глаз и шесть длинных щупалец — четыре из которых заканчиваются светящимися сферами, а два — чем-то похожим на руки.",
+  "exp": 38400,
+  "fullCreatureType": "Принципиальная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (водный, меняющий облик).",
+  "names": "Альгольту, Скрытый владыка",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

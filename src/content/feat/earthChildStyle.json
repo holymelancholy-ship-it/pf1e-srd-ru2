@@ -1,0 +1,36 @@
+{
+  "alias": "earthChildStyle",
+  "name": "Стиль Детей Земли",
+  "engName": "Earth Child Style",
+  "description": "КБ от Умения Защищаться увеличивается до +6 против гигантов",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/race/dwarf\" class=\"link\">дварф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>, умение народа Умение Защищаться, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 3 ранга.",
+  "fullDescription": "Ваше боевое обучение делает вас опасной и неуловимой целью для гигантов.",
+  "prerequisites": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13, <a href=\"/race/dwarf\" class=\"link\">дварф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>, умение народа Умение Защищаться, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 3 ранга.",
+  "benefit": "При использовании этого стиля ваш бонус уклонения к КБ от Умение Защищаться увеличивается до +6. Кроме того, против существ гигантского подтипа, вы можете добавить свой Бонус <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> к вашим броскам урона безоружными ударами.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

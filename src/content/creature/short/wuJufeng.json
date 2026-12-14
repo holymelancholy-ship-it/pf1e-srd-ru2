@@ -1,0 +1,32 @@
+{
+  "id": 2093,
+  "alias": "wuJufeng",
+  "name": "Ву Цзюфэнь",
+  "engName": "Wu Jufeng",
+  "cr": 12,
+  "description": "Женщина, <a href=\"/race/human\" class=\"link\">человек</a>, <a href=\"/class/wizard\" class=\"link\">волшебник</a>-элементалист <a href=\"/spell/school/air\" class=\"link\">школы воздуха</a> 13.",
+  "exp": 19200,
+  "fullCreatureType": "Принципиальный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>).",
+  "names": "Ву Цзюфэнь",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "rubyPhoenixTournament",
+    "name": "The Ruby Phoenix Tournament",
+    "order": 1000,
+    "abbreviation": "RPT"
+  },
+  "childs": null
+}

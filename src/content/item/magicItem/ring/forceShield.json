@@ -1,0 +1,19 @@
+{
+  "alias": "forceShield",
+  "name": "Кольцо силового щита",
+  "engName": "Force shield",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

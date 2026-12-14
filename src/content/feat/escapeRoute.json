@@ -1,0 +1,32 @@
+{
+  "alias": "escapeRoute",
+  "name": "Дорога К Отступлению",
+  "engName": "Escape Route",
+  "description": "Вы не провоцируете внеочередных атак, перемещаясь через области, прилегающие к союзникам",
+  "requirements": "",
+  "fullDescription": "Вы научились наблюдать за спинами своих союзников, прикрывая их, когда они делают тактические ходы.",
+  "prerequisites": "",
+  "benefit": "Союзник, у которого также есть эта черта, не провоцирует внеочередных атак для перемещения по клеткам, расположенным рядом с вами или внутри контролируемого вами пространства.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 857,
+  "alias": "marshGiant",
+  "name": "Болотный великан",
+  "engName": "Marsh giant",
+  "cr": 8,
+  "description": "С рыбоподобного лица этого зеленокожего толстого перепончатопалого великана смотрят холодные чёрные глаза.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичный злой крупный гуманоид (великан).",
+  "names": "Болотный великан",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1176
+  ]
+}

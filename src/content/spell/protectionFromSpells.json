@@ -1,0 +1,72 @@
+{
+  "alias": "protectionFromSpells",
+  "name": "Защита от чар",
+  "engName": "Protection from Spells",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (алмаз стоимостью 500 зм), Ф (один алмаз стоимостью 1 000 зм на каждую цель; цель должна носить алмаз при себе, пока заклинание действует. Если его лишиться, защита прекратит работать)",
+  "description": "Существо получает +8 (сопротивляемость) к испытаниям против заклинаний и псевдозаклинаний (но не сверхъестественных или экстраординарных способностей).",
+  "shortDescription": "Дает бонус +8 к испытаниям.",
+  "shortDescriptionComponents": "РФ",
+  "range": "касание",
+  "target": "одно существо, которого коснулись/4 УЗ",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

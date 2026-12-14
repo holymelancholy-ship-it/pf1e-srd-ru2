@@ -1,0 +1,20 @@
+{
+  "id": 381,
+  "name": "Сверхъестественное Наследие++",
+  "alias": "greaterEldritchHeritage",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 17, <a href=\"/feat/eldritchHeritage\" class=\"link\">Сверхъестественное Наследие</a>, <a href=\"/feat/improvedEldritchHeritage\" class=\"link\">Сверхъестественное Наследие+</a>, уровень персонажа 17",
+  "description": "Получите способность <a href=\"/class/sorcerer/bloodline\" class=\"link\">наследия</a> высшего уровня",
+  "parentFeatId": 380,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

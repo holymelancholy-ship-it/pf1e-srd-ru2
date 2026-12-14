@@ -1,0 +1,32 @@
+{
+  "alias": "senseLink",
+  "name": "Смысловая Ссылка",
+  "engName": "Sense Link",
+  "description": "Получите +4 бонус на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a>, разделяя свои чувства с <a href=\"/bestiary/eidolon\" class=\"link\">эйдолоном</a>",
+  "requirements": "Классовая черта Связь Чувств",
+  "fullDescription": "Когда вы и ваш <a href=\"/bestiary/eidolon\" class=\"link\">эйдолон</a> делитесь чувствами, ваши объединенные умы дают вам исключительные способности наблюдения.",
+  "prerequisites": "Классовая черта Связь Чувств.",
+  "benefit": "Разделяя чувства своего <a href=\"/bestiary/eidolon\" class=\"link\">эйдолона</a>, вы получаете +4 бонус мастерства на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a> на время действия способности Связь чувств.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "golemManualClay",
+  "name": "Книга голема, глиняного",
+  "engName": "Golem manual, clay",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

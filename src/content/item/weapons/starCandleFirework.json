@@ -1,0 +1,34 @@
+{
+  "alias": "starCandleFirework",
+  "name": "Фейерверк Звездная Свеча",
+  "engName": "Star Candle Firework",
+  "type": "Огонь/несмертельный",
+  "cost": 5,
+  "damageS": "1/1",
+  "damageM": "1/1",
+  "criticalRoll": null,
+  "criticalDamage": "Ослепление",
+  "range": "5",
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": "См. текст",
+  "description": "Когда она зажжена, эта деревянная трубка длиной в фут запускает горящую пиротехническую «свечу» каждый раунд в течение 4 раундов. Снаряды наносят 1 очко несмертельного урона и получает 1 очко огненного урона, если фейерверк в нее попадает; при критическом попадании цель также ослепляется на 1 раунд. Снаряды светятся как свечи 1 раунд и имеют прирост диапазона дальности 5 футов. Атака звездной свечой - это дальнобойная атака касанием и всегда имеет штраф -4 за атаку спонтанным оружием. Создание этого предмета - проверка <a href=\"/skill/craft\" class=\"link\">Ремесла</a> (алхимия) со СЛ 20.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

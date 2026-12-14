@@ -1,0 +1,87 @@
+{
+  "alias": "sonicScream",
+  "name": "Звуковой вопль",
+  "engName": "Sonic Scream",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "До трех раз за время действия этого заклинания вы можете издать конус мощного звука как основное действие. Первый конус наносит <a href=\"/dice?notation=4d4&roll\" class=\"link\">4d4</a> пунктов звукового урона каждому существу в области. Второй наносит <a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a> пункта звукового урона каждому существу в области. Третий наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пункта звукового урона каждому существу в области. Успешное успытание Реакции против конуса вдвое уменьшает урон этого конуса. После третьего конуса звука заклинание заканчивается. Пока вы не используете все три конуса, вы не можете использовать свой голос для каких-либо целей, связанных с магией (выступление барда, заклинания со словесным компонентом и т. д.), и не можете говорить с громкостью ниже крика.",
+  "shortDescription": "Создавайте конус разрушающего звука по желанию.",
+  "shortDescriptionComponents": "",
+  "range": "15 футов",
+  "target": null,
+  "area": "конусообразный взрыв",
+  "effect": null,
+  "duration": "1 раунд/1 УЗ или пока не сработает; см. текст",
+  "savingThrow": "Реакции 1/2 урона; см. текст",
+  "spellResistance": 1,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

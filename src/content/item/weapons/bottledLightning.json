@@ -1,0 +1,34 @@
+{
+  "alias": "bottledLightning",
+  "name": "Гром В Бутылке",
+  "engName": "Bottled Lightning",
+  "type": "Электричество/Звук",
+  "cost": 40,
+  "damageS": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>/1",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>/1",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "20",
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "См. текст",
+  "description": "Электричество потрескивает по металлической нити внутри этой небольшой стеклянной бутылки. Вы можете открыть бутылку как основное действие, выпустив небольшой заряд молнии в сторону врага в пределах 20 футов от вас. Это дистанционное касания, которое наносит <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> пунктов урона электричеством. Любое существо, находящееся на линии между вами и целью (включая цель), получает 1 пункт звукового урона от ужасающего удара грома, который генерирует заряд (Реакция СЛ 15 отменяет). Сложность создания с помощью навыка <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) равна 25.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,36 @@
+{
+  "alias": "boarStyle",
+  "name": "Стиль Кабана",
+  "engName": "Boar Style",
+  "description": "Безоружные удары наносят дробящий или колющий урон",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 3 ранга.",
+  "fullDescription": "Ваши острые зубы и ногти разрывают противников.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 3 ранга.",
+  "benefit": "Вы можете наносить дробящее повреждение или режущий урон своими невооруженными ударами - изменение типа повреждения является свободным действием. Используя этот стиль, один раз за раунд, когда вы поражаете одного врага двумя или более ударами без оружия, вы можете разрывать плоть. Когда вы это делаете, вы наносите <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> дополнительных пунктов урона при атаке.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

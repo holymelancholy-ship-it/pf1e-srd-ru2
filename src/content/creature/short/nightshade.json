@@ -1,0 +1,34 @@
+{
+  "id": 1218,
+  "alias": "nightshade",
+  "name": "Ночная тень",
+  "engName": "Nightshade",
+  "cr": null,
+  "description": "Загадочная форма некротической мерзости, состоящая из равных частей тьмы и невыразимого зла.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Ночная тень",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    828,
+    1578,
+    1579,
+    1580
+  ]
+}

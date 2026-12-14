@@ -1,0 +1,37 @@
+{
+  "id": 1910,
+  "alias": "amphiptere",
+  "name": "Амфиптер",
+  "engName": "Amphiptere",
+  "cr": 4,
+  "description": "Этот дракон со змеевидным телом имеет извилистый хвост с шипастым кончиком. Расклешённые крылья крепятся к его передним конечностям, а задние лапы у него отсутствуют.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a>",
+  "names": "Амфиптер",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

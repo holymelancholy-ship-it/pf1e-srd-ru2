@@ -1,0 +1,20 @@
+{
+  "id": 775,
+  "name": "Чудовищный скакун",
+  "alias": "monstrousMount",
+  "requirements": "<a href=\"/skill/handleAnimal\" class=\"link\">Дрессировка</a> 4 ранга; <a href=\"/skill/ride\" class=\"link\">Верховая езда</a> 4 ранга; связь с божеством (скакун), совместная охота (верный зверь) или классовая особенность скакун с уровнем <a href=\"/class/druid\" class=\"link\">друида</a> 4",
+  "description": "Получите экзотического зверя в качестве верного спутника",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaCombat",
+    "name": "Inner Sea Combat",
+    "order": 100,
+    "abbreviation": "ISC"
+  }
+}

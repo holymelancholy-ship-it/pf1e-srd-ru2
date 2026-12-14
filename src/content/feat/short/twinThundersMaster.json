@@ -1,0 +1,20 @@
+{
+  "id": 600,
+  "name": "Мастер Громов-Близнецов",
+  "alias": "twinThundersMaster",
+  "requirements": "<a href=\"/race/dwarf\" class=\"link\">Дварф</a> или <a href=\"/race/gnome\" class=\"link\">гном</a>; умение народа Умение Защищаться; <a href=\"/feat/improvedTwoWeaponFighting\" class=\"link\">Парное Оружие+</a> и <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>, или классовая черта Град Ударов; <a href=\"/feat/twinThunders\" class=\"link\">Громы-Близнецы</a>; <a href=\"/feat/twinThundersFlurry\" class=\"link\">Шквал Громов-Близнецов</a>; <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> для обоих орудий в руках; БМА +9.",
+  "description": "Противник, пораженный <a href=\"/feat/twinThunders\" class=\"link\">Громами-Близнецами</a>, потрясен",
+  "parentFeatId": 599,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

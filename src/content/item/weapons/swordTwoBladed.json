@@ -1,0 +1,37 @@
+{
+  "alias": "swordTwoBladed",
+  "name": "Двухклинковый меч",
+  "engName": "Sword, two-bladed",
+  "type": "Р",
+  "cost": 100,
+  "damageS": "1d6/1d6",
+  "damageM": "1d8/1d8",
+  "criticalRoll": "19-20",
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 10,
+  "special": "двустороннее",
+  "description": "Двустороннее оружие, выглядящее как пара срощенных рукоятями мечей. Оно позволяет своему владельцу расправляться со своими противниками не только эффективно, но и весьма эффектно.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

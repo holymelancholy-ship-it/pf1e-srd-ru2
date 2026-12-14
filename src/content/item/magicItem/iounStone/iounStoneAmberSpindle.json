@@ -1,0 +1,19 @@
+{
+  "alias": "iounStoneAmberSpindle",
+  "name": "Камень иуна, янтарное веретено",
+  "engName": "Ioun stone, amber spindle",
+  "slot": {
+    "name": "Камень Иуна",
+    "alias": "iounStone"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "seekersOfSecrets",
+    "name": "Seekers of Secrets",
+    "order": 1000,
+    "abbreviation": "SOS"
+  }
+}

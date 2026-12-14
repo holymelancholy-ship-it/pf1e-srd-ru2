@@ -1,0 +1,29 @@
+{
+  "alias": "greaterSpellPenetration",
+  "name": "Преодолевающая магия+",
+  "engName": null,
+  "description": "+2 к проверкам УЗ для преодоления УкМ",
+  "requirements": "Преодолевающая магия",
+  "fullDescription": "Ваши заклинания еще лучше преодолевают устойчивость к магии.",
+  "prerequisites": "<a href=\"/feat/spellPenetration\" class=\"link\">Преодолевающая магия</a>.",
+  "benefit": "Вы получаете еще +2 к проверкам УЗ для преодоления УкМ существа. Этот бонус складывается с полученным от черты <a href=\"/feat/spellPenetration\" class=\"link\">Преодолевающая магия</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Преодолевающая магия",
+    "alias": "spellPenetration"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

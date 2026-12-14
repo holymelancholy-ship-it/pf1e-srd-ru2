@@ -1,0 +1,32 @@
+{
+  "id": 2439,
+  "alias": "polevik",
+  "name": "Полевик",
+  "engName": "Polevik",
+  "cr": 5,
+  "description": "На покрытом плесенью теле этого маленького горбатого существа растут поганки, дождевики и другие причудливые грибы. Его глаза-бусинки горят злобой и подозрительностью.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральная злая небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>.",
+  "names": "Полевик",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarTheAsylumStone",
+    "name": "Shattered Star - The Asylum Stone",
+    "order": 1000,
+    "abbreviation": "SSAS"
+  },
+  "childs": null
+}

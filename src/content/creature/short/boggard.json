@@ -1,0 +1,41 @@
+{
+  "id": 328,
+  "alias": "boggard",
+  "name": "Боггард",
+  "engName": "Boggard",
+  "cr": 2,
+  "description": "На жабоподобной голове этого существа расположены два выпученных глаза, а его бугристая зеленоватая кожа покрыта множеством бородавок.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичный злой средний гуманоид (боггард).",
+  "names": "Боггард",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2173,
+    2185,
+    2767
+  ]
+}

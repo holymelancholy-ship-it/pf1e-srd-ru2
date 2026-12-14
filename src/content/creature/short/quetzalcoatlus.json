@@ -1,0 +1,32 @@
+{
+  "id": 2619,
+  "alias": "quetzalcoatlus",
+  "name": "Кетцалькоатль",
+  "engName": "Quetzalcoatlus",
+  "cr": 7,
+  "description": "У этой огромной летающей рептилии ошеломляющий размах крыльев и ярко окрашенная голова с острым как бритва клювом.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Кетцалькоатль",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

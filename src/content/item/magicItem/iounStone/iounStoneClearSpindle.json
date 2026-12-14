@@ -1,0 +1,19 @@
+{
+  "alias": "iounStoneClearSpindle",
+  "name": "Камень иуна, хрустальное веретено",
+  "engName": "Ioun stone, clear spindle",
+  "slot": {
+    "name": "Камень Иуна",
+    "alias": "iounStone"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

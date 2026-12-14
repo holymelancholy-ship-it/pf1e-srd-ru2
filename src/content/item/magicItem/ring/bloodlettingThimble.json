@@ -1,0 +1,19 @@
+{
+  "alias": "bloodlettingThimble",
+  "name": "Кровопускающий напёрсток",
+  "engName": "Bloodletting Thimble",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "monsterCodex",
+    "name": "Monster Codex",
+    "order": 100,
+    "abbreviation": "MC"
+  }
+}

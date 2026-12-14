@@ -1,0 +1,37 @@
+{
+  "id": 392,
+  "alias": "vrock",
+  "name": "Врак",
+  "engName": "Vrock",
+  "cr": 9,
+  "description": "Эта демоническая помесь человека и огромного грифа окружена облаком спор и перьев.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичное злое крупное потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Врак",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

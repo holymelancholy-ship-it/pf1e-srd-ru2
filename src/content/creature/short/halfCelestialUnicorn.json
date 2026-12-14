@@ -1,0 +1,37 @@
+{
+  "id": 664,
+  "alias": "halfCelestialUnicorn",
+  "name": "Полунебожитель-единорог",
+  "engName": "Half-celestial unicorn",
+  "cr": 4,
+  "description": "Прекрасный крылатый единорог грациозно взмывает ввысь, демонстрируя оперение цвета слоновой кости.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичное доброе крупное потустороннее существо (местный).",
+  "names": "Полунебожитель-единорог",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

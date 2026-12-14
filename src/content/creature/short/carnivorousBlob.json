@@ -1,0 +1,32 @@
+{
+  "id": 1203,
+  "alias": "carnivorousBlob",
+  "name": "Плотоядная Капля",
+  "engName": "Carnivorous Blob",
+  "cr": 13,
+  "description": "Эта багряная капля, катящаяся и подергивающаяся, как массивный комок полупрозрачной слизи, тянется во всех направлениях аморфными ложноножками.",
+  "exp": 25600,
+  "fullCreatureType": "Нейтральная колоссальная жижа.",
+  "names": "Плотоядная Капля",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

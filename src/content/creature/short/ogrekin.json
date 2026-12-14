@@ -1,0 +1,42 @@
+{
+  "id": 875,
+  "alias": "ogrekin",
+  "name": "Огролюд",
+  "engName": "Ogrekin",
+  "cr": 2,
+  "description": "У этого уродливого, неуклюжего великана искривленное и деформированное тело и крохотные глаза, а во рту полно острых зубов. Из его пасти раздаётся яростный рёв.",
+  "exp": 600,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/bestiary/beast/ogrekin\" class=\"link\">полуогр</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 2. Хаотичный злой средний гуманоид (великан).",
+  "names": "Огролюд;Полуогр",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    979,
+    980,
+    981,
+    982,
+    983,
+    984,
+    985,
+    986,
+    987
+  ]
+}

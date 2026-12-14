@@ -1,0 +1,37 @@
+{
+  "id": 2265,
+  "alias": "azruverda",
+  "name": "Азруверда",
+  "engName": "Azruverda",
+  "cr": 13,
+  "description": "Из красиво переливающегося, покрытого шипами панциря огромного жука выглядывает голова гуманоида.",
+  "exp": 25600,
+  "fullCreatureType": "Хаотичная добрая огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Азруверда",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

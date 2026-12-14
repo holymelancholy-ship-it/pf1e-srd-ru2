@@ -1,0 +1,32 @@
+{
+  "id": 1664,
+  "alias": "pachycephalosaurus",
+  "name": "Пахицефалозавр",
+  "engName": "Pachycephalosaurus",
+  "cr": 4,
+  "description": "У этой двуногой рептилии округлая куполообразная голова, украшенная костяными оборками и гребнями.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Пахицефалозавр",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

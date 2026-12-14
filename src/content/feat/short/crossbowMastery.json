@@ -1,0 +1,20 @@
+{
+  "id": 217,
+  "name": "Мастер Арбалета",
+  "alias": "crossbowMastery",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/rapidReload\" class=\"link\">Быстрая Перезарядка</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый Выстрел</a>",
+  "description": "Перезаряжайте арбалет как свободное действие и совершайте полные атаки",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

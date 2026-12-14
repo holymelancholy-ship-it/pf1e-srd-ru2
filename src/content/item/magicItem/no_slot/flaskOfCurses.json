@@ -1,0 +1,16 @@
+{
+  "alias": "flaskOfCurses",
+  "name": "Фляжка с проклятиями",
+  "engName": "Flask of curses",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

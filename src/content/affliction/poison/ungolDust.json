@@ -1,0 +1,31 @@
+{
+  "alias": "ungolDust",
+  "name": "Пыль унгола",
+  "engName": "Ungol dust",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 15",
+  "onset": null,
+  "frequency": "1/раунд до 4 раундов",
+  "effect": null,
+  "initialEffect": "потеря 1 пункта <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>",
+  "secondaryEffect": "1d2 урона <a href=\"/ability/charisma\" class=\"link\">Харизме</a>",
+  "cure": "1 испытание",
+  "cost": 1000,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Дыхание",
+      "alias": "inhaled"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

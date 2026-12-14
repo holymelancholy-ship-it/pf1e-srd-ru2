@@ -1,0 +1,26 @@
+{
+  "alias": "extraLayOnHands",
+  "name": "Дополнительные возложения рук",
+  "engName": null,
+  "description": "Вы можете использовать возложение рук еще 2 раза в день",
+  "requirements": "Классовая особенность возложение рук",
+  "fullDescription": "Вы чаще можете применять свою способность возложения рук.",
+  "prerequisites": "Классовая особенность возложение рук.",
+  "benefit": "Вы применяете возложение рук еще два раза в день.",
+  "normal": "",
+  "special": "Вы можете брать эту черту несколько раз. Ее эффекты складываются.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

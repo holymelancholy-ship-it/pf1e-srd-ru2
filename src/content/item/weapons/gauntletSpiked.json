@@ -1,0 +1,37 @@
+{
+  "alias": "gauntletSpiked",
+  "name": "Шипованная латная рукавица",
+  "engName": "Gauntlet, spiked",
+  "type": "К",
+  "cost": 5,
+  "damageS": "1d3",
+  "damageM": "1d4",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": null,
+  "description": "Указаны цена и вес одной рукавицы. Удар рукой в шипованной латной рукавице считается вооруженной атакой. Шипованные латные рукавицы нельзя сбить с рук маневром разоружения.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

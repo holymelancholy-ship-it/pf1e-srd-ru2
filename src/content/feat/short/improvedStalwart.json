@@ -1,0 +1,20 @@
+{
+  "id": 629,
+  "name": "Непоколебимый+",
+  "alias": "improvedStalwart",
+  "requirements": "<a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, <a href=\"/feat/stalwart\" class=\"link\">Непоколебимый</a>, БМА +11.",
+  "description": "СУ, полученное от черты <a href=\"/feat/stalwart\" class=\"link\">Непоколебимый</a>, удваивается",
+  "parentFeatId": 628,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

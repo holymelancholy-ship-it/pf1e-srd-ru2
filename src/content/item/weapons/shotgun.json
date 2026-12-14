@@ -1,0 +1,135 @@
+{
+  "alias": "shotgun",
+  "name": "Дробовик",
+  "engName": "Shotgun",
+  "type": "В и Р",
+  "cost": 5000,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "20",
+  "misfire": "1-2",
+  "capacity": 1,
+  "weight": 12,
+  "special": "рассеивающее",
+  "description": "Эта усовершенствованная версия мушкетона стреляет 30-футовым конусом при использовании дроби и имеет 20-футовый прирост диапазона при стрельбе пулями. Ружья могут быть как простыми и функциональными, так и самостоятельными произведениями искусства с гравировкой и инкрустацией на прикладе и стволе. Те, что используются высшим классом, часто украшены изображениями диких животных, семейными гербами или тщательно продуманными знаками мастеров.\nВ дробовике в качестве боеприпаса используется металлический картридж (заряженный либо пулей, либо дробью).",
+  "proficientCategory": {
+    "name": "Современное Огнестрельное",
+    "alias": "advancedFirearm"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": [
+    {
+      "alias": "metalCartridge",
+      "name": "Металлический Картридж",
+      "engName": "Metal Cartridge",
+      "type": null,
+      "cost": 15,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": null,
+      "special": null,
+      "description": "Эти более прочные версии алхимического картриджа служат боеприпасами для современного огнестрельного оружия. Они могут удерживать пули или дробь.",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Револьвер",
+        "Дробовик, двуствольный",
+        "Винтовка-Перечница",
+        "Винтовка",
+        "Дробовик"
+      ],
+      "book": {
+        "alias": "ultimateCombat",
+        "name": "Ultimate Combat",
+        "order": 4,
+        "abbreviation": "UC"
+      },
+      "childs": null
+    },
+    {
+      "alias": "blackPowder",
+      "name": "Черный порох",
+      "engName": "Black powder",
+      "type": null,
+      "cost": 10,
+      "damageS": null,
+      "damageM": null,
+      "criticalRoll": null,
+      "criticalDamage": null,
+      "range": null,
+      "misfire": null,
+      "capacity": null,
+      "weight": null,
+      "special": null,
+      "description": "Черный порох главное взрывчатое вещество для огнестрельного оружия, но в больших количествах он может быть еще более разрушительным. Одной порции черного пороха достаточно для одного выстрела из большинства видов одноручного и двуручного огнестрельного оружия, а для выстрела из пушки нужно 10 порций. Черный порох часто хранят и перевозят в бочонках вмещающих 100 порций, но в таких объёмах порох становится опасным. От огня, электричества или искры от осечки черный порох может взорваться - один взорвавшийся бочонок наносит 5d6 урона огнём любому в радиусе 20 футов (испытание Реакции со СЛ 15 снижает урон вдвое).",
+      "proficientCategory": {
+        "name": "Боеприпас",
+        "alias": "ammunition"
+      },
+      "rangeCategory": {
+        "name": "Дистанционное",
+        "alias": "ranged"
+      },
+      "encumbranceCategory": null,
+      "parents": [
+        "Пистолет-Перечница",
+        "Пистолет",
+        "Мушкет",
+        "Пушка",
+        "Баклер-Пушка",
+        "Пистолет, скрытый",
+        "Пистолет-Кинжал",
+        "Пистолет, двуствольный",
+        "Пистолет-Дракон",
+        "Пистолет-Меч трость",
+        "Мушкет-топор",
+        "Мушкетон",
+        "Калверин",
+        "Двойная Аркебуза",
+        "Мушкет, двуствольный",
+        "Огненное копье",
+        "Мушкет-боевой молот",
+        "Револьвер",
+        "Дробовик, двуствольный",
+        "Винтовка-Перечница",
+        "Винтовка",
+        "Дробовик"
+      ],
+      "book": {
+        "alias": "ultimateCombat",
+        "name": "Ultimate Combat",
+        "order": 4,
+        "abbreviation": "UC"
+      },
+      "childs": null
+    }
+  ]
+}

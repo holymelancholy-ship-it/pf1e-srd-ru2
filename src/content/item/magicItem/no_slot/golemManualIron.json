@@ -1,0 +1,16 @@
+{
+  "alias": "golemManualIron",
+  "name": "Книга голема, железного",
+  "engName": "Golem manual, iron",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

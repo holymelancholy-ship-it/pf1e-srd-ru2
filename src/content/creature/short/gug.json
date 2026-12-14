@@ -1,0 +1,39 @@
+{
+  "id": 1257,
+  "alias": "gug",
+  "name": "Гуг",
+  "engName": "Gug",
+  "cr": 10,
+  "description": "У этой огромной твари ужасный вертикальный рот и разделяющиеся надвое в локтях когтистые руки.",
+  "exp": 9600,
+  "fullCreatureType": "Хаотичная злая крупная аберрация.",
+  "names": "Гуг",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1258
+  ]
+}

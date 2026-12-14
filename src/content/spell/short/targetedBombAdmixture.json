@@ -1,0 +1,34 @@
+{
+  "name": "Примесь Бомбы - Целевая",
+  "alias": "targetedBombAdmixture",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Усиливает бомбы, которые вы бросаете, чтобы нанести больше урона одному существу.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

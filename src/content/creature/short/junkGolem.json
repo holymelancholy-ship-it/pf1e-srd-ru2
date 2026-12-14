@@ -1,0 +1,32 @@
+{
+  "id": 1504,
+  "alias": "junkGolem",
+  "name": "Мусорный Голем",
+  "engName": "Junk golem",
+  "cr": 4,
+  "description": "Это существо в форме человека, представляет собой ходячую кучу мусора, и, кажется, еле держится.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Мусорный Голем",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

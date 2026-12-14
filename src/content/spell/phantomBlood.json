@@ -1,0 +1,87 @@
+{
+  "alias": "phantomBlood",
+  "name": "Призрачная кровь",
+  "engName": "Phantom Blood",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы укрепляете свою жизненную энергию. Если потеря ПЗ в конце временного эффекта, изменяющего вашу <a href=\"/ability/constitution\" class=\"link\">Выносливость</a> (такого как ярость <a href=\"/class/barbarian\" class=\"link\">варвара</a> или кровавое неистовство <a href=\"/class/bloodrager\" class=\"link\">кровавой ярости</a>), приведет к тому, что вы потеряете сознание или умрете, вы получите временные ПЗ, равные вашему уровню заклинателя (максимум 10). Каждое применение этого заклинания дает вам временные ПЗ только один раз.",
+  "shortDescription": "Получите временные ПЗ, если потеря <a href=\"/ability/constitution\" class=\"link\">Вын</a> делает вас без сознания или убивает.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "10 мин./1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

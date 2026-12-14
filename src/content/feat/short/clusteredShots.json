@@ -1,0 +1,20 @@
+{
+  "id": 750,
+  "name": "Сгруппированные Выстрелы",
+  "alias": "clusteredShots",
+  "requirements": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/preciseShot\" class=\"link\">Прицельная Стрельба</a>, БМА +6.",
+  "description": "Общий урон от полной дальнобойной атаки до применения СУ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

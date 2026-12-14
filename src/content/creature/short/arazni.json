@@ -1,0 +1,32 @@
+{
+  "id": 1747,
+  "alias": "arazni",
+  "name": "Аразни",
+  "engName": "Arazni",
+  "cr": 26,
+  "description": "Эта серокожая женщина одета в королевское платье, из-под которого виден неровный разрез посередине груди.",
+  "exp": 2457600,
+  "fullCreatureType": "Женщина <a href=\"/race/human\" class=\"link\">человек</a> <a href=\"/bestiary/beast/lich\" class=\"link\">лич</a> <a href=\"/class/wizard\" class=\"link\">волшебник</a> 20/маршал 8. Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=human\" class=\"link\">человек</a>)",
+  "names": "Аразни",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "mythicRealms",
+    "name": "Mythic Realms",
+    "order": 1000,
+    "abbreviation": "MR"
+  },
+  "childs": null
+}

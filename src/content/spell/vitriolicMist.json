@@ -1,0 +1,93 @@
+{
+  "alias": "vitriolicMist",
+  "name": "Едкий Туман",
+  "engName": "Vitriolic Mist",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (кусок кожуры лимона)",
+  "description": "Это заклинание окутывает вас желтым или зеленым кислотным туманом, который наносит урон каждому существу, нападающему на вас в ближнем бою. Туман также защищает вас от кислотного урона, уменьшая его вдвое. Если кислотная атака позволяет пройти испытание Реакции, чтобы уменьшить урон вдвое, то при успехе вы не получаете урона вообще. Любое существо, атакующее вас естественным оружием или оружием ближнего боя, наносит вам обычный урон при попадании, но само получает при этом <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> кислотного урона +1 за единицу вашего УЗ (максимум +15). Если у нападающего есть УкМ, то она может защитить от этого урона. Те, кто пользуется длинным оружием, не получают этого урона при атаке.",
+  "shortDescription": "Наносит урон атакующим вас; защищает от повреждения кислотой.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": "вы",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": "кислота",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 4
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 4
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

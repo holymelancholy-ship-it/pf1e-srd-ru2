@@ -1,0 +1,34 @@
+{
+  "id": 646,
+  "alias": "ogreSpider",
+  "name": "Паук-огр",
+  "engName": "Ogre spider",
+  "cr": 5,
+  "description": "Этот высокий паук размером со слона. У него на ногах шипастые суставы, а морда выглядит неопределенно, но пугающе гуманоидной.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральный огромный вредитель.",
+  "names": "Паук-огр",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    991
+  ]
+}

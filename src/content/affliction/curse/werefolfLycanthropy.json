@@ -1,0 +1,31 @@
+{
+  "alias": "werefolfLycanthropy",
+  "name": "Волчья ликантропия",
+  "engName": "Werefolf lycanthropy",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 15 отменяет, испытание Воли со СЛ 15 разово отменяет воздействие",
+  "onset": "до следующего полнолуния",
+  "frequency": "каждое полнолуние и каждый раз, когда жертва оказывается ранена",
+  "effect": "существо до утра превращается в волка под управлением ведущего",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": null,
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Проклятие",
+    "alias": "curse"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

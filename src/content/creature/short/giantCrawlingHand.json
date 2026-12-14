@@ -1,0 +1,32 @@
+{
+  "id": 1282,
+  "alias": "giantCrawlingHand",
+  "name": "Гигантская Ползучая Рука",
+  "engName": "Giant Crawling Hand",
+  "cr": 5,
+  "description": "Гигантская гниющая рука неуверенно покачивается, опираясь на толстые короткие пальцы. Её бледная некротическая плоть пульсирует и покрывается болезненными нарывами.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>.",
+  "names": "Гигантская Ползучая Рука",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

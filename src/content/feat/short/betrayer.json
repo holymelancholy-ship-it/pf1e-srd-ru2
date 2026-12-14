@@ -1,0 +1,20 @@
+{
+  "id": 692,
+  "name": "Предатель",
+  "alias": "betrayer",
+  "requirements": "<a href=\"/feat/quickDraw\" class=\"link\">Быстрое Выхватывание</a>, <a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>, БМА +3.",
+  "description": "Получите бесплатную атаку после успешной проверки навыка <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a>",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

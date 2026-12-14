@@ -1,0 +1,24 @@
+{
+  "id": 55,
+  "name": "Критический шок",
+  "alias": "stunningCritical",
+  "requirements": "Критическое ошеломление, БМА +17",
+  "description": "Ваши критические удары повергают противников в шок",
+  "parentFeatId": 54,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

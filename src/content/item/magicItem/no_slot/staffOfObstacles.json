@@ -1,0 +1,16 @@
+{
+  "alias": "staffOfObstacles",
+  "name": "Посох Препятствий",
+  "engName": "Staff Of Obstacles",
+  "slot": null,
+  "type": {
+    "name": "Посох",
+    "alias": "stave"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 334,
+  "name": "Хорошо Подготовленный",
+  "alias": "wellPrepared",
+  "requirements": "<a href=\"/race/halfling\" class=\"link\">Полурослик</a>",
+  "description": "Получите у себя особый мирской предмет",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

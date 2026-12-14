@@ -1,0 +1,20 @@
+{
+  "id": 215,
+  "name": "Защитное Прикрытие",
+  "alias": "coveringDefense",
+  "requirements": "<a href=\"/feat/shieldFocus\" class=\"link\">Уверенное Владение Щитом</a>, БМА +6",
+  "description": "Обеспечьте союзнику прикрытие с полной защитой",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

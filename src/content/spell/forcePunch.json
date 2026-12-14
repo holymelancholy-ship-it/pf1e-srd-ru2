@@ -1,0 +1,88 @@
+{
+  "alias": "forcePunch",
+  "name": "Силовой Пинок",
+  "engName": "Force Punch",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание заряжает вашу руку телекинетической силой. Ваша успешная атака касанием ближнего боя наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов силового урона за УЗ (максимум <a href=\"/dice?notation=10d4&roll\" class=\"link\">10d4</a>) и заставляет цель отталкиваться от вас по прямой линии до 5 футов за два уровня заклинателя. Для каждой категории размера цели выше среднего, уменьшите давление отталкивания на 5 футов (-5 футов для большого, -10 футов для огромного, -15 для гигантского и -20 футов для колоссального) до минимума 0 футов. Успешное испытание Стойкости отменяет движение, но не урон.",
+  "shortDescription": "Цель получает <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> силового урона за уровень и отталкивается.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкость частично",
+  "spellResistance": 1,
+  "subSchool": "сила",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

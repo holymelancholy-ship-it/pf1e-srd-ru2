@@ -1,0 +1,43 @@
+{
+  "id": 402,
+  "alias": "derro",
+  "name": "Дерро",
+  "engName": "Derro",
+  "cr": 3,
+  "description": "Белёсые глаза этого гуманоида с бледно-голубой кожей выпучены, а волосы всклокочены. В четырёхпалой руке он  сжимает большую дубину с крюком.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичный злой небольшой гуманоид (дерро).",
+  "names": "Дерро",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1969
+  ]
+}

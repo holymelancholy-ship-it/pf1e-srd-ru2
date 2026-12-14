@@ -1,0 +1,19 @@
+{
+  "alias": "collapsingBridge",
+  "name": "Падающий мост",
+  "engName": "Collapsing bridge",
+  "cr": 3,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 25,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "ремонт",
+  "effect": "падение (50 футов, <a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a>, испытание Реакции со СЛ 20 для избегания); несколько целей (10 футов в середине моста).",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 794,
+  "name": "Блестящий планировщик",
+  "alias": "brilliantPlanner",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> 13, 5 уровень персонажа",
+  "description": "Используйте золото для финансирования неопределённых планов.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

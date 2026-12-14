@@ -1,0 +1,63 @@
+{
+  "alias": "bloodMist",
+  "name": "Кровавый Туман",
+  "engName": "Blood Mist",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (щепотка сушеных красных водорослей)",
+  "description": "Это заклинание вызывает туманное ядовитое облако ржаво-красного цвета. Любое существо в тумане покрывается им, превращаясь в существо красноватого цвета. Все цели в тумане скрыты. Любое существо в тумане должно пройти испытание или получить <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов урона <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> и впасть в ярость, атакуя любых существ, которых оно обнаруживает поблизости (как результат атаки ближайшего существа из условия замешательства). Ярость остается в силе до тех пор, пока действует заклинание. Существо должно пройти испытание только один раз пока оно находится в тумане (хотя уход и возвращение требуют еще одного испытания).",
+  "shortDescription": "Туман наносит урон <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> и ярость.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": null,
+  "area": "60-футов радиус",
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Стойкость отменяет (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "созидание,яд",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 8
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

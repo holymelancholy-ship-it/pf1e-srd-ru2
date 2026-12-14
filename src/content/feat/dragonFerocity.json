@@ -1,0 +1,35 @@
+{
+  "alias": "dragonFerocity",
+  "name": "Свирепость Дракона",
+  "engName": "Dragon Ferocity",
+  "description": "Увеличьте бонус <a href=\"/ability/strength\" class=\"link\">Силы</a> при атаках без оружия и вы можете потрясти противников",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/dragonStyle\" class=\"link\">Стиль Дракона</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 5 рангов.",
+  "fullDescription": "Вы атакуете с силой дракона, ваши пугающие удары поражают врагов.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/dragonStyle\" class=\"link\">Стиль Дракона</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 5 рангов.",
+  "benefit": "При использовании Стиля Дракона увеличьте свой бонус <a href=\"/ability/strength\" class=\"link\">Силы</a> на броски урона от невооруженного удара дополнительно на половину вашего бонуса <a href=\"/ability/strength\" class=\"link\">Силы</a>, в общей сложности удвойте бонус <a href=\"/ability/strength\" class=\"link\">Силы</a> при первой атаке и увеличьте в 1,5 раза бонус <a href=\"/ability/strength\" class=\"link\">Силы</a> при других атаках. Когда вы наносите критический удар или успешную попытку <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> против оппонента при использовании этого стиля, этот оппонент также получает потрясение на количество раундов, равное <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> + ваш бонус <a href=\"/ability/strength\" class=\"link\">Силы</a>.",
+  "normal": "",
+  "special": "Взятие этой черты позволяет вам взять черту <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, даже если вы не соответствуете требованиям этой черты. Если вы не соответствуете требованиям черты, вы должны выбрать один из типов урона, который предлагает черта, и вы можете использовать только этот тип урона с вашими атаками <a href=\"/feat/elementalFist\" class=\"link\">Стихийного Кулака</a>, пока не достигнете обычных условий черты. <a href=\"/class/monk\" class=\"link\">Монах</a> с этой чертой может использовать <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, как если бы он был <a href=\"/class/archetype/monk/monkOfTheFourWinds\" class=\"link\">монахом четырех ветров</a>.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Стиль Дракона",
+    "alias": "dragonStyle"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

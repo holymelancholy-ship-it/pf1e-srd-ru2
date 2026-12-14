@@ -1,0 +1,20 @@
+{
+  "id": 223,
+  "name": "Разрушающий Выстрел",
+  "alias": "disruptingShot",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 6 уровня",
+  "description": "Дальние атаки увеличивают СЛ концентрации врага дл чтения заклинания",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

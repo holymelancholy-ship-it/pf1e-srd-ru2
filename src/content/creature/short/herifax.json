@@ -1,0 +1,32 @@
+{
+  "id": 2327,
+  "alias": "herifax",
+  "name": "Герифакс",
+  "engName": "Herifax",
+  "cr": 7,
+  "description": "<a href=\"/bestiary/beast/harpy\" class=\"link\">Гарпия</a>, <a href=\"/class/ranger\" class=\"link\">следопыт</a> 4.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=monstrousHumanoid\" class=\"link\">гуманоидное чудовище</a>.",
+  "names": "Герифакс",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarTheAsylumStone",
+    "name": "Shattered Star - The Asylum Stone",
+    "order": 1000,
+    "abbreviation": "SSAS"
+  },
+  "childs": null
+}

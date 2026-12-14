@@ -1,0 +1,20 @@
+{
+  "id": 808,
+  "name": "Знаток отношений",
+  "alias": "senseRelationships",
+  "requirements": "<a href=\"/feat/streetSmarts\" class=\"link\">Уличная смекалка</a>",
+  "description": "Распознай отношения между двумя людьми и используй их против них.",
+  "parentFeatId": 807,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

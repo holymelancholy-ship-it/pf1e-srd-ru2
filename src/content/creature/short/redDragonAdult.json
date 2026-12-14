@@ -1,0 +1,41 @@
+{
+  "id": 448,
+  "alias": "redDragonAdult",
+  "name": "Взрослый красный дракон",
+  "engName": "Adult red dragon",
+  "cr": 14,
+  "description": "Голова этого могучего дракона увенчана острыми зазубренными рогами, а всё его тело покрыто толстой чешуёй цвета раскалённой лавы.",
+  "exp": 38400,
+  "fullCreatureType": "Хаотичный злой огромный дракон (огненный).",
+  "names": "Взрослый красный дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

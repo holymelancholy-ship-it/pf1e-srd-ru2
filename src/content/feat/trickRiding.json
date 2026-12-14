@@ -1,0 +1,32 @@
+{
+  "alias": "trickRiding",
+  "name": "Трюковая езда",
+  "engName": "Trick riding",
+  "description": "Автоматически проходите простые проверки навыка <a href=\"/skill/ride\" class=\"link\">Верховая езда</a>",
+  "requirements": "9 пунктов в навыке <a href=\"/skill/ride\" class=\"link\">Верховая езда</a>, <a href=\"/feat/mountedCombat\" class=\"link\">Бой Верхом</a>",
+  "fullDescription": "Вы не только умеете управлять лошадью в бою; вы можете сделать это похожим на искусство.",
+  "prerequisites": "9 пунктов в навыке <a href=\"/skill/ride\" class=\"link\">Верховая езда</a>, <a href=\"/feat/mountedCombat\" class=\"link\">Бой верхом</a>.",
+  "benefit": "При ношении легкой брони или ее отсутствии вам не нужно делать проверки навыка <a href=\"/skill/ride\" class=\"link\">Верховая Езда</a> для выполнения любой задачи, указанной в навыке <a href=\"/skill/ride\" class=\"link\">Верховая Езда</a>, со СЛ 15 или ниже. Вы не получаете штраф -5 за езду без седла. Вы можете сделать проверку, используя <a href=\"/feat/mountedCombat\" class=\"link\">Бой верхом</a>, чтобы отменить удар по вашему скакуну дважды за раунд, а не только один раз.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

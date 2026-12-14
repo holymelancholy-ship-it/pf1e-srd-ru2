@@ -1,0 +1,37 @@
+{
+  "alias": "tigerFork",
+  "name": "Тигровая Лапа",
+  "engName": "Tiger Fork",
+  "type": "К",
+  "cost": 5,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 8,
+  "special": "упираемое, монашеское",
+  "description": "Это длинное, похожее на трезубец оружие состоит из металлической вилки с тремя зубцами, установленной на древке длиной 8 футов. Оружие очень похоже на посох: владелец сжимает древко в центре и ударяет его раздвоенным концом. Тигровую лапу можно использовать для атаки с разбега.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

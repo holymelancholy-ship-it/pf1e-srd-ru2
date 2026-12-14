@@ -1,0 +1,39 @@
+{
+  "id": 1044,
+  "alias": "lengSpider",
+  "name": "Ленгский паук",
+  "engName": "Leng spider",
+  "cr": 14,
+  "description": "У этого огромного пурпурного паука размах ног почти сорок футов и ужасно раздутое тело, но он всё равно движется с плавной грацией.",
+  "exp": 38400,
+  "fullCreatureType": "Хаотичный злой огромный волшебный зверь (экстрапланарный).",
+  "names": "Ленгский паук",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1045
+  ]
+}

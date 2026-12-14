@@ -1,0 +1,32 @@
+{
+  "id": 1428,
+  "alias": "megatherium",
+  "name": "Мегатерий",
+  "engName": "Megatherium",
+  "cr": 5,
+  "description": "Большой ленивец, стоя на задних лапах, может дотянуться до верхушек деревьев своим проворным языком, чтобы схватить листву.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Мегатерий",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

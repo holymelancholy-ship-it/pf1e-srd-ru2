@@ -1,0 +1,32 @@
+{
+  "id": 990,
+  "alias": "muckGraul",
+  "name": "Гумус Грол",
+  "engName": "Muck Graul",
+  "cr": 6,
+  "description": "",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное огромное растение.",
+  "names": "Гумус Грол",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

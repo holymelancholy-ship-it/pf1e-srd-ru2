@@ -1,0 +1,36 @@
+{
+  "alias": "targetOfOpportunity",
+  "name": "Цель Внеочередной Атаки",
+  "engName": "Target Of Opportunity",
+  "description": "Когда союзник наносит удар дальней атакой, вы можете совершить атаку как немедленное действие",
+  "requirements": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, БМА +6.",
+  "fullDescription": "Вы и ваши союзники обрушиваете на своих врагов смертельные залпы.",
+  "prerequisites": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, БМА +6.",
+  "benefit": "Когда союзник, у которого есть эта черта, совершает дистанционную атаку и попадает в противника в радиусе 30 футов от вас, вы можете потратить прерывающее действие, чтобы провести дистанционную атаку по этому противнику. Ваше дистанционное оружие должно быть в руке, заряжено и готово к выстрелу или метанию, чтобы вы могли провести дальнюю атаку.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

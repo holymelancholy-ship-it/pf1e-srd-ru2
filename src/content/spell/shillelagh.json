@@ -1,0 +1,57 @@
+{
+  "alias": "shillelagh",
+  "name": "Шиллейла",
+  "engName": "Shillelagh",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Ваша дубинка или боевой посох становится оружием с +1 (усиление) к атакам и урону. Этот модификатор применяется к обоим концам посоха. Оружие при этом наносит урон, как если бы было на две категории размера больше (небольшая дубинка или посох наносят 1d8 урона, средняя - 2d6, крупная - 3d6), +1 за модификатор усиления.\nЗаклинание работает, только пока оружие у вас в руках; если вы его выпускаете, дубинка или посох становятся обычными.",
+  "shortDescription": "Делает дубинку или боевой посох оружием +1 (2d6 урона) на 1 мин./У3.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одна немагическая дубовая дубинка или боевой посох (которых коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

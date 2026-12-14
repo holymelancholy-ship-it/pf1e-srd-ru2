@@ -1,0 +1,17 @@
+{
+  "alias": "energyResistanceGreater",
+  "name": "Стихийный++",
+  "engName": "Energy resistance, greater",
+  "aura": "Среднее преграждение",
+  "cl": 11,
+  "bonusPrice": null,
+  "moneyPrice": 66000,
+  "description": "То же, что <dfn>стихийный</dfn>, но поглощает первые 30 пунктов урона стихией.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/resistEnergy\" class=\"link\">устойчивость к стихии</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

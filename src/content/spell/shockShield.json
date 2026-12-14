@@ -1,0 +1,93 @@
+{
+  "alias": "shockShield",
+  "name": "Шокирующий Щит",
+  "engName": "Shock Shield",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание создает невидимый щит, похожий на заклинание <a href=\"/spell/shield\" class=\"link\">щит</a>, но не такое сильное. Этот щит парит перед вами и отменяет магические атаки наподобие заклинаний <a href=\"/spell/magicMissile\" class=\"link\">волшебная стрела</a>, направленных на вас. Щит дает бонус +2 к КБ. Этот бонус применяется против бестелесных атак касанием.\nВ любое время, в качестве свободного действия, вы можете отменить ваш щит, после чего он наносит <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов электрического урона всем существам в пределах 5-футового взрыва, включая вас. Успешная проверка испытания Реакции уменьшает урон наполовину.",
+  "shortDescription": "Щит силы защищает вас до тех пор, пока вы не откажетесь от него во взрыве электричества.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "электричества,сила",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 1
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

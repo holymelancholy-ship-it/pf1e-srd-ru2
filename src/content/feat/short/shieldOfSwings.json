@@ -1,0 +1,20 @@
+{
+  "id": 306,
+  "name": "Размашестый щит",
+  "alias": "shieldOfSwings",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/feat/powerAttack\" class=\"link\">Сокрушительный Удар</a>, БМА +1",
+  "description": "Уменьшите урон двуручным оружием, чтобы получить бонус щита +4",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

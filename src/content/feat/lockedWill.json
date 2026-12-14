@@ -1,0 +1,32 @@
+{
+  "alias": "lockedWill",
+  "name": "Заблокированная воля",
+  "engName": "Locked Will",
+  "description": "Получите бонус против воздействующих на разум эффектов.",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> 14",
+  "fullDescription": "Как только вы вырветесь из психологических оков, вас практически невозможно снова сковать.",
+  "prerequisites": "<a href=\"/ability/wisdom\" class=\"link\">Мудрость</a> 14.",
+  "benefit": "Вы получаете +4 бонус к испытаниям против эффектов, воздействующих на разум. В дополнение, после провала испытания против эффекта, воздействующего на разум, вы получаете бонус +10 на испытания против такого же эффекта, воздействующего на разум, в течении следующих 24 часов.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Техника охотника на вампиров",
+      "alias": "vampireHunterTechnique"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 0,
+    "abbreviation": "VHD"
+  },
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

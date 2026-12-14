@@ -1,0 +1,20 @@
+{
+  "id": 647,
+  "name": "Мастер Последнего Объятия",
+  "alias": "finalEmbraceMaster",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 17, <a href=\"/ability/intelligence\" class=\"link\">Инт</a> 3; <a href=\"/bestiary/beast/naga\" class=\"link\">нага</a>, змеелюд или существа, которые имеют специальную атаку сдавливание; <a href=\"/feat/finalEmbrace\" class=\"link\">Последнее Объятие</a>; <a href=\"/feat/finalEmbraceHorror\" class=\"link\">Ужас Последнего Объятия</a>; БМА +9.",
+  "description": "Ваша атака сдавливание наносит удвоенное количество кубиков урона",
+  "parentFeatId": 646,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

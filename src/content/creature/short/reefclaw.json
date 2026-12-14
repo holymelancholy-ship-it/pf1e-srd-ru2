@@ -1,0 +1,39 @@
+{
+  "id": 1471,
+  "alias": "reefclaw",
+  "name": "Илохват",
+  "engName": "Reefclaw",
+  "cr": 1,
+  "description": "Кроваво-красные шипы проходят по всей длине этого устрашающего существа, которое напоминает лобстера спереди и угря сзади.",
+  "exp": 400,
+  "fullCreatureType": "Хаотичная нейтральная небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>).",
+  "names": "Илохват",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1714
+  ]
+}

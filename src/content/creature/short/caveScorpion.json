@@ -1,0 +1,32 @@
+{
+  "id": 1477,
+  "alias": "caveScorpion",
+  "name": "Пещерный скорпион",
+  "engName": "Cave scorpion",
+  "cr": 1,
+  "description": "У этого грузного скорпиона размером с человека толстая, непоколебимая броню, из-за которой кажется, что он сделан из камня.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный средний вредитель.",
+  "names": "Пещерный скорпион",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

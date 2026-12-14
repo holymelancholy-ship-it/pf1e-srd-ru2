@@ -1,0 +1,32 @@
+{
+  "alias": "divinerDelving",
+  "name": "Дотошный Прорицатель",
+  "engName": "Diviner's delving",
+  "description": "+2 к проверкам уровеня заклинателя с заклинаниями прорицания",
+  "requirements": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/divination\" class=\"link\">прорицание</a>)",
+  "fullDescription": "Ваша острая волшебная интуиция делает чтение знаков, предзнаменований и мистических подсказок быстрым и легким.",
+  "prerequisites": "<a href=\"/feat/spellFocus\" class=\"link\">Любимая Школа Магии</a> (<a href=\"/spell/school/divination\" class=\"link\">прорицание</a>).",
+  "benefit": "Вы получаете бонус +2 к проверкам уровня заклинателя с <a href=\"/spell/schools\" class=\"link\">прорицаниями</a>, чтобы преодолеть УкМ или эффекты, которые препятствуют прорицанию (например, <a href=\"/spell/nondetection\" class=\"link\">необнаружимость</a>). При использовании заклинания прорицания, которое требует концентрации, вы получаете информацию из заклинания на 1 раунд раньше, чем обычно (таким образом, вы получаете информацию первые 2 раунда с 1 раундом концентрации и информацию из третьего раунда во втором раунде концентрации).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

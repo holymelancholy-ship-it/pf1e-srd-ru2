@@ -1,0 +1,107 @@
+{
+  "alias": "discernNextOfKin",
+  "name": "Распознавать ближайших родственников",
+  "engName": "Discern Next of Kin",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (кусок меди)",
+  "description": "Вы можете сканировать мысли одного человека и узнать имена и местонахождение живых родственников жертвы, а также отношение жертвы к этим родственникам (и наоборот). Вы узнаете об одном родственнике за раунд, в котором концентрируетесь на цели. Например, вы можете узнать, что отца жертвы зовут Джарн, отец живет на соседней ферме, а цель и его отец не ладят.\nПоскольку это заклинание читает мысли цели, вы можете узнать только то, что она знает или во что верит.",
+  "shortDescription": "Прочтите мысли жертвы, чтобы узнать о ее семье.",
+  "shortDescriptionComponents": "",
+  "range": "60 футов",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "концентрация, до 1 минуты/1 УЗ (П)",
+  "savingThrow": "Воли отменяет; см. текст",
+  "spellResistance": 1,
+  "subSchool": "разум",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

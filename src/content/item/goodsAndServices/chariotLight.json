@@ -1,0 +1,30 @@
+{
+  "alias": "chariotLight",
+  "name": "Колесница, легкая",
+  "engName": "Chariot, light",
+  "equipmentSubType": "Наземный",
+  "cost": 50,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": 0.02,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти колесницы часто используются для гонок или в качестве платформы для одиночного лучника, мчащегося по полю битвы на высокой скорости.",
+  "type": {
+    "name": "Транспорт",
+    "alias": "transport",
+    "description": "Транспортные средства можно купить или нанять для проезда. Ниже приводится ряд транспортных средств, как обычных, так и экзотических, которые можно купить или взять напрокат. В таблице транспорт отсортирован по наземному и морскому транспорту и включают затраты на покупку этих транспортных средств или аренду."
+  },
+  "parents": [
+    "Колесница"
+  ],
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

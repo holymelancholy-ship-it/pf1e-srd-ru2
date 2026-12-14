@@ -1,0 +1,19 @@
+{
+  "alias": "meteorSwarm",
+  "name": "Метеориты",
+  "engName": "Meteor swarm",
+  "cr": 19,
+  "type": "магическая",
+  "dcPerception": 34,
+  "dcDisableDevice": 34,
+  "trigger": "видимость (<a href=\"/spell/trueSeeing\" class=\"link\">истинное зрение</a>)",
+  "duration": "",
+  "reset": "нет",
+  "effect": "аналогично заклинанию <a href=\"/spell/meteorSwarm\" class=\"link\">метеориты</a>, 4 метеорита по разным целям, дистанционная атака касанием +9, урон <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> и еще <a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a> огнем (-4 к испытанию при попадании), испытание Реакции (СЛ 23) 1/2 урона огнем. <a href=\"/dice?notation=18d6&roll\" class=\"link\">18d6</a> урона от прочих метеоритов, испытание Реакции (СЛ 23) 1/2 урона; несколько целей (четыре цели, все в пределах 40 футов друг от друга).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

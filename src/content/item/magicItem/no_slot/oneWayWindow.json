@@ -1,0 +1,16 @@
+{
+  "alias": "oneWayWindow",
+  "name": "Одностороннее Зеркало",
+  "engName": "One-Way Window",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

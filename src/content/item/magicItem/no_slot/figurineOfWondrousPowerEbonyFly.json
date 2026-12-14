@@ -1,0 +1,16 @@
+{
+  "alias": "figurineOfWondrousPowerEbonyFly",
+  "name": "Чудесная статуэтка, эбеновая муха",
+  "engName": "Figurine of wondrous power, ebony fly",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

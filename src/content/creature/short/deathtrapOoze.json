@@ -1,0 +1,32 @@
+{
+  "id": 1299,
+  "alias": "deathtrapOoze",
+  "name": "Жижа-ловушка",
+  "engName": "Deathtrap ooze",
+  "cr": 8,
+  "description": "Смертоносный клинок этой ужасной ловушки источает живой блеск отвратительной коричнево-оранжевой слизи.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=ooze\" class=\"link\">жижа</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>).",
+  "names": "Жижа-ловушка",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "beadOfForce",
+  "name": "Бусина силовой сферы",
+  "engName": "Bead of force",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

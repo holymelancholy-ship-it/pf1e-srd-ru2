@@ -1,0 +1,37 @@
+{
+  "id": 1014,
+  "alias": "razmus",
+  "name": "Размус",
+  "engName": "Razmus",
+  "cr": 10,
+  "description": "",
+  "exp": 9600,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/hillGiant\" class=\"link\">холмовой великан</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 2/<a href=\"/class/ranger\" class=\"link\">следопыт</a> 1. Хаотичный нейтральный крупный гуманоид (великан).",
+  "names": "Размус",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

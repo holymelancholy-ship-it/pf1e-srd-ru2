@@ -1,0 +1,32 @@
+{
+  "id": 336,
+  "alias": "basilisk",
+  "name": "Василиск",
+  "engName": "Basilisk",
+  "cr": 5,
+  "description": "Глаза этой приземистой восьминогой рептилии тускло светятся зелёным огнём, а из хребта растут острые костяные шипы.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральный средний волшебный зверь.",
+  "names": "Василиск",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

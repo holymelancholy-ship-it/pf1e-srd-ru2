@@ -1,0 +1,32 @@
+{
+  "id": 578,
+  "alias": "blackBear",
+  "name": "Чёрный медведь",
+  "engName": "Black bear",
+  "cr": 3,
+  "description": "Под густым черным мехом огромного медведя переливаются широкие и мощные мышцы.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Чёрный медведь",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

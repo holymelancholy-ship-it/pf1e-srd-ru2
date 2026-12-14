@@ -1,0 +1,24 @@
+{
+  "alias": "soulDrinker",
+  "name": "Пожиратель душ",
+  "engName": "Soul Drinker",
+  "benefit": "Вас гложет темный голод, проявляющийся, когда вы или союзник убиваете противника. Раз в день при смерти вражеского существа, как прерывающее действие, вы можете получить на 1 минуту временные очки здоровья, количество которых равно кубику здоровья убитого врага. Это сверхъестественная способность.",
+  "prerequisites": "",
+  "type": {
+    "name": "Темный архив",
+    "alias": "darkArchive",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

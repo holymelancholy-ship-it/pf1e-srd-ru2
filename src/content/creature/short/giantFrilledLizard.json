@@ -1,0 +1,32 @@
+{
+  "id": 750,
+  "alias": "giantFrilledLizard",
+  "name": "Гигантская плащеносная ящерица",
+  "engName": "Giant frilled lizard",
+  "cr": 5,
+  "description": "Эта ясноглазая ящерица размерами больше лошади. Она гневно шипит, раскрывая яркий кожаный воротник.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Гигантская плащеносная ящерица",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

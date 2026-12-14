@@ -1,0 +1,28 @@
+{
+  "alias": "cat",
+  "name": "Кошка",
+  "engName": "Cat",
+  "equipmentSubType": "Животные И Фамильяры",
+  "cost": 0.03,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 8,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Этих маленьких животных часто содержат в качестве домашних питомцев или фамильяров. Хоть и небольшие, но отличные охотники. Фермеры, выращивающие зерновые, обычно содержат <a href=\"/bestiary/beast/cat\" class=\"link\">кошек</a> для борьбы с вредителями в местах скопления сельскохозяйственных культур, но <a href=\"/bestiary/beast/cat\" class=\"link\">кошек</a> можно встретить в большинстве регионов, а бродячие животные обитают во многих городах. Более подробную информацию о <a href=\"/bestiary/beast/cat\" class=\"link\">кошках</a> можно найти на <a href=\"/bestiary/beast/cat\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

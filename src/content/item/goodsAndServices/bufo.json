@@ -1,0 +1,28 @@
+{
+  "alias": "bufo",
+  "name": "Буфо (кувшин)",
+  "engName": "Bufo",
+  "equipmentSubType": null,
+  "cost": 1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 2,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Этот напиток любимец <a href=\"/bestiary/beast/goblin\" class=\"link\">гоблинов</a>, <a href=\"/bestiary/beast/boggard\" class=\"link\">боггардов</a> и других примитивных гуманоидов. Его делают, замачивая ядовитую жабу или лягушку (или ее яйца) в слабом пиве, или путем «доения» этих животных от их яда и смешивания его с пивом (что позволяет использовать животное снова и снова). Некоторые племена используют кувшины с широким горлом и оставляют мертвое животное внутри в качестве хрустящего угощения для еды после того, как напиток закончится. Существо, опьяненное буфо, имеет состояние растерянности в дополнение к обычному эффекту опьянения.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

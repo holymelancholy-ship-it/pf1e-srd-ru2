@@ -1,0 +1,32 @@
+{
+  "alias": "dimensionalAgility",
+  "name": "Пространственная Ловкость",
+  "engName": "Dimensional Agility",
+  "description": "Можете предпринять любые дополнительные действия, оставшиеся после использования <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a> или беспрепятственного шага",
+  "requirements": "Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>.",
+  "fullDescription": "Телепортация не беспокоит вас.",
+  "prerequisites": "Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>.",
+  "benefit": "После использования беспрепятственного шага или произнесения заклинания <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>, вы можете предпринять любые действия, которые у вас остались в вашем ходу. Вы также получаете бонус +4 к проверкам Концентрации при использовании заклинаний телепортации.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "alias": "shadowEssence",
+  "name": "Эссенция тени",
+  "engName": "Shadow essence",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 17",
+  "onset": null,
+  "frequency": "1/раунд на 6 раундов",
+  "effect": null,
+  "initialEffect": "потеря 1 пункта <a href=\"/ability/strength\" class=\"link\">Силы</a>",
+  "secondaryEffect": "1d2 урона <a href=\"/ability/strength\" class=\"link\">Силе</a>",
+  "cure": "1 испытание",
+  "cost": 250,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

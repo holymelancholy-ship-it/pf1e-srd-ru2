@@ -1,0 +1,37 @@
+{
+  "alias": "pickHeavy",
+  "name": "Тяжелый клевец",
+  "engName": "Pick, heavy",
+  "type": "К",
+  "cost": 8,
+  "damageS": "1d4",
+  "damageM": "1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x4",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 6,
+  "special": null,
+  "description": "Этот вариант клевца имеет более длинную ручку и может использоваться как одной, так и двумя руками. Это обычное недорогое оружие для конных солдат, так как им можно эффективно пользоваться с лошади.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

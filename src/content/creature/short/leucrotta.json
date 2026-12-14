@@ -1,0 +1,34 @@
+{
+  "id": 1321,
+  "alias": "leucrotta",
+  "name": "Леукротта",
+  "engName": "Leucrotta",
+  "cr": 5,
+  "description": "У этого причудливого зверя голова барсука, копыта оленя и широкая пасть с острыми костяными гребнями вместо зубов.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Леукротта",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1322
+  ]
+}

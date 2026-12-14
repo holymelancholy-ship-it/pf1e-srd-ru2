@@ -1,0 +1,37 @@
+{
+  "id": 753,
+  "alias": "chimera",
+  "name": "Химера",
+  "engName": "Chimera",
+  "cr": 7,
+  "description": "Это крылатое чудище похоже на льва, но львиную голову слева и справа дополняют ещё две: драконья и козлиная.",
+  "exp": 3200,
+  "fullCreatureType": "Хаотичный злой крупный волшебный зверь.",
+  "names": "Химера",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

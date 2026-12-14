@@ -1,0 +1,34 @@
+{
+  "id": 864,
+  "alias": "schir",
+  "name": "Схир",
+  "engName": "Schir",
+  "cr": 4,
+  "description": "Серая блохастая шкура лишь частично скрывает сухопарое, но мускулистое тело этого гуманоида, на плечах которого сидит козлиная голова.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичное злое среднее потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Схир;Демон злобы",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1068
+  ]
+}

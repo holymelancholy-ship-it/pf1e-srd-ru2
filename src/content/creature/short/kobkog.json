@@ -1,0 +1,37 @@
+{
+  "id": 2510,
+  "alias": "kobkog",
+  "name": "Коб-Ког",
+  "engName": "Kob-Kog",
+  "cr": 9,
+  "description": "Мужчина, <a href=\"/bestiary/beast/ettin\" class=\"link\">эттин</a>, <a href=\"/class/fighter\" class=\"link\">воин</a> 3.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=giant\" class=\"link\">великан</a>).",
+  "names": "Коб-Ког",
+  "isUnique": true,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  },
+  "childs": null
+}

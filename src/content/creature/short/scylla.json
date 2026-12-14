@@ -1,0 +1,37 @@
+{
+  "id": 1593,
+  "alias": "scylla",
+  "name": "Сцилла",
+  "engName": "Scylla",
+  "cr": 16,
+  "description": "У этого ужасающего существа верхняя половина тела прекрасной женщины, а нижняя часть тела состоит из щелкающих волчьих голов и извивающихся щупалец.",
+  "exp": 76800,
+  "fullCreatureType": "Хаотичная злая огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=aquatic\" class=\"link\">подводный</a>)",
+  "names": "Сцилла",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

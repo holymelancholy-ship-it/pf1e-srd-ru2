@@ -1,0 +1,32 @@
+{
+  "id": 806,
+  "alias": "bunyip",
+  "name": "Баньип",
+  "engName": "Banyip",
+  "cr": 3,
+  "description": "Пугающее сочетание акулы и тюленя, у этого существа с коричневым мехом широкий рот, заполненный острыми как бритва зубами.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный средний волшебный зверь (подводный).",
+  "names": "Баньип",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

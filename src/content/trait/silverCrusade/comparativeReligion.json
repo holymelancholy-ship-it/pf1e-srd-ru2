@@ -1,0 +1,24 @@
+{
+  "alias": "comparativeReligion",
+  "name": "Сравнительная религия",
+  "engName": "Comparative Religion",
+  "benefit": "Ваши союзники из Серебряного похода много рассказали вам о божествах и их поклонниках по всему Голариону. Вы получаете бонус (штрих) +1 на проверки <a href=\"/skill/knowledge\" class=\"link\">Знания</a> (религия), и этот навык становится для вас классовым.",
+  "prerequisites": "",
+  "type": {
+    "name": "Серебряный поход",
+    "alias": "silverCrusade",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 171,
+  "name": "Дальнобойное заклинание",
+  "alias": "enlargeSpell",
+  "requirements": null,
+  "description": "Дистанция заклинания удваивается",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Метамагическая",
+      "alias": "metamagic"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

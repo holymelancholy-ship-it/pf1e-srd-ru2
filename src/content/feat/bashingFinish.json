@@ -1,0 +1,32 @@
+{
+  "alias": "bashingFinish",
+  "name": "Финишный Удар",
+  "engName": "Bashing finish",
+  "description": "Совершите удар щитом свободным действием после критического удара",
+  "requirements": "<a href=\"/feat/shieldMaster\" class=\"link\">Мастер Щита</a>, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>, БМА +11",
+  "fullDescription": "Вы сопровождаете все мощные удары вашего оружия с ударом своего щита.",
+  "prerequisites": "<a href=\"/feat/improvedShieldBash\" class=\"link\">Удар щитом+</a>, <a href=\"/feat/shieldMaster\" class=\"link\">Мастер щита</a>, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное оружие</a>, БМА +11.",
+  "benefit": "Всякий раз, когда вы наносите критический удар оружием ближнего боя, вы можете наносить удар щитом по той же цели, используя тот же бонус, что и свободное действие.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

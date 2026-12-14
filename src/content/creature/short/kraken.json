@@ -1,0 +1,37 @@
+{
+  "id": 538,
+  "alias": "kraken",
+  "name": "Кракен",
+  "engName": "Kraken",
+  "cr": 18,
+  "description": "Это исполинских размеров чудовище похоже на гигантского кальмара, но почему-то на отметины на его теле жутко смотреть.",
+  "exp": 153600,
+  "fullCreatureType": "Нейтральный злой гигантский волшебный зверь (подводный).",
+  "names": "Кракен",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

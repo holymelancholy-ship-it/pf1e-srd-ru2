@@ -1,0 +1,26 @@
+{
+  "alias": "nimbleMoves",
+  "name": "Легкая поступь",
+  "engName": null,
+  "description": "При движении вы игнорируете до 5 футов пересеченной местности",
+  "requirements": "Лвк 13",
+  "fullDescription": "Вы легко преодолеваете небольшие препятствия.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13.",
+  "benefit": "При перемещении вы каждый раунд преодолеваете 5 футов пересеченной местности, как если бы это была ровная поверхность. Эта черта также позволяет вам делать широкий шаг на пересеченной местности.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

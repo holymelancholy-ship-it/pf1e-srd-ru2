@@ -1,0 +1,63 @@
+{
+  "alias": "arcaneConcordance",
+  "name": "Мистическое Согласие",
+  "engName": "Arcane Concordance",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (пустой жезл)",
+  "description": "Мерцающее голубое и золотое сияние окружает вас, усиливая мистические заклинания, налагаемые вашими союзниками в этой области. Любое мистическое заклинание, прочитанное существом в области, получает +1 бонус улучшения к СЛ всех проверок против заклинания и может быть разыграно так, как если бы к нему было применено одно из следующих метамагических умений (без увеличения уровня заклинания или времени чтения): <a href=\"/feat/enlargeSpell\" class=\"link\">Дальнобойное Заклинание</a>, <a href=\"/feat/extendSpell\" class=\"link\">Длительное Заклинание</a>, <a href=\"/feat/silentSpell\" class=\"link\">Безмолвное Заклинание</a> или <a href=\"/feat/stillSpell\" class=\"link\">Безжестовое Заклинание</a> (вы выбираете метамагическое умение, когда вы разыгрываете Мистическое Согласие).",
+  "shortDescription": "Предоставляет метамагию к мистическим заклинаниям.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "эманация радиусом 10 футов, с центром на вас",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

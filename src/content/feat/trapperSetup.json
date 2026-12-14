@@ -1,0 +1,32 @@
+{
+  "alias": "trapperSetup",
+  "name": "Настройка Ловушки",
+  "engName": "Trapper's Setup",
+  "description": "Вручную активируйте ловушки, чтобы получить +2 к броскам атаки и СЛ",
+  "requirements": "<a href=\"/skill/craft\" class=\"link\">Ремесло</a> (мастер ловушек) 5 рангов.",
+  "fullDescription": "У вас есть инстинкт ожидания до подходящего момента, чтобы активировать опасность или ловушку.",
+  "prerequisites": "<a href=\"/skill/craft\" class=\"link\">Ремесло</a> (мастер ловушек) 5 рангов.",
+  "benefit": "Когда вы вручную запускаете ловушку против оппонентов, эта ловушка получает либо +2 ситуативный бонус на броски атаки ближнего боя, либо +2 ситуативный бонус к проверке СЛ испытания.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

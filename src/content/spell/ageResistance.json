@@ -1,0 +1,103 @@
+{
+  "alias": "ageResistance",
+  "name": "Сопротивляемость Возрасту",
+  "engName": "Age Resistance",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы игнорируете физический ущерб от зрелого и пожилого возраста. Это заклинание не заставляет вас выглядеть моложе и не предотвращает вас от смерти в старости, но пока заклинание действует, вы игнорируете -2 штрафы к <a href=\"/ability/strength\" class=\"link\">Силе</a>, <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>, которые накапливаются, когда вы становитесь пожилого возраста. Вы сохраняете возрастные бонусы к <a href=\"/ability/intelligence\" class=\"link\">Интеллекту</a>, <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> и <a href=\"/ability/charisma\" class=\"link\">Харизма</a>, находясь под действием этого заклинания. Дополнительные штрафы, которые вы начисляете при старом возрасте, применяются в полном объеме.",
+  "shortDescription": "Проигнорируйте штрафы от пожилого возраста.",
+  "shortDescriptionComponents": "",
+  "range": "персонально",
+  "target": "вы",
+  "area": null,
+  "effect": null,
+  "duration": "24 часа",
+  "savingThrow": null,
+  "spellResistance": 3,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 6
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 6
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

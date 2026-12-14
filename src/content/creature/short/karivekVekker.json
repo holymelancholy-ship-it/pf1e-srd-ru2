@@ -1,0 +1,32 @@
+{
+  "id": 997,
+  "alias": "karivekVekker",
+  "name": "Каривек Веккер",
+  "engName": "Karivek Vekker",
+  "cr": 15,
+  "description": "",
+  "exp": 51200,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/ghost\" class=\"link\">привидение</a>, <a href=\"/race/dwarf\" class=\"link\">дварф</a>, <a href=\"/npc/expert\" class=\"link\">умелец</a> 15. Нейтральная злая средняя нежить (бестелесный, холодный).",
+  "names": "Каривек Веккер",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

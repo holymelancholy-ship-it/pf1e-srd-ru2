@@ -1,0 +1,37 @@
+{
+  "id": 2348,
+  "alias": "guecubu",
+  "name": "Гуэкубу",
+  "engName": "Guecubu",
+  "cr": 8,
+  "description": "Скелетный костяк выбирается из земли, его тело состоит в равной степени как из земли и почвы, так и из костей и гниющей плоти.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>).",
+  "names": "Гуэкубу",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

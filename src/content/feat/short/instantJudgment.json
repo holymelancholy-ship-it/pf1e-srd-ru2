@@ -1,0 +1,20 @@
+{
+  "id": 650,
+  "name": "Мгновенный Приговор",
+  "alias": "instantJudgment",
+  "requirements": "Классовая черта Двойной Приговор.",
+  "description": "Произнесите или измените Приговор как прерывающее действие",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

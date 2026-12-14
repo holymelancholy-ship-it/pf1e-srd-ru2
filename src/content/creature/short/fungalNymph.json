@@ -1,0 +1,32 @@
+{
+  "id": 1712,
+  "alias": "fungalNymph",
+  "name": "Нимфа, грибная",
+  "engName": "Fungal Nymph",
+  "cr": 8,
+  "description": "Шляпки грибов и плесень прорастают из-под бледной кожи этой гибкой женской фигуры, а споры выходят из её грибковых жабр.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичное доброе среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=augmented\" class=\"link\">изменённая</a> <a href=\"/bestiary/appendix/creatureTypes?scroll=fey\" class=\"link\">фея</a>)",
+  "names": "Нимфа, грибная",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

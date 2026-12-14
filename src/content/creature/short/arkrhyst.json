@@ -1,0 +1,41 @@
+{
+  "id": 946,
+  "alias": "arkrhyst",
+  "name": "Аркрист",
+  "engName": "Arkrhyst",
+  "cr": 15,
+  "description": "",
+  "exp": 51200,
+  "fullCreatureType": "Мужчина, <a href=\"/bestiary/beast/whiteDragonAncient\" class=\"link\">древний белый дракон</a>. Хаотичный злой огромный дракон (холодный).",
+  "names": "Аркрист",
+  "isUnique": true,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

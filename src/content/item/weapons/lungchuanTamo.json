@@ -1,0 +1,37 @@
+{
+  "alias": "lungchuanTamo",
+  "name": "Лунчуанское Тамо",
+  "engName": "Lungchuan Tamo",
+  "type": "К или Р",
+  "cost": 5,
+  "damageS": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "damageM": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "монашеское",
+  "description": "То, что кажется обыкновенной дубинкой, скрывает пару одинаковых кинжалов с тонкими лезвиями - идеальное метательное лезвие.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

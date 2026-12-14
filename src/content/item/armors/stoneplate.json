@@ -1,0 +1,24 @@
+{
+  "alias": "stoneplate",
+  "name": "Каменный доспех",
+  "engName": "Stoneplate",
+  "armorBonus": 9,
+  "maxDexBonus": 1,
+  "armorCheckPenalty": -6,
+  "cost": 1800,
+  "arcaneSpellFailureChance": 35,
+  "speed30": 15,
+  "speed20": 10,
+  "weight": 75,
+  "description": "Сотворённый дварфийскими мастерами из алхимически усиленных базальтовых плит, каменный доспех тяжёл и громоздок, но даёт невероятную защиту носителю. Обычно он предназначен для <a href=\"/race/dwarf\" class=\"link\">дварфов</a>-<a href=\"/class/druid\" class=\"link\">друидов</a>.",
+  "type": {
+    "name": "Тяжелая броня",
+    "alias": "heavyArmor"
+  },
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

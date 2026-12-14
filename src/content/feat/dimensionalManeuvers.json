@@ -1,0 +1,35 @@
+{
+  "alias": "dimensionalManeuvers",
+  "name": "Пространственный Маневр",
+  "engName": "Dimensional Maneuvers",
+  "description": "Получите +4 к проверкам боевых маневров при использовании <a href=\"/feat/dimensionalDervish\" class=\"link\">Пространственного дервиша</a>",
+  "requirements": "Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>, <a href=\"/feat/dimensionalAgility\" class=\"link\">Пространственная Ловкость</a>, <a href=\"/feat/dimensionalAssault\" class=\"link\">Пространственное Нападение</a>, <a href=\"/feat/dimensionalDervish\" class=\"link\">Пространственный Дервиш</a>, БМА +9.",
+  "fullDescription": "Ваша быстрая телепортация делает ваши боевые маневры более сложными, чтобы их избежать.",
+  "prerequisites": "Способность использовать классовую черту беспрепятственный шаг или заклинание <a href=\"/spell/dimensionDoor\" class=\"link\">дверь в пространстве</a>, <a href=\"/feat/dimensionalAgility\" class=\"link\">Пространственная Ловкость</a>, <a href=\"/feat/dimensionalAssault\" class=\"link\">Пространственное Нападение</a>, <a href=\"/feat/dimensionalDervish\" class=\"link\">Пространственный Дервиш</a>, БМА +9.",
+  "benefit": "При использовании черты <a href=\"/feat/dimensionalDervish\" class=\"link\">Пространственный Дервиш</a> вы получаете бонус +4 к проверкам боевых маневров, чтобы таранить, разоружать, перемещать или сбивать с ног противника.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": {
+    "name": "Пространственный Дервиш",
+    "alias": "dimensionalDervish"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

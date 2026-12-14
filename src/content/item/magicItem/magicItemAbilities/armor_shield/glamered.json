@@ -1,0 +1,17 @@
+{
+  "alias": "glamered",
+  "name": "Обманчивый",
+  "engName": "Glamered",
+  "aura": "Средняя иллюзия",
+  "cl": 10,
+  "bonusPrice": null,
+  "moneyPrice": 2700,
+  "description": "По волшебному слову обманчивый доспех принимает вид обычной одежды. Он при этом сохраняет все свои свойства, включая вес. Только заклинания вроде <a href=\"/spell/trueSeeing\" class=\"link\">истинного зрения</a> позволяют увидеть доспех сквозь эту иллюзию.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/disguiseSelf\" class=\"link\">изменение облика</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

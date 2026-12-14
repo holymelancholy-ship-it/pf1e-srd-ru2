@@ -1,0 +1,32 @@
+{
+  "alias": "cockatriceStrike",
+  "name": "Окаменяющий Удар",
+  "engName": "Cockatrice strike",
+  "description": "Превратите цель в камень критическим попаданием",
+  "requirements": "<a href=\"/feat/nedusasWrath\" class=\"link\">Гнев Медузы</a>, БМА +14",
+  "fullDescription": "Одним ударом вы превращаете Плоть В Камень.",
+  "prerequisites": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер кулачного боя</a>, <a href=\"/feat/gorgonsFist\" class=\"link\">Кулак горгоны</a>, <a href=\"/feat/nedusasWrath\" class=\"link\">Гнев медузы</a>, БМА +14.",
+  "benefit": "В качестве полного хода вы можете нанести одиночный безоружный удар по врагу, ошеломленному, парализованному, пораженному, оглушенному или без сознания. Если эта атака является критическим ударом, цель окаменевает, если она не преуспеет в проверке Стойкости со СЛ 10 + 1/2 вашего уровня персонажа + ваш модификатор <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>. Это сверхъестественный эффект полиморфа.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

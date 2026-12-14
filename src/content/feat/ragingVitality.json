@@ -1,0 +1,32 @@
+{
+  "alias": "ragingVitality",
+  "name": "Яростная Жизненная Сила",
+  "engName": "Raging vitality",
+  "description": "+2 бонус к <a href=\"/ability/constitution\" class=\"link\">Вын</a> во время ярости, ярость продолжается, если вы без сознания",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, Классовая способность Ярость",
+  "fullDescription": "Во время ярости вы полны сил и здоровья.",
+  "prerequisites": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 15, Классовая способность ярость.",
+  "benefit": "Всякий раз, когда вы в ярости, бонус боевого духа к вашей <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> увеличивается на +2. Ваша ярость не заканчивается, если вы теряете сознание. Находясь в бессознательном состоянии, вы все равно должны тратить раунды ярости в день каждый раунд.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

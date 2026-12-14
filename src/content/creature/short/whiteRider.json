@@ -1,0 +1,32 @@
+{
+  "id": 892,
+  "alias": "whiteRider",
+  "name": "Белый всадник",
+  "engName": "White rider",
+  "cr": 11,
+  "description": "Высокая красивая женщина сидит верхом на белой лошади. Она сжимает изящный длинный лук, сделанный из березы.",
+  "exp": 12800,
+  "fullCreatureType": "Принципиальная нейтральная средняя фея.",
+  "names": "Белый всадник",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": null
+}

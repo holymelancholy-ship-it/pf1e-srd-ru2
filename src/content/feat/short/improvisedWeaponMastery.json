@@ -1,0 +1,20 @@
+{
+  "id": 117,
+  "name": "Смертоносная импровизация",
+  "alias": "improvisedWeaponMastery",
+  "requirements": "БМА +8, Мастер импровизации или Универсальный метатель",
+  "description": "Импровизированное оружие становится смертоносным",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

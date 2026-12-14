@@ -1,0 +1,93 @@
+{
+  "alias": "eruptivePustules",
+  "name": "Высыпание Прыщей",
+  "engName": "Eruptive Pustules",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Ваша кожа покрывается опухшими, гнойными шишками, которые разрываются при ударе. Любое существо, которое поражает вас своим телом или оружием ближнего боя, наносит обычный урон, но в то же время получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона кислотой и должно пройти испытание Стойкости или стать дезориентированным на 1 раунд. Если атака против вас является критическим ударом, атакующий должен пройти испытание Стойкости или получить тошноту вместо дезориентации. Этот урон может наносить повреждения стаям.",
+  "shortDescription": "Кислотные фурункулы разрываются, когда на вас нападают.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ (П)",
+  "savingThrow": "Стойкость частично (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "кислота",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

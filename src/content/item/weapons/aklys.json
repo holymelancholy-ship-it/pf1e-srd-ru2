@@ -1,0 +1,37 @@
+{
+  "alias": "aklys",
+  "name": "Аклис",
+  "engName": "Aklys",
+  "type": "Д",
+  "cost": 5,
+  "damageS": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "20",
+  "misfire": null,
+  "capacity": null,
+  "weight": 2,
+  "special": "постановочное, сбивающее",
+  "description": "Аклис - это метательная дубинка с крючком на шнурке длиной 20 футов, обычно из плетеной кожи; вы можете метать аклис с помощью сопутствующего действия. Крюк позволяет совершать сбивание с ног на расстоянии. В некоторых аклисах просверлены отверстия, и они свистят, когда их бросают.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

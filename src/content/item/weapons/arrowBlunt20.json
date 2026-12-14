@@ -1,0 +1,40 @@
+{
+  "alias": "arrowBlunt20",
+  "name": "Стрела, тупая (20)",
+  "engName": "Arrow, blunt (20)",
+  "type": "Д",
+  "cost": 2,
+  "damageS": "",
+  "damageM": "",
+  "criticalRoll": "",
+  "criticalDamage": "",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 3,
+  "special": "см. текст",
+  "description": "У этих стрел есть закругленные деревянные кончики. Они наносят удары, а не проникающие повреждения. Лучник может использовать тупую стрелу для нанесения несмертельного урона (при обычном штрафе -4 за использование смертоносного оружия для нанесения несмертельного урона).",
+  "proficientCategory": {
+    "name": "Боеприпас",
+    "alias": "ammunition"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": [
+    "Длинный лук",
+    "Композитный длинный лук",
+    "Короткий лук",
+    "Композитный короткий лук",
+    "Стреляющая Трубка"
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

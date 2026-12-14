@@ -1,0 +1,32 @@
+{
+  "alias": "knockoutArtist",
+  "name": "Мастер Нокаута",
+  "engName": "Knockout Artist",
+  "description": "Получите +2 урона за каждую атаку исподтишка при нанесении несмертельного урона",
+  "requirements": "Классовая черта Атака исподтишка, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "fullDescription": "Вы можете использовать разрушительные удары.",
+  "prerequisites": "Классовая черта Атака исподтишка, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>.",
+  "benefit": "Когда вы используете свой невооруженный удар, чтобы нанести несмертельный урон и урон атаки исподтишка противнику, который оказался без своего бонуса <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> к КБ, вы получаете +1 бонус урона за каждую кость урона атаки исподтишка.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

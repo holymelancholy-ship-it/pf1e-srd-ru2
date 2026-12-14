@@ -1,0 +1,34 @@
+{
+  "alias": "alkaliFlask",
+  "name": "Щелочная Колба",
+  "engName": "Alkali Flask",
+  "type": "Кислота",
+  "cost": 15,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 1,
+  "special": "Урон брызгами, см. текст",
+  "description": "Эта склянка едкой жидкости вступает в реакцию с кислотами и природными кислотами. Вы можете бросить щелочную колбу в качестве жидкостного оружия с шаг дистанции в 10 футов. Против существ, не выделяющих слизь (не жиж), щелочная склянка действует как обычная склянка кислоты.\nПротив жиж и кислотных существ щелочная колба наносит двойной урон. Сложность создания с помощью навыка <a href=\"/skill/craft\" class=\"link\">Ремесло</a> (алхимик) равна 20.",
+  "proficientCategory": {
+    "name": "Алхимическое",
+    "alias": "alchemical"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

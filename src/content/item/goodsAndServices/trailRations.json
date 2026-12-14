@@ -1,0 +1,28 @@
+{
+  "alias": "trailRations",
+  "name": "Сухой паек",
+  "engName": "Trail Rations",
+  "equipmentSubType": null,
+  "cost": 0.5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": "*",
+  "craftDc": null,
+  "description": "Цена указана за дневное питание. Эта еда обычно представляет собой твердую пищу, вяленое мясо и сухофрукты, хотя вкусовые качества варьируются от региона к региону и от расы создателей. Пока он остается сухим, он может месяцами оставаться без брызг.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

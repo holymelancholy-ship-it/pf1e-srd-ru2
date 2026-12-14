@@ -1,0 +1,16 @@
+{
+  "alias": "elixirOfTumbling",
+  "name": "Эликсир акробатики",
+  "engName": "Elixir of tumbling",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

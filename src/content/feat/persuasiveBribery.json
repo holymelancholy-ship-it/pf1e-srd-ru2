@@ -1,0 +1,32 @@
+{
+  "alias": "persuasiveBribery",
+  "name": "Убедительный подкуп",
+  "engName": "Persuasive Bribery",
+  "description": "Давайте взятки эффективно и не оскорбляя других.",
+  "requirements": "<a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>",
+  "fullDescription": "Вы знаете, как получить максимальную отдачу от взяток.",
+  "prerequisites": "<a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>.",
+  "benefit": "Вы получаете бонус +2 на проверки <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> при попытке подкупить кого-либо и к проверкам <a href=\"/skill/diplomacy\" class=\"link\">Дипломатии</a> или <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>, чтобы торговаться с призванным существом (например, с <a href=\"/spell/planarAlly\" class=\"link\">потусторонним союзником</a> или <a href=\"/spell/planarBinding\" class=\"link\">потусторонним слугой</a>), в дополнение к любому бонусу от самой взятки. В первый раз, когда кто-то отказывается от взятки, которую вы предлагаете, отношение этого человека к вам не ухудшается, даже если предложение обычно оскорбляет человека.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 0,
+    "abbreviation": "UI"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

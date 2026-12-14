@@ -1,0 +1,20 @@
+{
+  "id": 827,
+  "name": "Расширенное средоточие вампира",
+  "alias": "extendedVampiricFocus",
+  "requirements": "Классовая особенность «Средоточие вампира»",
+  "description": "Дольше используйте «Средоточие вампира».",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Техника охотника на вампиров",
+      "alias": "vampireHunterTechnique"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

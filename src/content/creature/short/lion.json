@@ -1,0 +1,34 @@
+{
+  "id": 548,
+  "alias": "lion",
+  "name": "Лев",
+  "engName": "Lion",
+  "cr": 3,
+  "description": "Мышцы этой огромной кошки напрягаются, когда она обнажает клыки и трясёт густой гривой.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Лев",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    549
+  ]
+}

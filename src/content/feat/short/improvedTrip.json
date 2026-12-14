@@ -1,0 +1,20 @@
+{
+  "id": 43,
+  "name": "Сбивание с ног+",
+  "alias": "improvedTrip",
+  "requirements": "Защитная стойка",
+  "description": "+2 к сбиванию с ног, не провоцируете внеочередных атак",
+  "parentFeatId": 39,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

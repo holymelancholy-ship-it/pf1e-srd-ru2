@@ -1,0 +1,20 @@
+{
+  "id": 406,
+  "name": "Проницательный Взгляд",
+  "alias": "insightfulGaze",
+  "requirements": "Классовая черта Непреклонный Взор, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 5 рангов",
+  "description": "Когда используете <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a>, бросьте дважды и возьмите лучший результат",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

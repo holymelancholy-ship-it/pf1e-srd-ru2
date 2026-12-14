@@ -1,0 +1,20 @@
+{
+  "id": 310,
+  "name": "Шаг В Сторону+",
+  "alias": "improvedSidestep",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/sidestep\" class=\"link\">Шаг В Сторону</a>",
+  "description": "<a href=\"/feat/sidestep\" class=\"link\">Шаг В Сторону</a> с возможностью сделать 5-футовый шаг в следующем ходе",
+  "parentFeatId": 309,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "passForHuman",
+  "name": "Похож На Человека",
+  "engName": "Pass for human",
+  "description": "+10 к проверке <a href=\"/skill/disguise\" class=\"link\">Маскировки</a>, чтобы выглядеть как человек",
+  "requirements": "<a href=\"/race/halfElf\" class=\"link\">Полуэльф</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/halfling\" class=\"link\">полурослик</a>",
+  "fullDescription": "Вас легко принять за человека, а не за свою расу.",
+  "prerequisites": "<a href=\"/race/halfElf\" class=\"link\">Полуэльф</a>, <a href=\"/race/halfOrc\" class=\"link\">полуорк</a> или <a href=\"/race/halfling\" class=\"link\">полурослик</a> (см. Примечание).",
+  "benefit": "Вы получаете бонус +10 к проверкам <a href=\"/skill/disguise\" class=\"link\">Маскировки</a>, чтобы замаскировать себя под человека, и не получаете штраф за <a href=\"/skill/disguise\" class=\"link\">Маскировку</a> как члена другой расы, когда вы делаете это. В районах, населенных людьми, вы можете взять 10 к проверке <a href=\"/skill/disguise\" class=\"link\">Маскировки</a>, что означает, что большинство людей склонны считать вас человеком, если только у них нет причины думать иначе.",
+  "normal": "",
+  "special": "<a href=\"/race/halfling\" class=\"link\">полурослик</a> может взять эту черту, но в качестве обязательного условия должна быть черта <a href=\"/feat/childlike\" class=\"link\">Детский</a>. Преимущества двух черт складываются.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "alias": "lawyer",
+  "name": "Юрист",
+  "engName": "Lawyer",
+  "equipmentSubType": null,
+  "cost": null,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Юрист - это человек, который знает и практикует право. Юрист составляет и интерпретирует контракты, представляет клиентов или правительство в гражданских и уголовных процессах, дает юридические консультации или председательствует в делах в качестве судьи. Цена указана за сутки.",
+  "type": {
+    "name": "Жилье И Услуги",
+    "alias": "lodgingAndServices",
+    "description": "Иногда лучшее решение проблемы - нанять того, кто решит ее за тебя. Цены на проживание и услуги указаны в типичном городе или поселке."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "lawyerNovice",
+      "name": "Юрист, новичок",
+      "engName": "Lawyer, novice",
+      "equipmentSubType": null,
+      "cost": 0.5,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": null,
+      "type": {
+        "name": "Еда и питье",
+        "alias": "foodAndDrink",
+        "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+      },
+      "parents": [
+        "Юрист"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    },
+    {
+      "alias": "lawyerCompetent",
+      "name": "Юрист, компетентный",
+      "engName": "Lawyer, competent",
+      "equipmentSubType": null,
+      "cost": 3,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": null,
+      "type": {
+        "name": "Еда и питье",
+        "alias": "foodAndDrink",
+        "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+      },
+      "parents": [
+        "Юрист"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    },
+    {
+      "alias": "lawyerExperienced",
+      "name": "Юрист, эксперт",
+      "engName": "Lawyer, experienced",
+      "equipmentSubType": null,
+      "cost": 10,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Опытный юрист с успешной историей может взимать более высокие гонорары, чем новичок или компетентный, но ничем не примечательный.",
+      "type": {
+        "name": "Еда и питье",
+        "alias": "foodAndDrink",
+        "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+      },
+      "parents": [
+        "Юрист"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    }
+  ]
+}

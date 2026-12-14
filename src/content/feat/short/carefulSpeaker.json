@@ -1,0 +1,20 @@
+{
+  "id": 478,
+  "name": "Осторожный оратор",
+  "alias": "carefulSpeaker",
+  "requirements": "<a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 13.",
+  "description": "+2 бонус на некоторые проверки <a href=\"/skill/bluff\" class=\"link\">Блефа</a> и некоторые испытания Воли",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

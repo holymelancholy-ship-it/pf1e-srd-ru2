@@ -1,0 +1,10 @@
+{
+  "alias": "gathlain",
+  "name": "Гатлейн",
+  "book": {
+    "alias": "ultimateWilderness",
+    "name": "Ultimate Wilderness",
+    "order": 0,
+    "abbreviation": "UW"
+  }
+}

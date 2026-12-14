@@ -1,0 +1,32 @@
+{
+  "id": 1848,
+  "alias": "boneGolem",
+  "name": "Костяной голем",
+  "engName": "Bone golem",
+  "cr": 8,
+  "description": "Эта ужасная гуманоидная фигура представляет собой массу костей и черепов, связанных вместе гладкими верёвками из сухожилий.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>",
+  "names": "Костяной голем",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

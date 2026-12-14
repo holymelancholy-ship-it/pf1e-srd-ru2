@@ -1,0 +1,156 @@
+{
+  "id": 1381,
+  "isUnique": null,
+  "alias": "magmaDragon",
+  "name": "Магматический дракон",
+  "engName": "Magma dragon",
+  "description": "Между угольно-чёрной чешуей этого дракона протекают светящиеся струйки лавы, а в перепонках крыльев видны пылающие жаром вены.",
+  "names": "Магматический дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Хаотичный нейтральный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 4; <b>Размер:</b> маленький; <b>КЗ</b> <a href=\"/dice?notation=5d12&roll\" class=\"link\">5d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 40 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +4;</p>\n<p class=\"indent\"><b><a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">Губительное дыхание</a>:</b> конус, <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона огнем.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 13, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 16, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 12, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 12, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 11.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Горы.</p>\n<p class=\"indent\"><b>Климат:</b> Экстрапланарный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любые горы или подземелья (План Огня).</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Гробница магмы (Magma Tomb) (Св):</b> по достижении возраста великого змея магматический дракон может один раз в день плюнуть лавой на цель в пределах 120 футов, нанося урон, равный обычному <a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">губительному дыханию</a>. Эта магма мгновенно остывает - она не продолжает наносить урон в этот момент, но <a href=\"<a href=\"/bestiary/appendix/universalMonsterRules?scroll=entrap\" class=\"link\">пленение</a>\" class=\"link\">пленит</a> жертву в ловушку (СЛ равняется СЛ испытания <a href=\"/bestiary/appendix/universalMonsterRules?scroll=breathWeapon\" class=\"link\">губительного дыхания</a> дракона, <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> минут, твёрдость 8, ПЗ 45).</p>\n<p class=\"indent\"><b>Дыхание магмы (Magma Breath) (Св):</b> три раза в день древний или более старый магматический дракон может выдыхать конус лавы вместо огня. Урон не изменяется, но магма прилипает к тем, кому наносит урон, после этого нанося половину урона каждый раунд в течение <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> раундов. После остывания магма рассыпается в пыль.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Spell-Like Abilities) (Пс):</b> магматический дракон получает следующие псевдозаклинания, которые может неограниченно использовать (если не указано иное) по достижении указанной возрастной категории: очень молодой - <a href=\"/spell/burningHands\" class=\"link\">пылающие руки</a>; юный - <a href=\"/spell/scorchingRay\" class=\"link\">опаляющий луч</a>; взрослый - <a href=\"/spell/fireWall\" class=\"link\">огненная стена</a>; пожилой - <a href=\"/spell/fireShield\" class=\"link\">огненный щит</a> (горячий щит, постоянный); древний - <a href=\"/spell/delayedBlastFireball\" class=\"link\">отложенный огненный шар</a> (3/день); великий змей - <a href=\"/spell/wallOfLava\" class=\"link\">стена лавы</a>.</p>\n<p class=\"indent\"><b>Перегретый (Superheated) (Св):</b> по достижении молодого возраста атака укусом магматического дракона наносит дополнительный урон огнём, равный его возрастной категории.</p>\n<div class=\"tableBlock\">\n    <table class=\"commonTable\">\n        <thead>\n            <tr>\n                <td>Возрастная категория</td>\n                <td>Особые способности</td>\n                <td>УЗ</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>Змеёныш</td>\n                <td>Невосприимчивость к огню, уязвимость к холоду</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Очень молодой</td>\n                <td><a href=\"/spell/burningHands\" class=\"link\">Пылающие руки</a></td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>Молодой</td>\n                <td>Перегретый</td>\n                <td>1</td>\n            </tr>\n            <tr>\n                <td>Юный</td>\n                <td><a href=\"/spell/scorchingRay\" class=\"link\">Опаляющий луч</a></td>\n                <td>3</td>\n            </tr>\n            <tr>\n                <td>Подросток</td>\n                <td>СУ 5/магия, устойчивость к магии</td>\n                <td>5</td>\n            </tr>\n            <tr>\n                <td>Взрослый</td>\n                <td><a href=\"/bestiary/appendix/universalMonsterRules?scroll=frightfulPresence\" class=\"link\">Пугающее присутствие</a>, <a href=\"/spell/fireWall\" class=\"link\">огненная стена</a></td>\n                <td>7</td>\n            </tr>\n            <tr>\n                <td>Зрелый</td>\n                <td>СУ 10/магия</td>\n                <td>9</td>\n            </tr>\n            <tr>\n                <td>Пожилой</td>\n                <td><a href=\"/spell/fireShield\" class=\"link\">Огненный щит</a></td>\n                <td>11</td>\n            </tr>\n            <tr>\n                <td>Старый</td>\n                <td>СУ 15/магия</td>\n                <td>13</td>\n            </tr>\n            <tr>\n                <td>Древний</td>\n                <td>Дыхание магмы, <a href=\"/spell/delayedBlastFireball\" class=\"link\">отложенный огненный шар</a></td>\n                <td>15</td>\n            </tr>\n            <tr>\n                <td>Змей</td>\n                <td>СУ 20/магия</td>\n                <td>17</td>\n            </tr>\n            <tr>\n                <td>Великий змей</td>\n                <td>Гробница магмы, <a href=\"/spell/wallOfLava\" class=\"link\">стена лавы</a></td>\n                <td>19</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "cr": 4,
+  "exp": 1200,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Первобытный Дракон",
+    "alias": "primalDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой Магматический дракон",
+      "alias": "youngMagmaDragon"
+    },
+    {
+      "name": "Взрослый Магматический дракон",
+      "alias": "adultMagmaDragon"
+    },
+    {
+      "name": "Древний Магматический дракон",
+      "alias": "ancientMagmaDragon"
+    }
+  ]
+}

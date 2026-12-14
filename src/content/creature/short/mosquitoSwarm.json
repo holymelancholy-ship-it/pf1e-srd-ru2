@@ -1,0 +1,32 @@
+{
+  "id": 866,
+  "alias": "mosquitoSwarm",
+  "name": "Рой комаров",
+  "engName": "Mosquito swarm",
+  "cr": 3,
+  "description": "Жужжание и хаотичное движение тучи голодных комаров не предвещает ничего хорошего.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный миниатюрный вредитель (стая).",
+  "names": "Рой комаров",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

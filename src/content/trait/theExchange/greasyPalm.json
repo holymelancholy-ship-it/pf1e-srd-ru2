@@ -1,0 +1,24 @@
+{
+  "alias": "greasyPalm",
+  "name": "Загребущая рука",
+  "engName": "Greasy Palm",
+  "benefit": "Вы знаете, как с легкостью заставить людей делать то, что вы хотите. При подкупе неигрового персонажа, вы можете заплатить на 10% меньше и достичь такого же результата, что и персонаж без этого штриха.",
+  "prerequisites": "",
+  "type": {
+    "name": "Торговый союз",
+    "alias": "theExchange",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

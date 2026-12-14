@@ -1,0 +1,31 @@
+{
+  "alias": "filthFever",
+  "name": "Заражение крови",
+  "engName": "Filth fever",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 12",
+  "onset": "1d3 дня",
+  "frequency": "1/день",
+  "effect": "1d3 урона Ловкости и 1d3 урона Выносливости",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

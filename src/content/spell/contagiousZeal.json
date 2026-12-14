@@ -1,0 +1,112 @@
+{
+  "alias": "contagiousZeal",
+  "name": "Заразное рвение",
+  "engName": "Contagious Zeal",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Цель получает бонус боевого духа +2 к броскам атаки и урона от оружия, <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> временных ПЗ и бонус боевого духа +4 к испытаниям против эффектов страха и к СЛ проверок <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, предпринятых против нее. Один раз за раунд цель может выбрать еще одно существо, которое также получит этот бонус. Выбранное существо не может быть дальше от цели, чем 25 футов + 5 футов за каждые 2 уровня заклинателя, которыми вы обладаете, и существо не может быть выбрано таким образом более одного раза. Такие союзники получают только бонусы и временные ПЗ; они не продолжают распространять его среди других существ. Бонусы дополнительных существ и временные ПЗ разделяют продолжительность исходного заклинания, поэтому, когда эта продолжительность заканчивается, все затронутые существа теряют свои бонусы и все оставшиеся временные ПЗ от этого заклинания.",
+  "shortDescription": "Предоставьте бонусы и временные ПЗ, которые распространяются от существа к существу.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "принуждение,эмоции,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 3
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 3
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 3
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

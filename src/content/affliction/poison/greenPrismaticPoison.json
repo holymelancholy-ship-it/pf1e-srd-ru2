@@ -1,0 +1,31 @@
+{
+  "alias": "greenPrismaticPoison",
+  "name": "Зеленый радужный яд",
+  "engName": "Green prismatic poison",
+  "typeDescription": null,
+  "save": "Стойкости, СЛ зависит от заклинания",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": null,
+  "initialEffect": "смерть",
+  "secondaryEffect": "1 пункт урона <a href=\"/ability/constitution\" class=\"link\">Выносливости</a>",
+  "cure": "2 испытания подряд. Подробнее см. в описаниях заклинаний <a href=\"/spell/prismaticSphere\" class=\"link\">радужная сфера</a>, <a href=\"/spell/prismaticWall\" class=\"link\">радужная стена</a>, <a href=\"/spell/prismaticSpray\" class=\"link\">радужные брызги</a>",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Заклинание",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

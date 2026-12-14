@@ -1,0 +1,32 @@
+{
+  "id": 1739,
+  "alias": "haveroTentacle",
+  "name": "Щупальце хаверо",
+  "engName": "Havero Tentacle",
+  "cr": 6,
+  "description": "Невероятно длинное щупальце поражает воображение какому необъятному существу оно принадлежит.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральная злая крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>",
+  "names": "Щупальце хаверо",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

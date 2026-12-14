@@ -1,0 +1,31 @@
+{
+  "alias": "devilChills",
+  "name": "Дьявольский жар",
+  "engName": "Devil chills",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 14",
+  "onset": "1d4 дня",
+  "frequency": "1/день",
+  "effect": "1d4 урона Силе",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "3 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

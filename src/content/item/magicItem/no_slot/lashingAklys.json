@@ -1,0 +1,16 @@
+{
+  "alias": "lashingAklys",
+  "name": "Бичующий аклис",
+  "engName": "Lashing Aklys",
+  "slot": null,
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "shatteredStarBeyondTheDoomsdayDoor",
+    "name": "Shattered Star - Beyond the Doomsday Door",
+    "order": 1000,
+    "abbreviation": "SSBDD"
+  }
+}

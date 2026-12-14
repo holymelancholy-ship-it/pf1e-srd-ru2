@@ -1,0 +1,63 @@
+{
+  "alias": "protectiveSpirit",
+  "name": "Защитный Дух",
+  "engName": "Protective Spirit",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Защитный дух - это невидимая, бессмысленная, бесформенная сила, которая витает вокруг вас, защищая вас от неожиданных атак. Когда существо совершает атаку против вас, защитный дух немедленно атакует, используя ваш базовый модификатор атаки и ваш модификатор <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>. При успешном попадании дух не наносит урона, но существо пропускает внеочередную атаку. Защитный дух может защищать от нескольких внеочередных атак, равных вашему бонусу <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> (минимум 1) за раунд.\nЗащитный дух занимает ваше пространство и движется вместе с вами. Он не может быть атакован физическими атаками, ему не может быть нанесен вред, кроме как <a href=\"/spell/dispelMagic\" class=\"link\">Рассеиванием Магии</a>, <a href=\"https://pathfinder.family/spell/disintegrate\" class=\"link\">Дезинтеграцией</a>, <a href=\"/magicItem/sphereOfAnnihilation\" class=\"link\">Сферой Аннигиляции</a> или <a href=\"/magicItem/cancellation\" class=\"link\">Скипетром Отмены</a>. КД защитного духа от касательных атак - 10 + ваш модификатор <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>.",
+  "shortDescription": "Защищает от внеочередных атак.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "созидание",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

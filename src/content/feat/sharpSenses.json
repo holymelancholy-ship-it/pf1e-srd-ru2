@@ -1,0 +1,32 @@
+{
+  "alias": "sharpSenses",
+  "name": "Резкие Чувства",
+  "engName": "Sharp senses",
+  "description": "+4 расовый бонус на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a>",
+  "requirements": "Расовый штрих Острые Чувства",
+  "fullDescription": "Ваши чувства особенно остры, даже для вашего вида.",
+  "prerequisites": "Расовый штрих Острые Чувства.",
+  "benefit": "Вы получаете +4 расовый бонус на проверку навыков <a href=\"/skill/perception\" class=\"link\">Внимания</a>. Это заменяет обычный бонус от расового штриха Острые чувства.",
+  "normal": "Штрих Острые чувства обычно дает расовый бонус +2 к проверкам навыков <a href=\"/skill/perception\" class=\"link\">Внимания</a>.",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 262,
+  "name": "Перестановка+",
+  "alias": "improvedReposition",
+  "requirements": "Инт 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>.",
+  "description": "Вы знаете, как заставить ваших противников двигаться по полю боя.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

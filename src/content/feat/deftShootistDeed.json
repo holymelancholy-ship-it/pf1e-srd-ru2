@@ -1,0 +1,32 @@
+{
+  "alias": "deftShootistDeed",
+  "name": "Подвиг Ловкого Стрелка",
+  "engName": "Deft Shootist Deed",
+  "description": "Не провоцируете внеочередные атаки при использовании огнестрельного оружия",
+  "requirements": "Классовая черта Выдержка или черта <a href=\"/feat/amateurGunslinger\" class=\"link\">Стрелок-Любитель</a>, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>.",
+  "fullDescription": "Вы внимательно следите за своим оружием, позволяя избежать атак во время стрельбы и перезарядки огнестрельного оружия.",
+  "prerequisites": "Классовая черта Выдержка или черта <a href=\"/feat/amateurGunslinger\" class=\"link\">Стрелок-Любитель</a>, <a href=\"/feat/dodge\" class=\"link\">Уворот</a>, <a href=\"/feat/mobility\" class=\"link\">Подвижность</a>.",
+  "benefit": "Пока у вас есть хотя бы 1 пункт выдержки, вы не провоцируете внеочередные атаки при стрельбе или перезарядке огнестрельного оружия.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Черта выдержки",
+      "alias": "grit"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

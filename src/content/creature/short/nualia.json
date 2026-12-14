@@ -1,0 +1,37 @@
+{
+  "id": 969,
+  "alias": "nualia",
+  "name": "Нуалия",
+  "engName": "Nualia",
+  "cr": 5,
+  "description": "",
+  "exp": 1600,
+  "fullCreatureType": "Женщина, <a href=\"/race/aasimar\" class=\"link\">аасимар</a>, <a href=\"/class/cleric\" class=\"link\">жрец</a> Ламашту 4/<a href=\"/class/fighter\" class=\"link\">воин</a> 2. Хаотичное злое среднее потустороннее существо (местный).",
+  "names": "Нуалия",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": 976,
+  "alias": "xanesha",
+  "name": "Занеша",
+  "engName": "Xanesha",
+  "cr": 9,
+  "description": "",
+  "exp": 6400,
+  "fullCreatureType": "Женщина, <a href=\"/bestiary/beast/lamiaMatriarch\" class=\"link\">ламия-матриарх</a>, <a href=\"/class/rogue\" class=\"link\">плут</a> 1. Хаотичное злое крупное гуманоидное чудовище (перевёртыш).",
+  "names": "Занеша",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоидное чудовище",
+    "alias": "monstrousHumanoid"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

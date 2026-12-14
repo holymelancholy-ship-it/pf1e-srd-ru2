@@ -1,0 +1,29 @@
+{
+  "name": "Лезвие Темного Триумфа",
+  "alias": "bladeOfDarkTriumph",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Связанное оружие получает призрачное касание.",
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

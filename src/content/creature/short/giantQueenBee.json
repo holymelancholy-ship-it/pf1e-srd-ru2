@@ -1,0 +1,32 @@
+{
+  "id": 1195,
+  "alias": "giantQueenBee",
+  "name": "Гигантская Пчелиная Матка",
+  "engName": "Giant Queen Bee",
+  "cr": 5,
+  "description": "Эта гигантская пчела размером с лошадь и необычайно толстая, со светло-коричневыми полосками на теле.",
+  "exp": 1600,
+  "fullCreatureType": "Нейтральный крупный вредитель.",
+  "names": "Гигантская Пчелиная Матка",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

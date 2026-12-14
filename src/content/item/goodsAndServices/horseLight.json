@@ -1,0 +1,30 @@
+{
+  "alias": "horseLight",
+  "name": "Лошадь, легкая",
+  "engName": "Horse, light",
+  "equipmentSubType": "Скакуны",
+  "cost": 75,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 900,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "На этих <a href=\"/bestiary/beast/horse\" class=\"link\">лошадях</a> можно ездить верхом, но они часто служат носильщиками или запряженными в кареты.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": [
+    "Лошадь"
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

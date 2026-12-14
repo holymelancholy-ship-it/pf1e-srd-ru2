@@ -1,0 +1,31 @@
+{
+  "id": 2708,
+  "alias": "trenchMist",
+  "name": "Траншейный туман",
+  "engName": "Trench Mist",
+  "cr": 10,
+  "description": "Ядовитый пар горчичного цвета низко висит над полем боя, скрывая покачивающиеся тела мёртвых солдат.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральная злая гигантская <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (воздушный).",
+  "names": "Траншейный туман",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": null,
+  "roles": [
+    {
+      "name": "Особые",
+      "alias": "special"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

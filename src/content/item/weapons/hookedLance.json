@@ -1,0 +1,37 @@
+{
+  "alias": "hookedLance",
+  "name": "Кавалерийская Пика С Крюком",
+  "engName": "Hooked Lance",
+  "type": "К",
+  "cost": 3,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x4",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 10,
+  "special": "длинное, сбивающее",
+  "description": "У этой тонкой пики 10 футов длиной есть дополнительный крюк, выступающий из головы, который используется, чтобы зацепить одежду и броню противников. Кавалерийская пика с крюком, в отличие от кавалерийской пики, не может удерживаться одной рукой верхом и не наносит дополнительного урона, если используется верхом.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

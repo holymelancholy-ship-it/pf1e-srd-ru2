@@ -1,0 +1,89 @@
+{
+  "alias": "wine",
+  "name": "Вино",
+  "engName": "Wine",
+  "equipmentSubType": null,
+  "cost": null,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Вино делают из сброженного фруктового сока, обычно из винограда, но иногда также из ягод, яблок или даже риса (сакэ). Вино от определенных виноделов (и в определенные годы) может иметь гораздо более высокие цены. В более холодном климате вино, часто глинтвейн с фруктами, специями, медом и миндалем и служит согревающим напитком зимой.",
+  "type": {
+    "name": "Еда и питье",
+    "alias": "foodAndDrink",
+    "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "wineCommonPitcher",
+      "name": "Вино, дешевое (кувшин)",
+      "engName": "Wine, common (pitcher)",
+      "equipmentSubType": null,
+      "cost": 0.2,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 6,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": null,
+      "type": {
+        "name": "Еда и питье",
+        "alias": "foodAndDrink",
+        "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+      },
+      "parents": [
+        "Вино"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    },
+    {
+      "alias": "wineFineBottle",
+      "name": "Вино, изысканное (бутылка)",
+      "engName": "Wine, fine (bottle)",
+      "equipmentSubType": null,
+      "cost": 10,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 1.5,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": null,
+      "type": {
+        "name": "Еда и питье",
+        "alias": "foodAndDrink",
+        "description": "Эти цены указаны за еду и закуски в среднем городе или поселке. Если не указано иное, сумма, полученная по указанной цене, считается стандартной едой для одного человека."
+      },
+      "parents": [
+        "Вино"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    }
+  ]
+}

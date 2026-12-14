@@ -1,0 +1,44 @@
+{
+  "id": 373,
+  "alias": "goblin",
+  "name": "Гоблин",
+  "engName": "Goblin",
+  "cr": 0.333,
+  "description": "Это существо ростом всего три фута, а его щуплое тельце выглядит совсем маленьким по сравнению с несуразно массивной головой.",
+  "exp": 135,
+  "fullCreatureType": "<a href=\"/race/goblin\" class=\"link\">Гоблин</a>, <a href=\"/npc/warrior\" class=\"link\">боец</a> 1. Нейтральный злой небольшой гуманоид (гоблиноид).",
+  "names": "Гоблин",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    802,
+    803,
+    961,
+    962,
+    963,
+    1092
+  ]
+}

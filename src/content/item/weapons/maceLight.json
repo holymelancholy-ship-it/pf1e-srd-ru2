@@ -1,0 +1,37 @@
+{
+  "alias": "maceLight",
+  "name": "Легкая булава",
+  "engName": "Mace, light",
+  "type": "Д",
+  "cost": 5,
+  "damageS": "1d4",
+  "damageM": "1d6",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 4,
+  "special": null,
+  "description": "Булава состоит из украшенной металлической головы, насаженное на простую деревянную или металлическую рукоять. Голова булавы обычно имеет лезвия, чтобы причинить больше боли или повреждений. Некоторые более примитивные булавы сделаны из камня, привязанного к деревянной рукояти кожаными ремнями.",
+  "proficientCategory": {
+    "name": "Простое",
+    "alias": "simple"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": 504,
+  "alias": "zombie",
+  "name": "Зомби",
+  "engName": "Zombie",
+  "cr": 0.5,
+  "description": "Ходячий мертвец ковыляет, протянув руки вперёд. С его тела свисают грязные лохмотья и куски гниющей плоти.",
+  "exp": 200,
+  "fullCreatureType": "<b>Народ:</b> <a href=\"/race/human\" class=\"link\">Человек</a>. Нейтральная злая средняя нежить.",
+  "names": "Зомби",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    505,
+    506,
+    507,
+    924,
+    824,
+    882,
+    922,
+    923,
+    1024
+  ]
+}

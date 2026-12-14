@@ -1,0 +1,37 @@
+{
+  "id": 1255,
+  "alias": "nuglub",
+  "name": "Нуглуб",
+  "engName": "Nuglub",
+  "cr": 2,
+  "description": "У этого отвратительного, горбатого существа три светящихся голубых глаза. Жирные волосы растут из его головы и спины, покрывая его как плащ.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичная злая небольшая фея.",
+  "names": "Нуглуб",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Фея",
+    "alias": "fey"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

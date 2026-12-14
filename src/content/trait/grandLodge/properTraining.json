@@ -1,0 +1,24 @@
+{
+  "alias": "properTraining",
+  "name": "Правильное обучение",
+  "engName": "Proper Training",
+  "benefit": "Ваше обучение в Великой ложе не прошло даром. Выберите <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (география) или <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (история); вы получаете бонус (штрих) +1 на проверки выбранного навыка и он становится для вас классовым.",
+  "prerequisites": "",
+  "type": {
+    "name": "Великая ложа",
+    "alias": "grandLodge",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

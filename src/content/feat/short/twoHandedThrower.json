@@ -1,0 +1,20 @@
+{
+  "id": 601,
+  "name": "Двуручный Метатель",
+  "alias": "twoHandedThrower",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 15.",
+  "description": "Получите бонус <a href=\"/ability/strength\" class=\"link\">Силы</a> при использовании двух рук для метания полуторного или двуручного оружия",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "extractionScarificator",
+  "name": "Скарификатор",
+  "engName": "Extraction Scarificator",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  }
+}

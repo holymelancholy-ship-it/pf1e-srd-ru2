@@ -1,0 +1,36 @@
+{
+  "alias": "feintPartner",
+  "name": "Партнерский Финт",
+  "engName": "Feint Partner",
+  "description": "Когда союзник успешно выполняет финт, противник теряет бонус <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> против вашей следующей атаки",
+  "requirements": "<a href=\"/skill/bluff\" class=\"link\">Блеф</a> 1 ранг.",
+  "fullDescription": "Небольшая диверсия - это все, что вам нужно, чтобы проскользнуть через защиту вашего врага.",
+  "prerequisites": "<a href=\"/skill/bluff\" class=\"link\">Блеф</a> 1 ранг.",
+  "benefit": "Всякий раз, когда союзник, у которого есть эта черта, успешно обманывает противника, этот противник также теряет свой бонус <a href=\"/ability/dexterity\" class=\"link\">Ловкость</a> к КБ при следующей атаке, которую вы совершаете против него, до конца следующего хода обманувшего союзника.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

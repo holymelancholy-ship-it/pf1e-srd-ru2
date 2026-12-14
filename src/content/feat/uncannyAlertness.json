@@ -1,0 +1,32 @@
+{
+  "alias": "uncannyAlertness",
+  "name": "Невероятная Бдительность",
+  "engName": "Uncanny Alertness",
+  "description": "+1 на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a> и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> и +2 бонус на испытания против эффектов сна и обольщения",
+  "requirements": "<a href=\"/feat/alertness\" class=\"link\">Бдительность</a>",
+  "fullDescription": "Ваше исследование тайны и природы реальности дало вам обостренные чувства.",
+  "prerequisites": "<a href=\"/feat/alertness\" class=\"link\">Бдительность</a>.",
+  "benefit": "Эта черта дает вам дополнительный бонус +1 на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a> и <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a>, и вы получаете +2 бонус на испытания против эффектов сна и обольщения.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "hauntedGnome",
+  "name": "Призрачный Гном",
+  "engName": "Haunted Gnome",
+  "description": "Получите <a href=\"/spell/hauntedFeyAspect\" class=\"link\">аспект призрачной феи</a>",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, особенность народа гномья магия, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) 1 ранг.",
+  "fullDescription": "Вы используете свою магию <a href=\"/race/gnome\" class=\"link\">гномов</a>, чтобы принять жуткий иллюзорный облик.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, особенность народа гномья магия, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) 1 ранг.",
+  "benefit": "Вы добавляете <a href=\"/spell/hauntedFeyAspect\" class=\"link\">аспект призрачной феи</a> в свой список магии <a href=\"/race/gnome\" class=\"link\">гномов</a> как псевдозаклинание, и вы можете использовать это псевдозаклинание дважды в день.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

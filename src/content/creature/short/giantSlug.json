@@ -1,0 +1,32 @@
+{
+  "id": 703,
+  "alias": "giantSlug",
+  "name": "Слизень, гигантский",
+  "engName": "Giant slug",
+  "cr": 8,
+  "description": "Огромное коричнево-серое тело этого существа оставляет за собой дорогу из слизи, а длинный шипастый язык выискивает добычу.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный огромный вредитель.",
+  "names": "Слизень, гигантский",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

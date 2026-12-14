@@ -1,0 +1,20 @@
+{
+  "id": 828,
+  "name": "Узнать мастера",
+  "alias": "knowMaster",
+  "requirements": null,
+  "description": "Определите как была создана нежить.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Техника охотника на вампиров",
+      "alias": "vampireHunterTechnique"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

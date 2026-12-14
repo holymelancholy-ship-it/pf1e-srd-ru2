@@ -1,0 +1,108 @@
+{
+  "alias": "fleshwormInfestation",
+  "name": "Заражение Мясными Червями",
+  "engName": "Fleshworm Infestation",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "При касании вы вызываете заражение хищными червями, которые проявляются во плоти цели. Цель должна пройти испытание Стойкости каждый раунд. Неудача означает, что она получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов урона здоровью и 2 очка урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>, а также ошеломление на 1 раунд. Если она удачно проходит испытание, она не получает урон здоровья или <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> и является только дезориентированным на 1 раунд, а не ошеломленным. Поражение червями не может быть прекращено раньше путем <a href=\"/spell/removeDisease\" class=\"link\">исцеления от болезней</a> или <a href=\"/spell/heal\" class=\"link\">излечения</a>, поскольку заражение начинается заново, если текущие черви убиты. <a href=\"/spell/protectionFromEvil\" class=\"link\">Защита от зла</a> отменяет эффекты этого заклинания до тех пор, пока две продолжительности пересекаются. <a href=\"/spell/dispelEvil\" class=\"link\">Рассеивание зла</a> автоматически прекращает заражение мясными червями.",
+  "shortDescription": "Черви наносят урон ПЗ и <a href=\"/ability/dexterity\" class=\"link\">Лвк</a>.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ (П)",
+  "savingThrow": "Стойкость частично (см. текст)",
+  "spellResistance": 1,
+  "subSchool": "призывание,зло",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

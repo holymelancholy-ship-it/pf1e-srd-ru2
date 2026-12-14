@@ -1,0 +1,11 @@
+{
+  "alias": "samurai",
+  "name": "Самурай",
+  "description": "Почетный воин, преданный королевству и господину, которому служит.",
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  }
+}

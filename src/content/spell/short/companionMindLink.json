@@ -1,0 +1,39 @@
+{
+  "name": "Ментальная Связь С Верным Зверем",
+  "alias": "companionMindLink",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Вы можете поговорить со своим <a href=\"/bestiary/animalCompanion\" class=\"link\">верным зверем</a> и отдать животному команду быстрым действием.",
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 3
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 3
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 3
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

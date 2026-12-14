@@ -1,0 +1,49 @@
+{
+  "name": "Взрыв баньши",
+  "alias": "bansheeBlast",
+  "shortDescriptionComponents": null,
+  "shortDescription": "Конус наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона за уровень и вызывает <a href=\"/conditions?scroll=panicked\" class=\"link\">панику</a> у существ.",
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    }
+  ],
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  }
+}

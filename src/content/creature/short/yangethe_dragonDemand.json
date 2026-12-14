@@ -1,0 +1,32 @@
+{
+  "id": 1090,
+  "alias": "yangethe_dragonDemand",
+  "name": "Янгете",
+  "engName": "Yangethe",
+  "cr": 9,
+  "description": "Это шестиглазое чудовище похоже на мёртвое дерево. Оно обладает когтями, паучьими ногами и щупальцами, которые торчат из его пасти.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичная злая крупная аберрация.",
+  "names": "Янгете",
+  "isUnique": true,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

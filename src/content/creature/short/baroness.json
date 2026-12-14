@@ -1,0 +1,32 @@
+{
+  "id": 902,
+  "alias": "baroness",
+  "name": "Баронесса",
+  "engName": "Baroness",
+  "cr": 4,
+  "description": "Лицо этой женщины демонстрирует суровое выражение. Иней цепляется за ее кожу и одежду, но она, похоже, этого не замечает.",
+  "exp": 1200,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a> <a href=\"/class/witch\" class=\"link\">ведьма</a> (<a href=\"/class/archetype/witch/winterWitch\" class=\"link\">зимняя ведьма</a>) 5. Нейтральный злой средний гуманоид (человек).",
+  "names": "Баронесса",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": null
+}

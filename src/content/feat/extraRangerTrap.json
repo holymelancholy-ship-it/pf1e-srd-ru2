@@ -1,0 +1,32 @@
+{
+  "alias": "extraRangerTrap",
+  "name": "Дополнительные Ловушки Следопыта",
+  "engName": "Extra Ranger Trap",
+  "description": "Установливайте ловушки 2 дополнительных раза в день",
+  "requirements": "Классовая черта Ловушка",
+  "fullDescription": "Вы можете использовать ловушки следопыта чаще.",
+  "prerequisites": "Классовая черта Ловушка.",
+  "benefit": "Вы можете устанавливать <a href=\"/class/archetype/ranger/trapper\" class=\"link\">ловушки следопыта</a> два дополнительных раза в день.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "spineFlail",
+  "name": "Позвоночный цеп",
+  "engName": "Spine Flail",
+  "slot": null,
+  "type": {
+    "name": "Оружие ближнего боя",
+    "alias": "meeleWeapon"
+  },
+  "book": {
+    "alias": "shatteredStarTheAsylumStone",
+    "name": "Shattered Star - The Asylum Stone",
+    "order": 1000,
+    "abbreviation": "SSAS"
+  }
+}

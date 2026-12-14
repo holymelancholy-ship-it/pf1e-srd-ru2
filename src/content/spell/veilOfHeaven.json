@@ -1,0 +1,58 @@
+{
+  "alias": "veilOfHeaven",
+  "name": "Вуаль небес",
+  "engName": "Veil of Heaven",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы окружаете себя завесой позитивной энергии, из-за которой злые потусторонние не могут причинить вам вред. Находясь под действием этого заклинания, вы получаете +2 сакральный бонус к КБ и +2 сакральный бонус к испытаниям. Оба эти бонуса применяются только против атак или эффектов, созданных потусторонними с подтипом «злые». Вы можете отменить это заклинание быстрым действием, чтобы нанести <a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a> + 1 за уровень единиц урона всем злым потусторонним существам в пределах 5 футов от вас. Половина урона при успешном испытании Воли.",
+  "shortDescription": null,
+  "shortDescriptionComponents": null,
+  "range": "на себя или 5 футов; см. текст",
+  "target": "вы сами или все существа в пределах 5 футов; см. текст",
+  "area": null,
+  "effect": null,
+  "duration": "10 мин./1 УЗ (П)",
+  "savingThrow": "Воля, половина урона",
+  "spellResistance": 0,
+  "subSchool": "добро",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Евгений Черепанов",
+      "alias": "https://vk.com/topt007",
+      "isMain": true
+    }
+  ]
+}

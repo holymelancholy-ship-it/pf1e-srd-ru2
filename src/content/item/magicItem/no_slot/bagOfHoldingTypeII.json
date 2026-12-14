@@ -1,0 +1,16 @@
+{
+  "alias": "bagOfHoldingTypeII",
+  "name": "Бездонная сумка, тип II",
+  "engName": "Bag of holding type II",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

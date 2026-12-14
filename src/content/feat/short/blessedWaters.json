@@ -1,0 +1,20 @@
+{
+  "id": 825,
+  "name": "Освящённые воды",
+  "alias": "blessedWaters",
+  "requirements": null,
+  "description": "Используйте <a href=\"/spell/blessWater\" class=\"link\">освящение воды</a>, нанося больше урона при метании.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Техника охотника на вампиров",
+      "alias": "vampireHunterTechnique"
+    }
+  ],
+  "book": {
+    "alias": "vampireHunterD",
+    "name": "Vampire Hunter D",
+    "order": 1000,
+    "abbreviation": "VHD"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "alias": "leechingKit",
+  "name": "Пиявочница",
+  "engName": "Leeching Kit",
+  "equipmentSubType": null,
+  "cost": 5,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эта прочная керамическая банка имеет тяжелую крышку с несколькими крошечными отверстиями для впуска воздуха. Обычно она наполовину заполнена водой и содержит четыре взрослых пиявки, каждая длиной около 6 дюймов. Набор пиявок дает +2 ситуативный бонус на проверки <a href=\"/skill/heal\" class=\"link\">Лечения</a> для лечения яда. Используемая для лекарственного кровопускания пиявка может выжить в течение 6 месяцев между кормлениями.",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

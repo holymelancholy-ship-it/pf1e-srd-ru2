@@ -1,0 +1,112 @@
+{
+  "alias": "communeWithBirds",
+  "name": "Единение с птицами",
+  "engName": "Commune With Birds",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы задаете вопрос в форме птичьего крика, который можно услышать на расстоянии до мили, и вы можете понять ответы птиц в этом районе. В течение следующих 10 минут птицы отвечают, как если бы вы задали им вопрос, используя <a href=\"/spell/speakWithAnimals\" class=\"link\">разговор с животными</a>, давая вам общий согласованный ответ на вопрос, основанный на их знаниях. Например, вы можете спросить, есть ли в этом районе питьевая вода, где находятся хищники или другие существа, как добраться до вершины горы или другого природного объекта и т. д., а местные сообщества птиц ответят в меру своих возможностей.\nЕсли в пределах досягаемости нет птиц, заклинание не действует, и вы не получаете ответа. Любое существо, использующее <a href=\"/spell/speakWithAnimals\" class=\"link\">разговор с животными</a> (или аналогичную способность), которое слышит этот птичий зов, может понять ваш вопрос, хотя оно может быть не в состоянии ответить так, чтобы вы услышали.",
+  "shortDescription": "Задайте вопрос местным птицам.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "10 минут; см. текст",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": [
+    {
+      "name": "Тэнгу",
+      "alias": "tengu"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

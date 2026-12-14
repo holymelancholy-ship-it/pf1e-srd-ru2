@@ -1,0 +1,32 @@
+{
+  "alias": "gnomeTrickster",
+  "name": "Гном Трикстер",
+  "engName": "Gnome trickster",
+  "description": "Используйте <a href=\"/spell/mageHand\" class=\"link\">магическую руку</a> и <a href=\"/spell/prestidigitation\" class=\"link\">мелкие фокусы</a> один раз в день",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/race/gnome\" class=\"link\">гном</a>, штрих народа Гномья магия",
+  "fullDescription": "Ваш мистический талант выходят за рамки иллюзорного.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, <a href=\"/race/gnome\" class=\"link\">гном</a>, штрих народа Гномья магия.",
+  "benefit": "В дополнение к обычным псевдозаклинаниям гнома вы также получаете следующие псевдозаклинания: 1/день - <a href=\"/spell/mageHand\" class=\"link\">магическая рука</a> и <a href=\"/spell/prestidigitation\" class=\"link\">мелкие фокусы</a>.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

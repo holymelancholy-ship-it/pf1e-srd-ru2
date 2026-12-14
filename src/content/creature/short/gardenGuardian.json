@@ -1,0 +1,32 @@
+{
+  "id": 1713,
+  "alias": "gardenGuardian",
+  "name": "Страж сада",
+  "engName": "Garden guardian",
+  "cr": 7,
+  "description": null,
+  "exp": 3200,
+  "fullCreatureType": "<a href=\"/bestiary/beast/fungalCreature\" class=\"link\">Грибной</a> <a href=\"/bestiary/beast/janni\" class=\"link\">джанн</a>. Нейтральное злое среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=plant\" class=\"link\">растение</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>)",
+  "names": "Страж сада",
+  "isUnique": true,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Растение",
+    "alias": "plant"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

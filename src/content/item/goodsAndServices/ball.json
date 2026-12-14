@@ -1,0 +1,119 @@
+{
+  "alias": "ball",
+  "name": "Мяч",
+  "engName": "Ball",
+  "equipmentSubType": null,
+  "cost": null,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Этот мяч может быть надутым пузырем животного, вырезанным из светлого дерева, сшит из ткани, набит тканью или растительным волокном и зашит.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "ball2",
+      "name": "Мяч, 2 дюйма",
+      "engName": "Ball, 2 in.",
+      "equipmentSubType": null,
+      "cost": 0.08,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": null,
+      "type": {
+        "name": "Развлечения",
+        "alias": "entertainment",
+        "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+      },
+      "parents": [
+        "Мяч"
+      ],
+      "book": {
+        "alias": "advancedPlayerGuide",
+        "name": "Advanced Player's Guide",
+        "order": 2,
+        "abbreviation": "APG"
+      },
+      "childs": null
+    },
+    {
+      "alias": "ball5",
+      "name": "Мяч, 5 дюймов",
+      "engName": "Ball, 5 in.",
+      "equipmentSubType": null,
+      "cost": 0.2,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": null,
+      "type": {
+        "name": "Развлечения",
+        "alias": "entertainment",
+        "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+      },
+      "parents": [
+        "Мяч"
+      ],
+      "book": {
+        "alias": "advancedPlayerGuide",
+        "name": "Advanced Player's Guide",
+        "order": 2,
+        "abbreviation": "APG"
+      },
+      "childs": null
+    },
+    {
+      "alias": "ball10",
+      "name": "Мяч, 10 дюймов",
+      "engName": "Ball, 1 in.0",
+      "equipmentSubType": null,
+      "cost": 6,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 1,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": null,
+      "type": {
+        "name": "Развлечения",
+        "alias": "entertainment",
+        "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+      },
+      "parents": [
+        "Мяч"
+      ],
+      "book": {
+        "alias": "advancedPlayerGuide",
+        "name": "Advanced Player's Guide",
+        "order": 2,
+        "abbreviation": "APG"
+      },
+      "childs": null
+    }
+  ]
+}

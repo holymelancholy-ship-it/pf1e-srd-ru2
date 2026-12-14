@@ -1,0 +1,33 @@
+{
+  "id": 789,
+  "alias": "aeon",
+  "name": "Вечный",
+  "engName": "Aeon",
+  "cr": null,
+  "description": "Вечные ищут баланс во всем, начиная с самих себя. Большинство вечных воплощают мощную дихотомию, поддерживаемую в равновесии.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Вечный",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1789,
+    790,
+    791,
+    792,
+    793,
+    794
+  ]
+}

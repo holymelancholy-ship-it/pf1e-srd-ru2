@@ -1,0 +1,35 @@
+{
+  "alias": "greaterBlindFight",
+  "name": "Бой Вслепую++",
+  "engName": "Greater blind-fight",
+  "description": "Полное сокрытие считается нормальным сокрытием",
+  "requirements": "15 пунктов навыка <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/feat/improvedBlindFight\" class=\"link\">Бой Вслепую+</a>",
+  "fullDescription": "Ваши враги не могут спрятаться от вас.",
+  "prerequisites": "15 пунктов в навыке <a href=\"/skill/perception\" class=\"link\">Внимание</a>, <a href=\"/feat/improvedBlindFight\" class=\"link\">Бой Вслепую+</a>.",
+  "benefit": "Ваши атаки ближнего боя игнорируют шанс промаха меньше, чем полное сокрытие, и вы взаимодествуете с противниками с полным сокрытием, как если бы они имели нормальное сокрытие (шанс промаха 20% вместо 50%). Вы все еще можете перебрасывать неудачный бросок вероятности промаха из-за плохой видимости как обычно. Вы не теряете бонус <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> к классу брони, а противник не получает обычный бонус +2 за то, что он невидим.",
+  "normal": "",
+  "special": "Черта Высший Бой Вслепую бесполезна против персонажа, который является объектом заклинания <a href=\"/spell/blink\" class=\"link\">мерцание</a>.",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Бой Вслепую+",
+    "alias": "improvedBlindFight"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

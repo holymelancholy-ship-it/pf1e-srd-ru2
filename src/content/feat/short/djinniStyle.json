@@ -1,0 +1,24 @@
+{
+  "id": 531,
+  "name": "Стиль Джина",
+  "alias": "djinniStyle",
+  "requirements": "<a href=\"/ability/constitution\" class=\"link\">Вын</a> 13, <a href=\"/ability/wisdom\" class=\"link\">Мдр</a> 15, <a href=\"/feat/elementalFist\" class=\"link\">Стихийный Кулак</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +9 или <a href=\"/class/monk\" class=\"link\">монах</a> 5 уровня.",
+  "description": "Получите 1 дополнительное использование <a href=\"/feat/elementalFist\" class=\"link\">Стихийного Кулака</a> в день и бонус к урону электричеством",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта стиля",
+      "alias": "style"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

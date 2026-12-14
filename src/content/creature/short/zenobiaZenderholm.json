@@ -1,0 +1,32 @@
+{
+  "id": 1819,
+  "alias": "zenobiaZenderholm",
+  "name": "Зенобия Зендерхольм",
+  "engName": "Zenobia Zenderholm",
+  "cr": 11,
+  "description": null,
+  "exp": 12800,
+  "fullCreatureType": "<a href=\"https://pathfinder.family/vitalStatistics\" class=\"link\">Зрелая</a> женщина <a href=\"/race/human\" class=\"link\">человек</a> <a href=\"https://pathfinder.family/bestiary/beast/penanggalen\" class=\"link\">пенангален</a> <a href=\"/class/aristocrat\" class=\"link\">аристократ</a> 2/<a href=\"/class/cleric\" class=\"link\">жрец</a> <a href=\"https://pathfinder.family/god?menu=type_core&scroll=urgathoa\" class=\"link\">Ургатоа</a> 9. Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>",
+  "names": "Зенобия Зендерхольм",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "beltOfDwarvenkind",
+  "name": "Дварфийский пояс",
+  "engName": "Belt of dwarvenkind",
+  "slot": {
+    "name": "Пояс",
+    "alias": "belts"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

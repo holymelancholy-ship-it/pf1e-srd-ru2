@@ -1,0 +1,35 @@
+{
+  "id": 1226,
+  "alias": "rotGrub",
+  "name": "Трупный червь",
+  "engName": "Rot Grub",
+  "cr": 0,
+  "description": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Трупный червь",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1142,
+    1227
+  ]
+}

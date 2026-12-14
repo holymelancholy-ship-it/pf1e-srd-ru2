@@ -1,0 +1,32 @@
+{
+  "id": 409,
+  "alias": "pteranodon",
+  "name": "Птеранодон",
+  "engName": "Pteranodon",
+  "cr": 3,
+  "description": "Эту летучую рептилию просто опознать по двум огромным крыльям и характерному крупному выросту на голове.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Птеранодон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

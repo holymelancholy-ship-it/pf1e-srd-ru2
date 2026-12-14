@@ -1,0 +1,32 @@
+{
+  "alias": "pinningRend",
+  "name": "Прижимное Раздирание",
+  "engName": "Pinning Rend",
+  "description": "Против прижатого противника вы можете нанести кровотечение с помощью проверки захвата",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/greaterGrapple\" class=\"link\">Захват++</a>, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +9 или <a href=\"/class/monk\" class=\"link\">монах</a> 9-го уровня.",
+  "fullDescription": "Вы рвете плоть, когда наносите урон противнику, которого обездвижили.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/greaterGrapple\" class=\"link\">Захват++</a>, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, БМА +9 или <a href=\"/class/monk\" class=\"link\">монах</a> 9-го уровня.",
+  "benefit": "Пока ваш противник обездвижен, когда вы успешно делаете проверку боевого маневра захват, чтобы нанести урон противнику, используя невооруженный удар, одноручное или полуторное оружие, этот противник также получает кровотечение, равное вашему невооруженному удару или урону оружия (бросок кости). Любое существо, которое неуязвимо к критическим ударам, неуязвимо к эффектам этой черты.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "alias": "fieryRunes",
+  "name": "Огненные руны",
+  "engName": "Fiery Runes",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы заряжаете оружие магической руной огня. Когда использующий оружие успешно наносит удар противнику в ближнем бою с помощью этого оружия, он может разрядить руну как быстрое действие, чтобы нанести цели <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1 урона огнем. Этот урон не умножается при критическом ударе. Если цель имеет УкМ, вы проходите проверку УЗ (<a href=\"/dice?notation=1d20&roll\" class=\"link\">1d20</a>+УЗ) против этого УкМ, когда руна разряжается. Если УкМ руне было успешным, заклинание рассеивается; иначе, руна наносит урон как обычно.\nЗа каждые 2 УЗ после 3-го, руна наносит дополнительно <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1 урона огнем (<a href=\"/dice?notation=2d4&roll\" class=\"link\">2d4</a>+2 на 5-м, <a href=\"/dice?notation=3d4&roll\" class=\"link\">3d4</a>+3 на 7-м и т.д.) вплоть до максимума в <a href=\"/dice?notation=5d4&roll\" class=\"link\">5d4</a>+5 урона огнем на 11 УЗ.",
+  "shortDescription": "Зарядите оружие ближнего боя огненной руной, наносящей дополнительный урон.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "оружие ближнего боя (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ или пока не сработает (см. текст)",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "огонь",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 2
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "meleeTacticsToolbox",
+    "name": "Melee Tactics Toolbox",
+    "order": 1000,
+    "abbreviation": "MeTT"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Виктор Systemdeamon Барсуков",
+      "alias": "https://vk.com/vist269",
+      "isMain": true
+    }
+  ]
+}

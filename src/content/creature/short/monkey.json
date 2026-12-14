@@ -1,0 +1,34 @@
+{
+  "id": 668,
+  "alias": "monkey",
+  "name": "Обезьяна",
+  "engName": "Monkey",
+  "cr": 0.25,
+  "description": "Обезьяны - социальные животные, большую часть времени проводящие в поисках пищи. ",
+  "exp": 100,
+  "fullCreatureType": "Нейтральное маленькое животное.",
+  "names": "Обезьяна",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1436
+  ]
+}

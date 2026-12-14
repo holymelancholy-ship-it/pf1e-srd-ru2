@@ -1,0 +1,20 @@
+{
+  "id": 695,
+  "name": "Покров Призрачного Гнома",
+  "alias": "hauntedGnomeShroud",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, особенность народа гномья магия, <a href=\"/feat/hauntedGnome\" class=\"link\">Призрачный гном</a>, <a href=\"/feat/hauntedGnomeAssault\" class=\"link\">Нападение Призрачного Гнома</a>, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (магия) 6 рангов.",
+  "description": "Получите дополнительное использование магии гномов",
+  "parentFeatId": 694,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

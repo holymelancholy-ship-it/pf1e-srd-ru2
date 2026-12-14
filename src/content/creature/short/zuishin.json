@@ -1,0 +1,37 @@
+{
+  "id": 2390,
+  "alias": "zuishin",
+  "name": "Дзуйсин",
+  "engName": "Zuishin",
+  "cr": 10,
+  "description": "В этом тщательно продуманном доспехе можно разглядеть частичные очертания решительного воина.",
+  "exp": 9600,
+  "fullCreatureType": "Принципиальное доброе среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=kami\" class=\"link\">ками</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>).",
+  "names": "Дзуйсин;Храмовый ками",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

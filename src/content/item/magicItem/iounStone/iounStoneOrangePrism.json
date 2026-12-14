@@ -1,0 +1,19 @@
+{
+  "alias": "iounStoneOrangePrism",
+  "name": "Камень иуна, оранжевый кристалл",
+  "engName": "Ioun stone, orange prism",
+  "slot": {
+    "name": "Камень Иуна",
+    "alias": "iounStone"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

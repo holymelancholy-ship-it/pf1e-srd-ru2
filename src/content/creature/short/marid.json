@@ -1,0 +1,39 @@
+{
+  "id": 361,
+  "alias": "marid",
+  "name": "Марид",
+  "engName": "Marid",
+  "cr": 9,
+  "description": "Это создание напоминает могучего великана с сине-зелёной лишённой волос кожей, тёмно-синими глазами, густыми бровями и жемчужно-белыми зубами.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичное нейтральное крупное потустороннее существо (водяной, экстрапланарный).",
+  "names": "Марид",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    362
+  ]
+}

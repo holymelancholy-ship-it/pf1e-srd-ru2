@@ -1,0 +1,19 @@
+{
+  "alias": "fallingBell",
+  "name": "Падающий колокол",
+  "engName": "Falling bell",
+  "cr": 4,
+  "type": "механическая",
+  "dcPerception": 16,
+  "dcDisableDevice": 20,
+  "trigger": "вручную",
+  "duration": "",
+  "reset": "ремонт",
+  "effect": "бронзовый колокол падает; несколько целей (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> персонажей); атака +15 (<a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a> дробящего урона). Колокол делает в лестнице пролом длиной в 10 футов в том месте, где попал в какого-нибудь персонажа. Персонаж, получивший урон от колокола, падает вниз, получая соответствующий урон от падения, если только не пройдёт успешное испытание Реакции со СЛ 15, чтобы схватиться за лестницу.",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

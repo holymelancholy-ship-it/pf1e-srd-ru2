@@ -1,0 +1,45 @@
+{
+  "id": 1385,
+  "alias": "umbralDragon",
+  "name": "Теневой дракон",
+  "engName": "Umbral dragon",
+  "cr": 6,
+  "description": "Этот гладкий тёмный дракон движется с тревожащей змеиной грацией, его глаза светятся, как будто изнутри освещены багровыми углями.",
+  "exp": 2400,
+  "fullCreatureType": null,
+  "names": "Теневой дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1386,
+    1387,
+    1388
+  ]
+}

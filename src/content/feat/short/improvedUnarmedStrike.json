@@ -1,0 +1,20 @@
+{
+  "id": 68,
+  "name": "Мастер кулачного боя",
+  "alias": "improvedUnarmedStrike",
+  "requirements": null,
+  "description": "Вы всегда считаетесь вооруженным",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

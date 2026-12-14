@@ -1,0 +1,20 @@
+{
+  "id": 799,
+  "name": "Духовная специализация",
+  "alias": "spiritSpecialization",
+  "requirements": "Классовая особенность Духовная черта, <a href=\"/feat/spiritFocus\" class=\"link\">Любимый дух</a>",
+  "description": "Выберите одну дополнительную Духовную черту при вызове духа.",
+  "parentFeatId": 798,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "legendaryMediums",
+    "name": "Legendary mediums",
+    "order": 1000,
+    "abbreviation": "LM"
+  }
+}

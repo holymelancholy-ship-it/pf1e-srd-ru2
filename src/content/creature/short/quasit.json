@@ -1,0 +1,40 @@
+{
+  "id": 395,
+  "alias": "quasit",
+  "name": "Квазит",
+  "engName": "Quasit",
+  "cr": 2,
+  "description": "Из головы этого маленького жилистого крылатого демона растут витые рога, напоминающие бараньи.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичное злое маленькое потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Квазит",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    949,
+    964
+  ]
+}

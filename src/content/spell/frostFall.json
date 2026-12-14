@@ -1,0 +1,82 @@
+{
+  "alias": "frostFall",
+  "name": "Падение температуры",
+  "engName": "Frost fall",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Область действия заклинания окутывается леденящим холодом, нанося 2d6 очков урона холодом всем существам находящимся внутри. Существа, которым заклинание изначально наносит урон, должны пройти испытание Воли или стать ошеломленным на 1 раунд. Область остается холодной в течение всего времени действия заклинания. Любое существо, которое начинает свой ход в зоне действия заклинания, получает 1d6 очков урона холодом (при успешном испытании Стойкости, существо получает половину урона), но не становится ошеломленным даже при неудачном спасброске.",
+  "shortDescription": "Область покрывается обжигающим морозом.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "",
+  "area": "взрыв радиусом 5 футов",
+  "effect": "",
+  "duration": "1 раунд/2 уровня",
+  "savingThrow": "Стойкости частично",
+  "spellResistance": 1,
+  "subSchool": "холод",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

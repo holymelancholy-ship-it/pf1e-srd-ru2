@@ -1,0 +1,20 @@
+{
+  "id": 322,
+  "name": "Разламывающий Удар",
+  "alias": "sunderingStrike",
+  "requirements": "<a href=\"/feat/improvedSunder\" class=\"link\">Разрушение+</a>, БМА +9",
+  "description": "Попытайтесь расколоть оружие противника при успешном критическом ударе",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

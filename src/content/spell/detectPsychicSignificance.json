@@ -1,0 +1,72 @@
+{
+  "alias": "detectPsychicSignificance",
+  "name": "Обнаружение экстрасенсорного значения",
+  "engName": "Detect Psychic Significance",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы обнаруживаете присутствие экстрасенсорно значимых предметов поблизости от вас. К таким предметам относятся те, которые могут иметь значительные экстрасенсорные отпечатки или истории, которые могут быть прочитаны при разблокировке оккультного умения психометрии, или предметы, находящиеся под воздействием заклинаний <a href=\"/spell/chargeObject\" class=\"link\">заряд объекта</a> или <a href=\"/spell/implantFalseReading\" class=\"link\">внедрение ложного толкования</a>. Предметы в пределах досягаемости, которые содержат значительную экстрасенсорную энергию, вызывают признание в вашем мысленном взоре, но никакой другой информации не передается. Это заклинание не обнаруживает автоматически магические или строго согласованные предметы, хотя такие предметы часто имеют легендарную историю и могли иметь предыдущих владельцев, которые обладали экстрасенсорными способностями.",
+  "shortDescription": "Найдите экстрасенсорно заряженные предметы.",
+  "shortDescriptionComponents": "",
+  "range": "40 футов",
+  "target": null,
+  "area": "Взрыв с радиусом 40 футов, с центром на вас",
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 0
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 0
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 0
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 0
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 0
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

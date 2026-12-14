@@ -1,0 +1,20 @@
+{
+  "id": 505,
+  "name": "Сеть И Трезубец",
+  "alias": "netAndTrident",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/exoticWeaponProficiency\" class=\"link\">Обращение С Экзотическим Оружием</a> (сеть), <a href=\"/feat/netAdept\" class=\"link\">Адепт Сети</a>, <a href=\"/feat/twoWeaponFighting\" class=\"link\">Парное Оружие</a>.",
+  "description": "Можете владеть полуторным или одноручным оружием вместе с сетью",
+  "parentFeatId": 504,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

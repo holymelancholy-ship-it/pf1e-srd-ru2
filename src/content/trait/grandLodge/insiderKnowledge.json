@@ -1,0 +1,24 @@
+{
+  "alias": "insiderKnowledge",
+  "name": "Хорошо осведомлен",
+  "engName": "Insider Knowledge",
+  "benefit": "Капитан-куратор Валсин предпочитает быть в курсе всего в Сообществе следопытов, и вы тоже переняли эту привычку. Выберите <a href=\"/skill/diplomacy\" class=\"link\">Дипломатию</a> или <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (краеведение); вы получаете бонус (штрих) +1 на проверки выбранного навыка и он становится для вас классовым.",
+  "prerequisites": "",
+  "type": {
+    "name": "Великая ложа",
+    "alias": "grandLodge",
+    "description": "",
+    "parentType": {
+      "name": "Штрих фракции",
+      "alias": "faction",
+      "description": "",
+      "parentType": null
+    }
+  },
+  "book": {
+    "alias": "characterTraitsWebEnhancement",
+    "name": "Character Traits Web Enhancement",
+    "order": 20,
+    "abbreviation": "CTWE"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "alias": "persistentVigor",
+  "name": "Постоянная энергия",
+  "engName": "Persistent Vigor",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (стружка корня женьшеня)",
+  "description": "Вы наполнены постоянной энергией. Вы получаете быстрое исцеление 2 и невосприимчивы к эффектам кровотечения, а также к состояниям дезориентации и тошноты. Когда вы преуспеваете в испытании от болезни или эффекта яда, эта болезнь или эффект яда заканчиваются (как если бы вы преуспели в достаточном количестве испытаний, чтобы вылечить этот эффект).\nЕсли вы провалите испытание от болезни или эффекта яда, вы можете мгновенно отменить это заклинание, чтобы перебросить это испытание с бонусом +4; вы должны взять результат этого переброса, даже если он ниже.",
+  "shortDescription": "Получите быстрое исцеление 2, невосприимчивость к кровотечению и более быстрое восстановление от болезней и ядов.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/УЗ (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 4
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 4
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 4
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": 359,
+  "alias": "efreeti",
+  "name": "Ифрит",
+  "engName": "Efreeti",
+  "cr": 8,
+  "description": "У этого мускулистого великана есть маленькие чёрные рога, глаза напоминают тлеющие угли, а от алой кожи поднимаются струйки дыма.",
+  "exp": 4800,
+  "fullCreatureType": "Принципиальное злое крупное потустороннее существо (огненный, экстрапланарный).",
+  "names": "Ифрит",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2758,
+    360
+  ]
+}

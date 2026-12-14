@@ -1,0 +1,32 @@
+{
+  "id": 1053,
+  "alias": "cruelDireRat",
+  "name": "Лютая крыса",
+  "engName": "Cruel dire rat",
+  "cr": 0.5,
+  "description": "",
+  "exp": 200,
+  "fullCreatureType": "Усиленная <a href=\"/bestiary/beast/direRat\" class=\"link\">свирепая крыса</a>. Нейтральное небольшое животное.",
+  "names": "Лютая крыса",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  },
+  "childs": null
+}

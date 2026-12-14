@@ -1,0 +1,156 @@
+{
+  "id": 737,
+  "isUnique": false,
+  "alias": "ghoul",
+  "name": "Упырь",
+  "engName": "Ghoul",
+  "description": "У этого гуманоидного существа длинные и острые зубы, а его плотно обтянутое мертвенно-бледной кожей тело выглядит крайне истощённым.",
+  "names": "Упырь",
+  "rootPageDescription": null,
+  "cr": 1,
+  "exp": 400,
+  "fullCreatureType": "Хаотичная злая средняя нежить.",
+  "initiative": 2,
+  "senses": "ночное зрение 60 футов",
+  "perception": 7,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": 13,
+  "dexterity": 15,
+  "constitution": null,
+  "intelligence": 13,
+  "wisdom": 14,
+  "charisma": 14,
+  "maxAcDexterity": null,
+  "acNatural": 2,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": 13,
+  "hitPointsDescription": "<a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a>+4",
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": 2,
+  "reflex": 2,
+  "will": 5,
+  "willComment": null,
+  "defensiveAbilities": "сопротивление проводимой энергии +2",
+  "damageResist": null,
+  "immune": "особенности нежити",
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": "30 футов",
+  "meleeAttacks": "укус +3 (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>+1, болезнь и паралич) и 2 удара когтями +3 (<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>+1 и паралич)",
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": "паралич (Св) (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1 раундов, СЛ 13, <a href=\"/race/elf\" class=\"link\">эльфы</a> невосприимчивы к этому эффекту)",
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": 1,
+  "combatManeuverBonus": 2,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": 14,
+  "combatManeuverDefenseComment": null,
+  "feats": "<a href=\"/feat/weaponFinesse\" class=\"link\">Фехтование</a>",
+  "skills": "<a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> +4, <a href=\"/skill/perception\" class=\"link\">Внимание</a> +7, <a href=\"/skill/climb\" class=\"link\">Лазание</a> +6, <a href=\"/skill/swim\" class=\"link\">Плавание</a> +3, <a href=\"/skill/stealth\" class=\"link\">Скрытность</a> +7",
+  "skillsRacialModifiers": null,
+  "languages": "всеобщий",
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": "любая суша",
+  "organization": "одиночка, группа (2-4) или стая (7-12)",
+  "treasure": "обычные",
+  "specialAbilities": "<p class=\"indent\"><b>Болезнь (Св):</b> Упырья хворь: укус - ранение; Испытание: Стойкости со СЛ 13; Скрытый период: 1 день; Частота: 1/день; Действие: <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> урона <a href=\"/ability/constitution\" class=\"link\">Вын</a> и <a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a> урона <a href=\"/ability/dexterity\" class=\"link\">Лвк</a>; <a href=\"/skill/heal\" class=\"link\">Лечение</a>: 2 испытания подряд. СЛ испытания зависит от <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> упыря. Гуманоид, умерший от упырьей хвори, в следующую полночь поднимается из мёртвых в виде упыря. Гуманоид, превратившийся в упыря, не сохраняет способностей, которыми владел при жизни, и не находится под контролем других упырей, но жаждет плоти живых существ и ведёт себя как обычный упырь. Гуманоид с 4 и более КЗ оживает в виде вурдалака.</p>",
+  "fullDescription": "<p class=\"indent\">Упыри - нежить, обитающая вблизи кладбищ и питающаяся трупами. В легендах упоминается, что первые упыри были кровожадными каннибалами, чей неутолимый голод послужил причиной их возвращения к жизни, или людьми, вкусившими гнилой плоти своих собратьев, после чего они заболели, умерли и впоследствии восстали из мёртвых. Точно установить причины появления этих неупокоенных падальщиков не представляется возможным.</p>\n<p class=\"indent\">Упыри живут недалеко от поселений (на кладбищах, неподалёку от них, а также в канализации), где им хватает еды. Несмотря на то, что упырь предпочитает гнилое мясо и частенько прикапывает свою добычу, чтобы она дозрела, оголодавший упырь не побрезгует и свежей плотью. Большая часть упырей, обитающих на поверхности, достаточно примитивна, но поговаривают, что в глубоких подземельях есть целые города, населённые упырями, которыми управляют священники, служащие древним и жестоким божествам или демоническим владыкам голода. Эти «цивилизованные» упыри сохраняют свои омерзительные пристрастия в еде, поэтому мысль о сервированном столе для пира нежити, пожалуй, едва ли не отвратительнее идеи вскрывать гробы, чтобы поужинать.</p>",
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "animalCompanion": null,
+  "sizeType": {
+    "name": "Средний",
+    "alias": "medium"
+  },
+  "parent": null,
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Вурдалак",
+      "alias": "ghast"
+    },
+    {
+      "name": "Лацедон",
+      "alias": "lacedon"
+    },
+    {
+      "name": "Гоблин-вурдалак",
+      "alias": "goblinGhoul"
+    },
+    {
+      "name": "Вестник живодера",
+      "alias": "skinsawMan"
+    }
+  ]
+}

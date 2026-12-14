@@ -1,0 +1,37 @@
+{
+  "alias": "nineRingBroadsword",
+  "name": "Палаш, Девять Колец",
+  "engName": "Nine-Ring Broadsword",
+  "type": "Р",
+  "cost": 15,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 4,
+  "special": "монашеское",
+  "description": "Это оружие с широким лезвием имеет девять тяжелых колец, продетых через его хребет, что обеспечивает дополнительный вес, добавляя к его впечатляющей рубящей мощи.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Полуторное",
+    "alias": "oneHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

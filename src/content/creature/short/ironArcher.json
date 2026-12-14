@@ -1,0 +1,32 @@
+{
+  "id": 832,
+  "alias": "ironArcher",
+  "name": "Железный лучник",
+  "engName": "Iron archer",
+  "cr": 14,
+  "description": "",
+  "exp": 38400,
+  "fullCreatureType": "Нейтральная крупная конструкция.",
+  "names": "Железный лучник",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

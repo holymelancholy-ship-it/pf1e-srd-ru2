@@ -1,0 +1,20 @@
+{
+  "id": 365,
+  "name": "Критическое Увядание+",
+  "alias": "greaterBlightedCritical",
+  "requirements": "<a href=\"/feat/blightedCritical\" class=\"link\">Критическое Увядание</a>, УЗ 12",
+  "description": "Ваш критический удар от заклинания или псевдозаклинания поражает цель случайной высшей порчей",
+  "parentFeatId": 364,
+  "types": [
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

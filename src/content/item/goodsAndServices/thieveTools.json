@@ -1,0 +1,59 @@
+{
+  "alias": "thieveTools",
+  "name": "Набор Отмычек",
+  "engName": "Thieve's Tools",
+  "equipmentSubType": null,
+  "cost": 30,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Этот набор содержит отмычки и другие инструменты, необходимые для применения навыка <a href=\"/skill/disableDevice\" class=\"link\">Механики</a>. Без этого набора вам придется обходиться импровизированными аналогами (штраф -2 к проверкам <a href=\"/skill/disableDevice\" class=\"link\">Механики</a>).",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": [
+    {
+      "alias": "thieveToolsMasterwork",
+      "name": "Набор Отмычек, искусно сделанный",
+      "engName": "Thieve's Tools, masterwork",
+      "equipmentSubType": null,
+      "cost": 100,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 2,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Этот набор значительно расширен и улучшен по сравнению с обычным, так что вы получаете +2 (ситуативный) к проверкам <a href=\"/skill/disableDevice\" class=\"link\">Механики</a>.",
+      "type": {
+        "name": "Инструменты и ремесленное оборудование",
+        "alias": "toolsAndSkillKits",
+        "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+      },
+      "parents": [
+        "Набор Отмычек"
+      ],
+      "book": {
+        "alias": "coreRulebook",
+        "name": "Core Rulebook",
+        "order": 1,
+        "abbreviation": "CR"
+      },
+      "childs": null
+    }
+  ]
+}

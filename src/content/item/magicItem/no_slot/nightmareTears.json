@@ -1,0 +1,16 @@
+{
+  "alias": "nightmareTears",
+  "name": "Слёзы кошмаров",
+  "engName": "Nightmare Tears",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "lostCitiesOfGolarion",
+    "name": "Lost Cities of Golarion",
+    "order": 1000,
+    "abbreviation": "LCOG"
+  }
+}

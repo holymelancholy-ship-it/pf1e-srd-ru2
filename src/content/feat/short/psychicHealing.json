@@ -1,0 +1,20 @@
+{
+  "id": 787,
+  "name": "Экстрасенсорное исцеление",
+  "alias": "psychicHealing",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 11, <a href=\"/feat/psychicSensitivity\" class=\"link\">Экстрасенсорная чувствительность</a> или способность использовать экстрасенсорные заклинания, <a href=\"/skill/heal\" class=\"link\">Лечение</a> 3 ранга",
+  "description": "Используйте исцеление верой, чтобы вылечить смертельные раны и получить временные ПЗ.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

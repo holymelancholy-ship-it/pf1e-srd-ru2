@@ -1,0 +1,44 @@
+{
+  "id": 338,
+  "alias": "stoneGiant",
+  "name": "Каменный великан",
+  "engName": "Stone giant",
+  "cr": 8,
+  "description": "Точёная фигура этого великана и плоская скошенная голова создают впечатление, что он действительно высечен из камня.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный крупный гуманоид (великан).",
+  "names": "Каменный великан",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    942,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007
+  ]
+}

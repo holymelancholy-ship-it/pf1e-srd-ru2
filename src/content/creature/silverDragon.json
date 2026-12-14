@@ -1,0 +1,156 @@
+{
+  "id": 434,
+  "isUnique": false,
+  "alias": "silverDragon",
+  "name": "Серебряный дракон",
+  "engName": "Silver dragon",
+  "description": "Чешуя этого высокого изящного дракона сияет, как начищенное серебро, а на хвосте она напоминает перья.",
+  "names": "Серебряный дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Принципиальный добрый дракон (холодный).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 6; <b>Размер:</b> небольшой; <b>КЗ</b> <a href=\"/dice?notation=7d12&roll\" class=\"link\">7d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 40 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +6;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> конус, <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> урона холодом.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 13, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 14, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 14, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 15, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 14.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Горы.</p>\n<p class=\"indent\"><b>Климат:</b> Умеренный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> горы с умеренным климатом.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Грациозный полёт (Экс):</b> по достижении молодого возраста маневренность серебряного дракона в воздухе считается на одну категорию лучше, чем обычно.</p>\n<p class=\"indent\"><b>Зеркальная чешуя (Св):</b> любое заклинание, нацеленное на древнего или более старого серебряного дракона и не преодолевшее его УкМ, может быть отражено. Если проверка УЗ для преодоления УкМ дракона провалена на 5 и более, заклинание отражается. Если проверка провалена на 4 и менее, заклинание попросту не срабатывает. В остальном действие этой способности аналогично <a href=\"/spell/spellTurning\" class=\"link\">отражению заклинаний</a>.</p>\n<p class=\"indent\"><b>Истинная отвага (Экс):</b> по достижении возраста великого змея серебряный дракон получает способность сражаться, презрев раны и смерть. Если его ПЗ опускаются ниже 0, он остаётся в сознании, автоматически стабилизируется и может действовать дальше (но ошеломлён). Если он получит урон или станет целью заклинания, которые послужат причиной его смерти, он остаётся в живых на протяжении 1 раунда и может действовать как обычно (во время этого последнего раунда он не ошеломлён).</p>\n<p class=\"indent\"><b>Парализующее дыхание (Св):</b> вместо конуса холода серебряный дракон может выдохнуть конус парализующего газа. Существа в конусе должны пройти испытание Стойкости и при провале парализуются на <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов плюс 1 раунд за возрастную категорию дракона.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Пс):</b> серебряный дракон получает следующие псевдозаклинания, которые может неограниченно использовать по достижении указанного возраста: очень молодой - <a href=\"/spell/detectEvil\" class=\"link\">определение мировоззрения (зло)</a>; юный - <a href=\"/spell/featherFall\" class=\"link\">плавное падение</a>; взрослый - <a href=\"/spell/fogCloud\" class=\"link\">облако тумана</a>; пожилой - <a href=\"/spell/controlWinds\" class=\"link\">управление ветрами</a>; древний - <a href=\"/spell/controlWeather\" class=\"link\">управление погодой</a>; великий змей - <a href=\"/spell/reverseGravity\" class=\"link\">обратная гравитация</a>.</p>\n<p class=\"indent\"><b>Смена формы (Св):</b> серебряный дракон 3 раза в день может менять свою форму аналогично заклинанию <a href=\"/spell/polymorph\" class=\"link\">полиморф</a>, принимая облик любого животного или гуманоида.</p>\n<p class=\"indent\"><b>Туманное зрение (Экс):</b> по достижении юного возраста серебряный дракон учится прекрасно видеть в тумане и среди облаков.</p>\n<p class=\"indent\"><b>Хождение по облакам (Св):</b> по достижении очень молодого возраста серебряный дракон получает способность ходить по облакам и туману, как если бы они были твёрдой поверхностью.</p>\n<p class=\"indent\"><b>Холодная аура (Св):</b> пожилого серебряного дракона окружает сильный холод. Существа в пределах 5 футов получают <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона холодом в начале хода дракона. Аура древнего дракона увеличивается в радиусе до 10 футов, а аура великого змея наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона. Серебряный дракон может приостановить или возобновить действие ауры в любой момент в качестве свободного действия.</p>\n<div class=\"tableBlock\"><table class=\"commonTable\"><thead><tr><td>Возрастная категория</td><td>Особые способности</td><td>УЗ*</td></tr></thead><tbody><tr><td>Змеёныш</td><td>Невосприимчивость к кислоте, парализующее дыхание, смена формы, холодный подтип</td><td>-</td></tr><tr><td>Очень молодой</td><td><a href=\"/spell/detectEvil\" class=\"link\">Определение мировоззрения (зло)</a>, хождение по облакам</td><td>-</td></tr><tr><td>Молодой</td><td>Грациозный полёт</td><td>1</td></tr><tr><td>Юный</td><td>Плавное падение, туманное зрение</td><td>3</td></tr><tr><td>Подросток</td><td>СУ 5/магия, устойчивость к магии</td><td>5</td></tr><tr><td>Взрослый</td><td><a href=\"/spell/fogCloud\" class=\"link\">Облако тумана</a>, пугающее присутствие</td><td>7</td></tr><tr><td>Зрелый</td><td>СУ 10/магия</td><td>9</td></tr><tr><td>Пожилой</td><td><a href=\"/spell/controlWinds\" class=\"link\">Управление ветрами</a>, холодная аура</td><td>11</td></tr><tr><td>Старый</td><td>СУ 15/магия</td><td>13</td></tr><tr><td>Древний</td><td>Зеркальная чешуя, <a href=\"/spell/controlWeather\" class=\"link\">управление погодой</a></td><td>15</td></tr><tr><td>Змей</td><td>СУ 20/магия</td><td>17</td></tr><tr><td>Великий змей</td><td>Истинная отвага, <a href=\"/spell/reverseGravity\" class=\"link\">обратная гравитация</a></td><td>19</td></tr></tbody><tbody><tr><td colspan=\"3\">* Серебряный дракон может творить заклинания <a href=\"/class/cleric\" class=\"link\">жреца</a> как мистические.</td></tr></tbody></table></div>",
+  "cr": 6,
+  "exp": 2400,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Металлический Дракон",
+    "alias": "metallicDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой серебряный дракон",
+      "alias": "silverDragonYoung"
+    },
+    {
+      "name": "Взрослый серебряный дракон",
+      "alias": "silverDragonAdult"
+    },
+    {
+      "name": "Древний серебряный дракон",
+      "alias": "silverDragonAncient"
+    }
+  ]
+}

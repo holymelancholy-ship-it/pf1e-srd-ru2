@@ -1,0 +1,16 @@
+{
+  "alias": "buffoonSword",
+  "name": "Выдающий Меч",
+  "engName": "Buffoon's Sword",
+  "slot": null,
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

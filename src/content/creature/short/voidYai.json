@@ -1,0 +1,32 @@
+{
+  "id": 2139,
+  "alias": "voidYai",
+  "name": "Пустотный яй",
+  "engName": "Void yai",
+  "cr": 20,
+  "description": "Этот высокий трёхглазый рогатый великан ведёт себя с самоуверенностью непобедимого чемпиона бесчисленных войн.",
+  "exp": 307200,
+  "fullCreatureType": "Принципиальное злое огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=giant\" class=\"link\">великан</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=native\" class=\"link\">местный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=oni\" class=\"link\">о́ни</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>)",
+  "names": "Пустотный яй",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

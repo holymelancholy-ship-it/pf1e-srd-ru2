@@ -1,0 +1,63 @@
+{
+  "alias": "divineArrow",
+  "name": "Божественная Стрела",
+  "engName": "Divine Arrow",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы наполняете снаряд, такой как стрела или сюрикен, святой энергией, чтобы он наносил дополнительный урон нежити, равный урону, наносимому вашей способностью Возложение рук. Этот дополнительный урон не увеличивается при критическом ударе. Хотя это заклинание не расходует ежедневное использование вашей способности Возложение рук, вы должны иметь хотя бы одно ежедневное использование, чтобы сотворить это заклинание. Если снаряд поражает цель или уничтожается до истечения времени действия, заклинание заканчивается.",
+  "shortDescription": "Наполняет снаряд священной энергией.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один снаряд",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ или пока не сработает",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": "добро",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

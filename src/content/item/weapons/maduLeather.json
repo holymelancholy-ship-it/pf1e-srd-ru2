@@ -1,0 +1,37 @@
+{
+  "alias": "maduLeather",
+  "name": "Маду (из кожи)",
+  "engName": "Madu (leather)",
+  "type": "К",
+  "cost": 40,
+  "damageS": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "damageM": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 5,
+  "special": "постановочное",
+  "description": "Маду - круглый легкий кожаный щит с двумя рогами животных, обычно от антилопы, идущими от противоположных краев щита. Если вы опытны с маду, вы можете использовать его для защиты со штрафом -2 вместо обычного -4, а ваш штраф атаки за использование защитной стойки увеличивается на +1 (минимальный штраф -1). Вы не можете держать ничего другого в руке, в которой находится маду. Если вы не владеете маду, относитесь к нему как к легкому щиту. Маду нельзя разоружить. Маду предлагает одни и те же базовые преимущества защиты и атаки, хотя эти две разновидности по-разному реагируют на некоторые заклинания и эффекты (например, <a href=\"/spell/rustingGrasp\" class=\"link\">ржавящее прикосновение</a>). <a href=\"/class/druid\" class=\"link\">Друид</a> может использовать кожаное маду.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

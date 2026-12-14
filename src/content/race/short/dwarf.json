@@ -1,0 +1,10 @@
+{
+  "alias": "dwarf",
+  "name": "Дварф",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

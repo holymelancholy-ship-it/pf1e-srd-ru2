@@ -1,0 +1,26 @@
+{
+  "id": 2714,
+  "alias": "leadGolem",
+  "name": "Свинцовый голем",
+  "engName": "Lead Golem",
+  "cr": 10,
+  "description": "Эта горбатая фигура грубо походит на гуманоида, хотя и опирается на руки, чтобы поддерживать свой вес. По фактуре она напоминает извлечённую из земли жилу тускло-серых минералов.",
+  "exp": 9600,
+  "fullCreatureType": "Нейтральная крупная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Свинцовый голем",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

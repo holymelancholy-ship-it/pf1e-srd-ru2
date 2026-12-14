@@ -1,0 +1,37 @@
+{
+  "id": 2769,
+  "alias": "ithier",
+  "name": "Итиер",
+  "engName": "Ithier",
+  "cr": 17,
+  "description": "<a href=\"/bestiary/appendix/simpleTemplate?menu=advanced\" class=\"link\">Усиленный</a>, <a href=\"/bestiary/appendix/simpleTemplate?menu=sorcerer\" class=\"link\">чародей</a>, <a href=\"/bestiary/beast/scarletWalker\" class=\"link\">багряный паук</a>.",
+  "exp": 102400,
+  "fullCreatureType": "Принципиальное злое огромное <a href=\"/bestiary/appendix/creatureTypes?scroll=outsider\" class=\"link\">потустороннее существо</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=evil\" class=\"link\">злой</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=lawful\" class=\"link\">принципиальный</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=extraplanar\" class=\"link\">экстрапланарный</a>)",
+  "names": "Итиер",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

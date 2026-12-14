@@ -1,0 +1,19 @@
+{
+  "alias": "amuletOfThePlanes",
+  "name": "Планарный амулет",
+  "engName": "Amulet of the planes",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

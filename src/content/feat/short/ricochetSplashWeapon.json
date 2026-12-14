@@ -1,0 +1,20 @@
+{
+  "id": 432,
+  "name": "Рикошет Жидкостного Оружия",
+  "alias": "ricochetSplashWeapon",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, <a href=\"/feat/throwAnything\" class=\"link\">Универсальный Метатель</a>",
+  "description": "Совершите бросок атаки жидкостным оружием, если промахнулись и попали вв квадрат с другим существом",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

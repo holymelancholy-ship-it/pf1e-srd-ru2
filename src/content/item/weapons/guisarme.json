@@ -1,0 +1,37 @@
+{
+  "alias": "guisarme",
+  "name": "Гвизарма",
+  "engName": "Guisarme",
+  "type": "Р",
+  "cost": 9,
+  "damageS": "1d6",
+  "damageM": "2d4",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 12,
+  "special": "длинное, сбивающее",
+  "description": "Гвизарма представляет собой восьмифутовое древко, увенчанное широким лезвием с крюком на обухе.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

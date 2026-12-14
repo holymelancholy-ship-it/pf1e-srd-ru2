@@ -1,0 +1,20 @@
+{
+  "id": 3,
+  "name": "Бдительность",
+  "alias": "alertness",
+  "requirements": null,
+  "description": "+2 к проверкам Внимания и Проницательности",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

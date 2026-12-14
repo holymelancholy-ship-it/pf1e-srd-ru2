@@ -1,0 +1,130 @@
+{
+  "alias": "magicWeaponGreater",
+  "name": "Волшебное оружие, высшее",
+  "engName": "Magic Weapon, Greater",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (толченая известь и уголь)",
+  "description": "Оружие получает бонус +1 (усиление) за 4 УЗ (максимум +5) к атакам и урону. Он не складывается с бонусом к атакам от искусно сделанного оружия. Это не позволяет оружию преодолевать СУ, кроме СУ/магия. Вы не можете наложить это заклинание на естественное оружие вроде кулака (см. волшебный клык). Кулаки монаха считаются оружием, и к ним это заклинание применимо.\nВы также можете наложить это заклинание на боеприпасы, заколдовав до 50 стрел, болтов или ядер для пращи. Все они должны быть одного типа и сложены вместе (в одном колчане, например); после попадания или промаха они теряют магию. С точки зрения этого заклинания сюрикены считаются боеприпасом, а не метательным оружием.",
+  "shortDescription": "Дает оружию +1 (усиление)/4 УЗ (макс. +5).",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "один предмет оружия или 50 единиц боеприпасов (кучно собранных на момент сотворения заклинания)",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно, предмет)",
+  "spellResistance": 2,
+  "subSchool": null,
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Инквизитор",
+      "alias": "inquisitor",
+      "level": 3
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 3
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Охотник на вампиров",
+      "alias": "vampireHunter",
+      "level": 3
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,16 @@
+{
+  "alias": "bookOfInfiniteSpells",
+  "name": "Книга бесконечных заклинаний",
+  "engName": "Book of infinite spells",
+  "slot": null,
+  "type": {
+    "name": "Малый артефакт",
+    "alias": "minorArtifact"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "alias": "tearsOfDeath",
+  "name": "Слезы смерти",
+  "engName": "Tears of death",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 22",
+  "onset": "1 минута",
+  "frequency": "1/минута до 6 минут",
+  "effect": "1d6 урона <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> и паралич на 1 минуту",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": null,
+  "cost": 6500,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Контакт",
+      "alias": "contact"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

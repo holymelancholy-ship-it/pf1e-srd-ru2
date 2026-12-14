@@ -1,0 +1,32 @@
+{
+  "id": 1260,
+  "alias": "jellyfishSwarm",
+  "name": "Стая Медуз",
+  "engName": "Jellyfish Swarm",
+  "cr": 6,
+  "description": "Еле различимая в воде, эта грязная стая медуз размером с кулак извивается и корчится, стеной жгучих щупалец.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный миниатюрный вредитель (водный, стая).",
+  "names": "Стая Медуз",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

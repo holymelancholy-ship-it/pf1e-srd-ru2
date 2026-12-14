@@ -1,0 +1,34 @@
+{
+  "id": 1822,
+  "alias": "skunk",
+  "name": "Скунс",
+  "engName": "Skunk",
+  "cr": 0.25,
+  "description": "Это существо похоже на небольшого барсука. У него чёрный мех с белыми полосами, идущими от морды к пушистому хвосту, который предупреждающе поднят.",
+  "exp": 100,
+  "fullCreatureType": "Нейтральное маленькое <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>",
+  "names": "Скунс",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1823
+  ]
+}

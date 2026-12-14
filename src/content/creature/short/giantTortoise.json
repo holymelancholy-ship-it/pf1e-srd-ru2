@@ -1,0 +1,32 @@
+{
+  "id": 2847,
+  "alias": "giantTortoise",
+  "name": "Гигантская черепаха",
+  "engName": "Giant Tortoise",
+  "cr": 1,
+  "description": "Эта черепаха в половину роста человека, у неё куполообразный панцирь, жёсткая кожа и длинная шея.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Гигантская черепаха",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary4",
+    "name": "Bestiary 4",
+    "order": 2,
+    "abbreviation": "B4"
+  },
+  "childs": null
+}

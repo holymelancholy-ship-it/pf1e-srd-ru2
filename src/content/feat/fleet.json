@@ -1,0 +1,26 @@
+{
+  "alias": "fleet",
+  "name": "Быстроногий",
+  "engName": null,
+  "description": "Базовая скорость на 5 футов выше",
+  "requirements": null,
+  "fullDescription": "Вы передвигаетесь быстрее других.",
+  "prerequisites": "",
+  "benefit": "Если на вас нет брони или надета легкая броня, ваша базовая скорость увеличивается на 5 футов. Вы теряете преимущества от этой черты, если несете средний или тяжелый груз.",
+  "normal": "",
+  "special": "Вы можете брать эту черту несколько раз. Ее эффекты складываются.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

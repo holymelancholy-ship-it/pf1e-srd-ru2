@@ -1,0 +1,32 @@
+{
+  "id": 1759,
+  "alias": "cindermaw",
+  "name": "Углебрюх",
+  "engName": "Cindermaw",
+  "cr": 14,
+  "description": null,
+  "exp": 38400,
+  "fullCreatureType": "<a href=\"/bestiary/appendix/acquiredTemplates?menu=elementalInfused\" class=\"link\">Огненное существо</a> <a href=\"/bestiary/appendix/simpleTemplates?menu=advanced\" class=\"link\">усиленный</a> <a href=\"/bestiary/beast/purpleWorm\" class=\"link\">пурпурный червь</a>. Нейтральный гигантский <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=fire\" class=\"link\">огненный</a>)",
+  "names": "Углебрюх",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

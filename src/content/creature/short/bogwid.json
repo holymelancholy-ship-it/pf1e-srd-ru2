@@ -1,0 +1,32 @@
+{
+  "id": 2239,
+  "alias": "bogwid",
+  "name": "Богвид",
+  "engName": "Bogwid",
+  "cr": 5,
+  "description": "Это кошмарное создание передвигается по земле на восьми мускулистых щупальцах, оставляя за собой прозрачный липкий след, пахнущий гнилью. Его влажная зелёная с чёрным кожа покрыта буграми и наростами. На спине имеются десятки вздутий размером с кулак. Эти вздутия перемещаются и пульсируют с тошнотворной живостью, точно разумные маслянистые пузыри, грозящие лопнуть.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичная нейтральная средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Богвид",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarCurseOfTheLadyLight",
+    "name": "Shattered Star - Curse of the Lady's Light",
+    "order": 1000,
+    "abbreviation": "SSCLL"
+  },
+  "childs": null
+}

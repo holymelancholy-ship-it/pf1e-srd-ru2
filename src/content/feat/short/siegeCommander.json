@@ -1,0 +1,20 @@
+{
+  "id": 677,
+  "name": "Осадный Командир",
+  "alias": "siegeCommander",
+  "requirements": "<a href=\"/skill/craft\" class=\"link\">Ремесло</a> (осадное оружие) 5 рангов, <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (инженерное дело) 5 рангов или <a href=\"/skill/profession\" class=\"link\">Профессия</a> (осадный инженер) 1 ранг.",
+  "description": "Дайте оружейной команде +4 на проверки сборки или перемещения",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

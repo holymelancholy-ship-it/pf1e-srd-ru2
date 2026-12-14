@@ -1,0 +1,19 @@
+{
+  "alias": "periaptOfFoulRotting",
+  "name": "Оберег гниения",
+  "engName": "Periapt of foul rotting",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Проклятый предмет",
+    "alias": "cursedItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

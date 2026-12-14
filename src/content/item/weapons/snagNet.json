@@ -1,0 +1,34 @@
+{
+  "alias": "snagNet",
+  "name": "Сеть С Крюками",
+  "engName": "Snag Net",
+  "type": "К",
+  "cost": 30,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": 10,
+  "special": "сбивающее, см. текст",
+  "description": "Эта короткая широкая сеть покрыта колючими петлями и узлами. Она работает как обычная сеть, за исключением того, что у нее есть особенность оружия сбивание с ног. Если вы опутывание противника и удерживаете тянущуюся веревку, в свой ход вместо рукопашной атаки вы можете сделать проверку боевого маневра на сбивание с ног против этого противника; в случае успеха вы можете сбить с ног вашего оппонента или нанести ему 1 очко колющего урона. СЛ концентрации для заклинания во время опутывания в сети составляет 17 + круг заклинаний. Проверка <a href=\"/skill/escapeArtist\" class=\"link\">Изворотливости</a> со СЛ 22 чтобы выбраться из сети.",
+  "proficientCategory": {
+    "name": "Экзотическое",
+    "alias": "exotic"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

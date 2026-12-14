@@ -1,0 +1,73 @@
+{
+  "alias": "possessObject",
+  "name": "Обладание Объектом",
+  "engName": "Possess Object",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (драгоценный камень или кристалл стоимостью хотя бы 100 зм)",
+  "description": "Это заклинание действует как <a href=\"/spell/magicJar\" class=\"link\">колдовской сосуд</a>, за исключением того, что вы переносите свой разум на один объект, анимируя его, как если бы вы использовали <a href=\"/spell/animateObjects\" class=\"link\">оживить предметы</a>, за исключением того, что ваш разум контролирует объект, как если бы это было ваше собственное тело. Вы не можете говорить или произносить заклинания, обладая объектом. Поскольку ваше первоначальное тело фактически мертво, находясь под воздействием этого заклинания, это временно приостанавливает болезнь, яды и другие недуги, затрагивающие вас.",
+  "shortDescription": "Обладаете и оживляете один объект.",
+  "shortDescriptionComponents": "Ф",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "один предмет; см. текст",
+  "area": null,
+  "effect": null,
+  "duration": "1 час/1 УЗ или пока вы не вернетесь к своему телу",
+  "savingThrow": "Воли отменяет; см. текст",
+  "spellResistance": 3,
+  "subSchool": null,
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

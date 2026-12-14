@@ -1,0 +1,28 @@
+{
+  "alias": "monkey",
+  "name": "Обезьяна",
+  "engName": "Monkey",
+  "equipmentSubType": "Животные И Фамильяры",
+  "cost": 3,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 5,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Эти маленькие травоядные приматы можно встретить в самых разных средах обитания, но обычно предпочитают теплые леса и джунгли. Они могут захватывать и переносить предметы весом менее фунта. Иногда их используют как фамильяров. Более подробную информацию можно найти на <a href=\"/bestiary/beast/monkey\" class=\"link\">странице</a>.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

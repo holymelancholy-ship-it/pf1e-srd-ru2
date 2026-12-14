@@ -1,0 +1,32 @@
+{
+  "id": 1205,
+  "alias": "eaisge",
+  "name": "Эйсдж",
+  "engName": "Eaisge",
+  "cr": 1,
+  "description": "Вода льется изо рта и носа этого раздутого существа. Из его полусгнившей плоти торчат обломки дерева и зазубренные гвозди.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральная злая средняя нежить (водный)",
+  "names": "Эйсдж",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "ireOfTheStorm",
+    "name": "Ire of the Storm",
+    "order": 100,
+    "abbreviation": "IS"
+  },
+  "childs": null
+}

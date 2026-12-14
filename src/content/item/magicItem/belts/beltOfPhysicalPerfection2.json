@@ -1,0 +1,19 @@
+{
+  "alias": "beltOfPhysicalPerfection2",
+  "name": "Пояс телесного совершенства +2",
+  "engName": "Belt of physical perfection +2",
+  "slot": {
+    "name": "Пояс",
+    "alias": "belts"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

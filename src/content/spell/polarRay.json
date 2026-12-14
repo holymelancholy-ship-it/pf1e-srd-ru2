@@ -1,0 +1,78 @@
+{
+  "alias": "polarRay",
+  "name": "Морозный луч",
+  "engName": "Polar Ray",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (белый керамический конус или призма)",
+  "description": "С вашей руки срывается бело-голубой ледяной луч. Вам нужно попасть в цель дистанционной атакой касанием; луч наносит 1d6 урона от холода за единицу УЗ (максимум 25d6) и вызывает постоянную потерю 1d4 пунктов Ловкости.",
+  "shortDescription": "Дистанционная атака касанием, наносит 1d6/У3 урона от холода и обеспечивает потерю 1d4 пунктов Ловкости.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "",
+  "area": "",
+  "effect": "луч",
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "холод",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 8
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 8
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 8
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "water",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа воды",
+      "alias": "wuXingWater",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,35 @@
+{
+  "alias": "improvedSnapShot",
+  "name": "Выстрел Навскидку+",
+  "engName": "Improved Snap Shot",
+  "description": "Вы угрожаете еще 5 футам с помощью <a href=\"/feat/snapShot\" class=\"link\">Выстрела Навскидку</a>",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый Выстрел</a>, <a href=\"/feat/snapShot\" class=\"link\">Выстрел Навскидку</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, БМА +9.",
+  "fullDescription": "Вы можете воспользоваться уязвимостью вашего оппонента с большого расстояния, и не подвергая себя опасности.",
+  "prerequisites": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 15, <a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба Вблизи</a>, <a href=\"/feat/rapidShot\" class=\"link\">Быстрый Выстрел</a>, <a href=\"/feat/snapShot\" class=\"link\">Выстрел Навскидку</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, БМА +9.",
+  "benefit": "Вы угрожаете дополнительным 5 футам с <a href=\"/feat/snapShot\" class=\"link\">Выстрелом Навскидку</a>.",
+  "normal": "Проведение дистанционной атаки провоцирует внеочередные атаки.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Выстрел Навскидку",
+    "alias": "snapShot"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

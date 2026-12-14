@@ -1,0 +1,36 @@
+{
+  "alias": "cannonBall",
+  "name": "Пушечное ядро",
+  "engName": "Cannon ball",
+  "type": null,
+  "cost": 30,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 25,
+  "special": null,
+  "description": "Боеприпас для пушки и многих других осадных орудий. На то, чтобы поднять или достать пушечное ядро, средние и небольшие существа тратят сопутствующее действие, а для существ крупного размера или больше это свободное действие.",
+  "proficientCategory": {
+    "name": "Боеприпас",
+    "alias": "ammunition"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": [
+    "Пушка"
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  },
+  "childs": null
+}

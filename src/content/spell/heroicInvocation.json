@@ -1,0 +1,78 @@
+{
+  "alias": "heroicInvocation",
+  "name": "Героический Призыв",
+  "engName": "Heroic Invocation",
+  "castingTime": "10 минут",
+  "components": "С, Ж",
+  "description": "Используя миры древней силы, вы дарите героические способности всем существам, подверженным этому заклинанию. Они получают +4 бонус боевого духа на броски атаки и урона, получают <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> + 4 временных пунктов здоровья и становятся невосприимчивыми к эффектам страха и обольщения на время действия заклинания.\nПо окончании действия заклинания субъекты становятся утомленными.",
+  "shortDescription": "Дает ряду существ бонусы на атаки и урон, временные пункты здоровья и иммунитет к эффектам страха и обольщения.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно или несколько существ, два из которых не могут быть на расстоянии более 30 футов",
+  "area": null,
+  "effect": null,
+  "duration": "10 мин. /1 УЗ",
+  "savingThrow": "Воля отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "принуждения,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 9
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 9
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 9
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 9
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 9
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

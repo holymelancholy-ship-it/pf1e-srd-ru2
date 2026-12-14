@@ -1,0 +1,37 @@
+{
+  "id": 1837,
+  "alias": "mossTroll",
+  "name": "Моховой тролль",
+  "engName": "Moss troll",
+  "cr": 3,
+  "description": "У этого большого, долговязого гуманоида цвета мха вытянутая зубастая морда, и, кажется, он покрыт небольшими побегами.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=giant\" class=\"link\">великан</a>, <a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>)",
+  "names": "Моховой тролль",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

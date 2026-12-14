@@ -1,0 +1,20 @@
+{
+  "id": 439,
+  "name": "Больше Крови",
+  "alias": "sorcerousBloodstrike",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 13, Классовая черта <a href=\"/class/sorcerer\" class=\"link\">чародея</a> <a href=\"/class/sorcerer/bloodline\" class=\"link\">Наследие</a>",
+  "description": "Восстановите силу <a href=\"/class/sorcerer/bloodline\" class=\"link\">наследия</a>, когда вы уменьшите количество хитов существа до 0 или меньше",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

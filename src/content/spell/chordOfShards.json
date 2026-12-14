@@ -1,0 +1,63 @@
+{
+  "alias": "chordOfShards",
+  "name": "Хор Осколков",
+  "engName": "Chord Of Shards",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Во время вашего выступления барда вы можете сыграть поразительный аккорд, ноты которого превращаются в поток острых как бритва осколков. Осколки наносят <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> пунктов колющего урона всем существам, пойманным в зоне действия.",
+  "shortDescription": "Выступление наносит <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> колющего урона.",
+  "shortDescriptionComponents": "",
+  "range": "15 футов",
+  "target": null,
+  "area": "конусообразный взрыв",
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Реакция отменяет",
+  "spellResistance": 0,
+  "subSchool": null,
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

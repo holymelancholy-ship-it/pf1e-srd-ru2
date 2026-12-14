@@ -1,0 +1,32 @@
+{
+  "alias": "extraRagePower",
+  "name": "Дополнительные Силы Ярости",
+  "engName": "Extra rage power",
+  "description": "Получите одну дополнительную силу ярости",
+  "requirements": "Классовая способность Сила ярости",
+  "fullDescription": "Вы открыли новую способность, которую можете использовать во время ярости.",
+  "prerequisites": "Классовая способность Сила ярости.",
+  "benefit": "Вы получаете одну дополнительную силу ярости. Вы должны выполнить все предпосылки для этой силы ярости.",
+  "normal": "",
+  "special": "Вы можете получить <a href=\"/feat/extraRagePower\" class=\"link\">Дополнительную Силу Ярости</a> несколько раз.",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

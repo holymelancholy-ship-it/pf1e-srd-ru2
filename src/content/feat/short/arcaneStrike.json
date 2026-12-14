@@ -1,0 +1,20 @@
+{
+  "id": 22,
+  "name": "Волшебный удар",
+  "alias": "arcaneStrike",
+  "requirements": "Способность творить мистические заклинания",
+  "description": "+1 к урону, оружие считается магическим",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

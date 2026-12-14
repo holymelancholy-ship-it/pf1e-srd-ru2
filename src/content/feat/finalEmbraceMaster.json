@@ -1,0 +1,35 @@
+{
+  "alias": "finalEmbraceMaster",
+  "name": "Мастер Последнего Объятия",
+  "engName": "Final Embrace Master",
+  "description": "Ваша атака сдавливание наносит удвоенное количество кубиков урона",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 17, <a href=\"/ability/intelligence\" class=\"link\">Инт</a> 3; <a href=\"/bestiary/beast/naga\" class=\"link\">нага</a>, змеелюд или существа, которые имеют специальную атаку сдавливание; <a href=\"/feat/finalEmbrace\" class=\"link\">Последнее Объятие</a>; <a href=\"/feat/finalEmbraceHorror\" class=\"link\">Ужас Последнего Объятия</a>; БМА +9.",
+  "fullDescription": "Немногие существа могут пережить сокрушительный ужас вашего Последнего Объятия.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 17, <a href=\"/ability/intelligence\" class=\"link\">Инт</a> 3; <a href=\"/bestiary/beast/naga\" class=\"link\">нага</a>, змеелюд или существа, которые имеют специальную атаку сдавливание; <a href=\"/feat/finalEmbrace\" class=\"link\">Последнее Объятие</a>; <a href=\"/feat/finalEmbraceHorror\" class=\"link\">Ужас Последнего Объятия</a>; БМА +9.",
+  "benefit": "Удвойте количество кубиков урона для вашей специальной атаки сдавливанием.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Ужас Последнего Объятия",
+    "alias": "finalEmbraceHorror"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

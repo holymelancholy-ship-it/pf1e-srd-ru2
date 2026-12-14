@@ -1,0 +1,88 @@
+{
+  "alias": "corrosiveTouch",
+  "name": "Кислотное Касание",
+  "engName": "Corrosive Touch",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Ваша успешная рукопашная атака наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> пунктов кислотного урона за уровень заклинателя (максимум <a href=\"/dice?notation=5d4&roll\" class=\"link\">5d4</a>).",
+  "shortDescription": "Атака касанием наносит <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> кислоты/1 УЗ",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо или объект (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "созидание,кислота",
+  "school": {
+    "name": "Школа воплощения",
+    "alias": "conjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 1
+    },
+    {
+      "name": "Нескованный призыватель",
+      "alias": "unchainedSummoner",
+      "level": 1
+    },
+    {
+      "name": "Призыватель",
+      "alias": "summoner",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа воплощения",
+      "alias": "conjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

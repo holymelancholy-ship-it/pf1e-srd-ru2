@@ -1,0 +1,160 @@
+{
+  "id": 454,
+  "isUnique": false,
+  "alias": "blackDragon",
+  "name": "Чёрный дракон",
+  "engName": "Black dragon",
+  "description": "Из усеянной клыками пасти этого рогатого чёрного дракона сочится пузырящаяся зелёная кислота.",
+  "names": "Чёрный дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Хаотичный злой дракон (водяной).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 3; <b>Размер:</b> маленький; <b>КЗ</b> <a href=\"/dice?notation=4d12&roll\" class=\"link\">4d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 60 футов, плавание 60 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +3;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> линия, <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона кислотой.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 11, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 16, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 8, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 11, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 8.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Болота/трясины.</p>\n<p class=\"indent\"><b>Климат:</b> Тропический.</p>\n<p class=\"indent\"><b>Среда обитания:</b> тёплые болота.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>В трясине как дома (Экс):</b> по достижении очень молодого возраста чёрный дракон может передвигаться через топи и зыбуны без штрафов, со своей обычной скоростью.</p>\n<p class=\"indent\"><b>Дыхание под водой (Экс):</b> чёрный дракон может дышать под водой сколь угодно долго и может использовать губительное дыхание, заклинания и прочие способности, находясь под водой.</p>\n<p class=\"indent\"><b>Кислотный укус (Св):</b> укус пожилого дракона наносит дополнительно 2d6 урона кислотой. У древнего дракона урон увеличивается до <a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a>, а у великого змея - до <a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a>.</p>\n<p class=\"indent\"><b>Лужа кислоты (Св):</b> по достижении древнего возраста чёрный дракон может в качестве основного действия своим губительным дыханием создать лужу кислоты, имеющую радиус 5 футов за каждую возрастную категорию дракона. Когда создана лужа кислоты, все, кто в ней очутился, получают урон, равный урону от губительного дыхания (испытание Реакции уменьшает этот урон вдвое). Любое существо, начавшее свой ход в луже, получает урон, но может пройти испытание Реакции, чтобы снизить урон вдвое. Каждый раунд количество костей урона лужи уменьшается в два раза до тех пор, пока результат не будет меньше <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>. Лужа кислоты не тонет и наносит урон всем на поверхности воды.</p>\n<p class=\"indent\"><b>Порча воды (Пс):</b> по достижении взрослого возраста чёрный дракон может раз в день испортить 10 кубических футов стоячей воды, делая её тухлой и непригодной для дыхания. Эта способность влияет и на жидкости, содержащие воду. Водосодержащие волшебные предметы (например, зелья) и прочие жидкости, имеющиеся в распоряжении существа, должны пройти испытание Воли (СЛ такая же, как у пугающего присутствия этого дракона) или испортиться. Эта способность эквивалентна заклинанию 1 круга, а её дальность равна дальности пугающего присутствия этого дракона.</p>\n<p class=\"indent\"><b>Приворот рептилий (Пс):</b> великий змей может использовать эту способность три раза в день. Она работает аналогично заклинанию <a href=\"/spell/charmMonsterMass\" class=\"link\">массовый приворот (чудовище)</a>, но влияет только на животных-рептилий. Эта способность эквивалентна заклинанию 8 круга.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Пс):</b> чёрный дракон получает следующие псевдозаклинания, которые может неограниченно использовать по достижении указанного возраста: юный - <a href=\"/spell/darkness\" class=\"link\">тьма</a> (радиус 10 футов за возрастную категорию); пожилой - <a href=\"/spell/plantGrowth\" class=\"link\">рост растений</a>; древний - <a href=\"/spell/insectPlague\" class=\"link\">призыв ос</a>.</p>\n<p class=\"indent\"><b>Разговор с рептилиями (Пс):</b> по достижении молодого возраста чёрный дракон получает постоянное псевдозаклинание, позволяющее ему говорить с рептилиями. Действие этой способности аналогично заклинанию <a href=\"/spell/speakWithAnimals\" class=\"link\">разговор с животными</a>, но применяется только в отношении животных-рептилий.</p>\n<div class=\"tableBlock\"><table class=\"commonTable\"><thead><tr><td>Возрастная категория</td><td>Особые способности</td><td>УЗ</td></tr></thead><tbody><tr><td>Змеёныш</td><td>Водяной подтип, дыхание под водой, невосприимчивость к кислоте</td><td>-</td></tr><tr><td>Очень молодой</td><td>В трясине как дома</td><td>-</td></tr><tr><td>Молодой</td><td>Разговор с рептилиями</td><td>1</td></tr><tr><td>Юный</td><td><a href=\"/spell/darkness\" class=\"link\">Тьма</a></td><td>3</td></tr><tr><td>Подросток</td><td>СУ 5/магия, устойчивость к магии</td><td>5</td></tr><tr><td>Взрослый</td><td>Порча воды, пугающее присутствие</td><td>7</td></tr><tr><td>Зрелый</td><td>СУ 10/магия</td><td>9</td></tr><tr><td>Пожилой</td><td>Кислотный укус, <a href=\"/spell/plantGrowth\" class=\"link\">рост растений</a></td><td>11</td></tr><tr><td>Старый</td><td>СУ 15/магия</td><td>13</td></tr><tr><td>Древний</td><td>Лужа кислоты, <a href=\"/spell/insectPlague\" class=\"link\">призыв ос</a></td><td>15</td></tr><tr><td>Змей</td><td>СУ 20/магия</td><td>17</td></tr><tr><td>Великий змей</td><td>Приворот рептилий</td><td>19</td></tr></tbody></table></div>",
+  "cr": 3,
+  "exp": 800,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Цветной Дракон",
+    "alias": "chromaticDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Древний чёрный дракон",
+      "alias": "blackDragonAncient"
+    },
+    {
+      "name": "Зармангароф",
+      "alias": "zarmangarof"
+    },
+    {
+      "name": "Молодой чёрный дракон",
+      "alias": "blackDragonYoung"
+    },
+    {
+      "name": "Взрослый чёрный дракон",
+      "alias": "blackDragonAdult"
+    }
+  ]
+}

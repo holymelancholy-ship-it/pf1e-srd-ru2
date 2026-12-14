@@ -1,0 +1,32 @@
+{
+  "id": 1486,
+  "alias": "terrorBird",
+  "name": "Птица ужаса",
+  "engName": "Terror Bird",
+  "cr": 4,
+  "description": "Эта толстая, нелепая птица стоит на двух длинных когтистых ногах, но её клюв в форме топора выглядит наиболее свирепым.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральное крупное <a href=\"/bestiary/appendix/creatureTypes?scroll=animal\" class=\"link\">животное</a>.",
+  "names": "Птица ужаса",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1849,
+  "alias": "brassGolem",
+  "name": "Латунный голем",
+  "engName": "Brass golem",
+  "cr": 14,
+  "description": "Эта высокая латунная статуя, напоминающая злобного рогатого гуманоида, держит в металлических кулаках гигантский изогнутый меч.",
+  "exp": 38400,
+  "fullCreatureType": "Нейтральная огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>",
+  "names": "Латунный голем",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

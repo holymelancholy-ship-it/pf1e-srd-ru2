@@ -1,0 +1,28 @@
+{
+  "alias": "doctor",
+  "name": "Доктор",
+  "engName": "Doctor",
+  "equipmentSubType": null,
+  "cost": 1,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Врач - это специалист в области немагического исцеления и медицины. Типичный врач - это <a href=\"/feat/skillFocus\" class=\"link\">эксперт</a> 3-го уровня с 3-мя рангами в <a href=\"/skill/heal\" class=\"link\">Лечении</a>, с чертой <a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/heal\" class=\"link\">Лечение</a>) и рангами по другим ценным навыкам, таким как <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (природы) и <a href=\"/skill/knowledge\" class=\"link\">Знание</a> (религии). Опытный врач до 5-го уровня, имеет дополнительные ранги по соответствующим навыкам и получает в 5-10 раз больше; однако эти врачи имеют высокие требования и обычно нанимаются членами королевской семьи на полную ставку. Врач обычно немного знает о том, что может сделать местное магическое исцеление и где его найти. Цена указана за сутки.",
+  "type": {
+    "name": "Жилье И Услуги",
+    "alias": "lodgingAndServices",
+    "description": "Иногда лучшее решение проблемы - нанять того, кто решит ее за тебя. Цены на проживание и услуги указаны в типичном городе или поселке."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

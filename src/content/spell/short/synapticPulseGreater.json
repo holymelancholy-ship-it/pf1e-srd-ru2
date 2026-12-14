@@ -1,0 +1,34 @@
+{
+  "name": "Синаптический импульс, высший",
+  "alias": "synapticPulseGreater",
+  "shortDescriptionComponents": "",
+  "shortDescription": "Шокируйте существ в радиусе 30 футов на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> раундов.",
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 5
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

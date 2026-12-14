@@ -1,0 +1,37 @@
+{
+  "id": 1826,
+  "alias": "hieracosphinx",
+  "name": "Иеракосфинкс",
+  "engName": "Hieracosphinx",
+  "cr": 5,
+  "description": "Голова сокола с холодными глазами и большие крылья украшают тело этого львиного существа.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>",
+  "names": "Иеракосфинкс",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

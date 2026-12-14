@@ -1,0 +1,67 @@
+{
+  "alias": "hideFromAnimals",
+  "name": "Невидимость для животных",
+  "engName": "Hide from Animals",
+  "castingTime": "1 основное действие",
+  "components": "Ж, СФ",
+  "description": "Животные не могут обнаружить существ, защищенных этим заклинанием. Экстраординарные и сверхьестественные чувства, включая слепое чутье, слепозрение, нюх и виброчувствительность, также не помогают: животные ведут себя так, словно заколдованных существ просто нет. Если одно из этих существ прикасается к животному или нападает на кого угодно, в том числе с помощью чар, заклинание прекращает действовать для всех заколдованных.",
+  "shortDescription": "Делает одно существо/УЗ невидимым для животных.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "одно существо (которого коснулись)/1 УЗ",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./1 УЗ (П)",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

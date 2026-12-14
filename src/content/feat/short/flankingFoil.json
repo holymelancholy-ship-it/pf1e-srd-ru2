@@ -1,0 +1,20 @@
+{
+  "id": 689,
+  "name": "Неудачное Взятие В Тиски",
+  "alias": "flankingFoil",
+  "requirements": "",
+  "description": "Атакующие вас враги теряют свой бонус фланкирования против вас",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

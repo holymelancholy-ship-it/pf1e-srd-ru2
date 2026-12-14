@@ -1,0 +1,58 @@
+{
+  "alias": "bladeOfDarkTriumph",
+  "name": "Лезвие Темного Триумфа",
+  "engName": "Blade Of Dark Triumph",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Ваша связь между вашим злобным оружием и проклятым духом сильна. Оружие получает свойство призрачного касания. Вы можете изменить тип урона вашего оружия (дробящий, колющий, режущий) как быстрое действие. Вы получаете нечестивый бонус к вашему ЗБМ от атак разоружения и разрушения, направленных на ваше связанное оружие; этот бонус равен половине вашего уровня заклинателя.",
+  "shortDescription": "Связанное оружие получает призрачное касание.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "ваше связаное оружие",
+  "area": null,
+  "effect": null,
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 0,
+  "subSchool": "зло",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Антипаладин",
+      "alias": "antipaladin",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "alias": "sunderBreaker",
+  "name": "Ломатель разрушения",
+  "engName": "Sunder Breaker",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы накладываете на цель невидимый оберег. В следующий раз, когда существо преуспевает в боевом маневре разрушение против цели, оружие атакующего получает <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> единиц урона за уровень заклинателя (максимум <a href=\"/dice?notation=10d6&roll\" class=\"link\">10d6</a>). Если нападающий использовал для разрушения естественное оружие, нападающий получает половину этого урона. К этому урону применяется УкМ. Атакующий может пройти испытание Стойкости, чтобы уменьшить этот урон вдвое.\nЗащита на цели считается магической ловушкой и может быть обнаружена и отключена как таковая.",
+  "shortDescription": "Следующее оружие, разрушающее предмет, принадлежащий цели, получает урон.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 минута/УЗ (П) или пока не сработает",
+  "savingThrow": "Воли отменяет (безвредно) и см. текст",
+  "spellResistance": 2,
+  "subSchool": "сила",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 1
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 1
+    },
+    {
+      "name": "Колдун",
+      "alias": "magus",
+      "level": 1
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,17 @@
+{
+  "alias": "kiFocus",
+  "name": "Ци-фокусирующее",
+  "engName": "Ki focus",
+  "aura": "Среднее превращение",
+  "cl": 8,
+  "bonusPrice": 1,
+  "moneyPrice": null,
+  "description": "Это волшебное оружие служит проводником для ци своего владельца, позволяя применять ци-атаки этим оружием, словно без оружия. К таким атакам относятся удар ци <a href=\"/class/monk\" class=\"link\">монаха</a>, дрожащая ладонь и черта <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий кулак</a> (со всеми возможными ее дополнительными эффектами в случае <a href=\"/class/monk\" class=\"link\">монаха</a>). Только оружие ближнего боя может быть ци-фокусирующим.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, создатель должен быть <a href=\"/class/monk\" class=\"link\">монахом</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

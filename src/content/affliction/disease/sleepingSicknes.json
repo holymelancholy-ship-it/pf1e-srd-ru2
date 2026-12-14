@@ -1,0 +1,31 @@
+{
+  "alias": "sleepingSicknes",
+  "name": "Сонная болезнь",
+  "engName": "Sleeping Sicknes",
+  "typeDescription": "паразит",
+  "save": "Стойкости СЛ 14",
+  "onset": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> дня",
+  "frequency": "1/день",
+  "effect": "<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a> урона <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> и цель утомлена",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд или мышьяк. Лучшее лекарство от этой болезни - это введение пациенту яда мышьяка - если пациент выживает, существует совокупная вероятность 30%, что болезнь сразу излечивается.",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "heartOfTheJungle",
+    "name": "Heart of the Jungle",
+    "order": 100,
+    "abbreviation": "HJ"
+  }
+}

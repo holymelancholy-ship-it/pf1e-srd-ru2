@@ -1,0 +1,20 @@
+{
+  "id": 104,
+  "name": "Помеха для заклинаний",
+  "alias": "disruptive",
+  "requirements": "6 уровень воина",
+  "description": "Рядом с вами труднее творить заклинания",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

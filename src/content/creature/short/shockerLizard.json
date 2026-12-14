@@ -1,0 +1,32 @@
+{
+  "id": 748,
+  "alias": "shockerLizard",
+  "name": "Электрический ящер",
+  "engName": "Shocker lizard",
+  "cr": 2,
+  "description": "Эта рептилия размером примерно с собаку. У неё два рога, расположенных по сторонам головы, и зелёная чешуя, потрескивающая от электрических разрядов.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральный небольшой волшебный зверь.",
+  "names": "Электрический ящер",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

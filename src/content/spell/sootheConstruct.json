@@ -1,0 +1,101 @@
+{
+  "alias": "sootheConstruct",
+  "name": "Успокоение Конструкции",
+  "engName": "Soothe Construct",
+  "castingTime": "1 раунд",
+  "components": "С, Ж",
+  "description": "Вы успокаиваете стихийный дух выбранной конструкции, уменьшая его шанс сойти с ума на <a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>% за четыре уровня заклинателя (максимум <a href=\"/dice?notation=5d4&roll\" class=\"link\">5d4</a>%). Если заклинание применить на конструкции, которая уже пришла в бешенство, и вы являетесь ее хозяином, вы можете немедленно бросить <a href=\"/dice?notation=d100&roll\" class=\"link\">d100</a>, чтобы завершить состояние берсерка конструкции, она вернется в обычный режим, и шанс берсерка вернется к 0%.",
+  "shortDescription": "Уменьшите шанс ярости конструкции.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одна конструкция",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "нет",
+  "spellResistance": 0,
+  "subSchool": null,
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа металла",
+      "alias": "wuXingMetal",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

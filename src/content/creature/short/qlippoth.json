@@ -1,0 +1,38 @@
+{
+  "id": 1225,
+  "alias": "qlippoth",
+  "name": "Клипот",
+  "engName": "Qlippoth",
+  "cr": 0,
+  "description": "До того как возникла идея смертной жизни Бездна была полна мерзкой жизни. Эти существа существуют до сих пор, но в значительно меньшем количестве и часто только в самых глубоких ямах плана, известные как клипот.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Клипот",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    2939,
+    1588,
+    1437,
+    1587,
+    1438,
+    1590,
+    831,
+    1589
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1773,
+  "alias": "jubjubBird",
+  "name": "Птица юб-юб",
+  "engName": "Jubjub bird",
+  "cr": 15,
+  "description": "У этой огромной птицы хвост как у ящерицы и ярко-фиолетовые перья на спине и крыльях; остальная часть тела голая и чешуйчатая.",
+  "exp": 51200,
+  "fullCreatureType": "Нейтральный огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>",
+  "names": "Птица юб-юб",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

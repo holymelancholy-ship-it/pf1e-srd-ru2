@@ -1,0 +1,31 @@
+{
+  "alias": "curseOfFalseWisdom",
+  "name": "Проклятие ложной мудрости",
+  "engName": "Curse of False Wisdom",
+  "typeDescription": null,
+  "save": "Воли со СЛ 31",
+  "onset": null,
+  "frequency": "1 день",
+  "effect": "вытягивание <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": null,
+  "cost": null,
+  "description": "",
+  "mainType": {
+    "name": "Проклятие",
+    "alias": "curse"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Контакт",
+      "alias": "contact"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  }
+}

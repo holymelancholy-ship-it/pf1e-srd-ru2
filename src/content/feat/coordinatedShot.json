@@ -1,0 +1,36 @@
+{
+  "alias": "coordinatedShot",
+  "name": "Скоординированный выстрел",
+  "engName": "Coordinated Shot",
+  "description": "Когда союзник с этой чертой угрожает противнику, получите бонус +1 к проверкам дистанционной атаки или +2, если этот союзник берёт врага в тиски.",
+  "requirements": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>",
+  "fullDescription": "Ваши дистанционные атаки по противнику используют преимущество расположения вашего союзника.",
+  "prerequisites": "<a href=\"/feat/pointBlankShot\" class=\"link\">Стрельба вблизи</a>.",
+  "benefit": "Если ваш союзник с этой чертой угрожает противнику и не даёт ему укрытие от ваших дистанционных атак, вы получаете бонус +1 к дистанционным атакам против этого противника. Если ваш союзник с этой чертой берёт в тиски этого противника вместе с другим союзником (даже если у другого союзника нет этой черты), этот бонус увеличивается до +2.",
+  "normal": null,
+  "special": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 0,
+    "abbreviation": "ACG"
+  },
+  "helpers": [
+    {
+      "name": "Денис TaRs_WoLk Вишневский",
+      "alias": "https://vk.com/tars_wolk",
+      "isMain": true
+    }
+  ]
+}

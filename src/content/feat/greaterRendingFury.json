@@ -1,0 +1,35 @@
+{
+  "alias": "greaterRendingFury",
+  "name": "Раздирающий Гнев++",
+  "engName": "Greater Rending Fury",
+  "description": "Когда вы раздираете противника, вы наносите урон кровотечением",
+  "requirements": "<a href=\"/feat/improvedRendingFury\" class=\"link\">Раздирающий Гнев+</a>, <a href=\"/feat/rendingFury\" class=\"link\">Раздирающий Гнев</a>, БМА +12, особая атака <a href=\"/bestiary/appendix/universalMonsterRules\" class=\"link\">Раздирание</a>.",
+  "fullDescription": "Когда ваши когти цепляются за противника, эффект кровавый и ужасающий.",
+  "prerequisites": "<a href=\"/feat/improvedRendingFury\" class=\"link\">Раздирающий Гнев+</a>, <a href=\"/feat/rendingFury\" class=\"link\">Раздирающий Гнев</a>, БМА +12, особая атака <a href=\"/bestiary/appendix/universalMonsterRules\" class=\"link\">Раздирание</a>.",
+  "benefit": "Всякий раз, когда вы раздираете противника, вы наносите <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> урона кровотечением этому противнику. Это дополнение к эффектам Раздирания.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Раздирающий Гнев+",
+    "alias": "improvedRendingFury"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "alias": "gentleRepose",
+  "name": "Посмертный покой",
+  "engName": "Gentle Repose",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (соль и по медной монете на каждый глаз трупа)",
+  "description": "Вы можете сохранить останки мертвого существа, остановив процесс гниения. Это отодвигает временные ограничения для воскрешения из мертвых (см. возвращение к жизни): дни, в которые тело было защищено этим заклинанием, не берутся в расчет. Кроме того, это заклинание делает транспортировку убитого (и гниющего) спутника менее неприятным делом. Это заклинание можно применять как к целым телам, так и к их частям.",
+  "shortDescription": "Сберегает один труп от тления.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "труп (которого коснулись)",
+  "area": "",
+  "effect": "",
+  "duration": "1 день/1 УЗ",
+  "savingThrow": "Воли отменяет (предмет)",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 2
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 2
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 2
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 3
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 2
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 2
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

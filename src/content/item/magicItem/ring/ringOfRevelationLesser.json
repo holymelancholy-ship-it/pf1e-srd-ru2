@@ -1,0 +1,19 @@
+{
+  "alias": "ringOfRevelationLesser",
+  "name": "Кольцо Откровения, малое",
+  "engName": "Ring Of Revelation, lesser",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

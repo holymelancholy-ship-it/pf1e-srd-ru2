@@ -1,0 +1,29 @@
+{
+  "alias": "greaterGrapple",
+  "name": "Захват++",
+  "engName": null,
+  "description": "Поддержание захвата - сопутствующее действие",
+  "requirements": "Захват+, БМА +6",
+  "fullDescription": "Вы хорошо умеете удерживать захват.",
+  "prerequisites": "<a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер кулачного боя</a>, БМА +6, <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13.",
+  "benefit": "Вы получаете бонус +2 к проверкам захвата. Он складывается с бонусом, полученным от <a href=\"/feat/improvedGrapple\" class=\"link\">Захвата+</a>. После взятия противника в захват его удержание для вас - сопутствующее действие. Эта черта позволяет вам совершать два действия захвата в раунд (для перемещения противника, обездвиживания или нанесения урона), но вы не обязаны предпринимать оба. Для удержания захвата достаточно одной успешной проверки.",
+  "normal": "Удержание захвата - основное действие.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Захват+",
+    "alias": "improvedGrapple"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

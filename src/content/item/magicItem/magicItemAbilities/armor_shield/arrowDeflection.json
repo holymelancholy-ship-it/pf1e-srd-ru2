@@ -1,0 +1,17 @@
+{
+  "alias": "arrowDeflection",
+  "name": "Отбивающий стрелы",
+  "engName": "Arrow deflection",
+  "aura": "Слабое преграждение",
+  "cl": 5,
+  "bonusPrice": 2,
+  "moneyPrice": null,
+  "description": "Этот щит защищает владельца, как если бы тот имел черту <a href=\"/feat/deflectArrows\" class=\"link\">Отбивание стрел</a>. Один раз в раунд, когда в него попадает атака дистанционным оружием, он может попытаться пройти испытание Реакции со СЛ 20 + 6онус усиления летящего в него оружия, если таковой имеется. При успехе щит отбивает этот предмет в сторону. Владелец должен знать об атаке и не быть застигнут врасплох. Попытка отбить дистанционное оружие не считается действием. Некоторые виды дистанционного оружия, вроде брошенных <a href=\"/bestiary/beast/giant\" class=\"link\">великанами</a> глыб или <a href=\"/spell/acidArrow\" class=\"link\">кислотной стрелы</a>, отбивать нельзя.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/shield\" class=\"link\">щит</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

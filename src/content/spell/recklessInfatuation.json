@@ -1,0 +1,93 @@
+{
+  "alias": "recklessInfatuation",
+  "name": "Безрассудная влюблённость",
+  "engName": "Reckless infatuation",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы наполняете свою цель чувством непреодолимого влечения к конкретному человеку, которого она знает. В момент сотворения вы выбираете одно существо как объект влечения цели. После этого цель делает все возможное, чтобы оставаться в пределах 30 футов от объекта своего влечения. Если цель выходит за пределы этой дистанции, она ошеломлена до тех пор, пока снова не окажется около объекта своего влечения. Если пребывание в пределах 30 футов от объекта своего влечения поставит цель в явную физическую опасность, цель может попытаться пройти второе испытание, чтобы отменить эффект заклинания.\nБезрассудная влюблённость отменяет <a href=\"/spell/unadulteratedLoathing\" class=\"link\">неподдельную ненависть</a>.",
+  "shortDescription": "Цель вынуждена оставаться рядом с другим существом.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 день/уровень",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,эмоция,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

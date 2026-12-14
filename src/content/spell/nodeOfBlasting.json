@@ -1,0 +1,67 @@
+{
+  "alias": "nodeOfBlasting",
+  "name": "Узел взрыва",
+  "engName": "Node of Blasting",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Вы наполняете объект экстрасенсорной энергией. Узел взрыва вызывает ментальный взрыв, когда существо с разумом касается объекта, нанося <a href=\"/dice?notation=6d6&roll\" class=\"link\">6d6</a> пунктов повреждения существу, касающемуся объекта, и ошеломляя на 1 минуту. Успешная испытание уменьшает урон вдвое и сводит на нет состояние ошеломления.\nМагические ловушки, такие как узел взрыва, трудно обнаружить и обезвредить. Персонаж с классовой способностью поиск ловушек может использовать <a href=\"/skill/disableDevice\" class=\"link\">Механику</a>, чтобы сломать узел взрыва. СЛ, чтобы найти узел взрыва с помощью <a href=\"/skill/perception\" class=\"link\">Внимания</a> и обезвредить его с помощью <a href=\"/skill/disableDevice\" class=\"link\">Механики</a>, равны 25 + уровень заклинания. Вдобавок существо с разблокированным оккультным навыком чтения ауры может попытаться выполнить ту же проверку <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы заметить узел взрыва.",
+  "shortDescription": "Поместите ловушку на объект, чтобы ментально нанести урон существу, которое касается его.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "один предмет, которого коснулись, весом не более 10 фунтов",
+  "area": null,
+  "effect": null,
+  "duration": "постоянное, пока не сработает (П)",
+  "savingThrow": "Воли частично (см. текст)",
+  "spellResistance": 0,
+  "subSchool": "разум",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 3
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 3
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 2
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

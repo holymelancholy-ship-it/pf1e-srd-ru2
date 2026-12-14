@@ -1,0 +1,77 @@
+{
+  "alias": "bansheeWail",
+  "name": "Вой баньши",
+  "engName": "Wail of the Banshee",
+  "castingTime": "1 основное действие",
+  "components": "С",
+  "description": "Сотворив это заклинание, вы издаете ужасный вой, который может убить любого, кто его слышит (кроме вас). Заклинание действует на одно существо за единицу УЗ, нанося 10 урона за единицу УЗ. Первыми под действие заклинания попадают те, кто находятся ближе всех к центру зоны действия заклинания.",
+  "shortDescription": "Наносит 10 урона/У3 одному существу/УЗ.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо/1 УЗ в радиусе 40 футов (облако)",
+  "area": null,
+  "effect": null,
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "смерть‚звук",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 9
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 9
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 9
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 9
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 9
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 9
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,31 @@
+{
+  "alias": "redAche",
+  "name": "Красная ломота",
+  "engName": "Red ache",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 15",
+  "onset": "1d3 дня",
+  "frequency": "1/день",
+  "effect": "1d6 урона Силе",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания подряд",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Болезнь",
+    "alias": "disease"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

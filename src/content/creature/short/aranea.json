@@ -1,0 +1,37 @@
+{
+  "id": 1168,
+  "alias": "aranea",
+  "name": "Аранея",
+  "engName": "Aranea",
+  "cr": 4,
+  "description": "У этого раздутого паука горбатое тело и проблеск интеллекта в его многочисленных глазах.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральный средний волшебный зверь (перевёртыш).",
+  "names": "Аранея",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1234,
+  "alias": "brimorak",
+  "name": "Бриморак",
+  "engName": "Brimorak",
+  "cr": 5,
+  "description": "Этот мускулистый красноглазый демон с козлиной головой вооружён горящим мечём. Огонь лижет его пылающие копыта.",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичное злое небольшое потустороннее существо (хаотичный, демон, злой, экстрапланарный).",
+  "names": "Бриморак",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary6",
+    "name": "Bestiary 6",
+    "order": 2,
+    "abbreviation": "B6"
+  },
+  "childs": null
+}

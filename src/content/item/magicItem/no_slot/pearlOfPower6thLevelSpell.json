@@ -1,0 +1,16 @@
+{
+  "alias": "pearlOfPower6thLevelSpell",
+  "name": "Жемчужина магической силы, 6 круг",
+  "engName": "Pearl of power, 6th-level spell",
+  "slot": null,
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

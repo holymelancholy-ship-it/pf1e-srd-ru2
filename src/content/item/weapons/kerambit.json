@@ -1,0 +1,37 @@
+{
+  "alias": "kerambit",
+  "name": "Керамбит",
+  "engName": "Kerambit",
+  "type": "Р",
+  "cost": 2,
+  "damageS": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a>",
+  "damageM": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": null,
+  "description": "Этот небольшой изогнутый кинжал имеет металлическую петлю у основания рукоятки, что позволяет закрепить его мизинцем или надеть на шнурок, завязанный в волосах. Хотя изогнутое лезвие относительно небольшое, оно может создавать жестокие раны. Легко скрывается (владелец получает бонус +2 к проверкам <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкости рук</a>, сделанным, чтобы скрыть керамбит на теле), это любимое скрытое оружие ниндзя и ассасинов.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

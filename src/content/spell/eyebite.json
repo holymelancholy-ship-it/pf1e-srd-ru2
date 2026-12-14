@@ -1,0 +1,97 @@
+{
+  "alias": "eyebite",
+  "name": "Грозные очи",
+  "engName": "Eyebite",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Каждый раунд вы грозно смотрите на одно живое существо, поражая его темной магией. Эффекты зависят от количества КЗ этого существа.\n<div class=\"tableBlock\">\n\t<table class=\"commonTable\">\n\t\t<thead>\n\t\t\t<tr>\n\t\t\t\t<td>КЗ</td>\n\t\t\t\t<td>Эффект</td>\n\t\t\t</tr>\n\t\t</thead>\n\t\t<tbody>\n\t\t\t<tr>\n\t\t\t\t<td>10 и больше</td>\n\t\t\t\t<td>Дезориентация</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>5-9</td>\n\t\t\t\t<td>Паника, дезориентация</td>\n\t\t\t</tr>\n\t\t\t<tr>\n\t\t\t\t<td>4 и меньше</td>\n\t\t\t\t<td>Кома, паника, дезориентация</td>\n\t\t\t</tr>\n\t\t</tbody>\n\t</table>\n</div>\nВсе эффекты складываются и вступают в силу одновременно.\n<span class=\"textSubheader\">Дезориентация</span>: Существо ощущает внезапную боль, его лихорадит. Оно остается в таком состоянии 10 минут за УЗ. Это состояние нельзя снять исцелением от болезней или излечением, но снятие проклятия его устраняет.\n<span class=\"textSubheader\">Паника</span>: Существо впадает в панику на 1d4 раунда. Даже когда паника кончается, оно остается потрясенным на 10 минут за единицу вашего УЗ, и если за это время оно снова окажется у вас на линии зрения, то снова автоматически впадет в панику. Это эффект ужаса.\n<span class=\"textSubheader\">Кома</span>: Существо впадает в кому на 10 минут за УЗ. В это время его никак нельзя разбудить, не рассеяв предварительно это заклинание. Данное состояние не является сном, и эльфы восприимчивы к нему так же, как все остальные.\nКаждый раунд после первого вы можете совершить быстрое действие, чтобы взглянуть на нового противника.",
+  "shortDescription": "Заставляет цель паниковать, дезориентирует или вводит в кому.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно живое существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 6
+    },
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 6
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

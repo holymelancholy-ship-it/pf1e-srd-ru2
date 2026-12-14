@@ -1,0 +1,37 @@
+{
+  "alias": "ironBrush",
+  "name": "Железный Гребешок",
+  "engName": "Iron Brush",
+  "type": "К",
+  "cost": 2,
+  "damageS": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a>",
+  "damageM": "<a href=\"/dice?notation=1d3&roll\" class=\"link\">1d3</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x2",
+  "range": "10",
+  "misfire": null,
+  "capacity": null,
+  "weight": null,
+  "special": null,
+  "description": "Это версия гребешка с металлической ручкой и заостренной ручкой. Хотя он наносит небольшой урон, его легко спрятать (вы получаете бонус +2 к проверкам <a href=\"/skill/sleightOfHand\" class=\"link\">Ловкости рук</a>, сделанным для того, чтобы скрыть гребешок на вашей одежде), и его можно использовать как метательное дальнобойное оружие или использовать для удара по ключевым нервным кластерам и точкам акупунктуры. Удивительно сокрушительный эффект.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Одноручное",
+    "alias": "light"
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 656,
+  "name": "Милосердная Отповедь",
+  "alias": "mercifulBane",
+  "requirements": "Классовая черта Отповедь.",
+  "description": "Переключение урона со смертельного на несмертельный как быстрое действие",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

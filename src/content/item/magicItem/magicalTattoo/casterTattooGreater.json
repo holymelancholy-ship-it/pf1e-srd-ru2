@@ -1,0 +1,19 @@
+{
+  "alias": "casterTattooGreater",
+  "name": "Татуировка заклинателя, великая",
+  "engName": "Caster's tattoo, greater",
+  "slot": {
+    "name": "Магическая татуировка",
+    "alias": "magicalTattoo"
+  },
+  "type": {
+    "name": "Магическая татуировка",
+    "alias": "magicalTattoo"
+  },
+  "book": {
+    "alias": "innerSeaMagic",
+    "name": "Inner Sea Magic",
+    "order": 30,
+    "abbreviation": "ISM"
+  }
+}

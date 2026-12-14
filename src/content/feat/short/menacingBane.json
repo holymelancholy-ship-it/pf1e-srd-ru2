@@ -1,0 +1,20 @@
+{
+  "id": 740,
+  "name": "Угрожающая Отповедь",
+  "alias": "menacingBane",
+  "requirements": "Классовая черта Отповедь.",
+  "description": "Можете наделять оружие особым свойством угрожающее",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

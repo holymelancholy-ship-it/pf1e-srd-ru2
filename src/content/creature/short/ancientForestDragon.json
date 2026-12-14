@@ -1,0 +1,37 @@
+{
+  "id": 1618,
+  "alias": "ancientForestDragon",
+  "name": "Древний лесной дракон",
+  "engName": "Ancient Forest Dragon",
+  "cr": 19,
+  "description": "У этого массивного змеевидного, бескрылого существа нефритовые чешуйки и рога. Когда крадётся он издаёт звуки, напоминающие шлифовальные камни.",
+  "exp": 204800,
+  "fullCreatureType": "Хаотичный злой гигантский <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=earth\" class=\"link\">земляной</a>)",
+  "names": "Древний лесной дракон",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

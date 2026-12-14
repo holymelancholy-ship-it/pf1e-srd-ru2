@@ -1,0 +1,39 @@
+{
+  "id": 1352,
+  "alias": "chupacabra",
+  "name": "Чупакабра",
+  "engName": "Chupacabra",
+  "cr": 3,
+  "description": "Это похожее на ящерицу существо шагает вперёд на двух мускулистых ногах, грива шипов спускается по чешуйчатой ​​спине.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральный небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Чупакабра",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1353
+  ]
+}

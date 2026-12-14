@@ -1,0 +1,20 @@
+{
+  "id": 37,
+  "name": "Живучесть",
+  "alias": "toughness",
+  "requirements": null,
+  "description": "+3 ПЗ, +1 ПЗ за каждую КЗ после третьей",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

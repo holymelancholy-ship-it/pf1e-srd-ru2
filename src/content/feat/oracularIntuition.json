@@ -1,0 +1,32 @@
+{
+  "alias": "oracularIntuition",
+  "name": "Пророческая Интуиция",
+  "engName": "Oracular Intuition",
+  "description": "Получите бонусы к <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> и <a href=\"/skill/spellcraft\" class=\"link\">Колдовству</a> для определения свойств волшебного предмета",
+  "requirements": "Классовая черта Таинство",
+  "fullDescription": "Вы очень чувствительны к магии и изменениям в поведении человека.",
+  "prerequisites": "Классовая черта Таинство.",
+  "benefit": "Вы получаете +2 бонус на проверки <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> и <a href=\"/skill/spellcraft\" class=\"link\">Колдовства</a>. Если у вас есть 10 или более рангов в одном из этих умений, бонус увеличивается до +4 за это умение.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

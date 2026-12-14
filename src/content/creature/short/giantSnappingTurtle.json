@@ -1,0 +1,32 @@
+{
+  "id": 879,
+  "alias": "giantSnappingTurtle",
+  "name": "Гигантская каймановая черепаха",
+  "engName": "Giant snapping turtle",
+  "cr": 9,
+  "description": "На морде этой огромной черепахи размером с дом красуется мощный острый клюв.",
+  "exp": 6400,
+  "fullCreatureType": "Нейтральное гигантское животное.",
+  "names": "Гигантская каймановая черепаха",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

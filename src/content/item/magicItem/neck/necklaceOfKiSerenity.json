@@ -1,0 +1,19 @@
+{
+  "alias": "necklaceOfKiSerenity",
+  "name": "Ожерелье Средоточия Ци",
+  "engName": "Necklace of ki serenity",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

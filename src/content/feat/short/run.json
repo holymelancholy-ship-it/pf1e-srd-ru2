@@ -1,0 +1,20 @@
+{
+  "id": 4,
+  "name": "Бегун",
+  "alias": "run",
+  "requirements": null,
+  "description": "Скорость бега в 5 раз выше базовой",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

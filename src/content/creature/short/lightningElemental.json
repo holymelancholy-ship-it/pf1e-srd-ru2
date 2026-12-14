@@ -1,0 +1,44 @@
+{
+  "id": 1056,
+  "alias": "lightningElemental",
+  "name": "Элементаль молнии",
+  "engName": "Lightning elemental",
+  "cr": null,
+  "description": "Это существо похоже на тёмное грозовое облако с искрами, напоминающими глаза, и длинными размашистыми руками, заряженными молниями.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Элементаль молнии",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1057,
+    1219,
+    1220,
+    1221,
+    1222,
+    1223
+  ]
+}

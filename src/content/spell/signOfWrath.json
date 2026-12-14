@@ -1,0 +1,82 @@
+{
+  "alias": "signOfWrath",
+  "name": "Знак гнева",
+  "engName": "Sign of wrath",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (драгоценный камень стоимостью 1000 зм, на котором начертана тассилонская руна гнева)",
+  "description": "Под вами появляется гигантский пылающий знак гнева, с силой отталкивающий всех существ, находящихся поблизости. Все существа в области эффекта получают 1d6 урона силой за УЗ (максимум 15d6) и подвергаются эффекту тарана, который пытается оттолкнуть их прямо от вас. Эффект тарана этого взрыва имеет бонус МБМ, равный вашему УЗ + ваш модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>, <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> или <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> (смотря что выше). Вы невосприимчивы к урону от заклинания и его эффекту тарана и можете выбрать до одного существа за 4 УЗ, на которого тоже не подействует эффект заклинания.",
+  "shortDescription": "Таран всех вокруг вас.",
+  "shortDescriptionComponents": "",
+  "range": "",
+  "target": "",
+  "area": "взрыв радиусом 25 футов, с центром на вас",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Реакции 1/2 урона",
+  "spellResistance": 1,
+  "subSchool": "сила",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 6
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 6
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 6
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 6
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 6
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 6
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

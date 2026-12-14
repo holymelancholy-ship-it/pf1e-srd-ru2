@@ -1,0 +1,20 @@
+{
+  "id": 437,
+  "name": "Грех Провидца",
+  "alias": "sinSeer",
+  "requirements": "Классовая черта паладина Обнаружение нежити",
+  "description": "Получите способность обнаружения зла",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  }
+}

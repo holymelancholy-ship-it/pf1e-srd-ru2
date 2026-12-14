@@ -1,0 +1,77 @@
+{
+  "alias": "energyDrain",
+  "name": "Вытягивание жизни",
+  "engName": "Energy Drain",
+  "castingTime": "",
+  "components": "",
+  "description": "Это заклинание работает так же, как истощение, но его цель получает 2d4 временных отрицательных уровня. Через 24 часа после этого оно должно пройти испытание Стойкости (СЛ соответствует СЛ испытания вытягивания жизни) для каждого из этих отрицательных уровней. При успехе этот отрицательный уровень пропадает, при провале - становится постоянным.\nНежить, в которую попадает луч этого заклинания, получает 2d4x5 временных ПЗ на 1 час.",
+  "shortDescription": "Жертва получает 2d4 отрицательных уровня.",
+  "shortDescriptionComponents": "",
+  "range": "",
+  "target": null,
+  "area": null,
+  "effect": null,
+  "duration": "",
+  "savingThrow": "Стойкости ослабляет; см. текст для истощения",
+  "spellResistance": 3,
+  "subSchool": null,
+  "school": {
+    "name": "Школа некромантии",
+    "alias": "necromancy",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 9
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 9
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 9
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 9
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 9
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 9
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа некромантии",
+      "alias": "necromancy",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

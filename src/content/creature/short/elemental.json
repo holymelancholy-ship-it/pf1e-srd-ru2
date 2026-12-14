@@ -1,0 +1,35 @@
+{
+  "id": 763,
+  "alias": "elemental",
+  "name": "Элементаль",
+  "engName": "Elemental",
+  "cr": null,
+  "description": "Элементаль - существо, полностью состоящее из одной из стихий.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Элементаль",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    906,
+    1056,
+    904,
+    905,
+    907,
+    1244,
+    1332,
+    1399
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 297,
+  "alias": "aasimar",
+  "name": "Аасимар",
+  "engName": "Aasimar",
+  "cr": 0.5,
+  "description": "Эта сверхъестественно красивая женщина выглядит совсем как человек, но от неё исходит странное ощущение покоя и доброты.",
+  "exp": 200,
+  "fullCreatureType": "Аасимар, <a href=\"/class/cleric\" class=\"link\">жрец</a> 1. Нейтральное доброе среднее потустороннее существо (местный).",
+  "names": "Аасимар",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Любая роль",
+      "alias": "any"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2740,
+    969
+  ]
+}

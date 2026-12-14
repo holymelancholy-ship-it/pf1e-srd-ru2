@@ -1,0 +1,17 @@
+{
+  "alias": "ghostTouch",
+  "name": "Призрачного касания",
+  "engName": "Ghost touch",
+  "aura": "Сильное превращение",
+  "cl": 15,
+  "bonusPrice": 3,
+  "moneyPrice": null,
+  "description": "Такой доспех или щит выглядит почти прозрачным. Его модификаторы брони/щита и усиления применяются против атак и материальных‚ и бестелесных существ. Последние могут носить такие щиты и доспехи, получать их модификатор к КБ от материальных и нематериальных атак и при этом сохранять способность проходить сквозь предметы.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/etherealness\" class=\"link\">выход в Эфир</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

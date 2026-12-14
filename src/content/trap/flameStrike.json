@@ -1,0 +1,19 @@
+{
+  "alias": "flameStrike",
+  "name": "Огненный столп",
+  "engName": "Flame strike",
+  "cr": 6,
+  "type": "магическая",
+  "dcPerception": 30,
+  "dcDisableDevice": 30,
+  "trigger": "приближение (<a href=\"/spell/alarm\" class=\"link\">сигнал тревоги</a>)",
+  "duration": "",
+  "reset": "нет",
+  "effect": "аналогично заклинанию <a href=\"/spell/flameStrike\" class=\"link\">огненный столп</a>: <a href=\"/dice?notation=8d6&roll\" class=\"link\">8d6</a> урона от огня, испытание Реакции (СЛ 17) 1/2 урона; несколько целей (все цели в цилиндре радиусом 10 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

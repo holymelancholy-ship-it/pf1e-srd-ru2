@@ -1,0 +1,72 @@
+{
+  "alias": "shapechange",
+  "name": "Метаморфоза",
+  "engName": "Shapechange",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Ф (жадеитовый круг стоимостью 1 500 зм)",
+  "description": "Это заклинание позволяет вам принимать облик многих существ. Оно может работать как иной облик, облик зверя IV, стихийная форма IV, облик дракона III‚ облик великана II и облик растения III в зависимости от выбранной формы. Раз в раунд вы можете переходить от одного облика к другому (свободное действие); это случается либо после основного действия, либо перед ним, но не во время.",
+  "shortDescription": "Вы превращаетесь в других существ и можете менять облик один раз в раунд.",
+  "shortDescriptionComponents": "Ф",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "10 мин./1 У3 (П)",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "полиморфизм",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 9
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 9
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 9
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 9
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 9
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": 807,
+  "alias": "tentamort",
+  "name": "Смертоспрут",
+  "engName": "Tentamort",
+  "cr": 4,
+  "description": "У этого темно-синего существа коническое тело, покрытое сердитыми красными глазами, и многочисленные щупальца, два из которых длиннее остальных.",
+  "exp": 1200,
+  "fullCreatureType": "Нейтральная средняя аберрация.",
+  "names": "Смертоспрут",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

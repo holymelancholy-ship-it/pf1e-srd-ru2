@@ -1,0 +1,32 @@
+{
+  "alias": "shrewdTactician",
+  "name": "Прирождённый тактик",
+  "engName": "Shrewd Tactician",
+  "description": "Взятие в тиски менее эффективно против вас",
+  "requirements": "<a href=\"/feat/alertness\" class=\"link\">Бдительность</a>, <a href=\"/feat/combatReflexes\" class=\"link\">Боевые рефлексы</a>. ",
+  "fullDescription": "Общение с пиратами, ворами и убийцами научило вас чрезвычайной осторожности.",
+  "prerequisites": "<a href=\"/feat/alertness\" class=\"link\">Бдительность</a>, <a href=\"/feat/combatReflexes\" class=\"link\">Боевые рефлексы</a>. ",
+  "benefit": "противники не получают бонуса +2 к проверкам атаки при взятии вас в тиски, хотя могут атаковать вас исподтишка. Также вы получаете бонус +3 к проверкам <a href=\"/skill/senseMotive\" class=\"link\">Проницательности</a> против проверок <a href=\"/skill/bluff\" class=\"link\">Блефа</a> противника с целью провести финт в бою.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 0,
+    "abbreviation": "ISWG"
+  },
+  "helpers": [
+    {
+      "name": "Джеймс Мэдрокс",
+      "alias": "https://vk.com/id538870181",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 484,
+  "name": "Прирождённый тактик",
+  "alias": "shrewdTactician",
+  "requirements": "<a href=\"/feat/alertness\" class=\"link\">Бдительность</a>, <a href=\"/feat/combatReflexes\" class=\"link\">Боевые рефлексы</a>. ",
+  "description": "Взятие в тиски менее эффективно против вас",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

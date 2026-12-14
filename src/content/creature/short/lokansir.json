@@ -1,0 +1,37 @@
+{
+  "id": 1013,
+  "alias": "lokansir",
+  "name": "Локансир",
+  "engName": "Lokansir",
+  "cr": 11,
+  "description": "",
+  "exp": 12800,
+  "fullCreatureType": "Мужчина, потомок йотунов, <a href=\"/bestiary/beast/hillGiant\" class=\"link\">холмовой великан</a>. Хаотичный злой огромный гуманоид (великан).",
+  "names": "Локансир",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Холмы",
+    "alias": "hill"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

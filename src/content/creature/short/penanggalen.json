@@ -1,0 +1,34 @@
+{
+  "id": 1270,
+  "alias": "penanggalen",
+  "name": "Пенангален",
+  "engName": "Penanggalen",
+  "cr": 5,
+  "description": "Бледное лицо в обрамлении блестящих черных волос висит в воздухе, волоча внутренности от рваного обрубка шеи, как ужасный хвост.",
+  "exp": 1600,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, пенангален, <a href=\"/class/witch\" class=\"link\">ведьма</a> 5. Нейтральная злая средняя нежить (изменённый гуманоид).",
+  "names": "Пенангален",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1819
+  ]
+}

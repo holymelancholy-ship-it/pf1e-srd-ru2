@@ -1,0 +1,73 @@
+{
+  "alias": "aspectOfTheFalcon",
+  "name": "Аспект Сокола",
+  "engName": "Aspect of the Falcon",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы принимаете аспект сокола. Ваши глаза становятся широкими и похожими на глаза хищной птицы, и у вас вырастают перья по бокам головы. Вы получаете бонус мастерства +3 на проверки <a href=\"/skill/perception\" class=\"link\">Внимания</a>, бонус +1 (мастерство) на атаки дальнего боя, а критический множитель для ваших луков и арбалетов становится 19-20/х3.\nЭффекты, увеличивающие диапазон критического удара (например, свойство оружия острое или черта <a href=\"/feat/improvedCritical\" class=\"link\">Улучшенный Критический Удар</a>), не складываются друг с другом.",
+  "shortDescription": "Дает бонусы на <a href=\"/skill/perception\" class=\"link\">Внимание</a> и дальние атаки.",
+  "shortDescriptionComponents": "",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "1 мин./1 УЗ",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "полиморф",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 1
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 1
+    },
+    {
+      "name": "Следопыт",
+      "alias": "ranger",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    },
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

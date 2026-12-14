@@ -1,0 +1,32 @@
+{
+  "id": 749,
+  "alias": "monitorLizard",
+  "name": "Варан",
+  "engName": "Monitor lizard",
+  "cr": 2,
+  "description": "Эта большая ящерица передвигается медленно, но уверенно. Из её зубастой пасти стекают струйки слюны, а на лапах красуются крупные когти.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Варан",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

@@ -1,0 +1,26 @@
+{
+  "alias": "shriezyxPoison",
+  "name": "Яд шризикса",
+  "engName": "Shriezyx Poison",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 14",
+  "onset": null,
+  "frequency": "1/раунд до 6 раундов",
+  "effect": "<a href=\"/dice?notation=1d2&roll\" class=\"link\">1d2</a> урона <a href=\"/ability/strength\" class=\"link\">Силе</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": null,
+  "description": null,
+  "mainType": {
+    "name": "Ранение",
+    "alias": "injury"
+  },
+  "secondaryTypes": null,
+  "book": {
+    "alias": "magnimarCityOfMonuments",
+    "name": "Magnimar, City of Monuments",
+    "order": 100,
+    "abbreviation": "MCM"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "alias": "stalwart",
+  "name": "Непоколебимый",
+  "engName": "Stalwart",
+  "description": "Откажитесь от бонуса уклонения к КБ в пользу СУ",
+  "requirements": "<a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, БМА +4.",
+  "fullDescription": "Вы принимаете защитную стойку, которая позволяет поглощать и перенаправлять попадания.",
+  "prerequisites": "<a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, БМА +4.",
+  "benefit": "При использовании глухой обороны, ухода в защиту или <a href=\"/feat/combatExpertise\" class=\"link\">Защитной Стойки</a> вы можете отказаться от Бонуса уклонения к КБ, который вы обычно получаете, вместо этого получая эквивалентное количество СУ, максимум СУ 5/- до начала вашего следующего хода. Это снижение урону складывается с СУ, которое вы получаете от классовых способностей, таких как у <a href=\"/class/barbarian\" class=\"link\">варвара</a>, но не с СУ из любого другого источника. Если вы лишаетесь бонуса <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a> к КБ, вы также лишаетесь этого СУ.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

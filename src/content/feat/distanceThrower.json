@@ -1,0 +1,32 @@
+{
+  "alias": "distanceThrower",
+  "name": "Дистанционный Метатель",
+  "engName": "Distance Thrower",
+  "description": "Уменьшите штрафы за метательное оружие на 2",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13.",
+  "fullDescription": "Вы метки с метательным оружием на больших дистанциях, чем обычно.",
+  "prerequisites": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13.",
+  "benefit": "С метательным оружием вы уменьшаете штраф на дистанционные броски атаки из-за дальности на 2.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

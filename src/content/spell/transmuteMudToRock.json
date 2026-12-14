@@ -1,0 +1,93 @@
+{
+  "alias": "transmuteMudToRock",
+  "name": "Превращение грязи в камень",
+  "engName": "Transmute Mud to Rock",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р/СФ (песок, известь и вода)",
+  "description": "Это заклинание навсегда превращает грязь или зыбучий песок в мягкий камень (например, в песчаник). Любое находящееся в грязи существо проходит испытание Реакции, чтобы успеть выбраться перед тем, как грязь окаменеет.\nПревращение грязи в камень нейтрализует и рассеивает превращение камня в грязь.",
+  "shortDescription": "Превращает по (два куба 10х10x10 футов)/У3 грязи в камень.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов +10 футов/1 УЗ)",
+  "target": "",
+  "area": "(до двух кубов 10х10х10 футов)/1 УЗ (Ф)",
+  "effect": "",
+  "duration": "постоянное",
+  "savingThrow": "см. текст",
+  "spellResistance": 0,
+  "subSchool": "земля",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 5
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 5
+    },
+    {
+      "name": "Друид",
+      "alias": "druid",
+      "level": 5
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 5
+    },
+    {
+      "name": "Охотник",
+      "alias": "hunter",
+      "level": 5
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 5
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "earth",
+      "type": {
+        "name": "Элементальные",
+        "alias": "elemental"
+      }
+    },
+    {
+      "name": "Школа земли",
+      "alias": "wuXingEarth",
+      "type": {
+        "name": "У-син",
+        "alias": "wuXing"
+      }
+    }
+  ],
+  "helpers": null
+}

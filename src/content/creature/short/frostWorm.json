@@ -1,0 +1,34 @@
+{
+  "id": 868,
+  "alias": "frostWorm",
+  "name": "Ледяной червь",
+  "engName": "Frost worm",
+  "cr": 12,
+  "description": "У этого огромного белого червя всего один глаз в самой середине головы. Между мандибулами витают облачка ледяного тумана.",
+  "exp": 19200,
+  "fullCreatureType": "Нейтральный огромный волшебный зверь (холодный).",
+  "names": "Ледяной червь",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    951
+  ]
+}

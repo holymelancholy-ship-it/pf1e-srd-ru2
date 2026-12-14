@@ -1,0 +1,59 @@
+{
+  "alias": "loadedDice",
+  "name": "Шулерские Кости",
+  "engName": "Loaded Dice",
+  "equipmentSubType": null,
+  "cost": 10,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Часть кубов из набора просверлены и внутрь залито более тяжелое вещество, напротив желаемого числа. Можно заметить следы фальсификации с помощью проверки <a href=\"/skill/appraise\" class=\"link\">Оценки</a> или <a href=\"/skill/perception\" class=\"link\">Внимания</a> СЛ 15.",
+  "type": {
+    "name": "Развлечения",
+    "alias": "entertainment",
+    "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": [
+    {
+      "alias": "loadedDiceSuperior",
+      "name": "Шулерские Кости, отличные",
+      "engName": "Loaded Dice, superior",
+      "equipmentSubType": null,
+      "cost": 50,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Кубики более высокого качества (например, деревянные кубики, вырезанные вокруг естественно тяжелого включения) имеют СЛ от 20 до 30.",
+      "type": {
+        "name": "Развлечения",
+        "alias": "entertainment",
+        "description": "Многие искатели приключений любят время от времени сесть и поиграть в игру, чтобы скоротать время или легко заработать золото."
+      },
+      "parents": [
+        "Шулерские Кости"
+      ],
+      "book": {
+        "alias": "advancedPlayerGuide",
+        "name": "Advanced Player's Guide",
+        "order": 2,
+        "abbreviation": "APG"
+      },
+      "childs": null
+    }
+  ]
+}

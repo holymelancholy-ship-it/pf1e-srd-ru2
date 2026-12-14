@@ -1,0 +1,37 @@
+{
+  "id": 1493,
+  "alias": "ghul",
+  "name": "Гул",
+  "engName": "Ghul",
+  "cr": 5,
+  "description": "Тело этой нежити, облаченное в тонкие тёмные одежды, похоже, в равной степени состоит из костей, кожистой плоти и кроваво-красного дыма. ",
+  "exp": 1600,
+  "fullCreatureType": "Хаотичная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевертыш</a>).",
+  "names": "Гул",
+  "isUnique": null,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Пустыня",
+    "alias": "desert"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

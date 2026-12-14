@@ -1,0 +1,32 @@
+{
+  "alias": "cosmopolitan",
+  "name": "Космополит",
+  "engName": "Cosmopolitan",
+  "description": "Читайте и говорите на двух дополнительных языках",
+  "requirements": "-",
+  "fullDescription": "Жизнь в крупных экзотических городах космополитична, и вы познакомились со многими цивилизациями, культурами и расами.",
+  "prerequisites": "",
+  "benefit": "Вы можете говорить и читать на двух дополнительных языках по вашему выбору. Кроме того, выберите два навыка на основе <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a>, <a href=\"/ability/wisdom\" class=\"link\">Мудрости</a> или <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>. Эти навыки всегда считаются классовыми для вас.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

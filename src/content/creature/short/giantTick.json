@@ -1,0 +1,32 @@
+{
+  "id": 1320,
+  "alias": "giantTick",
+  "name": "Гигантский клещ",
+  "engName": "Giant Tick",
+  "cr": 1,
+  "description": "У этого клеща размером с собаку гротескно выпуклое тело и тонкая голова с крючковатыми челюстями.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральный небольшой <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>.",
+  "names": "Гигантский клещ",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

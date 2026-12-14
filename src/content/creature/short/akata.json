@@ -1,0 +1,37 @@
+{
+  "id": 1158,
+  "alias": "akata",
+  "name": "Аката",
+  "engName": "Akata",
+  "cr": 1,
+  "description": "У этого безволосого синего льва есть два хвоста в форме щупалец. Десятки более толстых щупалец дрожат и дергаются там, где должна быть грива.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральная средняя аберрация.",
+  "names": "Аката",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

@@ -1,0 +1,59 @@
+{
+  "alias": "formulaBook",
+  "name": "Книга Формул",
+  "engName": "Formula Book",
+  "equipmentSubType": null,
+  "cost": 15,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 3,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Книга формул содержит 100 страниц пергамента, и каждая формула алхимического экстракта занимает одну страницу на каждый уровень экстракта. Недавно приобретенная книга формул не содержит формул экстрактов. Персонаж-<a href=\"/class/alchemist\" class=\"link\">алхимик</a> начинает игру с книгой формул, содержащей известные ему формулы. Это эквивалент книги заклинаний для <a href=\"/class/alchemist\" class=\"link\">алхимиков</a> (книга заклинаний и книга формул - это, по сути, один и тот же предмет).",
+  "type": {
+    "name": "Инструменты и ремесленное оборудование",
+    "alias": "toolsAndSkillKits",
+    "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "travelingFormulaBook",
+      "name": "Книга Формул Мобильная",
+      "engName": "Traveling Formula Book",
+      "equipmentSubType": null,
+      "cost": 10,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": null,
+      "weight": 1,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Это эквивалент мобильной книги заклинаний для <a href=\"/class/alchemist\" class=\"link\">алхимиков</a> (мобильная книга формул и мобильная книга заклинаний, по сути, одно и то же).",
+      "type": {
+        "name": "Инструменты и ремесленное оборудование",
+        "alias": "toolsAndSkillKits",
+        "description": "Эти предметы особенно полезны персонажам с подходящими навыками и классовыми способностями."
+      },
+      "parents": [
+        "Книга Формул"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    }
+  ]
+}

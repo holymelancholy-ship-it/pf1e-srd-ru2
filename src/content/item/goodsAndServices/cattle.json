@@ -1,0 +1,28 @@
+{
+  "alias": "cattle",
+  "name": "Скот",
+  "engName": "Cattle",
+  "equipmentSubType": "Рабочие И Фермерские Животные",
+  "cost": null,
+  "costSpecial": "10-50 зм",
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 1500,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Скот держат для молока и мяса и используют в качестве вьючных животных. Бык используется в первую очередь для спаривания. Другие самцы кастрированы и становятся быками, которых используют для переноски грузов и вспашки полей.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": 2676,
+  "alias": "jungleDrake",
+  "name": "Джунглевый дрейк",
+  "engName": "Jungle Drake",
+  "cr": 6,
+  "description": "Кожа этого крепкого дракона пестрит оттенками синего и зеленого. Его удлиненный хвост скрывает грозное жало.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный злой крупный <a href=\"/bestiary/appendix/creatureTypes?scroll=dragon\" class=\"link\">дракон</a> (земляной).",
+  "names": "Джунглевый дрейк",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

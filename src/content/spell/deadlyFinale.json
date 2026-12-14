@@ -1,0 +1,63 @@
+{
+  "alias": "deadlyFinale",
+  "name": "Смертельный Финал",
+  "engName": "Deadly Finale",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Для использования этого заклинания у вас должна быть функция класса Выступление Барда.\nВы внезапно прерываете свое действие, нанося <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> пунктов звукового урона каждой цели. Кроме того, каждая цель получает <a href=\"/dice?notation=3d6&roll\" class=\"link\">3d6</a> пунктов урона от кровотечения в течение <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> раундов. Успешная проверка Стойкости сводит на нет урон кровотечения, но не урон звука.",
+  "shortDescription": "Наносит <a href=\"/dice?notation=2d8&roll\" class=\"link\">2d8</a> урона нескольким целям.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 существо / 3 УЗ, два из которых не могут быть дальше 30 футов друг от друга",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Стойкости ослабляет",
+  "spellResistance": 1,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 6
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 6
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

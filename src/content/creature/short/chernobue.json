@@ -1,0 +1,37 @@
+{
+  "id": 831,
+  "alias": "chernobue",
+  "name": "Чернобуй",
+  "engName": "Chernobue",
+  "cr": 12,
+  "description": "У этой скользкой извивающейся массы щупалец и стебельчатых ртов один огромный отвратительный глаз и клыкастая пасть вместо живота.",
+  "exp": 19200,
+  "fullCreatureType": "Хаотичное злое крупное потустороннее существо (злой, клипот, хаотичный, экстрапланарный).",
+  "names": "Чернобуй",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

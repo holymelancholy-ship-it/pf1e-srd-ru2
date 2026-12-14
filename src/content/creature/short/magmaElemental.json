@@ -1,0 +1,44 @@
+{
+  "id": 1399,
+  "alias": "magmaElemental",
+  "name": "Элементаль магмы",
+  "engName": "Magma elemental",
+  "cr": null,
+  "description": "Этот каменный монстр светится внутренним жаром. Красный свет льётся из его глаз и рта, а также из трещин на поверхности.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Элементаль магмы",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1400,
+    1401,
+    1402,
+    1403,
+    1404,
+    1405
+  ]
+}

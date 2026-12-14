@@ -1,0 +1,37 @@
+{
+  "id": 2273,
+  "alias": "baku",
+  "name": "Баку",
+  "engName": "Baku",
+  "cr": 8,
+  "description": "У этого парящего существа длинный коричневый мех. На морде у него пара длинных клыков и любопытный удлинённый хобот вместо рыло.",
+  "exp": 4800,
+  "fullCreatureType": "Нейтральный средний <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>.",
+  "names": "Баку",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Небо",
+    "alias": "sky"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

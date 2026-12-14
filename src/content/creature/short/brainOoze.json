@@ -1,0 +1,37 @@
+{
+  "id": 1087,
+  "alias": "brainOoze",
+  "name": "Мозговая жижа",
+  "engName": "Brain ooze",
+  "cr": 7,
+  "description": "Два слизистых щупальца торчат по бокам этой трепещущей жижи в форме мозга.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральная злая маленькая жижа.",
+  "names": "Мозговая жижа;Мозг-убийца",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Жижа",
+    "alias": "ooze"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

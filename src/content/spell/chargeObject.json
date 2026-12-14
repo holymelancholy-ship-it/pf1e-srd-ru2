@@ -1,0 +1,72 @@
+{
+  "alias": "chargeObject",
+  "name": "Заряд объекта",
+  "engName": "Charge object",
+  "castingTime": "10 минут",
+  "components": "С, Ж",
+  "description": "Вы заряжаете предмет незначительной экстрасенсорной энергией. Предмет может быть обнаружен заклинанием <a href=\"/spell/detectPsychicSignificance\" class=\"link\">обнаружение экстрасенсорного значения</a>. При желании вы можете впечатать предмет своей историей владения. Такие заклинания, как <a href=\"/spell/objectReading\" class=\"link\">чтение объекта</a> и использование разблокировки оккультных умений психометрии, могут раскрыть любую информацию о себе, которую вы передаете объекту, включая ваше имя, мировоззрение, профессию и краткое изложение вашего опыта с предметом. Вы не можете сообщать объекту ложную информацию, но можете опустить любые детали, которые не хотите разглашать. Если целевой объект уже экстрасенсорно заряжен, вы можете добавить к нему дополнительную информацию, но вы не можете использовать заряд объекта для стирания существующей экстрасенсорной информации.",
+  "shortDescription": "Наполните предмет экстрасенсорной энергией и историей владения.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "объект (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "постоянное",
+  "savingThrow": "нет; см. текст",
+  "spellResistance": 0,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 1
+    },
+    {
+      "name": "Медиум",
+      "alias": "medium",
+      "level": 1
+    },
+    {
+      "name": "Оккультист",
+      "alias": "occultist",
+      "level": 1
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 1
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

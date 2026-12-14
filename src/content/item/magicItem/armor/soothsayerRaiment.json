@@ -1,0 +1,19 @@
+{
+  "alias": "soothsayerRaiment",
+  "name": "Облачение Прорицателя",
+  "engName": "Soothsayer's raiment",
+  "slot": {
+    "name": "Броня",
+    "alias": "armor"
+  },
+  "type": {
+    "name": "Доспех",
+    "alias": "armor"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

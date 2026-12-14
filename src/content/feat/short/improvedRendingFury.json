@@ -1,0 +1,20 @@
+{
+  "id": 580,
+  "name": "Раздирающий Гнев+",
+  "alias": "improvedRendingFury",
+  "requirements": "<a href=\"/feat/rendingFury\" class=\"link\">Раздирающий Гнев</a>, БМА +9, особая атака <a href=\"/bestiary/appendix/universalMonsterRules\" class=\"link\">Раздирание</a>.",
+  "description": "Нанесите дополнительный урон при успешном раздирании",
+  "parentFeatId": 579,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

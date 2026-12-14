@@ -1,0 +1,28 @@
+{
+  "alias": "feedPerDay",
+  "name": "Корм (На День)",
+  "engName": "Feed (Per Day)",
+  "equipmentSubType": "Снаряжение Для Животных",
+  "cost": 0.05,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": 10,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Лошади, ослы, мулы и пони вполне способны прожить на подножном корме, но будет лучше, если вы запасетесь для них более сытной едой - хотя бы на всякий случай. Если у вас ездовая собака, вам придется кормить ее мясом.",
+  "type": {
+    "name": "Животные и упряжь",
+    "alias": "mountsAndRelatedGear",
+    "description": "Ниже описаны верховые животные, которых можно приобрести в большинстве городов. Кое-где, конечно, в качестве верховых животных используются и другие существа, например верблюды или даже грифоны, - это зависит от местных географических особенностей. Подобные нюансы остаются на откуп ведущего игры."
+  },
+  "parents": null,
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

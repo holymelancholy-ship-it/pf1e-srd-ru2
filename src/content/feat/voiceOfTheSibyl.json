@@ -1,0 +1,32 @@
+{
+  "alias": "voiceOfTheSibyl",
+  "name": "Неотразимый Голос",
+  "engName": "Voice Of The Sibyl",
+  "description": "Получите бонус на все проверки навыков <a href=\"/skill/bluff\" class=\"link\">Блеф</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> и <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (красноречие)",
+  "requirements": "<a href=\"/ability/charisma\" class=\"link\">Хар</a> 15",
+  "fullDescription": "Твой голос странно неотразим.",
+  "prerequisites": "<a href=\"/ability/charisma\" class=\"link\">Харизма</a> 15.",
+  "benefit": "Вы получаете +1 бонус на все проверки навыков <a href=\"/skill/bluff\" class=\"link\">Блеф</a>, <a href=\"/skill/diplomacy\" class=\"link\">Дипломатия</a> и <a href=\"/skill/perform\" class=\"link\">Исполнение</a> (красноречие). Если у вас есть 10 или более рангов в одном из этих умений, бонус увеличивается до +3 для этого умения. Вы не получите эти бонусы, если не используете свой голос при использовании навыка (например, использование <a href=\"/skill/bluff\" class=\"link\">Блеф</a> для финтов в бою).",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 0,
+    "abbreviation": "UM"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

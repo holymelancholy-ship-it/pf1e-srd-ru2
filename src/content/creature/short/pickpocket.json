@@ -1,0 +1,32 @@
+{
+  "id": 1136,
+  "alias": "pickpocket",
+  "name": "Карманник",
+  "engName": "Pickpocket",
+  "cr": 0.5,
+  "description": null,
+  "exp": 200,
+  "fullCreatureType": "<a href=\"/race/human\" class=\"link\">Человек</a>, <a href=\"/class/rogue\" class=\"link\">плут</a> 1. Нейтральный средний гуманоид (человек).",
+  "names": "Карманник",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "gameMasteryGuide",
+    "name": "GameMastery Guide",
+    "order": 10,
+    "abbreviation": "GMG"
+  },
+  "childs": null
+}

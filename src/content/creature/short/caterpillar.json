@@ -1,0 +1,35 @@
+{
+  "id": 1912,
+  "alias": "caterpillar",
+  "name": "Гусеница",
+  "engName": "Caterpillar",
+  "cr": 0,
+  "description": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Гусеница",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": [
+    1913,
+    1921
+  ]
+}

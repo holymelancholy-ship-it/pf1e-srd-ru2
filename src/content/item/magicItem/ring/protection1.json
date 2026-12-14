@@ -1,0 +1,19 @@
+{
+  "alias": "protection1",
+  "name": "Кольцо защиты +1",
+  "engName": "Protection +1",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

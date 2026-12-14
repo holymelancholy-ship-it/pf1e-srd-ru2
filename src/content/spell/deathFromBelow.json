@@ -1,0 +1,82 @@
+{
+  "alias": "deathFromBelow",
+  "name": "Смерть снизу",
+  "engName": "Death From Below",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Вы предоставляете цели бонус уклонения к ее КБ от атак более крупных существ. Бонус равен +1 для каждой категории размера, на которую атакующий больше, чем цель заклинания, максимум +1 за 3 уровня заклинателя. Если целью заклинания является <a href=\"/race/gnome\" class=\"link\">гном</a>, максимальный бонус равен +1 за 2 уровня заклинателя.",
+  "shortDescription": "Вы предоставляете цели бонус уклонения к ее КБ от атак более крупных существ.",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ",
+  "savingThrow": "Стойкости отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 2
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 2
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 2
+    }
+  ],
+  "races": [
+    {
+      "name": "Гном",
+      "alias": "gnome"
+    }
+  ],
+  "book": {
+    "alias": "advancedRaceGuide",
+    "name": "Advanced Race Guide",
+    "order": 10,
+    "abbreviation": "ARG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

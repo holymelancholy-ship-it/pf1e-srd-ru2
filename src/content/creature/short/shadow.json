@@ -1,0 +1,39 @@
+{
+  "id": 720,
+  "alias": "shadow",
+  "name": "Тень",
+  "engName": "Shadow",
+  "cr": 3,
+  "description": "Эта едва заметная тень имеет гуманоидные очертания и движется, оживлённая нечистой силой.",
+  "exp": 800,
+  "fullCreatureType": "Хаотичная злая средняя нежить (бестелесный).",
+  "names": "Тень",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Специалист",
+      "alias": "skill"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    721
+  ]
+}

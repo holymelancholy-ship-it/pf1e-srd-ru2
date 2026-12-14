@@ -1,0 +1,37 @@
+{
+  "alias": "bulletsSling10",
+  "name": "Пращные ядра (10)",
+  "engName": "Bullets, sling (10)",
+  "type": null,
+  "cost": 0.1,
+  "damageS": null,
+  "damageM": null,
+  "criticalRoll": null,
+  "criticalDamage": null,
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 5,
+  "special": null,
+  "description": "Литые металлические шарики, предназначенные для стрельбы из пращи или полуросличьего посоха-пращи. Обычно они продаются в небольших кожаных мешочках по 10 штук.",
+  "proficientCategory": {
+    "name": "Боеприпас",
+    "alias": "ammunition"
+  },
+  "rangeCategory": {
+    "name": "Дистанционное",
+    "alias": "ranged"
+  },
+  "encumbranceCategory": null,
+  "parents": [
+    "Праща",
+    "Полуросличий посох-праща"
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  },
+  "childs": null
+}

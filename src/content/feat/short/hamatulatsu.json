@@ -1,0 +1,20 @@
+{
+  "id": 494,
+  "name": "Хаматулацу",
+  "alias": "hamatulatsu",
+  "requirements": "<a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер кулачного боя</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a> (безоружный удар).",
+  "description": "Безоружные атаки могут причинять колющий урон и дезориентировать противника",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

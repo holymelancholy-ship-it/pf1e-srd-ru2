@@ -1,0 +1,32 @@
+{
+  "alias": "dragDown",
+  "name": "Тянуть Вниз",
+  "engName": "Drag Down",
+  "description": "Если вас сбили с ног, вы можете попытаться совершить сбивание с ног против этого врага",
+  "requirements": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>.",
+  "fullDescription": "Когда вы падаете на землю, вы умеете утаскивать противника за собой.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Инт</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>, <a href=\"/feat/improvedTrip\" class=\"link\">Сбивание С Ног+</a>.",
+  "benefit": "Всякий раз, когда оппонент удачно сбивает вас с ног, вы можете попытаться сбить его с ног в ответ в качестве прерывающего действия.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

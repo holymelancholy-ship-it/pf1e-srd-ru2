@@ -1,0 +1,32 @@
+{
+  "alias": "proneSlinger",
+  "name": "Распластаный Пращник",
+  "engName": "Prone Slinger",
+  "description": "Можете использовать пращу пока распластаны",
+  "requirements": "",
+  "fullDescription": "Вы можете стрелять и метать предметы из положения лежа.",
+  "prerequisites": "",
+  "benefit": "Пока вы распластаны, вы можете использовать пращу для проведения дальних атак.",
+  "normal": "Арбалеты и огнестрельное оружие - единственное оружие дальнего боя, которое можно использовать пока распластан.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

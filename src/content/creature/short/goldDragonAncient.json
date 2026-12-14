@@ -1,0 +1,41 @@
+{
+  "id": 425,
+  "alias": "goldDragonAncient",
+  "name": "Древний золотой дракон",
+  "engName": "Ancient gold dragon",
+  "cr": 20,
+  "description": "Золотая чешуя покрывает тело этого величественного дракона. Рога на его голове загибаются назад, напоминая корону, а в проницательном взгляде читается мудрость.",
+  "exp": 307200,
+  "fullCreatureType": "Принципиальный добрый гигантский дракон (огненный).",
+  "names": "Древний золотой дракон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

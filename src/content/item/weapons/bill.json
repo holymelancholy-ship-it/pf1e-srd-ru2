@@ -1,0 +1,37 @@
+{
+  "alias": "bill",
+  "name": "Билль",
+  "engName": "Bill",
+  "type": "Р",
+  "cost": 11,
+  "damageS": "<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>",
+  "damageM": "<a href=\"/dice?notation=1d8&roll\" class=\"link\">1d8</a>",
+  "criticalRoll": null,
+  "criticalDamage": "x3",
+  "range": null,
+  "misfire": null,
+  "capacity": null,
+  "weight": 11,
+  "special": "упираемое, разоружающее, длинное, см. текст",
+  "description": "Лезвие этого шеста представляет собой изогнутое или крючкообразное лезвие с остроконечным выступом на задней части лезвия. Шип обычно используется, чтобы блокировать и парировать. Когда вы сражаетесь в обороне или с полной защитой, это оружие дает вам +1 бонус к щиту против КБ. Конный оппонент, пораженный биллом, получает штраф -1 на свою проверку <a href=\"/skill/ride\" class=\"link\">Верховой езды</a>, чтобы оставаться на коне.",
+  "proficientCategory": {
+    "name": "Особое",
+    "alias": "martial"
+  },
+  "rangeCategory": {
+    "name": "Ближнего боя",
+    "alias": "melee"
+  },
+  "encumbranceCategory": {
+    "name": "Двуручное",
+    "alias": "twoHanded"
+  },
+  "parents": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "childs": null
+}

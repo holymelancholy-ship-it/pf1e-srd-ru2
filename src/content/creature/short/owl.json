@@ -1,0 +1,35 @@
+{
+  "id": 745,
+  "alias": "owl",
+  "name": "Сова",
+  "engName": "Owl",
+  "cr": 0.333,
+  "description": "Совы - ночные птицы, питающиеся грызунами. В полёте они практически бесшумны. ",
+  "exp": 135,
+  "fullCreatureType": "Нейтральное маленькое животное.",
+  "names": "Сова",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1804,
+    1805
+  ]
+}

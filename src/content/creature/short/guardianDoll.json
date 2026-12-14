@@ -1,0 +1,32 @@
+{
+  "id": 897,
+  "alias": "guardianDoll",
+  "name": "Сторожевая кукла",
+  "engName": "Guardian doll",
+  "cr": 3,
+  "description": "Эта странная кукла одета в традиционную Иррисенскую крестьянскую одежду, а ее глаза блестят смущающим любопытством.",
+  "exp": 800,
+  "fullCreatureType": "Нейтральная злая маленькая конструкция (холод).",
+  "names": "Сторожевая кукла",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "irrisenLandOfEternalWinter",
+    "name": "Irrisen - Land of Eternal Winter",
+    "order": 30,
+    "abbreviation": "ILEW"
+  },
+  "childs": null
+}

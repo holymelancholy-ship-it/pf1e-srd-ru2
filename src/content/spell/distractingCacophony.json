@@ -1,0 +1,77 @@
+{
+  "alias": "distractingCacophony",
+  "name": "Отвлекающая какофония",
+  "engName": "Distracting cacophony",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Воздух наполняется громким и диссонирующим шумом, затрудняя концентрацию. Для использования заклинания в области какофонии требуется проверка Концентрации (СЛ 15 + уровень используемого заклинания). У любых других проверок Концентрации в области их СЛ увеличена на 5. СЛ проверок <a href=\"/skill/perception\" class=\"link\">Внимания</a>, связанных со слухом, также увеличена на 5.",
+  "shortDescription": "Шум затрудняет использование заклинаний.",
+  "shortDescriptionComponents": "",
+  "range": "средняя (100 футов + 10 футов/1 УЗ)",
+  "target": "",
+  "area": "взрыв радиусом 20 футов",
+  "effect": "",
+  "duration": "1 раунд/уровень (П)",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "звук",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

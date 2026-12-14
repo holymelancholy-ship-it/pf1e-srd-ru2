@@ -1,0 +1,20 @@
+{
+  "id": 40,
+  "name": "Вихрь ударов",
+  "alias": "whirlwindAttack",
+  "requirements": "Защитная стойка, Лвк 13, БМА +4, Удар на проходе",
+  "description": "Атака по всем противникам в зоне досягаемости",
+  "parentFeatId": 39,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

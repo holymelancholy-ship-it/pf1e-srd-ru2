@@ -1,0 +1,37 @@
+{
+  "id": 620,
+  "alias": "spiritNaga",
+  "name": "Призрачная нага",
+  "engName": "Spirit naga",
+  "cr": 9,
+  "description": "Человеческий рот этой зловещей змееподобной твари полон пожелтевших ядовитых зубов.",
+  "exp": 6400,
+  "fullCreatureType": "Хаотичная злая крупная аберрация.",
+  "names": "Призрачная нага",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

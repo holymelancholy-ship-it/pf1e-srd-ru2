@@ -1,0 +1,31 @@
+{
+  "alias": "malyassRootPaste",
+  "name": "Паста маляссы",
+  "engName": "Malyass root paste",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 16",
+  "onset": "1 минута",
+  "frequency": "1/минута до 6 минут",
+  "effect": "1d2 урона <a href=\"/ability/dexterity\" class=\"link\">Ловкости</a>",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "1 испытание",
+  "cost": 250,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Контакт",
+      "alias": "contact"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

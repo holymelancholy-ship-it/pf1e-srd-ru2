@@ -1,0 +1,68 @@
+{
+  "alias": "bestowGraceOfTheChampion",
+  "name": "Дарованная Грация Чемпиона",
+  "engName": "Bestow Grace Of The Champion",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, СФ",
+  "description": "Вы направляете силу добра и принципиальности в цель, временно наделяя ее способностями, подобными способностям <a href=\"/class/paladin\" class=\"link\">паладина</a>. Цель получает способность использовать <a href=\"/spell/detectEvil\" class=\"link\">определение мировоззрения (зло)</a> по желанию как псевдозаклинание, иммунитет к болезни (подавление любых болезней, которые в настоящее время воздействуют на нее), и иммунитет к ужасу (прекращение любых эффектов ужаса, влияющих на него в настоящее время); может использовать возложение рук (только на себя) один раз как <a href=\"/class/paladin\" class=\"link\">паладин</a> с 1/2 вашего уровня заклинателя; и может использовать сокрушение зла один раз как <a href=\"/class/paladin\" class=\"link\">паладин</a> с 1/2 вашего уровня заклинателя. Он добавляет Бонус <a href=\"/ability/charisma\" class=\"link\">Харизмы</a> ко всем испытаниям. Он может использовать завершение заклинания, триггер заклинания или другие магические предметы, которые требуют умения читать заклинания как <a href=\"/class/paladin\" class=\"link\">паладин</a>. Любые способности, не использованные ко времени истечения заклинания, теряются. Это заклинание не имеет эффекта если наложено на <a href=\"/class/paladin\" class=\"link\">паладина</a>.",
+  "shortDescription": "Цель получает способности <a href=\"/class/paladin\" class=\"link\">паладина</a> за 1 раунд/1 УЗ",
+  "shortDescriptionComponents": "",
+  "range": "касание",
+  "target": "принципиальность добро существо (которого коснулись)",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/1 УЗ (см. текст)",
+  "savingThrow": "да (безвредно);",
+  "spellResistance": 2,
+  "subSchool": "добро,принципиальность",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 7
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 7
+    },
+    {
+      "name": "Паладин",
+      "alias": "paladin",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "ultimateMagic",
+    "name": "Ultimate Magic",
+    "order": 6,
+    "abbreviation": "UM"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

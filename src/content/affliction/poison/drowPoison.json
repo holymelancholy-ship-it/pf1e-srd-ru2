@@ -1,0 +1,31 @@
+{
+  "alias": "drowPoison",
+  "name": "Яд дроу",
+  "engName": "Drow poison",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 13",
+  "onset": null,
+  "frequency": "1/минута до 2 минут",
+  "effect": null,
+  "initialEffect": "потеря сознания на 1 минуту",
+  "secondaryEffect": "потеря сознания на 2d4 часа",
+  "cure": "1 испытание",
+  "cost": 75,
+  "description": null,
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Ранение",
+      "alias": "injury"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

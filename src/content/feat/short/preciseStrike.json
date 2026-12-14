@@ -1,0 +1,24 @@
+{
+  "id": 355,
+  "name": "Точный Удар",
+  "alias": "preciseStrike",
+  "requirements": "<a href=\"/ability/dexterity\" class=\"link\">Лвк</a> 13, БМА +1",
+  "description": "Нанесите +<a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a> пунктов точного урона при ближней атаке",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

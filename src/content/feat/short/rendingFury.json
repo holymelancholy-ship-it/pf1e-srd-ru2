@@ -1,0 +1,20 @@
+{
+  "id": 579,
+  "name": "Раздирающий Гнев",
+  "alias": "rendingFury",
+  "requirements": "БМА +6, особая атака <a href=\"/bestiary/appendix/universalMonsterRules\" class=\"link\">Раздирание</a>.",
+  "description": "Требуется половина обычного количества атак для нанесения раздирающего урона",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

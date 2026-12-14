@@ -1,0 +1,63 @@
+{
+  "alias": "timelyInspiration",
+  "name": "Тайное Вдохновение",
+  "engName": "Timely Inspiration",
+  "castingTime": "1 прерывающее действие",
+  "components": "С",
+  "description": "Слово Тайного Вдохновения может вырвать победу из кажущегося поражения. Разыграйте это заклинание, когда существо проваливает бросок атаки или проверку умения. Цель получает бонус +1 к компетенции за пять уровней заклинателя (максимум +3 бонуса) при броске атаки или проверке умений задним числом. Если бонуса достаточно, чтобы неудача прошла успешно, бросок успешен.",
+  "shortDescription": "Дает бонус при неудачной проверке/атаке.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо",
+  "area": "",
+  "effect": "",
+  "duration": "мгновенное",
+  "savingThrow": "Воли отменяет (безвредно)",
+  "spellResistance": 2,
+  "subSchool": "",
+  "school": {
+    "name": "Школа прорицания",
+    "alias": "divination",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 1
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 1
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа прорицания",
+      "alias": "divination",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

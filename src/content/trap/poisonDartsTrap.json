@@ -1,0 +1,19 @@
+{
+  "alias": "poisonDartsTrap",
+  "name": "Ядовитые дротики",
+  "engName": "Poison darts trap",
+  "cr": 2,
+  "type": "механическая",
+  "dcPerception": 20,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "3 дротика; атака +10 (<a href=\"/dice?notation=1d4&roll\" class=\"link\">1d4</a>+1 и <a href=\"/afflictions\" class=\"link\">масло зеленокровки</a>).",
+  "book": {
+    "alias": "dragonDemand",
+    "name": "Dragon's Demand",
+    "order": 30,
+    "abbreviation": "DD"
+  }
+}

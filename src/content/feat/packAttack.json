@@ -1,0 +1,36 @@
+{
+  "alias": "packAttack",
+  "name": "Общая Атака",
+  "engName": "Pack Attack",
+  "description": "Атака союзника позволяет вам сделать шаг на 5 футов",
+  "requirements": "БМА +1.",
+  "fullDescription": "Вы искусны в окружении своих врагов.",
+  "prerequisites": "БМА +1.",
+  "benefit": "Когда вы находитесь рядом с союзником с этой чертой, когда вы впервые атакуете противника в ближнем бою, вы можете провести прерывающее действие, чтобы сделать Широкий Шаг, даже если вы иным образом ходили в этот раунд.",
+  "normal": "Вы можете сделать Широкий Шаг, только если вы не двигались иначе в раунде.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1121,
+  "alias": "tarBaphonDragon",
+  "name": "Дракон Тар-бафона",
+  "engName": "Tar-Baphon's Dragon",
+  "cr": 7,
+  "description": "",
+  "exp": 3200,
+  "fullCreatureType": "Уникальная нежить. Принципиальная злая крупная нежить (огненный).",
+  "names": "Дракон Тар-бафона",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "cityOfGoldenDeath",
+    "name": "City of Golden Death",
+    "order": 30,
+    "abbreviation": "CGD"
+  },
+  "childs": null
+}

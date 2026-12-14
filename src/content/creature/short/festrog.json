@@ -1,0 +1,37 @@
+{
+  "id": 1719,
+  "alias": "festrog",
+  "name": "Фестрог",
+  "engName": "Festrog",
+  "cr": 1,
+  "description": "Этот невероятно уродливый, безволосый, покрытый гнойниками труп двигается и рычит больше как гончая-нежить, чем как человек-нежить.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=undead\" class=\"link\">нежить</a>",
+  "names": "Фестрог",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

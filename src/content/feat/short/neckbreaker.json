@@ -1,0 +1,20 @@
+{
+  "id": 616,
+  "name": "Ломатель Шеи",
+  "alias": "neckbreaker",
+  "requirements": "<a href=\"/feat/bonebreaker\" class=\"link\">Костелом</a>, <a href=\"/feat/greaterGrapple\" class=\"link\">Захват++</a>, <a href=\"/feat/improvedGrapple\" class=\"link\">Захват+</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/jawbreaker\" class=\"link\">Зубодробитель</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>, <a href=\"/skill/heal\" class=\"link\">Лечение</a> 12 рангов.",
+  "description": "Можете нанести урон <a href=\"/ability/strength\" class=\"link\">Сил</a> или <a href=\"/ability/dexterity\" class=\"link\">Лвк</a> прижатому противнику",
+  "parentFeatId": 615,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

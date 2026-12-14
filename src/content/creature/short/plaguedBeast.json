@@ -1,0 +1,28 @@
+{
+  "id": 2715,
+  "alias": "plaguedBeast",
+  "name": "Чумной зверь",
+  "engName": "Plagued Beast",
+  "cr": 2,
+  "description": "Гниющие скелет и мускулы этой клыкастой, разлагающейся лошади, кажется, едва способны держаться вместе.",
+  "exp": 600,
+  "fullCreatureType": null,
+  "names": "Чумной зверь",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": [
+    2716
+  ]
+}

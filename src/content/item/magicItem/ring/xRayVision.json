@@ -1,0 +1,19 @@
+{
+  "alias": "xRayVision",
+  "name": "Кольцо прозорливости",
+  "engName": "X-ray vision",
+  "slot": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "type": {
+    "name": "Кольцо",
+    "alias": "ring"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

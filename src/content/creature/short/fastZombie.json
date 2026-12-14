@@ -1,0 +1,35 @@
+{
+  "id": 506,
+  "alias": "fastZombie",
+  "name": "Быстрый зомби",
+  "engName": "Fast zombie",
+  "cr": 0.5,
+  "description": "Этот зомби неестественно быстр по сравнению с обычным.",
+  "exp": 200,
+  "fullCreatureType": "<b>Народ:</b> <a href=\"/race/human\" class=\"link\">Человек</a>. Нейтральная злая средняя нежить.",
+  "names": "Быстрый зомби",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1020,
+    1159
+  ]
+}

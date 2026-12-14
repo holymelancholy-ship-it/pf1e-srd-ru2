@@ -1,0 +1,32 @@
+{
+  "id": 1550,
+  "alias": "drainSpider",
+  "name": "Водосточный паук",
+  "engName": "Drain Spider",
+  "cr": 0.25,
+  "description": "Тело этого коричневого паука размером с кулак, но его длинные тонкие ноги и огромные клыки делают его довольно устрашающим.",
+  "exp": 100,
+  "fullCreatureType": "Нейтральной маленький <a href=\"/bestiary/appendix/creatureTypes?scroll=vermin\" class=\"link\">вредитель</a>.",
+  "names": "Водосточный паук",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Вредитель",
+    "alias": "vermin"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": null,
+  "book": {
+    "alias": "сurseOfTheCrimsonThrone",
+    "name": "Curse of the Crimson Throne",
+    "order": 1000,
+    "abbreviation": "COTCT"
+  },
+  "childs": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 513,
+  "name": "Бессмертный Фанатик",
+  "alias": "deathlessZealot",
+  "requirements": "<a href=\"/ability/strength\" class=\"link\">Сил</a> 13, <a href=\"/ability/constitution\" class=\"link\">Вын</a> 17, <a href=\"/race/orc\" class=\"link\">орк</a> или <a href=\"/race/halfOrc\" class=\"link\">полуорк</a>, <a href=\"/feat/deathlessInitiate\" class=\"link\">Бессмертный Посвященный</a>, <a href=\"/feat/deathlessMaster\" class=\"link\">Бессмертный Мастер</a>, <a href=\"/feat/diehard\" class=\"link\">Крепкий Орешек</a>, <a href=\"/feat/endurance\" class=\"link\">Двужильный</a>, <a href=\"/feat/ironhide\" class=\"link\">Железношкурый</a>, БМА +12.",
+  "description": "Противники должны перебросить подтверждение критических атак",
+  "parentFeatId": 512,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

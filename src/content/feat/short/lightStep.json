@@ -1,0 +1,20 @@
+{
+  "id": 277,
+  "name": "Легкий Шаг",
+  "alias": "lightStep",
+  "requirements": "<a href=\"/feat/acrobaticSteps\" class=\"link\">Легкая Поступь+</a>, <a href=\"/feat/nimbleMoves\" class=\"link\">Легкая Поступь</a>, <a href=\"/race/elf\" class=\"link\">эльф</a>",
+  "description": "Двигайтесь с нормальной скоростью по сложной местности",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

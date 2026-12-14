@@ -1,0 +1,62 @@
+{
+  "alias": "eludeTime",
+  "name": "Ускользать от времени",
+  "engName": "Elude Time",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж, Р (порошкообразная алмазная, изумрудная, рубиновая и сапфировая пыль стоимостью 500 зм)",
+  "description": "Вы помещаете себя в состояние приостановленной анимации, похожее на стазис. Во время произнесения заклинания вы выбираете, когда срок действия стазиса истекает, вплоть до максимальной продолжительности заклинания. Пока стазис действует, время перестает течь для вас, и все функции организма прекращаются. Никакая сила или эффект не могут навредить вам до тех пор, пока заклинание не истечет или не будет снято, например, успешным заклинанием рассеивания магии.",
+  "shortDescription": "Ставит вас во временную приостановленную анимацию.",
+  "shortDescriptionComponents": "Р",
+  "range": "на себя",
+  "target": "вы сами",
+  "area": "",
+  "effect": "",
+  "duration": "до 1 минуты/уровень; см. текст",
+  "savingThrow": "",
+  "spellResistance": 3,
+  "subSchool": "",
+  "school": {
+    "name": "Школа превращения",
+    "alias": "transmutation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Алхимик",
+      "alias": "alchemist",
+      "level": 5
+    },
+    {
+      "name": "Следователь",
+      "alias": "investigator",
+      "level": 5
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 7
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа превращения",
+      "alias": "transmutation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": 782,
+  "name": "Эмпат",
+  "alias": "empath",
+  "requirements": "<a href=\"/feat/psychicSensitivity\" class=\"link\">Экстрасенсорная чувствительность</a> или способность использовать экстрасенсорные заклинания, <a href=\"/skill/perception\" class=\"link\">Внимание</a> 1 ранг или <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 1 ранг",
+  "description": "Быстро и часто считывайте эмоции, но открываете свой разум риску.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

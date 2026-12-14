@@ -1,0 +1,160 @@
+{
+  "id": 442,
+  "isUnique": false,
+  "alias": "greenDragon",
+  "name": "Зелёный дракон",
+  "engName": "Green dragon",
+  "description": "Этот свирепый дракон покрыт чешуёй изумрудного цвета, а на носу у него растёт одинокий острый рог.",
+  "names": "Зелёный дракон",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель, Заклинатель</p>\n<p class=\"indent\">Принципиальный злой дракон (воздушный).</p>\n<h2 class=\"bestiaryPage\">Базовые параметры</h2>\n<p class=\"indent\"><b>КО</b> 4; <b>Размер:</b> небольшой; <b>КЗ</b> <a href=\"/dice?notation=5d12&roll\" class=\"link\">5d12</a>.</p>\n<p class=\"indent\"><b>Скорость:</b> 40 футов, плавание 40 футов.</p>\n<p class=\"indent\"><b>Естественная броня</b> +4;</p>\n<p class=\"indent\"><b>Губительное дыхание:</b> конус, <a href=\"/dice?notation=2d6&roll\" class=\"link\">2d6</a> урона кислотой.</p>\n<p class=\"indent\"><b><a href=\"/ability/strength\" class=\"link\">Сил</a>:</b> 13, <b><a href=\"/ability/dexterity\" class=\"link\">Лвк</a>:</b> 14, <b><a href=\"/ability/constitution\" class=\"link\">Вын</a>:</b> 13, <b><a href=\"/ability/intelligence\" class=\"link\">Инт</a>:</b> 10, <b><a href=\"/ability/wisdom\" class=\"link\">Мдр</a>:</b> 11, <b><a href=\"/ability/charisma\" class=\"link\">Хар</a>:</b> 10.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Лес/джунгли.</p>\n<p class=\"indent\"><b>Климат:</b> Умеренный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> леса с умеренным климатом.</p>\n<p class=\"indent\"><b>Численность:</b> одиночка.</p>\n<p class=\"indent\"><b>Сокровища:</b> утроенные.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>В лесу как дома (Экс):</b> по достижении очень молодого возраста дракон может двигаться через любую растительность со своей обычной скоростью, не получая урона и не застревая. Магически созданные или заколдованные заросли действуют на него по обычным правилам.</p>\n<p class=\"indent\"><b>Дыхание под водой (Экс):</b> зелёный дракон может дышать под водой сколь угодно долго и может использовать губительное дыхание, заклинания и прочие способности, находясь под водой.</p>\n<p class=\"indent\"><b>Камуфляж (Экс):</b> по достижении пожилого возраста зелёный дракон может использовать <a href=\"/skill/stealth\" class=\"link\">Скрытность</a>, чтобы спрятаться в любой природной местности, даже если она не ухудшает видимость и не даёт укрытия.</p>\n<p class=\"indent\"><b>Пробуждение древней (Св):</b> по достижении возраста великого змея дракон может призвать лес себе на помощь, оживив несколько деревьев огромного или большего размера в виде <a href=\"/bestiary/beast/treant\" class=\"link\">древней</a>. Зелёный дракон может создать одного <a href=\"/bestiary/beast/treant\" class=\"link\">древня</a>, совершив основное действие, но не более 4 <a href=\"/bestiary/beast/treant\" class=\"link\">древней</a> в день. <a href=\"/bestiary/beast/treant\" class=\"link\">Древни</a> существуют на протяжении 1 часа, после чего вновь становятся обычными деревьями.</p>\n<p class=\"indent\"><b>Псевдозаклинания (Пс):</b> зелёный дракон получает следующие псевдозаклинания, которые может использовать по достижении указанного возраста: молодой - <a href=\"/spell/entangle\" class=\"link\">опутывание</a>; юный - <a href=\"/spell/charmPerson\" class=\"link\">приворот (гуманоид)</a>; взрослый - <a href=\"/spell/suggestion\" class=\"link\">внушение</a>; пожилой - <a href=\"/spell/plantGrowth\" class=\"link\">рост растений</a>; древний - <a href=\"/spell/dominatePerson\" class=\"link\">подчинение гуманоида</a>; великий змей - <a href=\"/spell/commandPlants\" class=\"link\">управление растениями</a>.</p>\n<p class=\"indent\"><b>Тайные тропы (Экс):</b> по достижении взрослого возраста зелёный дракон не оставляет следов, двигаясь по природной местности, и его невозможно выследить. Он может нарочно оставить след, если захочет.</p>\n<p class=\"indent\"><b>Ядовитые испарения (Св):</b> по достижении древнего возраста зелёный дракон может в качестве основного действия своим губительным дыханием создать облако кислотных испарений, имеющее радиус 20 футов и перемещающееся вместе с драконом. При создании облака все, кто в нём очутился, получают урон, равный урону от губительного дыхания (испытание Реакции уменьшает этот урон вдвое). Любое существо, начавшее свой ход в облаке, получает урон, но может пройти испытание Реакции, чтобы снизить урон вдвое. Каждый раунд количество костей урона облака уменьшается в два раза до тех пор, пока результат не будет меньше <a href=\"/dice?notation=1d6&roll\" class=\"link\">1d6</a>. Сильный ветер, подобный созданному заклинанием <a href=\"/spell/gustOfWind\" class=\"link\">порыв ветра</a>, рассеивает облако за 1 раунд.</p>\n<div class=\"tableBlock\"><table class=\"commonTable\"><thead><tr><td>Возрастная категория</td><td>Особые способности</td><td>УЗ</td></tr></thead><tbody><tr><td>Змеёныш</td><td>Воздушный подтип, дыхание под водой, невосприимчивость к кислоте</td><td>-</td></tr><tr><td>Очень молодой</td><td>В лесу как дома</td><td>-</td></tr><tr><td>Молодой</td><td><a href=\"/spell/entangle\" class=\"link\">Опутывание</a></td><td>1</td></tr><tr><td>Юный</td><td><a href=\"/spell/charmPerson\" class=\"link\">Приворот (гуманоид)</a>, пугающее присутствие</td><td>3</td></tr><tr><td>Подросток</td><td>СУ 5/магия, устойчивость к магии</td><td>5</td></tr><tr><td>Взрослый</td><td><a href=\"/spell/suggestion\" class=\"link\">Внушение</a>, тайные тропы</td><td>7</td></tr><tr><td>Зрелый</td><td>СУ 10/магия</td><td>9</td></tr><tr><td>Пожилой</td><td>Камуфляж, <a href=\"/spell/plantGrowth\" class=\"link\">рост растений</a></td><td>11</td></tr><tr><td>Старый</td><td>СУ 15/магия</td><td>13</td></tr><tr><td>Древний</td><td><a href=\"/spell/dominatePerson\" class=\"link\">Подчинение гуманоида</a>, ядовитые испарения</td><td>15</td></tr><tr><td>Змей</td><td>СУ 20/магия</td><td>17</td></tr><tr><td>Великий змей</td><td>Пробуждение древней, <a href=\"/spell/commandPlants\" class=\"link\">управление растениями</a></td><td>19</td></tr></tbody></table></div>",
+  "cr": 4,
+  "exp": 1200,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Дракон",
+    "alias": "dragon"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Цветной Дракон",
+    "alias": "chromaticDragon"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    },
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "helpers": [
+    {
+      "name": "Группа ВК «Pathfinder на русском»",
+      "alias": "https://vk.com/pathfinderrus",
+      "isMain": true
+    }
+  ],
+  "childs": [
+    {
+      "name": "Молодой зелёный дракон",
+      "alias": "greenDragonYoung"
+    },
+    {
+      "name": "Взрослый зелёный дракон",
+      "alias": "greenDragonAdult"
+    },
+    {
+      "name": "Древний зелёный дракон",
+      "alias": "greenDragonAncient"
+    },
+    {
+      "name": "Этеперакс",
+      "alias": "aeteperax"
+    }
+  ]
+}

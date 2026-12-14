@@ -1,0 +1,29 @@
+{
+  "alias": "deadlyStroke",
+  "name": "Смертоносный взмах",
+  "engName": null,
+  "description": "Вы наносите двойной урон и вызываете кровотечение (1 пункт урона Выносливости)",
+  "requirements": "Неожиданный выпад, Неожиданный выпад, БМА +11",
+  "fullDescription": "Вы умеете приносить смерть одним точным ударом.",
+  "prerequisites": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация силы</a>, <a href=\"/feat/shatterDefenses\" class=\"link\">Неожиданный выпад</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное владение оружием</a>, <a href=\"/feat/greaterWeaponFocus\" class=\"link\">Уверенное владение оружием+</a>, Обращение с (выбранным) оружием, БМА +11.",
+  "benefit": "В качестве основного действия вы атакуете любого противника, которого застали врасплох или который пребывает в шоке, оружием, для которого уже взяли черту <a href=\"/feat/greaterWeaponFocus\" class=\"link\">Уверенное владение оружием+</a>.\nЕсли вы попадаете, то наносите двойной урон по сравнению с обычным, а также у вашей жертвы открывается кровотечение (1 урон <a href=\"/ability/constitution\" class=\"link\">Выносливости</a> в начале каждого его хода). Этот дополнительный урон и урон от кровотечения не умножаются при критическом ударе.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Неожиданный выпад",
+    "alias": "shatterDefenses"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  },
+  "helpers": null
+}

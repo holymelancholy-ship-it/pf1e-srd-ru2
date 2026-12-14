@@ -1,0 +1,93 @@
+{
+  "alias": "antiIncorporealShell",
+  "name": "Анти-бесплотный барьер",
+  "engName": "Anti-Incorporeal Shell",
+  "castingTime": "1 раунд",
+  "components": "С, Ж, СФ",
+  "description": "Вы создаете подвижную энергетическую полусферу не впускающую внутрь бесплотных существ.\nАнти-бесплотный барьер можно использовать для защиты, но не для нападения: если пытаться давить этим барьером на любых бесплотных существ, он рассеивается.",
+  "shortDescription": "Бестелесные существа остаются на расстоянии 10 футов от вас.",
+  "shortDescriptionComponents": "",
+  "range": "10 футов",
+  "target": null,
+  "area": "эманация радиусом 10 футов, с центром на вас",
+  "effect": null,
+  "duration": "1 минута/УЗ (П)",
+  "savingThrow": "нет",
+  "spellResistance": 1,
+  "subSchool": "",
+  "school": {
+    "name": "Школа преграждения",
+    "alias": "abjuration",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 4
+    },
+    {
+      "name": "Жрец",
+      "alias": "cleric",
+      "level": 4
+    },
+    {
+      "name": "Жрец Войны",
+      "alias": "warpriest",
+      "level": 4
+    },
+    {
+      "name": "Омдура",
+      "alias": "omdura",
+      "level": 4
+    },
+    {
+      "name": "Оракул",
+      "alias": "oracle",
+      "level": 4
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 4
+    },
+    {
+      "name": "Шаман",
+      "alias": "shaman",
+      "level": 4
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 4
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedClassGuide",
+    "name": "Advanced Class Guide",
+    "order": 3,
+    "abbreviation": "ACG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": [
+    {
+      "name": "Руслан Саяхов",
+      "alias": "https://vk.com/ruslan1414",
+      "isMain": true
+    }
+  ]
+}

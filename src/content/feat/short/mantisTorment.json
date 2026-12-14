@@ -1,0 +1,20 @@
+{
+  "id": 524,
+  "name": "Мучение Богомола",
+  "alias": "mantisTorment",
+  "requirements": "<a href=\"/skill/heal\" class=\"link\">Лечение</a> 9 рангов, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/mantisStyle\" class=\"link\">Стиль Богомола</a>, <a href=\"/feat/mantisWisdom\" class=\"link\">Мудрость Богомола</a>, <a href=\"/feat/stunningFist\" class=\"link\">Шокирующий Кулак</a>.",
+  "description": "Получите +1 к использованию <a href=\"/feat/stunningFist\" class=\"link\">Шокирующего Кулака</a> в день, а также противник становится растерянным и ошеломленным, а затем утомленным.",
+  "parentFeatId": 523,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

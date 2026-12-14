@@ -1,0 +1,32 @@
+{
+  "alias": "rendingFury",
+  "name": "Раздирающий Гнев",
+  "engName": "Rending Fury",
+  "description": "Требуется половина обычного количества атак для нанесения раздирающего урона",
+  "requirements": "БМА +6, особая атака <a href=\"/bestiary/appendix/universalMonsterRules\" class=\"link\">Раздирание</a>.",
+  "fullDescription": "Вы легко отрываете конечности врага своими естественными атаками.",
+  "prerequisites": "БМА +6, особая атака <a href=\"/bestiary/appendix/universalMonsterRules\" class=\"link\">Раздирание</a>.",
+  "benefit": "Вы наносите урон Раздиранием, если вы наносите половину атак обычным естественным оружием от полного количества атак.\nНапример, <a href=\"/bestiary/beast/troll\" class=\"link\">тролль</a>, у которого есть эта черта, может разодрать, когда он поражает одной атакой когтем, в то время как <a href=\"/bestiary/beast/girallon\" class=\"link\">гираллон</a>, имеющий эту черту, должен поразить одну цель двумя атаками когтей, чтобы разодрать. Вы можете делать эту атаку раз за раунд.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

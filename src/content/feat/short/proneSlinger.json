@@ -1,0 +1,20 @@
+{
+  "id": 708,
+  "name": "Распластаный Пращник",
+  "alias": "proneSlinger",
+  "requirements": "",
+  "description": "Можете использовать пращу пока распластаны",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

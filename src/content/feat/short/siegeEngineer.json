@@ -1,0 +1,20 @@
+{
+  "id": 638,
+  "name": "Осадный Инженер",
+  "alias": "siegeEngineer",
+  "requirements": "<a href=\"/skill/knowledge\" class=\"link\">Знание</a> (инженерное дело) 5 рангов или <a href=\"/skill/profession\" class=\"link\">Профессия</a> (осадный инженер) 5 рангов, мастерство с одним осадным орудием.",
+  "description": "Считается, что вы владеете всем осадным оружием",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

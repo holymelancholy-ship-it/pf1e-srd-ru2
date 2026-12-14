@@ -1,0 +1,19 @@
+{
+  "alias": "cloakOfTheMantaRay",
+  "name": "Плащ ската",
+  "engName": "Cloak of the manta ray",
+  "slot": {
+    "name": "Плечи",
+    "alias": "shoulders"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

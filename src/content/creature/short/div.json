@@ -1,0 +1,41 @@
+{
+  "id": 1214,
+  "alias": "div",
+  "name": "Див",
+  "engName": "Div",
+  "cr": null,
+  "description": "Мерзкие существа, известные как дивы, стремятся разрушить и украсть всё, что создано смертными.",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": "Див",
+  "isUnique": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    2298,
+    1746,
+    1215,
+    1216,
+    1217,
+    1863,
+    1864,
+    1865
+  ]
+}

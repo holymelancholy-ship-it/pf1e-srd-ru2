@@ -1,0 +1,36 @@
+{
+  "alias": "heroDisplay",
+  "name": "Демонстрация Героя",
+  "engName": "Hero's Display",
+  "description": "Получите +2 на проверки боевого выступления; можете деморализовать противников",
+  "requirements": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> и мастерство с выбранным оружием.",
+  "fullDescription": "С драматическим выходом вы показываете свое оружие толпе. Зрители в восторге, а ваши враги деморализованы.",
+  "prerequisites": "<a href=\"/feat/dazzlingDisplay\" class=\"link\">Демонстрация Силы</a>, <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a> и мастерство с выбранным оружием.",
+  "benefit": "Когда вы проводите быстрое действие, чтобы совершить проверку боевого выступления, вы демонстрируете оружие, в котором у вас есть <a href=\"/feat/weaponFocus\" class=\"link\">Уверенное Владение Оружием</a>, триумфальным жестом. Вы получаете бонус +2 к проверке боевого выступления и делаете проверку <a href=\"/skill/intimidate\" class=\"link\">Запугивания</a>, чтобы деморализовать всех противников в пределах 30 футов, которые могут видеть ваш жест.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта выступления",
+      "alias": "performance"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

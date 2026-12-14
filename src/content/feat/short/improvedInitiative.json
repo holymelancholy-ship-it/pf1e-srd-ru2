@@ -1,0 +1,20 @@
+{
+  "id": 153,
+  "name": "Улучшенная инициатива",
+  "alias": "improvedInitiative",
+  "requirements": null,
+  "description": "+4 к проверкам инициативы",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

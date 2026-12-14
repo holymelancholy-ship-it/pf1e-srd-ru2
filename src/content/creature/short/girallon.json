@@ -1,0 +1,34 @@
+{
+  "id": 371,
+  "alias": "girallon",
+  "name": "Гираллон",
+  "engName": "Girallon",
+  "cr": 6,
+  "description": "Это четырёхрукое гориллоподобное покрытое свалявшейся белой шерстью существо издаёт грозный рык, поднимаясь во весь рост и встав на задние лапы.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральный крупный волшебный зверь.",
+  "names": "Гираллон",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1148
+  ]
+}

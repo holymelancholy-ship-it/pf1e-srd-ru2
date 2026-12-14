@@ -1,0 +1,46 @@
+{
+  "id": 337,
+  "alias": "giant",
+  "name": "Великан",
+  "engName": "Giant",
+  "cr": null,
+  "description": "",
+  "exp": null,
+  "fullCreatureType": null,
+  "names": null,
+  "isUnique": null,
+  "climate": null,
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    2594,
+    2597,
+    2598,
+    2603,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    841,
+    857,
+    900,
+    1009,
+    1531,
+    1722,
+    1723,
+    1721,
+    1845
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": 845,
+  "alias": "somethingFromOtherWorlds",
+  "name": "Нечто из иных миров",
+  "engName": "Something from other worlds",
+  "cr": 16,
+  "description": "",
+  "exp": 76800,
+  "fullCreatureType": "Нейтральное злое крупное потустороннее существо (злой, экстрапланарный).",
+  "names": "Нечто из иных миров",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

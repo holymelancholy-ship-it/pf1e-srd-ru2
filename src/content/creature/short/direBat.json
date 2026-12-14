@@ -1,0 +1,32 @@
+{
+  "id": 552,
+  "alias": "direBat",
+  "name": "Свирепая летучая мышь",
+  "engName": "Dire bat",
+  "cr": 2,
+  "description": "Эта гигантская покрытая мехом летучая мышь размерами сравнима с быком и имеет размах крыльев величиной более чем в два человеческих роста.",
+  "exp": 600,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Свирепая летучая мышь",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

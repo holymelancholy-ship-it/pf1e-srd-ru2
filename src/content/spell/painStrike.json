@@ -1,0 +1,82 @@
+{
+  "alias": "painStrike",
+  "name": "Удар боли",
+  "engName": "Pain Strike",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Удар боли мучает целевое существо агонией, нанося 1d6 пунктов несмертельного урона за раунд в течение 1 раунда/уровень (максимум 10 раундов). Кроме того, пораженное существо становится больным на время действия заклинания, и заклинатель получает бонус +4 (обстоятельство) при проверках Запугивания против цели.",
+  "shortDescription": "Наносит 1d6 несмертельного урона 1 раунд/уровень.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "1 живое существо",
+  "area": "",
+  "effect": "",
+  "duration": "1 раунд/уровень (П)",
+  "savingThrow": "Стойкости отменяет",
+  "spellResistance": 1,
+  "subSchool": "зло",
+  "school": {
+    "name": "Школа разрушения",
+    "alias": "evocation",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Кровавая ярость",
+      "alias": "bloodrager",
+      "level": 3
+    },
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 3
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 2
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа разрушения",
+      "alias": "evocation",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

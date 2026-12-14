@@ -1,0 +1,32 @@
+{
+  "id": 1804,
+  "alias": "giantOwl",
+  "name": "Гигантская сова",
+  "engName": "Giant owl",
+  "cr": 5,
+  "description": "Эта огромная сова обладает тихой грацией и мудростью, несмотря на значительный размер.",
+  "exp": 1600,
+  "fullCreatureType": "Принципиальный нейтральный огромный <a href=\"/bestiary/appendix/creatureTypes?scroll=magicalBeast\" class=\"link\">волшебный зверь</a>",
+  "names": "Гигантская сова",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Лес/джунгли",
+    "alias": "forestJungle"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

@@ -1,0 +1,19 @@
+{
+  "alias": "crushingDoor",
+  "name": "Сокрушающая дверь",
+  "engName": "Crushing door",
+  "cr": 10,
+  "type": "механическая",
+  "dcPerception": 28,
+  "dcDisableDevice": 24,
+  "trigger": "касание",
+  "duration": "",
+  "reset": "автоматически",
+  "effect": "сокрушение (<a href=\"/dice?notation=12d10&roll\" class=\"link\">12d10</a> дробящего урона, испытание Реакции со СЛ 24 избегает); несколько целей (все существа, стоящие напротив двери, когда она срабатывает).",
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  }
+}

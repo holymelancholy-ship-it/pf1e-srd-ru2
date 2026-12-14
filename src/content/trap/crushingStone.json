@@ -1,0 +1,19 @@
+{
+  "alias": "crushingStone",
+  "name": "Падающая глыба",
+  "engName": "Crushing stone",
+  "cr": 15,
+  "type": "механическая",
+  "dcPerception": 30,
+  "dcDisableDevice": 20,
+  "trigger": "давление",
+  "duration": "",
+  "reset": "вручную",
+  "effect": "атака в ближнем бою +15 (<a href=\"/dice?notation=16d6&roll\" class=\"link\">16d6</a>); несколько целей (все в квадрате 10х10 футов).",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

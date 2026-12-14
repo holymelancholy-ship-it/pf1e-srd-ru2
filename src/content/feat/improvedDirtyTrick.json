@@ -1,0 +1,32 @@
+{
+  "alias": "improvedDirtyTrick",
+  "name": "Грязный Трюк+",
+  "engName": "Improved dirty trick",
+  "description": "+2 бонус к попыткам грязных трюков, не провоцирует внеочередные атаки",
+  "requirements": "<a href=\"/feat/combatExpertise\" class=\"link\">Защитная Стойка</a>",
+  "fullDescription": "Ты умеешь применять грязные трюки на своих врагов.",
+  "prerequisites": "<a href=\"/ability/intelligence\" class=\"link\">Интеллект</a> 13, <a href=\"/feat/combatExpertise\" class=\"link\">Защитная стойка</a>.",
+  "benefit": "Вы не провоцируете внеочередную атаку при выполнении боевого маневра грязного трюка. Кроме того, вы получаете бонус +2 к проверкам, сделанным для попытки грязного трюка. Вы также получаете бонус +2 к вашей защите от боевого маневра, когда противник делает с вами грязный трюк.",
+  "normal": "Вы провоцируюте внеочередную атаку при выполнении боевого маневра грязного трюка.",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": null,
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

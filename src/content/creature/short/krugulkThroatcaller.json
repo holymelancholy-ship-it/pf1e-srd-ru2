@@ -1,0 +1,32 @@
+{
+  "id": 2259,
+  "alias": "krugulkThroatcaller",
+  "name": "Кругулк Горлопан",
+  "engName": "Krugulk Throatcaller",
+  "cr": 4,
+  "description": "М, <a href=\"/bestiary/beast/boggard\" class=\"link\">боггард</a>, <a href=\"/class/cleric\" class=\"link\">жрец</a> Гогунты 3.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичный злой средний <a href=\"/bestiary/appendix/creatureTypes?scroll=humanoid\" class=\"link\">гуманоид</a> (боггард).",
+  "names": "Кругулк Горлопан",
+  "isUnique": true,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Гуманоид",
+    "alias": "humanoid"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "shatteredStarTheAsylumStone",
+    "name": "Shattered Star - The Asylum Stone",
+    "order": 1000,
+    "abbreviation": "SSAS"
+  },
+  "childs": null
+}

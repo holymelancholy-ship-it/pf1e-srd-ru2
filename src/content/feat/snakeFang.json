@@ -1,0 +1,35 @@
+{
+  "alias": "snakeFang",
+  "name": "Клык Змеи",
+  "engName": "Snake Fang",
+  "description": "Если противник промахнулся по вам, немедленно используйте внеочередную атаку",
+  "requirements": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/snakeSidewind\" class=\"link\">Выпад Змеи</a>, <a href=\"/feat/snakeStyle\" class=\"link\">Стиль Змеи</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 6 рангов, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 9 рангов.",
+  "fullDescription": "Вы можете начать атаку против противника, который промахивается по вам.",
+  "prerequisites": "<a href=\"/feat/combatReflexes\" class=\"link\">Боевые Рефлексы</a>, <a href=\"/feat/improvedUnarmedStrike\" class=\"link\">Мастер Кулачного Боя</a>, <a href=\"/feat/snakeSidewind\" class=\"link\">Выпад Змеи</a>, <a href=\"/feat/snakeStyle\" class=\"link\">Стиль Змеи</a>, <a href=\"/skill/acrobatics\" class=\"link\">Акробатика</a> 6 рангов, <a href=\"/skill/senseMotive\" class=\"link\">Проницательность</a> 9 рангов.",
+  "benefit": "При использовании черты <a href=\"/feat/snakeStyle\" class=\"link\">Стиль Змеи</a>, когда атака противника промахивается по вам, вы можете наносить удар без оружия против этого противника как внеочередную атаку. Если эта внеочередная атака попадет, вы можете провести прерывающее действие, чтобы нанести еще один удар без оружия против того же противника.",
+  "normal": "",
+  "special": "",
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "parent": {
+    "name": "Выпад Змеи",
+    "alias": "snakeSidewind"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}

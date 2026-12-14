@@ -1,0 +1,39 @@
+{
+  "id": 1154,
+  "alias": "draugr",
+  "name": "Драугр",
+  "engName": "Draugr",
+  "cr": 2,
+  "description": "Этот покрытый ракушками ходячий труп похож на зомби, но с него капает вода и исходит тошнотворное зловоние.",
+  "exp": 600,
+  "fullCreatureType": "Хаотичная злая средняя нежить (водный).",
+  "names": "Драугр",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": [
+    1155
+  ]
+}

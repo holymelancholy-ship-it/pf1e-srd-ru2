@@ -1,0 +1,20 @@
+{
+  "id": 733,
+  "name": "Распластанный Стрелок",
+  "alias": "proneShooter",
+  "requirements": "БМА +1.",
+  "description": "Сниженный штраф к вашему КБ против атак ближнего боя в распластанном положении",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

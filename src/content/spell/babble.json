@@ -1,0 +1,87 @@
+{
+  "alias": "babble",
+  "name": "Лепет",
+  "engName": "Babble",
+  "castingTime": "1 основное действие",
+  "components": "С, Ж",
+  "description": "Это заклинание заставляет цель разразиться странным неконтролируемым лепетом. Цель также тошнит. Если цель преуспевает в своем испытании, эффекты заканчиваются. В противном случае существо продолжает лепетать и его тошнит в течение всего времени. Существа в пределах 30 футов от субъекта, которые могут слышать лепет цели, должны преуспеть в испытании Воли или стать завороженными, пока продолжается лепет. Как только завораживание существа закончится, оно не сможет снова заворожиться тем же лепетом.\nСущества с показателем <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> 2 или ниже не подвержены этому заклинанию.",
+  "shortDescription": "Цель тошнит, а находящиеся поблизости существа заворожены.",
+  "shortDescriptionComponents": "",
+  "range": "близкая (25 футов + 5 футов/2 УЗ)",
+  "target": "одно существо; см. текст",
+  "area": null,
+  "effect": null,
+  "duration": "1 раунд/уровень",
+  "savingThrow": "Воли отменяет",
+  "spellResistance": 1,
+  "subSchool": "принуждение,разум",
+  "school": {
+    "name": "Школа очарования",
+    "alias": "enchantment",
+    "type": {
+      "name": "Стандартные",
+      "alias": "standart"
+    }
+  },
+  "classes": [
+    {
+      "name": "Арканист",
+      "alias": "arcanist",
+      "level": 3
+    },
+    {
+      "name": "Бард",
+      "alias": "bard",
+      "level": 2
+    },
+    {
+      "name": "Ведьма",
+      "alias": "witch",
+      "level": 3
+    },
+    {
+      "name": "Волшебник",
+      "alias": "wizard",
+      "level": 3
+    },
+    {
+      "name": "Гипнотизёр",
+      "alias": "mesmerist",
+      "level": 2
+    },
+    {
+      "name": "Скальд",
+      "alias": "skald",
+      "level": 2
+    },
+    {
+      "name": "Чародей",
+      "alias": "sorcerer",
+      "level": 3
+    },
+    {
+      "name": "Экстрасенс",
+      "alias": "psychic",
+      "level": 3
+    }
+  ],
+  "races": null,
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  },
+  "god": null,
+  "schools": [
+    {
+      "name": "Школа очарования",
+      "alias": "enchantment",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "helpers": null
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Запечатанная жизнь, высшая",
+  "alias": "sealedLifeGreater",
+  "shortDescriptionComponents": null,
+  "shortDescription": "Не позволяйте существу передавать жизненную силу от других себе или от себя другим существам, а также <a href=\"/spell/deathWard\" class=\"link\">защита от смерти</a> и невосприимчивость к перемещению души.",
+  "schools": [
+    {
+      "name": "Школа преграждения",
+      "alias": "abjuration",
+      "type": {
+        "name": "Стандартные",
+        "alias": "standart"
+      }
+    }
+  ],
+  "classes": [
+    {
+      "name": "Спиритуалист",
+      "alias": "spiritualist",
+      "level": 6
+    }
+  ],
+  "book": {
+    "alias": "occultAdventures",
+    "name": "Occult Adventures",
+    "order": 300,
+    "abbreviation": "OA"
+  }
+}

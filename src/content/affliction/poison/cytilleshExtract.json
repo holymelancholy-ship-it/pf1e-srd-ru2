@@ -1,0 +1,31 @@
+{
+  "alias": "cytilleshExtract",
+  "name": "Экстракт сайтилеша",
+  "engName": "Cytillesh Extract",
+  "typeDescription": null,
+  "save": "Стойкости со СЛ 18",
+  "onset": null,
+  "frequency": "1/час до 8 часов",
+  "effect": "жертва ничего не помнит о том, что произошло за последний час до отравления и в то время, пока действовал яд (позднее эти воспоминания могут вернуться во сне или под действием заклинания <i><a href=\"/spell/restoration\" class=\"link\">восстановление</a></i> или <i><a href=\"/spell/heal\" class=\"link\">излечение</a></i>)",
+  "initialEffect": null,
+  "secondaryEffect": null,
+  "cure": "2 испытания",
+  "cost": 800,
+  "description": "Этот экстракт сварен из спор светящегося синего гриба сайтилеш, или мозговой плесени. <a href=\"/bestiary/beast/derro\" class=\"link\">Дерро</a> часто используют его, чтобы затуманить ум и отбить память у своих жертв.",
+  "mainType": {
+    "name": "Яд",
+    "alias": "poison"
+  },
+  "secondaryTypes": [
+    {
+      "name": "Пища",
+      "alias": "ingested"
+    }
+  ],
+  "book": {
+    "alias": "shatteredStarShardsOfSin",
+    "name": "Shattered Star - Shards of Sin",
+    "order": 1000,
+    "abbreviation": "SSSS"
+  }
+}

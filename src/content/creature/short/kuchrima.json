@@ -1,0 +1,32 @@
+{
+  "id": 850,
+  "alias": "kuchrima",
+  "name": "Кучрима",
+  "engName": "Kuchrima",
+  "cr": 8,
+  "description": "У этой твари со смутно гуманоидными очертаниями голова стервятники и крылья вместо рук. Когтистыми лапами она держит лук, из которого и стреляет.",
+  "exp": 4800,
+  "fullCreatureType": "Хаотичное злое среднее гуманоидное чудовище.",
+  "names": "Кучрима",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Волшебный зверь",
+    "alias": "magicalBeast"
+  },
+  "terrain": {
+    "name": "Горы",
+    "alias": "mountain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

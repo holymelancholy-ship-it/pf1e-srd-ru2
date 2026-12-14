@@ -1,0 +1,20 @@
+{
+  "id": 810,
+  "name": "Унижение",
+  "alias": "cuttingHumiliation",
+  "requirements": "<a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>, <a href=\"/skill/intimidate\" class=\"link\">Запугивание</a> 5 пунктов",
+  "description": "Унизьте кого-либо, чтобы ослабить его проверки <a href=\"/ability/charisma\" class=\"link\">Харизмы</a>.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

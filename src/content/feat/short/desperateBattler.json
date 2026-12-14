@@ -1,0 +1,20 @@
+{
+  "id": 479,
+  "name": "Отчаянный боец",
+  "alias": "desperateBattler",
+  "requirements": "",
+  "description": "Получите +1 бонус морали к атаке и урону в ближнем бою, когда вы один",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "innerSeaWorldGuide",
+    "name": "Inner Sea World Guide",
+    "order": 30,
+    "abbreviation": "ISWG"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 1315,
+  "alias": "tupilaq",
+  "name": "Тупилак",
+  "engName": "Tupilaq",
+  "cr": 7,
+  "description": "Эта маленькая гуманоидная фигурка скрежещет и гремит при движении, ее тело вырезано из костей, украшенных тонкой резьбой.",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральная небольшая <a href=\"/bestiary/appendix/creatureTypes?scroll=construct\" class=\"link\">конструкция</a>.",
+  "names": "Тупилак",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": [
+    1316
+  ]
+}

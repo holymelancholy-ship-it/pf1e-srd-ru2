@@ -1,0 +1,28 @@
+{
+  "alias": "nurse",
+  "name": "Медсестра",
+  "engName": "Nurse",
+  "equipmentSubType": null,
+  "cost": 0.7,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": null,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Медсестра - это человек, знакомый с целительством и медициной. Типичная медсестра - это <a href=\"/feat/skillFocus\" class=\"link\">эксперт</a> 1-го уровня с 1 рангом в <a href=\"/skill/heal\" class=\"link\">Лечении</a> и чертой <a href=\"/feat/skillFocus\" class=\"link\">Эксперт</a> (<a href=\"/skill/heal\" class=\"link\">Лечение</a>). Опытная медсестра 3-4-го уровня, имеет дополнительные ранги в области <a href=\"/skill/heal\" class=\"link\">Лечения</a> и получает в два-три раза больше; однако к этим медсестрам предъявляются высокие требования, и они обычно нанимаются на полный рабочий день богатыми купцами или дворянами для ухода за детьми и престарелыми членами семьи. Медсестра обычно немного знает о том, что может сделать местное магическое исцеление и где его найти. Цена указана за сутки.",
+  "type": {
+    "name": "Жилье И Услуги",
+    "alias": "lodgingAndServices",
+    "description": "Иногда лучшее решение проблемы - нанять того, кто решит ее за тебя. Цены на проживание и услуги указаны в типичном городе или поселке."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": null
+}

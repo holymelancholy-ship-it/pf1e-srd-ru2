@@ -1,0 +1,119 @@
+{
+  "alias": "chariot",
+  "name": "Колесница",
+  "engName": "Chariot",
+  "equipmentSubType": "Наземный",
+  "cost": null,
+  "costSpecial": null,
+  "costDescription": null,
+  "costOfPassage": 0.02,
+  "weight": null,
+  "weightSpecial": null,
+  "weightDescription": null,
+  "craftDc": null,
+  "description": "Это двухколесное транспортное средство тащит лошадь. Есть три разновидности колесниц.",
+  "type": {
+    "name": "Транспорт",
+    "alias": "transport",
+    "description": "Транспортные средства можно купить или нанять для проезда. Ниже приводится ряд транспортных средств, как обычных, так и экзотических, которые можно купить или взять напрокат. В таблице транспорт отсортирован по наземному и морскому транспорту и включают затраты на покупку этих транспортных средств или аренду."
+  },
+  "parents": null,
+  "book": {
+    "alias": "ultimateEquipment",
+    "name": "Ultimate Equipment",
+    "order": 30,
+    "abbreviation": "UE"
+  },
+  "childs": [
+    {
+      "alias": "chariotLight",
+      "name": "Колесница, легкая",
+      "engName": "Chariot, light",
+      "equipmentSubType": "Наземный",
+      "cost": 50,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": 0.02,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Эти колесницы часто используются для гонок или в качестве платформы для одиночного лучника, мчащегося по полю битвы на высокой скорости.",
+      "type": {
+        "name": "Транспорт",
+        "alias": "transport",
+        "description": "Транспортные средства можно купить или нанять для проезда. Ниже приводится ряд транспортных средств, как обычных, так и экзотических, которые можно купить или взять напрокат. В таблице транспорт отсортирован по наземному и морскому транспорту и включают затраты на покупку этих транспортных средств или аренду."
+      },
+      "parents": [
+        "Колесница"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    },
+    {
+      "alias": "chariotMedium",
+      "name": "Колесница, средняя",
+      "engName": "Chariot, medium",
+      "equipmentSubType": "Наземный",
+      "cost": 100,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": 0.02,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Эти колесницы используются в битвах, чтобы разбить пехотные отряды, или как быстро движущиеся боевые платформы.",
+      "type": {
+        "name": "Транспорт",
+        "alias": "transport",
+        "description": "Транспортные средства можно купить или нанять для проезда. Ниже приводится ряд транспортных средств, как обычных, так и экзотических, которые можно купить или взять напрокат. В таблице транспорт отсортирован по наземному и морскому транспорту и включают затраты на покупку этих транспортных средств или аренду."
+      },
+      "parents": [
+        "Колесница"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    },
+    {
+      "alias": "chariotHeavy",
+      "name": "Колесница, тяжелая",
+      "engName": "Chariot, heavy",
+      "equipmentSubType": "Наземный",
+      "cost": 200,
+      "costSpecial": null,
+      "costDescription": null,
+      "costOfPassage": 0.02,
+      "weight": null,
+      "weightSpecial": null,
+      "weightDescription": null,
+      "craftDc": null,
+      "description": "Этот тип колесницы обычно используется в качестве боевой платформы или для быстрой транспортировки на поле битвы.",
+      "type": {
+        "name": "Транспорт",
+        "alias": "transport",
+        "description": "Транспортные средства можно купить или нанять для проезда. Ниже приводится ряд транспортных средств, как обычных, так и экзотических, которые можно купить или взять напрокат. В таблице транспорт отсортирован по наземному и морскому транспорту и включают затраты на покупку этих транспортных средств или аренду."
+      },
+      "parents": [
+        "Колесница"
+      ],
+      "book": {
+        "alias": "ultimateEquipment",
+        "name": "Ultimate Equipment",
+        "order": 30,
+        "abbreviation": "UE"
+      },
+      "childs": null
+    }
+  ]
+}

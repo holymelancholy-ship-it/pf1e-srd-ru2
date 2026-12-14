@@ -1,0 +1,16 @@
+{
+  "alias": "metamagicExtendLesser",
+  "name": "Метаскипетр длительных заклинаний, малый",
+  "engName": "Metamagic, Extend, lesser",
+  "slot": null,
+  "type": {
+    "name": "Скипетр",
+    "alias": "rod"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

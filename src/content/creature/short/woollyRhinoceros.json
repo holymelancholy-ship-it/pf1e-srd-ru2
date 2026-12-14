@@ -1,0 +1,32 @@
+{
+  "id": 627,
+  "alias": "woollyRhinoceros",
+  "name": "Шерстистый носорог",
+  "engName": "Woolly rhinoceros",
+  "cr": 6,
+  "description": "Этот крупный носорог покрыт густой и длинной шерстью коричневого цвета, а на его носу и между бровей расположен ряд огромных рогов.",
+  "exp": 2400,
+  "fullCreatureType": "Нейтральное крупное животное.",
+  "names": "Шерстистый носорог",
+  "isUnique": false,
+  "climate": {
+    "name": "Холодный",
+    "alias": "cold"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Равнины",
+    "alias": "plain"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

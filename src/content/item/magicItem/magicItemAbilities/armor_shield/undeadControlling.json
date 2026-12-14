@@ -1,0 +1,17 @@
+{
+  "alias": "undeadControlling",
+  "name": "Повелителя нежити",
+  "engName": "Undead controlling",
+  "aura": "Сильная некромантии",
+  "cl": 13,
+  "bonusPrice": null,
+  "moneyPrice": 49000,
+  "description": "<dfn>Доспехи и щиты повелителя нежити</dfn> часто украшены изображениями скелетов и иных мертвецов и кажутся сделанными из кости, но это чисто декоративная черта, не влияющая на свойства доспеха. Носящий их может брать под контроль до 26 КЗ нежити в день, как при помощи заклинания <a href=\"/spell/controlUndead\" class=\"link\">власть над нежитью</a>. На рассвете каждого дня он теряет контроль над всей нежитью, находившейся в его власти.",
+  "constructionRequirements": "<a href=\"/feat/craftMagicArmsAndArmor\" class=\"link\">Создание волшебного оружия и доспехов</a>, <a href=\"/spell/controlUndead\" class=\"link\">власть над нежитью</a>",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

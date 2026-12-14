@@ -1,0 +1,24 @@
+{
+  "id": 350,
+  "name": "Скоординированная Защита",
+  "alias": "coordinatedDefense",
+  "requirements": "-",
+  "description": "+2 бонус к ЗБМ",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Черта командной работы",
+      "alias": "teamwork"
+    }
+  ],
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 2,
+    "abbreviation": "APG"
+  }
+}

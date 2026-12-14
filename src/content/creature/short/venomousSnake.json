@@ -1,0 +1,34 @@
+{
+  "id": 502,
+  "alias": "venomousSnake",
+  "name": "Ядовитая змея",
+  "engName": "Venomous snake",
+  "cr": 1,
+  "description": "Ярко окрашенная змея занимает активную оборону и шипит, демонстрируя ядовитые зубы.",
+  "exp": 400,
+  "fullCreatureType": "Нейтральное среднее животное.",
+  "names": "Ядовитая змея",
+  "isUnique": false,
+  "climate": {
+    "name": "Тропический",
+    "alias": "tropical"
+  },
+  "creatureType": {
+    "name": "Животное",
+    "alias": "animal"
+  },
+  "terrain": {
+    "name": "Болота/трясины",
+    "alias": "swamp"
+  },
+  "roles": null,
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": [
+    1099
+  ]
+}

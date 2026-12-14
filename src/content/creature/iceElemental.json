@@ -1,0 +1,158 @@
+{
+  "id": 1244,
+  "isUnique": null,
+  "alias": "iceElemental",
+  "name": "Элементаль льда",
+  "engName": "Ice Elemental",
+  "description": "От талии это ледяное существо является гуманоидным, но под его телом находится змеиный скользящий хвост.",
+  "names": "Элементаль льда",
+  "rootPageDescription": "<p class=\"indent\"><b>Роль:</b> Воитель</p>\n<p class=\"indent\">Нейтральное потустороннее существо (воздушный‚ холодный, элементаль, экстрапланарный, водный).</p>\n<p class=\"indent\"><b>Языки:</b> акван.</p>\n<h2 class=\"bestiaryPage\">Экология</h2>\n<p class=\"indent\"><b>Местность:</b> Вода.</p>\n<p class=\"indent\"><b>Климат:</b> Экстрапланарный.</p>\n<p class=\"indent\"><b>Среда обитания:</b> любая суша или вода (план Воды).</p>\n<p class=\"indent\"><b>Численность:</b> одиночка, пара или группа (3-8).</p>\n<p class=\"indent\"><b>Сокровища:</b> нет.</p>\n<h2 class=\"bestiaryPage\">Особые способности</h2>\n<p class=\"indent\"><b>Ледяное Скольжение (Св):</b> элементаль льда может проходить через немагический лед и снег так же легко, как рыба плывет по воде. Его движение не оставляет позади туннеля или дыры, и при этом это не создает рябь или другой признак его присутствия. Заклинание <a href=\"/spell/controlWater\" class=\"link\">власть над водой</a>, наложенное на область, содержащую роющего ледяного элементаля, отбрасывает элементаля назад на 30 футов, оглушая существо на 1 раунд, если оно не преуспеет в проверке Стойкости со СЛ 15.</p>\n<p class=\"indent\"><b>Ледолаз (Экс):</b> Эта способность работает как заклинание <a href=\"/spell/spiderClimb\" class=\"link\">паучьи лапы</a>, но поверхности, на которые восходит элементаль, должны быть покрыты льдом. Элементаль может перемещаться по ледяным поверхностям без штрафа и не нуждается в проверке <a href=\"/skill/acrobatics\" class=\"link\">Акробатики</a> для бега или атаки с разбега на льду.</p>\n<p class=\"indent\"><b>Ошеломляющий Холод (Св):</b> Когда элементаль льда наносит существу урон холодом, это существо должно преуспеть в испытании Стойкости или быть ошеломленым в течение 1 раунда. СЛ испытания указана в блоке статистики элементаля.</p>\n<p class=\"indent\"><b>Снежное Зрение (Экс):</b> Элементаль льда может отлично видеть в снежных условиях и не подвергается никаким штрафам при проверках <a href=\"/skill/perception\" class=\"link\">Внимания</a> в снегопад.</p>\n<br />\n<p class=\"indent\">Ледяные элементали - это существа из ожившего снега и льда. Они образуются в особенно холодных частях Плана Воды и вдоль его границы с Планом Воздуха, где гигантские откалываются от водопадов, размером с целый мир, в открытое небо. Ледяные элементали различаются по своему внешнему виду.</p>",
+  "cr": null,
+  "exp": null,
+  "fullCreatureType": null,
+  "initiative": null,
+  "senses": null,
+  "perception": null,
+  "perceptionComment": null,
+  "aura": null,
+  "strength": null,
+  "dexterity": null,
+  "constitution": null,
+  "intelligence": null,
+  "wisdom": null,
+  "charisma": null,
+  "maxAcDexterity": null,
+  "acNatural": null,
+  "acArmor": null,
+  "acShield": null,
+  "acDodge": null,
+  "acDeflection": null,
+  "acInsight": null,
+  "acRage": null,
+  "acWisdom": null,
+  "acProfane": null,
+  "acMonk": null,
+  "acString": null,
+  "acDescription": null,
+  "hitPoints": null,
+  "hitPointsDescription": null,
+  "hitPointsComment": null,
+  "fastHealing": null,
+  "regeneration": null,
+  "fortitude": null,
+  "reflex": null,
+  "will": null,
+  "willComment": null,
+  "defensiveAbilities": null,
+  "damageResist": null,
+  "immune": null,
+  "resist": null,
+  "spellResist": null,
+  "spellResistComment": null,
+  "weaknesses": null,
+  "speed": null,
+  "meleeAttacks": null,
+  "rangedAttacks": null,
+  "space": null,
+  "reach": null,
+  "specialAttacks": null,
+  "spellLikeAbilities": null,
+  "spellsPrepared": null,
+  "spellsKnown": null,
+  "domains": null,
+  "patron": null,
+  "spirit": null,
+  "wanderingSpirit": null,
+  "mystery": null,
+  "bloodline": null,
+  "school": null,
+  "oppositionSchools": null,
+  "beforeCombat": null,
+  "duringCombat": null,
+  "morale": null,
+  "baseParameters": null,
+  "baseAttack": null,
+  "combatManeuverBonus": null,
+  "combatManeuverBonusComment": null,
+  "combatManeuverDefense": null,
+  "combatManeuverDefenseComment": null,
+  "feats": null,
+  "skills": null,
+  "skillsRacialModifiers": null,
+  "languages": null,
+  "combatGear": null,
+  "otherGear": null,
+  "gear": null,
+  "spellbook": null,
+  "specialQualities": null,
+  "environment": null,
+  "organization": null,
+  "treasure": null,
+  "specialAbilities": null,
+  "fullDescription": null,
+  "constructionDescription": null,
+  "constructionCasterLevel": null,
+  "constructionPrice": null,
+  "constructionPriceComment": null,
+  "constructionRequirements": null,
+  "constructionSkill": null,
+  "costPrice": null,
+  "costPriceComment": null,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Вода",
+    "alias": "water"
+  },
+  "animalCompanion": null,
+  "sizeType": null,
+  "parent": {
+    "name": "Элементаль",
+    "alias": "elemental"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "helpers": null,
+  "childs": [
+    {
+      "name": "Небольшой Элементаль Льда",
+      "alias": "smallIceElemental"
+    },
+    {
+      "name": "Средний Элементаль Льда",
+      "alias": "mediumIceElemental"
+    },
+    {
+      "name": "Крупный Элементаль Льда",
+      "alias": "largeIceElemental"
+    },
+    {
+      "name": "Огромный Элементаль Льда",
+      "alias": "hugeIceElemental"
+    },
+    {
+      "name": "Высший Элементаль Льда",
+      "alias": "greaterIceElemental"
+    },
+    {
+      "name": "Древний Элементаль Льда",
+      "alias": "elderIceElemental"
+    }
+  ]
+}

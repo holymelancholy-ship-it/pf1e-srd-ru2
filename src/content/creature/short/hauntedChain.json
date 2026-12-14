@@ -1,0 +1,32 @@
+{
+  "id": 835,
+  "alias": "hauntedChain",
+  "name": "Одержимая цепь",
+  "engName": "Haunted chain",
+  "cr": 7,
+  "description": "",
+  "exp": 3200,
+  "fullCreatureType": "Нейтральная крупная конструкция.",
+  "names": "Одержимая цепь",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Конструкция",
+    "alias": "construct"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

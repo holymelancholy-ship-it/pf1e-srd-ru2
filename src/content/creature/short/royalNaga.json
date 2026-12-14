@@ -1,0 +1,37 @@
+{
+  "id": 1801,
+  "alias": "royalNaga",
+  "name": "Королевская нага",
+  "engName": "Royal naga",
+  "cr": 11,
+  "description": "У этого существа с телом змеи пять шей, каждая с царственным гуманоидным лицом в капюшоне как у кобры.",
+  "exp": 12800,
+  "fullCreatureType": "Принципиальная нейтральная огромная <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a> (<a href=\"/bestiary/appendix/creatureTypes?scroll=shapechanger\" class=\"link\">перевёртыш</a>)",
+  "names": "Королевская нага",
+  "isUnique": null,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": [
+    {
+      "name": "Заклинатель",
+      "alias": "spell"
+    }
+  ],
+  "book": {
+    "alias": "bestiary3",
+    "name": "Bestiary 3",
+    "order": 2,
+    "abbreviation": "B3"
+  },
+  "childs": null
+}

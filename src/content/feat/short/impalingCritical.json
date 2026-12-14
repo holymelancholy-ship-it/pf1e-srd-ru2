@@ -1,0 +1,24 @@
+{
+  "id": 619,
+  "name": "Критическое Пронзание",
+  "alias": "impalingCritical",
+  "requirements": "<a href=\"/feat/criticalFocus\" class=\"link\">Критическая Точность</a>, <a href=\"/feat/weaponSpecialization\" class=\"link\">Привычное Оружие</a> с выбранным колющим оружием ближнего боя, БМА +11.",
+  "description": "Можете пронзить и нанести дополнительный урон противнику критическим ударом",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    },
+    {
+      "name": "Критическая",
+      "alias": "critical"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

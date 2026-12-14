@@ -1,0 +1,20 @@
+{
+  "id": 637,
+  "name": "Мастер Лошади",
+  "alias": "horseMaster",
+  "requirements": "классовая черта Опытный Тренер, <a href=\"/skill/ride\" class=\"link\">Верховая езда</a> 6 рангов.",
+  "description": "Используйте уровень своего персонажа, чтобы определить силы и способности вашего скакуна",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Боевая",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 4,
+    "abbreviation": "UC"
+  }
+}

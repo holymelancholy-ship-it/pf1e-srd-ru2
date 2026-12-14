@@ -1,0 +1,20 @@
+{
+  "id": 816,
+  "name": "Нервный переговорщик",
+  "alias": "nerveRackingNegotiator",
+  "requirements": "<a href=\"/feat/persuasive\" class=\"link\">Убедительность</a>",
+  "description": "Цель запугивания не оборачивается против вас позже.",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Общая",
+      "alias": "general"
+    }
+  ],
+  "book": {
+    "alias": "ultimateIntrigue",
+    "name": "Ultimate Intrigue",
+    "order": 100,
+    "abbreviation": "UI"
+  }
+}

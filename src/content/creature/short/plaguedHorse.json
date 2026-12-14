@@ -1,0 +1,26 @@
+{
+  "id": 2716,
+  "alias": "plaguedHorse",
+  "name": "Чумная лошадь",
+  "engName": "Plagued Horse",
+  "cr": 2,
+  "description": "Гниющие скелет и мускулы этой клыкастой, разлагающейся лошади, кажется, едва способны держаться вместе.",
+  "exp": 600,
+  "fullCreatureType": "НЗ Крупная нежить (измененное животное).",
+  "names": "Чумная лошадь",
+  "isUnique": false,
+  "climate": null,
+  "creatureType": {
+    "name": "Нежить",
+    "alias": "undead"
+  },
+  "terrain": null,
+  "roles": null,
+  "book": {
+    "alias": "bestiary5",
+    "name": "Bestiary 5",
+    "order": 2,
+    "abbreviation": "B5"
+  },
+  "childs": null
+}

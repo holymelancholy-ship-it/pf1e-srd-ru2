@@ -1,0 +1,20 @@
+{
+  "id": 167,
+  "name": "Создание скипетров",
+  "alias": "craftRod",
+  "requirements": "УЗ 9",
+  "description": "Позволяет создавать волшебные скипетры",
+  "parentFeatId": null,
+  "types": [
+    {
+      "name": "Созидательная",
+      "alias": "itemCreation"
+    }
+  ],
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

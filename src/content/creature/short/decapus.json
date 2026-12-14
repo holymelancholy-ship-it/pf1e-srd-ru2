@@ -1,0 +1,37 @@
+{
+  "id": 1360,
+  "alias": "decapus",
+  "name": "Головоногий",
+  "engName": "Decapus",
+  "cr": 4,
+  "description": "У этого раздутого головоногого моллюска десять извивающихся щупалец и ужасно чудовищное лицо с бледными молочными глазами на выпуклом теле.",
+  "exp": 1200,
+  "fullCreatureType": "Хаотичная злая средняя <a href=\"/bestiary/appendix/creatureTypes?scroll=aberration\" class=\"link\">аберрация</a>.",
+  "names": "Головоногий;Десятиног",
+  "isUnique": false,
+  "climate": {
+    "name": "Умеренный",
+    "alias": "temperate"
+  },
+  "creatureType": {
+    "name": "Аберрация",
+    "alias": "aberration"
+  },
+  "terrain": {
+    "name": "Подземелье",
+    "alias": "underground"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary2",
+    "name": "Bestiary 2",
+    "order": 2,
+    "abbreviation": "B2"
+  },
+  "childs": null
+}

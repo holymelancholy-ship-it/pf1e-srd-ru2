@@ -1,0 +1,32 @@
+{
+  "id": 1027,
+  "alias": "eryalla",
+  "name": "Эриалла",
+  "engName": "Eryalla",
+  "cr": 10,
+  "description": "",
+  "exp": 9600,
+  "fullCreatureType": "Женщина, алу-демон, сабмиссив 5. Хаотичное злое среднее потустороннее существо (демон, злой, хаотичный, экстрапланарный).",
+  "names": "Эриалла",
+  "isUnique": true,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Руины/катакомбы",
+    "alias": "ruinsDungeon"
+  },
+  "roles": null,
+  "book": {
+    "alias": "riseOfTheRunelords",
+    "name": "Rise of the Runelords",
+    "order": 30,
+    "abbreviation": "RR"
+  },
+  "childs": null
+}

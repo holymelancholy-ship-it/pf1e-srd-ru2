@@ -1,0 +1,19 @@
+{
+  "alias": "periaptOfWoundClosure",
+  "name": "Оберег против кровотечений",
+  "engName": "Periapt of wound closure",
+  "slot": {
+    "name": "Шея",
+    "alias": "neck"
+  },
+  "type": {
+    "name": "Волшебная вещица",
+    "alias": "wondrousItem"
+  },
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 1,
+    "abbreviation": "CR"
+  }
+}

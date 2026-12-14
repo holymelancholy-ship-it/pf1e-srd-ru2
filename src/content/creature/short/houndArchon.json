@@ -1,0 +1,37 @@
+{
+  "id": 319,
+  "alias": "houndArchon",
+  "name": "Архон-гончая",
+  "engName": "Hound archon",
+  "cr": 4,
+  "description": "Ухоженный внешний вид и блестящий двуручный меч говорят о том, что этот собакоглавый гуманоид - крайне необычное существо",
+  "exp": 1200,
+  "fullCreatureType": "Принципиальное доброе среднее потустороннее существо (архон, добрый, принципиальный, экстрапланарный).",
+  "names": "Архон-гончая",
+  "isUnique": false,
+  "climate": {
+    "name": "Экстрапланарный",
+    "alias": "extraplanar"
+  },
+  "creatureType": {
+    "name": "Потустороннее существо",
+    "alias": "outsider"
+  },
+  "terrain": {
+    "name": "Город",
+    "alias": "urban"
+  },
+  "roles": [
+    {
+      "name": "Воитель",
+      "alias": "combat"
+    }
+  ],
+  "book": {
+    "alias": "bestiary1",
+    "name": "Bestiary 1",
+    "order": 2,
+    "abbreviation": "B1"
+  },
+  "childs": null
+}

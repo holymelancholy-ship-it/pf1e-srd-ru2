@@ -1,0 +1,11 @@
+{
+  "alias": "ranger",
+  "name": "Следопыт",
+  "description": "Охотник, мастерски выслеживающий в дикой местности добычу или врагов, которые вряд ли смогут от него уйти.",
+  "book": {
+    "alias": "coreRulebook",
+    "name": "Core Rulebook",
+    "order": 0,
+    "abbreviation": "CR"
+  }
+}

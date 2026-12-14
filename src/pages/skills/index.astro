@@ -1,8 +1,349 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
----
+import { getCollection } from 'astro:content';
 
-<BaseLayout title="Навыки">
-  <h1 style="color: var(--accent-dark);">📚 Навыки</h1>
-  <p>Раздел в разработке. Здесь будут навыки Pathfinder 1e.</p>
+const skills = await getCollection('skills');
+
+// Цвета характеристик
+const abilityColors: Record<string, string> = {
+  'Сила': '#c62828',
+  'Выносливость': '#795548',  // ← ДОБАВЛЕНО
+  'Ловкость': '#2e7d32',
+  'Интеллект': '#1e5aa8',
+  'Мудрость': '#6a1b9a',
+  'Харизма': '#b8860b',
+};
+
+// Порядок характеристик
+const abilityOrder = ['Сила', 'Выносливость', 'Ловкость', 'Интеллект', 'Мудрость', 'Харизма'];
+
+// Извлекаем данные для строк
+const rows = skills.map(s => {
+  const d = s.data;
+  
+  return {
+    id: s.id,
+    alias: d.alias,
+    name: d.name,  // ← ТЕПЕРЬ БЕРЁМ ИЗ JSON
+    abilityName: d.ability?.name || '—',
+    abilityShort: d.ability?.shortName || '',
+    abilityAlias: d.ability?.alias || '',
+    armorPenalty: d.ability?.isSkillArmorPenalty || false,
+    description: d.description || '',
+  };
+}).sort((a, b) => {
+  const aOrder = abilityOrder.indexOf(a.abilityName);
+  const bOrder = abilityOrder.indexOf(b.abilityName);
+  if (aOrder !== bOrder) return aOrder - bOrder;
+  return a.name.localeCompare(b.name, 'ru');
+});
+
+// Уникальные характеристики для фильтра (в правильном порядке)
+const allAbilities = abilityOrder.filter(a => rows.some(r => r.abilityName === a));
+---
+<BaseLayout title="Навыки" fullWidth>
+  <header class="page-header">
+    <h1>Навыки</h1>
+    <p>Проверки навыков в Pathfinder 1e ({rows.length})</p>
+  </header>
+
+  <!-- Фильтры -->
+  <section class="filters-section">
+    <div class="filter-group">
+      <label>Ключевая характеристика:</label>
+      <select id="ability-filter">
+        <option value="">Все характеристики</option>
+        {allAbilities.map(a => <option value={a}>{a}</option>)}
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label>Штраф от брони:</label>
+      <select id="armor-filter">
+        <option value="">Все</option>
+        <option value="yes">Есть штраф</option>
+        <option value="no">Нет штрафа</option>
+      </select>
+    </div>
+
+    <div class="filter-group search-group">
+      <label>Поиск:</label>
+      <input type="text" id="search-filter" placeholder="Название навыка..." />
+    </div>
+
+    <div class="filter-group counter-group">
+      <span id="visible-count" class="counter">{rows.length}</span>
+      <span class="counter-label">показано</span>
+    </div>
+  </section>
+
+  <!-- Таблица -->
+  <div class="table-wrapper">
+    <table class="skills-table">
+      <thead>
+        <tr>
+          <th class="col-name">Навык</th>
+          <th class="col-ability">Ключевая характеристика</th>
+          <th class="col-armor">Штраф от брони</th>
+          <th class="col-desc">Описание</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map(r => (
+          <tr
+            class="skill-row"
+            data-ability={r.abilityName}
+            data-armor={r.armorPenalty ? 'yes' : 'no'}
+            data-search={`${r.name} ${r.description}`.toLowerCase()}
+          >
+            <td class="col-name">
+              <a href={`${import.meta.env.BASE_URL}/skills/${r.alias}/`} class="skill-link">
+                {r.name}
+              </a>
+              <div class="skill-alias">{r.alias}</div>
+            </td>
+            <td class="col-ability">
+              <span
+                class="ability-badge"
+                style={`background: ${abilityColors[r.abilityName] || '#8b4513'}`}
+              >
+                {r.abilityName}
+              </span>
+            </td>
+            <td class="col-armor">
+              {r.armorPenalty ? (
+                <span class="armor-yes">Да</span>
+              ) : (
+                <span class="armor-no">Нет</span>
+              )}
+            </td>
+            <td class="col-desc">
+              <div class="desc-clamp">{r.description}</div>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
 </BaseLayout>
+
+<style>
+  .page-header {
+    margin-bottom: 24px;
+    border-bottom: 3px double var(--accent-brown);
+    padding-bottom: 16px;
+  }
+  .page-header h1 {
+    color: var(--accent-dark);
+    font-size: 2.2em;
+    margin: 0 0 8px 0;
+  }
+  .page-header p {
+    font-size: 1.05em;
+    color: var(--accent-brown);
+    margin: 0;
+  }
+
+  /* --- Фильтры --- */
+  .filters-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: flex-end;
+    margin-bottom: 20px;
+    padding: 16px;
+    background: var(--bg-card);
+    border: 2px solid var(--accent-brown);
+    border-radius: 8px;
+  }
+  .filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 160px;
+  }
+  .search-group {
+    flex-grow: 1;
+    min-width: 220px;
+  }
+  .filter-group label {
+    font-weight: bold;
+    color: var(--accent-dark);
+    font-size: 0.85em;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .filter-group select,
+  .filter-group input {
+    padding: 8px 12px;
+    border: 1px solid var(--accent-brown);
+    border-radius: 4px;
+    font-size: 0.95em;
+    background: #fff;
+    font-family: inherit;
+  }
+  .counter-group {
+    min-width: auto;
+    align-items: center;
+    justify-content: flex-end;
+  }
+  .counter {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: var(--accent-dark);
+    line-height: 1;
+  }
+  .counter-label {
+    font-size: 0.8em;
+    color: #888;
+    text-transform: uppercase;
+  }
+
+  /* --- Таблица --- */
+  .table-wrapper {
+    overflow-x: auto;
+    border: 2px solid var(--accent-brown);
+    border-radius: 8px;
+    background: var(--bg-card);
+    box-shadow: 2px 2px 0px rgba(139, 69, 19, 0.15);
+  }
+  .skills-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92em;
+  }
+  .skills-table thead {
+    background: var(--accent-brown);
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  .skills-table th {
+    padding: 12px 14px;
+    text-align: left;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.85em;
+    border-bottom: 2px solid #5c2e0e;
+  }
+  .skills-table tbody tr {
+    border-bottom: 1px solid #e8d5b5;
+    transition: background 0.15s ease;
+  }
+  .skills-table tbody tr:nth-child(even) {
+    background: rgba(139, 69, 19, 0.04);
+  }
+  .skills-table tbody tr:hover {
+    background: #fff8dc;
+  }
+  .skills-table td {
+    padding: 12px 14px;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+
+  /* --- Колонки --- */
+  .col-name { width: 20%; min-width: 180px; }
+  .col-ability { width: 18%; min-width: 140px; }
+  .col-armor { width: 12%; min-width: 100px; text-align: center; }
+  .col-desc { width: 50%; min-width: 300px; }
+
+  .skill-link {
+    color: var(--accent-dark);
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 1px dashed transparent;
+    transition: all 0.15s ease;
+    display: block;
+    margin-bottom: 2px;
+  }
+  .skill-link:hover {
+    color: var(--accent-brown);
+    border-bottom-color: var(--accent-brown);
+  }
+  .skill-alias {
+    font-size: 0.75em;
+    color: #999;
+    font-family: 'Courier New', monospace;
+    background: #f0f0f0;
+    padding: 1px 6px;
+    border-radius: 3px;
+    display: inline-block;
+  }
+
+  .ability-badge {
+    display: inline-block;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.85em;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+
+  .armor-yes {
+    color: #c62828;
+    font-weight: bold;
+  }
+  .armor-no {
+    color: #2e7d32;
+  }
+
+  .desc-clamp {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    color: #444;
+    font-size: 0.92em;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 900px) {
+    .skills-table { font-size: 0.85em; }
+    .col-desc { min-width: 220px; }
+    .filters-section {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const abilityFilter = document.getElementById('ability-filter');
+    const armorFilter = document.getElementById('armor-filter');
+    const searchFilter = document.getElementById('search-filter');
+    const rows = document.querySelectorAll('.skill-row');
+    const counter = document.getElementById('visible-count');
+
+    function applyFilters() {
+      const ability = abilityFilter.value;
+      const armor = armorFilter.value;
+      const search = searchFilter.value.toLowerCase().trim();
+      let visible = 0;
+
+      rows.forEach(row => {
+        const rowAbility = row.getAttribute('data-ability');
+        const rowArmor = row.getAttribute('data-armor');
+        const rowSearch = row.getAttribute('data-search');
+
+        const matchAbility = !ability || rowAbility === ability;
+        const matchArmor = !armor || rowArmor === armor;
+        const matchSearch = !search || rowSearch.includes(search);
+
+        const show = matchAbility && matchArmor && matchSearch;
+        row.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+
+      counter.textContent = visible;
+    }
+
+    abilityFilter.addEventListener('change', applyFilters);
+    armorFilter.addEventListener('change', applyFilters);
+    searchFilter.addEventListener('input', applyFilters);
+  });
+</script>

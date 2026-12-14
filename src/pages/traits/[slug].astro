@@ -1,0 +1,165 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const traits = await getCollection('traits');
+  return traits.map(trait => ({
+    params: { slug: trait.id },
+    props: { trait },
+  }));
+}
+
+const { trait } = Astro.props;
+const d = trait.data;
+
+// Получаем иерархию типов
+const typeHierarchy = [];
+let currentType = d.type;
+while (currentType) {
+  typeHierarchy.unshift(currentType.name);
+  currentType = currentType.parentType;
+}
+---
+
+<BaseLayout title={d.name}>
+  <div class="trait-page">
+    <a href={`${import.meta.env.BASE_URL}traits/`} class="back-link">← Вернуться к списку штрихов</a>
+
+    <header class="trait-header">
+      <h1 class="trait-name">{d.name}</h1>
+      {d.engName && <div class="trait-name-en">{d.engName}</div>}
+
+      {typeHierarchy.length > 0 && (
+        <div class="trait-breadcrumbs">
+          {typeHierarchy.map((typeName, i) => (
+            <>
+              {i > 0 && <span class="breadcrumb-separator">+</span>}
+              <span class="breadcrumb-item">{typeName}</span>
+            </>
+          ))}
+        </div>
+      )}
+    </header>
+
+    <div class="trait-content">
+      <section class="trait-benefit-section">
+        <h2>Преимущество</h2>
+        <div class="benefit-text" set:html={d.benefit} />
+      </section>
+
+      {d.prerequisites && d.prerequisites !== '' && d.prerequisites !== null && (
+        <section class="trait-prerequisites">
+          <h2>Требования</h2>
+          <div class="prerequisites-text" set:html={typeof d.prerequisites === 'string' ? d.prerequisites : JSON.stringify(d.prerequisites)} />
+        </section>
+      )}
+
+      {d.book && (
+        <footer class="trait-footer">
+          <div class="footer-row">
+            <span class="footer-label">📖 Источник:</span>
+            <a href={`${import.meta.env.BASE_URL}books/${d.book.alias}/`} class="footer-link">
+              {d.book.name}
+              {d.book.abbreviation ? ` (${d.book.abbreviation})` : ''}
+            </a>
+          </div>
+        </footer>
+      )}
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .trait-page {
+    max-width: 900px;
+  }
+  .back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: var(--accent-brown);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .back-link:hover { text-decoration: underline; }
+
+  .trait-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 3px double var(--accent-brown);
+  }
+  .trait-name {
+    color: var(--accent-dark);
+    font-size: 2.4em;
+    margin: 0 0 6px 0;
+    line-height: 1.2;
+  }
+  .trait-name-en {
+    color: var(--accent-brown);
+    font-style: italic;
+    font-size: 1.1em;
+    margin-bottom: 16px;
+  }
+  .trait-breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    font-size: 0.95em;
+  }
+  .breadcrumb-item {
+    background: #fff8dc;
+    border: 1px solid var(--accent-brown);
+    padding: 4px 12px;
+    border-radius: 4px;
+    color: var(--accent-dark);
+  }
+  .breadcrumb-separator {
+    color: var(--accent-brown);
+  }
+
+  .trait-content {
+    line-height: 1.7;
+    color: #333;
+  }
+  .trait-benefit-section,
+  .trait-prerequisites {
+    margin-bottom: 28px;
+  }
+  .trait-benefit-section h2,
+  .trait-prerequisites h2 {
+    color: var(--accent-dark);
+    font-size: 1.5em;
+    margin: 0 0 12px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent-brown);
+  }
+  .benefit-text,
+  .prerequisites-text {
+    line-height: 1.7;
+    font-size: 1.05em;
+  }
+  .benefit-text :global(a),
+  .prerequisites-text :global(a) {
+    color: var(--accent-brown);
+  }
+
+  .trait-footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid var(--accent-brown);
+  }
+  .footer-row {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+    flex-wrap: wrap;
+  }
+  .footer-label { font-weight: bold; color: var(--accent-dark); }
+  .footer-link {
+    color: var(--accent-brown);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--accent-brown);
+  }
+  .footer-link:hover { border-bottom-style: solid; }
+</style>

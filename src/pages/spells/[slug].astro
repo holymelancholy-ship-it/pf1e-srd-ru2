@@ -1,0 +1,357 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { SCHOOL_COLORS } from '../../lib/spellData.js';
+
+export async function getStaticPaths() {
+  const spells = await getCollection('spells');
+  return spells.map(spell => ({
+    params: { slug: spell.id },
+    props: { spell },
+  }));
+}
+
+const { spell } = Astro.props;
+console.log('KEYS:', Object.keys(spell.data));
+const d = spell.data;
+
+// Основная школа: сначала school (объект), иначе schools[0]
+const mainSchool = d.school || d.schools?.[0] || null;
+const schoolName = mainSchool?.name || 'Неизвестно';
+const schoolColor = SCHOOL_COLORS[schoolName.replace(/^Школа\s+/i, '')] || '#8b4513';
+
+// Подшколы (разбить по запятой)
+const subSchools = d.subSchool
+  ? d.subSchool.split(',').map(s => s.trim()).filter(Boolean)
+  : [];
+
+// Максимальный уровень
+const maxLevel = d.classes?.length
+  ? Math.max(...d.classes.map(c => c.level))
+  : 0;
+
+// Сопротивление магии
+const srText = d.spellResistance === 1 || d.spellResistance === true || d.spellResistance === 'да'
+  ? 'да'
+  : 'нет';
+
+// Переводчики
+const translators = (d.helpers || []).filter(h => h.isMain);
+---
+
+<BaseLayout title={d.name}>
+  <div class="spell-page">
+    <a href={`${import.meta.env.BASE_URL}spells/`} class="back-link">← Вернуться к списку заклинаний</a>
+
+    <header class="spell-header">
+      <h1 class="spell-name">{d.name}</h1>
+      {d.engName && <div class="spell-name-en">{d.engName}</div>}
+
+      <div class="spell-badges">
+        <span class="badge badge-school" style={`background: ${schoolColor}`}>
+          {schoolName}
+        </span>
+        {subSchools.map(sub => (
+          <span class="badge badge-sub">{sub}</span>
+        ))}
+        {mainSchool?.type?.name && (
+          <span class="badge badge-type">{mainSchool.type.name}</span>
+        )}
+        {maxLevel > 0 && (
+          <span class="badge badge-level">Уровень {maxLevel}</span>
+        )}
+      </div>
+    </header>
+
+    <!-- Краткое описание -->
+    {d.shortDescription && (
+      <div class="spell-summary">
+        {d.shortDescription}
+      </div>
+    )}
+
+    <!-- Сетка характеристик -->
+    <div class="spell-stats">
+      {d.castingTime && (
+        <div class="stat-row">
+          <span class="stat-label">⏱ Время</span>
+          <span class="stat-value">{d.castingTime}</span>
+        </div>
+      )}
+      {d.components && (
+        <div class="stat-row">
+          <span class="stat-label">🧪 Компоненты</span>
+          <span class="stat-value">{d.components}</span>
+        </div>
+      )}
+      {d.range && (
+        <div class="stat-row">
+          <span class="stat-label">📏 Дистанция</span>
+          <span class="stat-value">{d.range}</span>
+        </div>
+      )}
+      {d.target && (
+        <div class="stat-row">
+          <span class="stat-label">🎯 Цель</span>
+          <span class="stat-value">{d.target}</span>
+        </div>
+      )}
+      {d.area && (
+        <div class="stat-row">
+          <span class="stat-label">🔲 Область</span>
+          <span class="stat-value">{d.area}</span>
+        </div>
+      )}
+      {d.effect && (
+        <div class="stat-row">
+          <span class="stat-label">✨ Эффект</span>
+          <span class="stat-value">{d.effect}</span>
+        </div>
+      )}
+      {d.duration && (
+        <div class="stat-row">
+          <span class="stat-label">⌛ Длительность</span>
+          <span class="stat-value">{d.duration}</span>
+        </div>
+      )}
+      {d.savingThrow && (
+        <div class="stat-row">
+          <span class="stat-label">🛡 Спасбросок</span>
+          <span class="stat-value">{d.savingThrow}</span>
+        </div>
+      )}
+      <div class="stat-row">
+        <span class="stat-label">🔮 Сопр. магии</span>
+        <span class="stat-value">{srText}</span>
+      </div>
+    </div>
+
+    <!-- Полное описание -->
+    {d.description && (
+      <section class="spell-full-desc">
+        <h2>Описание</h2>
+        <div class="desc-text" set:html={d.description} />
+      </section>
+    )}
+
+    <!-- Уровни по классам -->
+    {d.classes && d.classes.length > 0 && (
+      <section class="spell-classes">
+        <h2>Уровни в списках классов</h2>
+        <div class="classes-grid">
+          {d.classes.map(c => (
+            <div class="class-entry">
+              <span class="class-name">{c.name}</span>
+              <span class="class-level">{c.level}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Источник и переводчики -->
+    <footer class="spell-footer">
+      {d.book && (
+        <div class="footer-row">
+          <span class="footer-label">📖 Источник:</span>
+          <a href={`${import.meta.env.BASE_URL}books/${d.book.alias}/`} class="footer-link">
+            {d.book.name}
+            {d.book.abbreviation ? ` (${d.book.abbreviation})` : ''}
+          </a>
+        </div>
+      )}
+      {translators.length > 0 && (
+        <div class="footer-row">
+          <span class="footer-label">✍️ Перевод:</span>
+          <span class="footer-translators">
+            {translators.map((t, i) => (
+              <>
+                {t.alias
+                  ? <a href={t.alias} target="_blank" rel="noopener" class="translator-link">{t.name}</a>
+                  : <span>{t.name}</span>}
+                {i < translators.length - 1 && ', '}
+              </>
+            ))}
+          </span>
+        </div>
+      )}
+    </footer>
+  </div>
+</BaseLayout>
+
+<style>
+  .spell-page {
+    max-width: 900px;
+  }
+  .back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: var(--accent-brown);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .back-link:hover { text-decoration: underline; }
+
+  .spell-header {
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 3px double var(--accent-brown);
+  }
+  .spell-name {
+    color: var(--accent-dark);
+    font-size: 2.4em;
+    margin: 0 0 6px 0;
+    line-height: 1.2;
+  }
+  .spell-name-en {
+    color: var(--accent-brown);
+    font-style: italic;
+    font-size: 1.1em;
+    margin-bottom: 16px;
+  }
+  .spell-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .badge {
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-weight: bold;
+  }
+  .badge-school { color: #fff; }
+  .badge-sub {
+    background: #fff8dc;
+    border: 1px solid var(--accent-brown);
+    color: var(--accent-dark);
+    font-weight: normal;
+    font-style: italic;
+  }
+  .badge-type {
+    background: #fff8dc;
+    border: 1px solid var(--accent-brown);
+    color: var(--accent-dark);
+    font-weight: normal;
+  }
+  .badge-level {
+    background: var(--accent-dark);
+    color: #fff;
+  }
+
+  .spell-summary {
+    padding: 16px 20px;
+    background: var(--bg-card);
+    border-left: 4px solid var(--accent-brown);
+    border-radius: 4px;
+    font-size: 1.05em;
+    color: #444;
+    margin-bottom: 24px;
+  }
+
+  .spell-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 10px 24px;
+    padding: 20px;
+    background: rgba(139, 69, 19, 0.06);
+    border-radius: 8px;
+    margin-bottom: 28px;
+  }
+  .stat-row {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    line-height: 1.5;
+  }
+  .stat-label {
+    font-weight: bold;
+    color: var(--accent-dark);
+    min-width: 140px;
+    flex-shrink: 0;
+    font-size: 0.95em;
+  }
+  .stat-value { color: #333; }
+
+  .spell-full-desc {
+    margin-bottom: 28px;
+  }
+  .spell-full-desc h2 {
+    color: var(--accent-dark);
+    font-size: 1.5em;
+    margin: 0 0 12px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent-brown);
+  }
+  .desc-text {
+    line-height: 1.7;
+    color: #333;
+    font-size: 1.05em;
+  }
+  .desc-text :global(a) {
+    color: var(--accent-brown);
+  }
+
+  .spell-classes { margin-bottom: 28px; }
+  .spell-classes h2 {
+    color: var(--accent-dark);
+    font-size: 1.5em;
+    margin: 0 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent-brown);
+  }
+  .classes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+  }
+  .class-entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    background: var(--bg-card);
+    border: 1px solid var(--accent-brown);
+    border-radius: 6px;
+  }
+  .class-name { font-weight: bold; color: var(--accent-dark); }
+  .class-level {
+    background: var(--accent-brown);
+    color: #fff;
+    padding: 2px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+  }
+
+  .spell-footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid var(--accent-brown);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .footer-row {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+    flex-wrap: wrap;
+  }
+  .footer-label { font-weight: bold; color: var(--accent-dark); }
+  .footer-link {
+    color: var(--accent-brown);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--accent-brown);
+  }
+  .footer-link:hover { border-bottom-style: solid; }
+  .translator-link {
+    color: var(--accent-brown);
+    text-decoration: none;
+  }
+  .translator-link:hover { text-decoration: underline; }
+
+  @media (max-width: 768px) {
+    .spell-stats { grid-template-columns: 1fr; }
+    .stat-label { min-width: 110px; }
+  }
+</style>

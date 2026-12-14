@@ -1,346 +1,268 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { SCHOOL_GROUPS, SPELL_CLASSES, SPELL_LEVELS, getSchoolGroup } from '../../lib/spellData.js';
+import { getCollection } from 'astro:content';
+import { SCHOOL_COLORS } from '../../lib/spellData.js';
 
-const spellModules = import.meta.glob('./*.md', { eager: true });
+// Загружаем все заклинания из Content Collections
+const spells = await getCollection('spells');
 
-const spells = Object.entries(spellModules)
-  .filter(([path]) => !path.endsWith('/index.astro'))
-  .map(([path, module]) => {
-    const fm = module.frontmatter || {};
-    const slug = path.split('/').pop()?.replace('.md', '');
-    return {
-      slug,
-      name: fm.name,
-      name_en: fm.name_en,
-      school: fm.school,
-      subschool: fm.subschool,
-      group: getSchoolGroup(fm.school, fm.subschool),
-      levels: fm.levels || {},
-      casting_time: fm.casting_time,
-      duration: fm.duration,
-      saving_throw: fm.saving_throw,
-      components: fm.components,
-    };
-  })
-  .filter(s => s.name)
-  .sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+// Получаем все уникальные школы
+const allSchools = [...new Set(
+  spells.flatMap(spell => spell.data.schools.map(s => s.name))
+)].sort((a, b) => a.localeCompare(b, 'ru'));
 
-// Какие классы реально встречаются в данных
-const usedClasses = [...new Set(spells.flatMap(s => Object.keys(s.levels)))];
-const sortedClasses = SPELL_CLASSES.filter(c => usedClasses.includes(c));
-// Добавляем те, что не в списке, но есть в данных
-for (const c of usedClasses) {
-  if (!sortedClasses.includes(c)) sortedClasses.push(c);
-}
-
-// Какие круги реально встречаются
-const usedLevels = [...new Set(spells.flatMap(s => Object.values(s.levels)))].sort((a, b) => a - b);
-
-const ruLetters = 'АБВГДЕЖЗИКЛМНОПРСТУФХЦЧШЩЭЮЯ'.split('');
+// Получаем все уникальные классы
+const allClasses = [...new Set(
+  spells.flatMap(spell => spell.data.classes.map(c => c.name))
+)].sort((a, b) => a.localeCompare(b, 'ru'));
 ---
 
 <BaseLayout title="Заклинания">
-  <header style="margin-bottom: 30px; border-bottom: 3px double var(--accent-brown); padding-bottom: 20px;">
-    <h1 style="color: var(--accent-dark); font-size: 2.2em; margin: 0 0 10px 0;">✨ Заклинания</h1>
-    <p style="font-size: 1.1em; color: var(--accent-brown); margin: 0;">
-      Полный список заклинаний Pathfinder 1e с фильтрацией по школам, классам и кругам
-    </p>
+  <header class="page-header">
+    <h1>Заклинания</h1>
+    <p>Полный список заклинаний Pathfinder 1e ({spells.length})</p>
   </header>
 
-  <div class="filter-panel">
-    <!-- Поиск -->
+  <!-- Фильтры -->
+  <section class="filters-section">
     <div class="filter-group">
-      <h3 class="filter-title">🔍 Поиск по названию</h3>
-      <input type="text" id="search-input" class="search-input" placeholder="Введите название..." />
-    </div>
-
-    <!-- По алфавиту -->
-    <div class="filter-group">
-      <h3 class="filter-title">🔤 По алфавиту</h3>
-      <div class="filter-buttons">
-        <button class="filter-btn active" data-filter="letter" data-value="all">Все</button>
-        {ruLetters.map(l => (
-          <button class="filter-btn letter-btn" data-filter="letter" data-value={l}>{l}</button>
+      <label>Школа:</label>
+      <select id="school-filter">
+        <option value="">Все школы</option>
+        {allSchools.map(school => (
+          <option value={school}>{school}</option>
         ))}
-      </div>
+      </select>
     </div>
-
-    <!-- По школам (3 группы как на pathfinder.family) -->
+    
     <div class="filter-group">
-      <h3 class="filter-title">🏛️ По школам</h3>
-      <div class="school-groups">
-        {Object.entries(SCHOOL_GROUPS).map(([groupName, schools]) => (
-          <div class="school-group">
-            <div class="school-group-title">{groupName}</div>
-            <div class="filter-buttons">
-              {schools.map(school => (
-                <button class="filter-btn" data-filter="school" data-value={school}>{school}</button>
-              ))}
-            </div>
-          </div>
+      <label>Класс:</label>
+      <select id="class-filter">
+        <option value="">Все классы</option>
+        {allClasses.map(cls => (
+          <option value={cls}>{cls}</option>
         ))}
-      </div>
+      </select>
     </div>
-
-    <!-- По классам -->
+    
     <div class="filter-group">
-      <h3 class="filter-title">🎓 По классам</h3>
-      <div class="filter-buttons">
-        <button class="filter-btn active" data-filter="class" data-value="all">Все</button>
-        {sortedClasses.map(cls => (
-          <button class="filter-btn" data-filter="class" data-value={cls}>{cls}</button>
+      <label>Уровень:</label>
+      <select id="level-filter">
+        <option value="">Все уровни</option>
+        {[0,1,2,3,4,5,6,7,8,9].map(lvl => (
+          <option value={lvl}>{lvl}</option>
         ))}
-      </div>
+      </select>
     </div>
-
-    <!-- По кругу -->
+    
     <div class="filter-group">
-      <h3 class="filter-title">🔢 По кругу</h3>
-      <div class="filter-buttons">
-        <button class="filter-btn active" data-filter="level" data-value="all">Все</button>
-        {usedLevels.map(lvl => (
-          <button class="filter-btn level-num-btn" data-filter="level" data-value={String(lvl)}>{lvl}</button>
-        ))}
-      </div>
+      <label>Поиск:</label>
+      <input type="text" id="search-filter" placeholder="Название заклинания..." />
     </div>
+  </section>
 
-    <div class="filter-info">
-      <span>Показано: <strong id="spell-count">{spells.length}</strong> из {spells.length}</span>
-      <button class="reset-btn" id="reset-filters">✕ Сбросить фильтры</button>
-    </div>
-  </div>
-
-  <div class="spells-list" id="spells-list">
-    {spells.map(sp => {
-      const firstLetter = sp.name?.charAt(0).toUpperCase() || '';
-      const levelNums = Object.values(sp.levels).join('|');
-      const classNames = Object.keys(sp.levels).join('|');
+  <!-- Список заклинаний -->
+  <div class="spells-grid" id="spells-grid">
+    {spells.map(spell => {
+      const school = spell.data.schools[0]?.name || 'Неизвестно';
+      const schoolColor = SCHOOL_COLORS[school] || '#8b4513';
+      const maxLevel = Math.max(...spell.data.classes.map(c => c.level));
+      
       return (
-        <a
-          href={`/spells/${sp.slug}/`}
-          class="spell-item"
-          data-letter={firstLetter}
-          data-school={sp.school}
-          data-group={sp.group}
-          data-levels={levelNums}
-          data-classes={classNames}
-          data-name={sp.name.toLowerCase()}
-        >
-          <div class="spell-item-header">
-            <h3 class="spell-item-name">{sp.name}</h3>
-            <span class="spell-item-school" data-group={sp.group}>{sp.school}</span>
+        <a href={`${import.meta.env.BASE_URL}/spells/${spell.id}/`} class="spell-card" style={`border-left: 5px solid ${schoolColor}`}>
+          <div class="spell-card-header">
+            <h3 class="spell-card-name">{spell.data.name}</h3>
+            <span class="spell-card-level">Ур. {maxLevel}</span>
           </div>
-          <div class="spell-item-meta">
-            <span>⏱ {sp.casting_time}</span>
-            <span>📏 {sp.range || '—'}</span>
-            <span>🛡 {sp.saving_throw}</span>
+          <div class="spell-card-school" style={`background: ${schoolColor}`}>
+            {school}
           </div>
-          <div class="spell-item-levels">
-            {Object.entries(sp.levels).map(([cls, lvl]) => (
-              <span class="mini-chip">{cls} {lvl}</span>
+          <p class="spell-card-desc">{spell.data.shortDescription}</p>
+          <div class="spell-card-classes">
+            {spell.data.classes.slice(0, 3).map(c => (
+              <span class="class-chip">{c.name} {c.level}</span>
             ))}
+            {spell.data.classes.length > 3 && (
+              <span class="class-chip more">+{spell.data.classes.length - 3}</span>
+            )}
           </div>
         </a>
       );
     })}
   </div>
-
-  <div class="no-results" id="no-results" style="display:none;">
-    <p>😔 По выбранным фильтрам ничего не найдено.</p>
-  </div>
 </BaseLayout>
 
 <style>
-  .filter-panel {
-    background: var(--bg-card);
-    border: 2px solid var(--accent-brown);
-    border-radius: 8px;
-    padding: 20px;
+  .page-header {
     margin-bottom: 30px;
-    box-shadow: 2px 2px 0px rgba(139, 69, 19, 0.15);
+    border-bottom: 3px double var(--accent-brown);
+    padding-bottom: 20px;
   }
-  .filter-group { margin-bottom: 20px; }
-  .filter-title {
+  .page-header h1 {
     color: var(--accent-dark);
-    margin: 0 0 12px 0;
+    font-size: 2.2em;
+    margin: 0 0 10px 0;
+  }
+  .page-header p {
     font-size: 1.1em;
-    border-bottom: 1px solid var(--accent-brown);
-    padding-bottom: 6px;
-  }
-  .filter-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
-  .school-groups { display: flex; flex-direction: column; gap: 12px; }
-  .school-group-title {
-    font-size: 0.85em;
     color: var(--accent-brown);
-    font-weight: bold;
-    margin-bottom: 6px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+    margin: 0;
   }
-  .filter-btn {
-    background: #fff8dc;
-    border: 1px solid var(--accent-brown);
-    color: var(--accent-dark);
-    padding: 5px 10px;
-    border-radius: 4px;
-    cursor: pointer;
-    font-family: 'Georgia', serif;
-    font-size: 0.9em;
-    transition: all 0.15s ease;
-  }
-  .filter-btn:hover { background: #f5e6d3; }
-  .filter-btn.active { background: var(--accent-brown); color: white; font-weight: bold; }
-  .letter-btn { padding: 4px 8px; min-width: 28px; text-align: center; }
-  .level-num-btn { padding: 4px 10px; min-width: 32px; text-align: center; }
-  .search-input {
-    width: 100%;
-    padding: 10px 14px;
-    border: 1px solid var(--accent-brown);
-    border-radius: 4px;
-    font-family: 'Georgia', serif;
-    font-size: 1em;
-    background: #fff8dc;
-    box-sizing: border-box;
-  }
-  .search-input:focus { outline: none; box-shadow: 0 0 0 2px rgba(139, 69, 19, 0.2); }
-  .filter-info {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding-top: 12px;
-    border-top: 1px dashed var(--accent-brown);
-    font-size: 0.95em;
-    color: var(--accent-dark);
-  }
-  .reset-btn {
-    background: none;
-    border: 1px solid var(--accent-brown);
-    color: var(--accent-brown);
-    padding: 4px 12px;
-    border-radius: 4px;
-    cursor: pointer;
-    font-family: 'Georgia', serif;
-  }
-  .reset-btn:hover { background: var(--accent-brown); color: white; }
 
-  .spells-list { display: flex; flex-direction: column; gap: 14px; }
-  .spell-item {
-    display: block;
+  .filters-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 30px;
+    padding: 20px;
     background: var(--bg-card);
     border: 2px solid var(--accent-brown);
     border-radius: 8px;
-    padding: 16px 20px;
-    text-decoration: none;
-    color: var(--text-main);
-    transition: all 0.2s ease;
-    box-shadow: 2px 2px 0px rgba(139, 69, 19, 0.15);
   }
-  .spell-item:hover { transform: translateX(5px); background: #fff8dc; }
-  .spell-item.hidden { display: none; }
-  .spell-item-header {
+  .filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .filter-group label {
+    font-weight: bold;
+    color: var(--accent-dark);
+    font-size: 0.9em;
+  }
+  .filter-group select,
+  .filter-group input {
+    padding: 8px 12px;
+    border: 1px solid var(--accent-brown);
+    border-radius: 4px;
+    font-size: 0.95em;
+    background: white;
+  }
+
+  .spells-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 16px;
+  }
+
+  .spell-card {
+    background: var(--bg-card);
+    border: 2px solid var(--accent-brown);
+    border-radius: 8px;
+    padding: 16px;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .spell-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 4px 4px 0px rgba(139, 69, 19, 0.3);
+    background: #fff8dc;
+  }
+
+  .spell-card-header {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    margin-bottom: 8px;
-    gap: 12px;
-    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 8px;
   }
-  .spell-item-name { margin: 0; color: var(--accent-dark); font-size: 1.3em; }
-  .spell-item-school {
-    padding: 4px 12px;
-    border-radius: 4px;
-    font-size: 0.8em;
-    font-weight: bold;
+  .spell-card-name {
+    margin: 0;
+    color: var(--accent-dark);
+    font-size: 1.15em;
+    line-height: 1.3;
+  }
+  .spell-card-level {
+    background: var(--accent-brown);
     color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: bold;
     white-space: nowrap;
   }
-  .spell-item-school[data-group="Стандартные"] { background: #8b4513; }
-  .spell-item-school[data-group="У-син"] { background: #00838f; }
-  .spell-item-school[data-group="Элементальные"] { background: #c62828; }
-  .spell-item-meta {
+
+  .spell-card-school {
+    color: white;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: bold;
+    display: inline-block;
+    align-self: flex-start;
+  }
+
+  .spell-card-desc {
+    margin: 0;
+    color: #666;
+    font-size: 0.9em;
+    line-height: 1.5;
+    flex-grow: 1;
+  }
+
+  .spell-card-classes {
     display: flex;
     flex-wrap: wrap;
-    gap: 16px;
-    font-size: 0.85em;
-    color: #666;
-    margin-bottom: 8px;
+    gap: 4px;
   }
-  .spell-item-levels { display: flex; flex-wrap: wrap; gap: 4px; }
-  .mini-chip {
+  .class-chip {
     background: #fff8dc;
-    border: 1px solid #d4a574;
-    border-radius: 3px;
+    border: 1px solid var(--accent-brown);
     padding: 2px 8px;
-    font-size: 0.75em;
-  }
-  .no-results {
-    text-align: center;
-    padding: 40px;
-    background: var(--bg-card);
-    border: 2px dashed var(--accent-brown);
-    border-radius: 8px;
+    border-radius: 3px;
+    font-size: 0.8em;
     color: var(--accent-dark);
+  }
+  .class-chip.more {
+    background: #e8d5b5;
+    font-weight: bold;
+  }
+
+  @media (max-width: 768px) {
+    .spells-grid {
+      grid-template-columns: 1fr;
+    }
+    .filters-section {
+      grid-template-columns: 1fr;
+    }
   }
 </style>
 
 <script>
-  const activeFilters = { letter: 'all', school: 'all', class: 'all', level: 'all', search: '' };
-  const items = document.querySelectorAll('.spell-item');
-  const countEl = document.getElementById('spell-count');
-  const noResults = document.getElementById('no-results');
-  const searchInput = document.getElementById('search-input');
+  // Простая клиентская фильтрация
+  document.addEventListener('DOMContentLoaded', () => {
+    const schoolFilter = document.getElementById('school-filter');
+    const classFilter = document.getElementById('class-filter');
+    const levelFilter = document.getElementById('level-filter');
+    const searchFilter = document.getElementById('search-filter');
+    const cards = document.querySelectorAll('.spell-card');
 
-  document.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const f = btn.dataset.filter;
-      const v = btn.dataset.value;
-      document.querySelectorAll(`.filter-btn[data-filter="${f}"]`).forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      activeFilters[f] = v;
-      apply();
-    });
+    function filterSpells() {
+      const school = schoolFilter.value;
+      const cls = classFilter.value;
+      const level = levelFilter.value;
+      const search = searchFilter.value.toLowerCase();
+
+      cards.forEach(card => {
+        const cardSchool = card.querySelector('.spell-card-school').textContent;
+        const cardClasses = [...card.querySelectorAll('.class-chip')].map(c => c.textContent);
+        const cardLevel = card.querySelector('.spell-card-level').textContent.replace('Ур. ', '');
+        const cardName = card.querySelector('.spell-card-name').textContent.toLowerCase();
+
+        const matchSchool = !school || cardSchool === school;
+        const matchClass = !cls || cardClasses.some(c => c.startsWith(cls));
+        const matchLevel = !level || cardLevel === level;
+        const matchSearch = !search || cardName.includes(search);
+
+        card.style.display = (matchSchool && matchClass && matchLevel && matchSearch) ? '' : 'none';
+      });
+    }
+
+    schoolFilter.addEventListener('change', filterSpells);
+    classFilter.addEventListener('change', filterSpells);
+    levelFilter.addEventListener('change', filterSpells);
+    searchFilter.addEventListener('input', filterSpells);
   });
-
-  if (searchInput) {
-    searchInput.addEventListener('input', e => {
-      activeFilters.search = e.target.value.toLowerCase();
-      apply();
-    });
-  }
-
-  document.getElementById('reset-filters').addEventListener('click', () => {
-    Object.keys(activeFilters).forEach(k => activeFilters[k] = 'all');
-    activeFilters.search = '';
-    if (searchInput) searchInput.value = '';
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-    document.querySelectorAll('.filter-btn[data-value="all"]').forEach(b => b.classList.add('active'));
-    apply();
-  });
-
-  function apply() {
-    let visible = 0;
-    items.forEach(item => {
-      const letter = item.dataset.letter;
-      const school = item.dataset.school;
-      const levels = (item.dataset.levels || '').split('|');
-      const classes = (item.dataset.classes || '').split('|');
-      const name = item.dataset.name || '';
-
-      const letterOk = activeFilters.letter === 'all' || letter === activeFilters.letter;
-      const schoolOk = activeFilters.school === 'all' || school === activeFilters.school;
-      const classOk = activeFilters.class === 'all' || classes.includes(activeFilters.class);
-      const levelOk = activeFilters.level === 'all' || levels.includes(activeFilters.level);
-      const searchOk = !activeFilters.search || name.includes(activeFilters.search);
-
-      if (letterOk && schoolOk && classOk && levelOk && searchOk) {
-        item.classList.remove('hidden');
-        visible++;
-      } else {
-        item.classList.add('hidden');
-      }
-    });
-    countEl.textContent = visible;
-    noResults.style.display = visible === 0 ? 'block' : 'none';
-  }
 </script>

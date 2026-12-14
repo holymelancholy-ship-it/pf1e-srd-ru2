@@ -1,0 +1,245 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const skills = await getCollection('skills');
+  return skills.map(skill => ({
+    params: { slug: skill.data.alias },
+    props: { skill },
+  }));
+}
+
+const { skill } = Astro.props;
+const d = skill.data;
+
+// Цвета характеристик
+const abilityColors: Record<string, string> = {
+  'Сила': '#c62828',
+  'Выносливость': '#795548',
+  'Ловкость': '#2e7d32',
+  'Интеллект': '#1e5aa8',
+  'Мудрость': '#6a1b9a',
+  'Харизма': '#b8860b',
+};
+
+const abilityName = d.ability?.name || '—';
+const abilityColor = abilityColors[abilityName] || '#8b4513';
+const abilityShort = d.ability?.shortName || '';
+const armorPenalty = d.ability?.isSkillArmorPenalty || false;
+---
+
+<BaseLayout title={d.name} fullWidth>
+  <div class="skill-page">
+    <a href={`${import.meta.env.BASE_URL}skills/`} class="back-link">← Вернуться к списку навыков</a>
+
+    <header class="skill-header">
+      <h1 class="skill-name">{d.name}</h1>
+      <div class="skill-alias">{d.alias}</div>
+
+      <div class="skill-meta">
+        <span class="ability-badge" style={`background: ${abilityColor}`}>
+          {abilityName} ({abilityShort})
+        </span>
+        <span class={`armor-badge ${armorPenalty ? 'armor-yes' : 'armor-no'}`}>
+          {armorPenalty ? '⚠️ Штраф от брони' : '✓ Нет штрафа от брони'}
+        </span>
+      </div>
+    </header>
+
+    <!-- Краткое описание -->
+    {d.description && (
+      <section class="skill-summary">
+        <p>{d.description}</p>
+      </section>
+    )}
+
+    <!-- Полное описание -->
+    {d.fullDescription && (
+      <section class="skill-full">
+        <div class="full-description" set:html={d.fullDescription} />
+      </section>
+    )}
+  </div>
+</BaseLayout>
+
+<style>
+  .skill-page {
+    max-width: 1400px;
+  }
+
+  .back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: var(--accent-brown);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .back-link:hover {
+    text-decoration: underline;
+  }
+
+  .skill-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 3px double var(--accent-brown);
+  }
+  .skill-name {
+    color: var(--accent-dark);
+    font-size: 2.4em;
+    margin: 0 0 6px 0;
+    line-height: 1.2;
+  }
+  .skill-alias {
+    font-size: 0.9em;
+    color: #888;
+    font-family: 'Courier New', monospace;
+    background: #f0f0f0;
+    padding: 2px 8px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 16px;
+  }
+  .skill-meta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .ability-badge {
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.95em;
+  }
+  .armor-badge {
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-weight: bold;
+  }
+  .armor-yes {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #c62828;
+  }
+  .armor-no {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #2e7d32;
+  }
+
+  .skill-summary {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: var(--bg-card);
+    border-left: 4px solid var(--accent-brown);
+    border-radius: 4px;
+  }
+  .skill-summary p {
+    margin: 0;
+    font-size: 1.1em;
+    line-height: 1.7;
+    color: #444;
+  }
+
+  .skill-full {
+    margin-bottom: 30px;
+  }
+  .full-description {
+    line-height: 1.7;
+    color: #333;
+    font-size: 1em;
+  }
+  .full-description :global(p) {
+    margin: 0 0 16px 0;
+  }
+  .full-description :global(p.indent) {
+    text-indent: 0;
+  }
+  .full-description :global(h2) {
+    color: var(--accent-dark);
+    font-size: 1.6em;
+    margin: 32px 0 16px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent-brown);
+  }
+  .full-description :global(h2.commonPage) {
+    margin-top: 40px;
+  }
+  .full-description :global(.textHeader) {
+    font-weight: bold;
+    color: var(--accent-dark);
+  }
+  .full-description :global(.textSubheader) {
+    font-weight: bold;
+    color: var(--accent-brown);
+    font-style: italic;
+  }
+  .full-description :global(a) {
+    color: var(--accent-brown);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--accent-brown);
+  }
+  .full-description :global(a:hover) {
+    border-bottom-style: solid;
+  }
+  .full-description :global(ol),
+  .full-description :global(ul) {
+    margin: 16px 0;
+    padding-left: 32px;
+  }
+  .full-description :global(li) {
+    margin-bottom: 8px;
+    line-height: 1.6;
+  }
+  .full-description :global(b) {
+    color: var(--accent-dark);
+  }
+
+  /* Таблицы в описании */
+  .full-description :global(.tableBlock) {
+    margin: 24px 0;
+    overflow-x: auto;
+  }
+  .full-description :global(table.commonTable) {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-card);
+    border: 2px solid var(--accent-brown);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .full-description :global(table.commonTable thead) {
+    background: var(--accent-brown);
+    color: #fff;
+  }
+  .full-description :global(table.commonTable th),
+  .full-description :global(table.commonTable td) {
+    padding: 10px 14px;
+    text-align: left;
+    border-bottom: 1px solid #e8d5b5;
+  }
+  .full-description :global(table.commonTable tbody tr:nth-child(even)) {
+    background: rgba(139, 69, 19, 0.04);
+  }
+  .full-description :global(table.commonTable tbody tr:hover) {
+    background: #fff8dc;
+  }
+  .full-description :global(.tableHeader) {
+    background: var(--accent-brown);
+    color: #fff;
+    padding: 10px 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.9em;
+  }
+
+  @media (max-width: 768px) {
+    .skill-name { font-size: 1.8em; }
+    .skill-meta { flex-direction: column; align-items: flex-start; }
+    .full-description :global(table.commonTable) { font-size: 0.85em; }
+  }
+</style>

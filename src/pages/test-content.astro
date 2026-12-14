@@ -1,0 +1,40 @@
+---
+import { getCollection } from 'astro:content';
+
+const spells = await getCollection('spells');
+const traits = await getCollection('traits');
+const traps = await getCollection('traps');
+---
+
+<html>
+<head><title>Тест Content Collections</title>   <meta charset="UTF-8"> </head>
+<body style="font-family: sans-serif; padding: 20px;">
+  <h1>✅ Content Collections работают!</h1>
+  
+  <h2>📜 Заклинания: {spells.length}</h2>
+  <ul>
+    {spells.slice(0, 5).map(spell => (
+      <li><strong>{spell.data.name}</strong> ({spell.data.alias}) — {spell.data.shortDescription}</li>
+    ))}
+  </ul>
+  
+  <h2>✨ Штрихи: {traits.length}</h2>
+  <ul>
+    {traits.slice(0, 5).map(trait => (
+      <li>
+        <strong>{trait.data.name}</strong> 
+        <em>({trait.data.type.name} → {trait.data.type.parentType?.name || '—'})</em>
+        <br/>
+        {trait.data.benefit}
+      </li>
+    ))}
+  </ul>
+  
+  <h2>🪤 Ловушки: {traps.length}</h2>
+  <ul>
+    {traps.slice(0, 5).map(trap => (
+      <li><strong>{trap.data.name || trap.id}</strong> — CR: {trap.data.cr || '—'}</li>
+    ))}
+  </ul>
+</body>
+</html>

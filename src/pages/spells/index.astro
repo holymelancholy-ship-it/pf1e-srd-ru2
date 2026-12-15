@@ -11,10 +11,14 @@ const allSchools = [...new Set(
   spells.flatMap(spell => spell.data.schools.map(s => s.name))
 )].sort((a, b) => a.localeCompare(b, 'ru'));
 
-// Получаем все уникальные классы
+// Получаем все уникальные классы (с alias для поиска по URL)
 const allClasses = [...new Set(
-  spells.flatMap(spell => spell.data.classes.map(c => c.name))
-)].sort((a, b) => a.localeCompare(b, 'ru'));
+  spells.flatMap(spell => spell.data.classes.map(c => ({ name: c.name, alias: c.alias })))
+)].reduce((acc, cls) => {
+  const existing = acc.find(c => c.name === cls.name);
+  if (!existing) acc.push(cls);
+  return acc;
+}, []).sort((a, b) => a.name.localeCompare(b.name, 'ru'));
 ---
 
 <BaseLayout title="Заклинания">
@@ -40,7 +44,7 @@ const allClasses = [...new Set(
       <select id="class-filter">
         <option value="">Все классы</option>
         {allClasses.map(cls => (
-          <option value={cls}>{cls}</option>
+          <option value={cls.name} data-alias={cls.alias}>{cls.name}</option>
         ))}
       </select>
     </div>
@@ -231,13 +235,44 @@ const allClasses = [...new Set(
 </style>
 
 <script>
-  // Простая клиентская фильтрация
   document.addEventListener('DOMContentLoaded', () => {
     const schoolFilter = document.getElementById('school-filter');
     const classFilter = document.getElementById('class-filter');
     const levelFilter = document.getElementById('level-filter');
     const searchFilter = document.getElementById('search-filter');
     const cards = document.querySelectorAll('.spell-card');
+
+    // Чтение query-параметров из URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const classParam = urlParams.get('class');
+
+    if (classParam) {
+      const decodedClass = decodeURIComponent(classParam).trim();
+      const options = classFilter.options;
+      let found = false;
+
+      // Сначала ищем по русскому названию (value)
+      for (let i = 0; i < options.length; i++) {
+        if (options[i].value === decodedClass) {
+          classFilter.selectedIndex = i;
+          found = true;
+          break;
+        }
+      }
+
+      // Если не нашли — ищем по alias (data-alias)
+      if (!found) {
+        const lowerDecoded = decodedClass.toLowerCase();
+        for (let i = 0; i < options.length; i++) {
+          const alias = options[i].getAttribute('data-alias');
+          if (alias && alias.toLowerCase() === lowerDecoded) {
+            classFilter.selectedIndex = i;
+            found = true;
+            break;
+          }
+        }
+      }
+    }
 
     function filterSpells() {
       const school = schoolFilter.value;
@@ -264,5 +299,10 @@ const allClasses = [...new Set(
     classFilter.addEventListener('change', filterSpells);
     levelFilter.addEventListener('change', filterSpells);
     searchFilter.addEventListener('input', filterSpells);
+
+    // Применяем фильтр при загрузке, если есть query-параметр
+    if (classParam) {
+      filterSpells();
+    }
   });
 </script>

@@ -45,4 +45,27 @@ const skills = defineCollection({
   }).passthrough(),
 });
 
-export const collections = { spells, traits, traps, skills };
+// === ПЕРСОНАЖИ ВЕДУЩЕГО ===
+const npc = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/class/npc' }),
+  schema: z.object({
+    name: z.string(),
+    alignment: z.string().optional(),
+    hitDie: z.number().optional(),
+    skillRanksPerLevel: z.number().optional(),
+    tableFeatures: z.string().optional(),
+    features: z.string().optional(),
+    skills: z.array(z.object({
+      name: z.string(),
+      alias: z.string(),
+      ability: z.object({
+        name: z.string(),
+        alias: z.string(),
+        shortName: z.string(),
+        isSkillArmorPenalty: z.boolean(),
+      }),
+    })).optional(),
+  }).passthrough(),
+});
+
+export const collections = { spells, traits, traps, skills, npc };

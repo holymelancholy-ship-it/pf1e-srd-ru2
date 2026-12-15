@@ -1,0 +1,236 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const npcs = await getCollection('npc');
+  return npcs.map(npc => ({
+    params: { slug: npc.data.name.toLowerCase().replace(/\s+/g, '-') },
+    props: { npc },
+  }));
+}
+
+const { npc } = Astro.props;
+const d = npc.data;
+---
+
+<BaseLayout title={d.name} fullWidth>
+  <div class="npc-page">
+    <a href={`${import.meta.env.BASE_URL}npcs/`} class="back-link">← Вернуться к списку персонажей ведущего</a>
+
+    <header class="npc-header">
+      <h1 class="npc-name">{d.name}</h1>
+      <div class="npc-meta">
+        {d.alignment && (
+          <span class="meta-badge alignment">{d.alignment}</span>
+        )}
+        {d.hitDie && (
+          <span class="meta-badge hitdie">Кость хитов: d{d.hitDie}</span>
+        )}
+        {d.skillRanksPerLevel && (
+          <span class="meta-badge skills">Навыков за уровень: {d.skillRanksPerLevel}</span>
+        )}
+      </div>
+    </header>
+
+    <!-- Таблица прогрессии -->
+    {d.tableFeatures && (
+      <section class="npc-table">
+        <div set:html={d.tableFeatures} />
+      </section>
+    )}
+
+    <!-- Описание класса -->
+    {d.features && (
+      <section class="npc-features">
+        <div class="features-content" set:html={d.features} />
+        </section>
+    )}
+
+    <!-- Классовые навыки -->
+    {d.skills && d.skills.length > 0 && (
+      <section class="npc-skills">
+        <h2>Классовые навыки</h2>
+        <div class="skills-list">
+          {d.skills.map(skill => (
+            <div class="skill-item">
+              <a href={`${import.meta.env.BASE_URL}skills/${skill.alias}/`} class="skill-link">
+                {skill.name}
+              </a>
+              <span class="skill-ability">({skill.ability.shortName})</span>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</BaseLayout>
+
+<style>
+  .npc-page {
+    max-width: 1200px;
+  }
+
+  .back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: var(--accent-brown);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .back-link:hover {
+    text-decoration: underline;
+  }
+
+  .npc-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 3px double var(--accent-brown);
+  }
+  .npc-name {
+    color: var(--accent-dark);
+    font-size: 2.4em;
+    margin: 0 0 16px 0;
+  }
+  .npc-meta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .meta-badge {
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-weight: bold;
+  }
+  .alignment {
+    background: #fff8dc;
+    border: 1px solid var(--accent-brown);
+    color: var(--accent-dark);
+  }
+  .hitdie {
+    background: var(--accent-brown);
+    color: #fff;
+  }
+  .skills {
+    background: #e8f5e9;
+    border: 1px solid #2e7d32;
+    color: #2e7d32;
+  }
+
+  /* Таблица прогрессии */
+  .npc-table {
+    margin-bottom: 30px;
+    overflow-x: auto;
+  }
+  .npc-table :global(.tableBlock) {
+    margin: 0;
+  }
+  .npc-table :global(table.commonTable) {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-card);
+    border: 2px solid var(--accent-brown);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .npc-table :global(table.commonTable thead) {
+    background: var(--accent-brown);
+    color: #fff;
+  }
+  .npc-table :global(table.commonTable th),
+  .npc-table :global(table.commonTable td) {
+    padding: 10px 14px;
+    text-align: center;
+    border: 1px solid #e8d5b5;
+  }
+  .npc-table :global(table.commonTable tbody tr:nth-child(even)) {
+    background: rgba(139, 69, 19, 0.04);
+  }
+  .npc-table :global(table.commonTable tbody tr:hover) {
+    background: #fff8dc;
+  }
+  .npc-table :global(.tableHeader) {
+    background: var(--accent-brown);
+    color: #fff;
+    padding: 10px 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.9em;
+  }
+
+  /* Описание класса */
+  .npc-features {
+    margin-bottom: 30px;
+  }
+  .features-content {
+    line-height: 1.7;
+    color: #333;
+    font-size: 1.05em;
+  }
+  .features-content :global(p) {
+    margin: 0 0 16px 0;
+  }
+  .features-content :global(p.indent) {
+    text-indent: 0;
+  }
+  .features-content :global(b) {
+    color: var(--accent-dark);
+    font-weight: bold;
+  }
+  .features-content :global(a) {
+    color: var(--accent-brown);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--accent-brown);
+  }
+  .features-content :global(a:hover) {
+    border-bottom-style: solid;
+  }
+
+  /* Классовые навыки */
+  .npc-skills {
+    margin-bottom: 30px;
+  }
+  .npc-skills h2 {
+    color: var(--accent-dark);
+    font-size: 1.6em;
+    margin: 0 0 16px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent-brown);
+  }
+  .skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .skill-item {
+    background: var(--bg-card);
+    border: 1px solid var(--accent-brown);
+    padding: 8px 14px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .skill-link {
+    color: var(--accent-dark);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .skill-link:hover {
+    color: var(--accent-brown);
+    text-decoration: underline;
+  }
+  .skill-ability {
+    color: #888;
+    font-size: 0.9em;
+  }
+
+  @media (max-width: 768px) {
+    .npc-name { font-size: 1.8em; }
+    .npc-meta { flex-direction: column; align-items: flex-start; }
+    .skills-list { flex-direction: column; }
+  }
+
+</style>

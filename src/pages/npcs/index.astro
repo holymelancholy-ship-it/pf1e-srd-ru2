@@ -1,8 +1,232 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const npcs = await getCollection('npc');
+
+// Сортировка по имени
+const sortedNpcs = npcs.sort((a, b) => a.data.name.localeCompare(b.data.name, 'ru'));
 ---
 
-<BaseLayout title="Персонажи ведущего">
-  <h1 style="color: var(--accent-dark);">🎲 Персонажи ведущего</h1>
-  <p>Раздел в разработке. Здесь будут NPC и персонажи ведущего.</p>
+<BaseLayout title="Все персонажи ведущего" fullWidth>
+  <header class="page-header">
+    <h1>Все персонажи ведущего</h1>
+    <p>Базовые классы NPC в Pathfinder 1e ({sortedNpcs.length})</p>
+  </header>
+
+  <div class="intro">
+    <p>Персонажи ведущего (NPC) — это неигровые персонажи, которые населяют мир Pathfinder. В отличие от персонажей игроков, они обычно не имеют доступа к полным классам, но предоставляют базовые механики для создания стражников, торговцев, крестьян и других второстепенных персонажей.</p>
+    <p>В Pathfinder 1e существует пять базовых классов NPC:</p>
+    <ul>
+      <li><strong>Адепт</strong> — сакральный заклинатель, служащий божеству</li>
+      <li><strong>Аристократ</strong> — образованный представитель высшего общества</li>
+      <li><strong>Простолюдин</strong> — обычный человек без особых навыков</li>
+      <li><strong>Умелец</strong> — мастер своего дела, эксперт в ремесле</li>
+      <li><strong>Воин</strong> — тренированный боец, стражник или солдат</li>
+    </ul>
+  </div>
+
+  <div class="npc-grid">
+    {sortedNpcs.map(npc => (
+      <article class="npc-card">
+        <h2 class="npc-name">
+          <a href={`${import.meta.env.BASE_URL}/npcs/${npc.data.name.toLowerCase().replace(/\s+/g, '-')}/`} class="npc-card-link">
+            {npc.data.name}
+          </a>
+        </h2>
+        {npc.data.alignment && (
+          <div class="npc-alignment">{npc.data.alignment}</div>
+        )}
+        {npc.data.hitDie && (
+          <div class="npc-hitdie">Кость хитов: d{npc.data.hitDie}</div>
+        )}
+        {npc.data.skillRanksPerLevel && (
+          <div class="npc-skills">Навыков за уровень: {npc.data.skillRanksPerLevel}</div>
+        )}
+        {npc.data.features && (
+          <div class="npc-description">
+            <div class="description-text" set:html={npc.data.features} />
+          </div>
+        )}
+      </article>
+    ))}
+  </div>
 </BaseLayout>
+
+<style>
+  .page-header {
+    margin-bottom: 30px;
+    border-bottom: 3px double var(--accent-brown);
+    padding-bottom: 20px;
+  }
+  .page-header h1 {
+    color: var(--accent-dark);
+    font-size: 2.2em;
+    margin: 0 0 10px 0;
+  }
+  .page-header p {
+    font-size: 1.1em;
+    color: var(--accent-brown);
+    margin: 0;
+  }
+
+  .intro {
+    background: var(--bg-card);
+    border: 2px solid var(--accent-brown);
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 30px;
+  }
+  .intro p {
+    margin: 0 0 16px 0;
+    line-height: 1.7;
+    color: #444;
+  }
+  .intro p:last-child {
+    margin-bottom: 0;
+  }
+  .intro ul {
+    margin: 16px 0 0 0;
+    padding-left: 24px;
+  }
+  .intro li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+    color: #444;
+  }
+  .intro li strong {
+    color: var(--accent-dark);
+  }
+
+  .npc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+  }
+
+  .npc-card {
+  background: var(--bg-card);
+  border: 2px solid var(--accent-brown);
+  border-radius: 8px;
+  padding: 24px;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* ← ДОБАВЛЕНО */
+}
+.npc-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 4px 4px 0px rgba(139, 69, 19, 0.3);
+  background: #fff8dc;
+}
+
+.npc-name {
+  color: var(--accent-dark);
+  font-size: 1.6em;
+  margin: 0 0 12px 0;
+  border-bottom: 2px solid var(--accent-brown);
+  padding-bottom: 8px;
+}
+
+.npc-alignment {
+  background: #fff8dc;
+  border: 1px solid var(--accent-brown);
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: bold;
+  color: var(--accent-dark);
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.npc-hitdie,
+.npc-skills {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.npc-description {
+  margin-top: 16px;
+  flex-grow: 1;
+  max-height: 120px; /* ← ДОБАВЛЕНО: ограничение высоты */
+  overflow: hidden;
+  position: relative;
+}
+
+.description-text {
+  font-size: 0.95em;
+  line-height: 1.6;
+  color: #555;
+}
+
+.description-text :global(p) {
+  margin: 0 0 8px 0;
+  display: inline; /* ← ДОБАВЛЕНО: делаем параграфы inline */
+}
+
+.description-text :global(p:last-child) {
+  margin-bottom: 0;
+}
+
+.description-text :global(b) {
+  font-weight: bold;
+  color: var(--accent-dark);
+}
+
+.description-text :global(a) {
+  color: var(--accent-brown);
+  text-decoration: none;
+}
+
+/* Градиент для плавного обрезания */
+.npc-description::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: linear-gradient(transparent, var(--bg-card));
+  pointer-events: none;
+}
+  .npc-description :global(p) {
+    margin: 0 0 12px 0;
+    line-height: 1.6;
+    color: #555;
+    font-size: 0.95em;
+  }
+
+  @media (max-width: 768px) {
+    .npc-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  .description-clamp {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.95em;
+  line-height: 1.6;
+  color: #555;
+}
+.description-clamp :global(p) {
+  margin: 0 0 8px 0;
+  display: inline;
+}
+.description-clamp :global(p:last-child) {
+  margin-bottom: 0;
+}
+.description-clamp :global(b) {
+  font-weight: bold;
+  color: var(--accent-dark);
+}
+.description-clamp :global(a) {
+  color: var(--accent-brown);
+  text-decoration: none;
+}
+</style>

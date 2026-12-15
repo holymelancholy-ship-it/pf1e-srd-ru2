@@ -1,15 +1,12 @@
 ---
 const currentPath = Astro.url.pathname;
 
-// Умная проверка: гарантируем, что base всегда заканчивается на слеш
 const base = import.meta.env.BASE_URL.endsWith('/') 
   ? import.meta.env.BASE_URL 
   : `${import.meta.env.BASE_URL}/`;
 
-// Убираем префикс (например, /pf1e-srd-ru2) из текущего пути для корректного сравнения
 const cleanPath = currentPath.replace(base, '/');
 
-// Вспомогательная функция для правильной сборки ссылок
 const getUrl = (path) => {
   const cleanLink = path.startsWith('/') ? path.slice(1) : path;
   return `${base}${cleanLink}`;
@@ -24,7 +21,14 @@ const creationSections = [
   { name: 'Классы', path: '/classes/', icon: '⚔️' },
   { name: 'Архетипы', path: '/archetypes/', icon: '🎭' },
   { name: 'Престиж-классы', path: '/prestige-classes/', icon: '👑' },
-  { name: 'Персонажи ведущего', path: '/npcs/', icon: '🎲' },
+];
+
+const npcSubsections = [
+  { name: 'Создание персонажа ведущего', path: '/npcs/create/', icon: '📝' },
+  { name: 'Все персонажи ведущего', path: '/npcs/', icon: '🎲' },
+];
+
+const creationEndSections = [
   { name: 'Навыки', path: '/skills/', icon: '📚' },
   { name: 'Черты', path: '/feats/', icon: '📜' },
   { name: 'Штрихи', path: '/traits/', icon: '✨' },
@@ -48,8 +52,12 @@ const infoSections = [
   { name: 'Лицензия OGL', path: '/ogl/', icon: '📄' },
 ];
 
-// Используем cleanPath для проверки активности
-const isCreationActive = creationSections.some(s => 
+const isCreationActive = 
+  creationSections.some(s => cleanPath === s.path || (s.path !== '/' && cleanPath.startsWith(s.path))) ||
+  npcSubsections.some(s => cleanPath === s.path || (s.path !== '/' && cleanPath.startsWith(s.path))) ||
+  creationEndSections.some(s => cleanPath === s.path || (s.path !== '/' && cleanPath.startsWith(s.path)));
+
+const isNpcActive = npcSubsections.some(s => 
   cleanPath === s.path || (s.path !== '/' && cleanPath.startsWith(s.path))
 );
 
@@ -92,6 +100,46 @@ const isInfoActive = infoSections.some(s =>
       </div>
       <ul class="nav-sublist" id="creation-sublist">
         {creationSections.map((section) => {
+          const isActive = cleanPath === section.path || 
+                          (section.path !== '/' && cleanPath.startsWith(section.path));
+          const linkClass = isActive ? 'nav-link active' : 'nav-link';
+          
+          return (
+            <li>
+              <a href={getUrl(section.path)} class={linkClass}>
+                <span class="icon">{section.icon}</span>
+                <span class="name">{section.name}</span>
+              </a>
+            </li>
+          );
+        })}
+        
+        <!-- Подраздел "Персонажи ведущего" -->
+        <li class="nav-subgroup">
+          <div class="nav-subgroup-header" id="npc-toggle" data-active={isNpcActive}>
+            <span class="icon">🎲</span>
+            <span class="name">Персонажи ведущего</span>
+            <span class="arrow" id="npc-arrow">▼</span>
+          </div>
+          <ul class="nav-sublist" id="npc-sublist">
+            {npcSubsections.map((section) => {
+              const isActive = cleanPath === section.path || 
+                              (section.path !== '/' && cleanPath.startsWith(section.path));
+              const linkClass = isActive ? 'nav-link active' : 'nav-link';
+              
+              return (
+                <li>
+                  <a href={getUrl(section.path)} class={linkClass}>
+                    <span class="icon">{section.icon}</span>
+                    <span class="name">{section.name}</span>
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </li>
+        
+        {creationEndSections.map((section) => {
           const isActive = cleanPath === section.path || 
                           (section.path !== '/' && cleanPath.startsWith(section.path));
           const linkClass = isActive ? 'nav-link active' : 'nav-link';
@@ -177,7 +225,6 @@ const isInfoActive = infoSections.some(s =>
 </nav>
 
 <style>
-  /* ... Стили оставляем без изменений ... */
   .sidebar {
     background: linear-gradient(to bottom, #fdf5e6, #f5e6d3);
     border-right: 3px solid #8b4513;
@@ -302,12 +349,59 @@ const isInfoActive = infoSections.some(s =>
   }
   
   .nav-sublist.open {
-    max-height: 500px;
+    max-height: 1000px;
   }
   
   .nav-sublist .nav-link {
     padding-left: 60px;
     font-size: 0.95em;
+  }
+  
+  /* Вложенный подраздел */
+  .nav-subgroup {
+    margin: 0;
+  }
+  
+  .nav-subgroup-header {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px 10px 60px;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-left: 4px solid transparent;
+    user-select: none;
+    font-size: 0.95em;
+  }
+  
+  .nav-subgroup-header:hover {
+    background-color: rgba(139, 69, 19, 0.15);
+    border-left-color: #8b4513;
+  }
+  
+  .nav-subgroup-header .icon {
+    font-size: 1.2em;
+    margin-right: 10px;
+    width: 28px;
+    text-align: center;
+  }
+  
+  .nav-subgroup-header .name {
+    flex-grow: 1;
+  }
+  
+  .nav-subgroup-header .arrow {
+    font-size: 0.75em;
+    transition: transform 0.3s ease;
+  }
+  
+  .nav-subgroup-header .arrow.expanded {
+    transform: rotate(180deg);
+  }
+  
+  .nav-subgroup .nav-sublist .nav-link {
+    padding-left: 90px;
+    font-size: 0.9em;
   }
   
   @media (max-width: 768px) {
@@ -338,6 +432,14 @@ const isInfoActive = infoSections.some(s =>
     .nav-sublist .nav-link {
       padding-left: 12px;
     }
+    
+    .nav-subgroup-header {
+      padding-left: 12px;
+    }
+    
+    .nav-subgroup .nav-sublist .nav-link {
+      padding-left: 12px;
+    }
   }
 </style>
 
@@ -348,6 +450,11 @@ const isInfoActive = infoSections.some(s =>
         toggleId: 'creation-toggle',
         sublistId: 'creation-sublist',
         arrowId: 'creation-arrow'
+      },
+      {
+        toggleId: 'npc-toggle',
+        sublistId: 'npc-sublist',
+        arrowId: 'npc-arrow'
       },
       {
         toggleId: 'spell-toggle',
@@ -374,7 +481,8 @@ const isInfoActive = infoSections.some(s =>
         arrow.classList.add('expanded');
       }
       
-      toggle.addEventListener('click', () => {
+      toggle.addEventListener('click', (e) => {
+        e.stopPropagation();
         sublist.classList.toggle('open');
         arrow.classList.toggle('expanded');
       });

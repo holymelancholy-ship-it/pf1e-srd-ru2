@@ -1,0 +1,167 @@
+{
+  "name": "Арбалетчик",
+  "description": "Арбалетчик усовершенствовал смертоносное использование арбалета, простого, но безжалостно эффективного оружия, как искусный мастер, владеющий смертельным инструментом.",
+  "archetypeFeatures": "<p class=\"indent\"><span class=\"textHeader\">Смертельный выстрел (Экс):</span> На 3-ем уровне когда арбалетчик стреляет из арбалета в качестве подготовленного действия, он прибавляет половину своего бонуса Ловкости к броскам урона (минимум 1).</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 1</p>\n<p class=\"indent\"><span class=\"textHeader\">Мастер арбалета (Экс):</span> На 5-ом уровне арбалетчик получает бонус +1 к броскам атаки и урона при стрельбе из арбалета. Этот бонус увеличивается на +1 каждые 4 уровня после 5-го.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 1</p>\n<p class=\"indent\"><span class=\"textHeader\">Смертельный выстрел+ (Экс):</span> На 7-ом уровне когда арбалетчик стреляет из арбалета в качестве подготовленного действия, его цель не получает бонуса к КБ за Ловкость.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 2</p>\n<p class=\"indent\"><span class=\"textHeader\">Быстрый снайпер (Экс):</span> На 9-ом уровне арбалетчик получает бонус, равный половине своего уровня, к проверкам Скрытности, когда стреляет из укрытия. Если арбалетчик атакован дистанционной атакой, то он может в качестве прерывающего действия выстрелить из своего арбалета, если тот заряжен.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 2</p>\n<p class=\"indent\"><span class=\"textHeader\">Смертельный выстрел++ (Экс):</span> На 11-ом уровне когда арбалетчик стреляет из арбалета в качестве подготовленного действия, он прибавляет свой бонус Ловкости к броскам урона (минимум 1).</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 3</p>\n<p class=\"indent\"><span class=\"textHeader\">Безопасный выстрел (Экс):</span> На 13-ом уровне арбалетчик не провоцирует внеочередные атаки, когда стреляет из арбалета в ближнем бою.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 3</p>\n<p class=\"indent\"><span class=\"textHeader\">Тщательное прицеливание (Экс):</span> На 15-ом уровне арбалетчик получает Тщательное прицеливание в качестве бонусной черты.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство ношения брони 4</p>\n<p class=\"indent\"><span class=\"textHeader\">Выстрел-метеор (Экс):</span> На 17-ом уровне в качестве основного действия арбалетчик может совершить одну атаку арбалетом со штрафом -4. Если эта атака успешна, то она наносит урон как обычно, а также производит боевой манёвр таран или сбивание с ног, считая броском боевого манёвра бросок попадания. Арбалетчик должен решить, какой боевой манёвр применить, до броска атаки.</p>\n<p class=\"indent\">Эта способность заменяет Мастерство владения оружием 4</p>\n<p class=\"indent\"><span class=\"textHeader\">Пронзающий выстрел (Экс):</span> На 19-ом уровне когда арбалетчик подтверждает критическое попадание из арбалета, болт пронзает цель насквозь и может поразить другую цель на линии стрельбы. Арбалетчик должен мочь провести прямую линию от своей занимаемой области сквозь обе цели, чтобы совершить эту дополнительную атаку. Дополнительная атака совершается со штрафом -4 и любыми другими модификаторами дальности. Если и эта атака является критической, то болт может дальше поражать другие цели, каждый раз увеличивая соответствующие штрафы.</p>\n<p class=\"indent\">Эта способность заменяет Истинный мастер брони</p>\n<p class=\"indent\"><span class=\"textHeader\">Истинный мастер оружия (Экс):</span> Когда арбалетчик получает классовую черту Истинный мастер оружия, он должен выбрать один из типов арбалета.</p>",
+  "alignment": "Любое",
+  "hitDie": 10,
+  "startingWealth": "<a href=\"/dice?notation=5d6&roll\" class=\"link\">5d6</a> x 10 зм (175 зм в среднем)",
+  "skillRanksPerLevel": 2,
+  "tableFeatures": "<div class=\"tableBlock\">\n    <div class=\"tableHeader\">Арбалетчик<a href=\"#\" class=\"changeFraction\">показать дробные бонусы</a></div>\n    <table class=\"fullPageTable commonTable\">\n        <thead>\n            <tr>\n                <td>Уровень</td>\n                <td>БМА</td>\n                <td>Стойкость</td>\n                <td>Реакция</td>\n                <td>Воля</td>\n                <td>Прочее</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>1</td>\n                <td>+1</td>\n                <td>+2<span class=\"fraction hidden\">,5</span></td>\n                <td>+0<span class=\"fraction hidden\">,33</span></td>\n                <td>+0<span class=\"fraction hidden\">,33</span></td>\n                <td>Дополнительная черта</td>\n            </tr>\n            <tr>\n                <td>2</td>\n                <td>+2</td>\n                <td>+3</td>\n                <td>+0<span class=\"fraction hidden\">,66</span></td>\n                <td>+0<span class=\"fraction hidden\">,66</span></td>\n                <td>Дополнительная черта, храбрость +1</td>\n            </tr>\n            <tr>\n                <td>3</td>\n                <td>+3</td>\n                <td>+3<span class=\"fraction hidden\">,5</span></td>\n                <td>+1</td>\n                <td>+1</td>\n                <td>Смертельный выстрел</td>\n            </tr>\n            <tr>\n                <td>4</td>\n                <td>+4</td>\n                <td>+4</td>\n                <td>+1<span class=\"fraction hidden\">,33</span></td>\n                <td>+1<span class=\"fraction hidden\">,33</span></td>\n                <td>Дополнительная черта</td>\n            </tr>\n            <tr>\n                <td>5</td>\n                <td>+5</td>\n                <td>+4<span class=\"fraction hidden\">,5</span></td>\n                <td>+1<span class=\"fraction hidden\">,66</span></td>\n                <td>+1<span class=\"fraction hidden\">,66</span></td>\n                <td>Мастер арбалета</td>\n            </tr>\n            <tr>\n                <td>6</td>\n                <td>+6/+1</td>\n                <td>+5</td>\n                <td>+2</td>\n                <td>+2</td>\n                <td>Дополнительная черта, храбрость +2</td>\n            </tr>\n            <tr>\n                <td>7</td>\n                <td>+7/+2</td>\n                <td>+5<span class=\"fraction hidden\">,5</span></td>\n                <td>+2<span class=\"fraction hidden\">,33</span></td>\n                <td>+2<span class=\"fraction hidden\">,33</span></td>\n                <td>Смертельный выстрел+</td>\n            </tr>\n            <tr>\n                <td>8</td>\n                <td>+8/+3</td>\n                <td>+6</td>\n                <td>+2<span class=\"fraction hidden\">,66</span></td>\n                <td>+2<span class=\"fraction hidden\">,66</span></td>\n                <td>Дополнительная черта</td>\n            </tr>\n            <tr>\n                <td>9</td>\n                <td>+9/+4</td>\n                <td>+6<span class=\"fraction hidden\">,5</span></td>\n                <td>+3</td>\n                <td>+3</td>\n                <td>Быстрый снайпер</td>\n            </tr>\n            <tr>\n                <td>10</td>\n                <td>+10/+5</td>\n                <td>+7</td>\n                <td>+3<span class=\"fraction hidden\">,33</span></td>\n                <td>+3<span class=\"fraction hidden\">,33</span></td>\n                <td>Дополнительная черта, храбрость +3</td>\n            </tr>\n            <tr>\n                <td>11</td>\n                <td>+11/+6/+1</td>\n                <td>+7<span class=\"fraction hidden\">,5</span></td>\n                <td>+3<span class=\"fraction hidden\">,66</span></td>\n                <td>+3<span class=\"fraction hidden\">,66</span></td>\n                <td>Смертельный выстрел++</td>\n            </tr>\n            <tr>\n                <td>12</td>\n                <td>+12/+7/+2</td>\n                <td>+8</td>\n                <td>+4</td>\n                <td>+4</td>\n                <td>Дополнительная черта</td>\n            </tr>\n            <tr>\n                <td>13</td>\n                <td>+13/+8/+3</td>\n                <td>+8<span class=\"fraction hidden\">,5</span></td>\n                <td>+4<span class=\"fraction hidden\">,33</span></td>\n                <td>+4<span class=\"fraction hidden\">,33</span></td>\n                <td>Безопасный выстрел</td>\n            </tr>\n            <tr>\n                <td>14</td>\n                <td>+14/+9/+4</td>\n                <td>+9</td>\n                <td>+4<span class=\"fraction hidden\">,66</span></td>\n                <td>+4<span class=\"fraction hidden\">,66</span></td>\n                <td>Дополнительная черта, храбрость +4</td>\n            </tr>\n            <tr>\n                <td>15</td>\n                <td>+15/+10/+5</td>\n                <td>+9<span class=\"fraction hidden\">,5</span></td>\n                <td>+5</td>\n                <td>+5</td>\n                <td>Тщательное прицеливание</td>\n            </tr>\n            <tr>\n                <td>16</td>\n                <td>+16/+11/+6/+1</td>\n                <td>+10</td>\n                <td>+5<span class=\"fraction hidden\">,33</span></td>\n                <td>+5<span class=\"fraction hidden\">,33</span></td>\n                <td>Дополнительная черта</td>\n            </tr>\n            <tr>\n                <td>17</td>\n                <td>+17/+12/+7/+2</td>\n                <td>+10<span class=\"fraction hidden\">,5</span></td>\n                <td>+5<span class=\"fraction hidden\">,66</span></td>\n                <td>+5<span class=\"fraction hidden\">,66</span></td>\n                <td>Выстрел-метеор</td>\n            </tr>\n            <tr>\n                <td>18</td>\n                <td>+18/+13/+8/+3</td>\n                <td>+11</td>\n                <td>+6</td>\n                <td>+6</td>\n                <td>Дополнительная черта, храбрость +5</td>\n            </tr>\n            <tr>\n                <td>19</td>\n                <td>+19/+14/+9/+4</td>\n                <td>+11<span class=\"fraction hidden\">,5</span></td>\n                <td>+6<span class=\"fraction hidden\">,33</span></td>\n                <td>+6<span class=\"fraction hidden\">,33</span></td>\n                <td>Пронзающий выстрел</td>\n            </tr>\n            <tr>\n                <td>20</td>\n                <td>+20/+15/+10/+5</td>\n                <td>+12</td>\n                <td>+6<span class=\"fraction hidden\">,66</span></td>\n                <td>+6<span class=\"fraction hidden\">,66</span></td>\n                <td>Дополнительная черта, истинный мастер оружия</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "tableSpellCount": "",
+  "features": "<p class=\"indent\"><span class=\"textHeader\">Ношение брони и обращение с оружием:</span> Воин умеет обращаться со всем простым и особым оружием, использовать легкие, средние и тяжелые доспехи, а также щиты (включая башенные).</p>\n<p class=\"indent\"><span class=\"textHeader\">Дополнительная черта:</span> На 1 уровне и далее на каждом четном воин получает дополнительную черту (вдобавок к тем, что получают все при повышении уровней). Это означает, что воин получает черты на каждом уровне. Дополнительные черты можно выбирать только из списка боевых - иногда они даже называются «дополнительными чертами воина».</p>\n<p class=\"indent\">Начиная с 4 и далее каждые четыре уровня после этого (на 8, 12 уровнях и т. д.) воин может заменить одну ранее взятую им дополнительную черту новой, потеряв при этом первую и получив вторую. Забытая черта не должна являться одним из требований к любой из имеющихся у воина черт, классовых способностей и т. д. Каждый раз воин может заменить только одну черту, и решение о замене он принимает в тот момент, когда получает дополнительную черту на текущем уровне.</p>\n<p class=\"indent\"><span class=\"textHeader\">Храбрость (Экс):</span> Начиная со 2 уровня воин получает бонус +1 к испытаниям Воли против ужаса. Этот Бонус возрастает на 1 за каждые четыре уровня выше 2.</p>\n<p class=\"indent\"><span class=\"textHeader\">Смертельный выстрел (Экс):</span> На 3-ем уровне когда арбалетчик стреляет из арбалета в качестве подготовленного действия, он прибавляет половину своего бонуса Ловкости к броскам урона (минимум 1).</p>\n<p class=\"indent\"><span class=\"textHeader\">Мастер арбалета (Экс):</span> На 5-ом уровне арбалетчик получает бонус +1 к броскам атаки и урона при стрельбе из арбалета. Этот бонус увеличивается на +1 каждые 4 уровня после 5-го.</p>\n<p class=\"indent\"><span class=\"textHeader\">Смертельный выстрел+ (Экс):</span> На 7-ом уровне когда арбалетчик стреляет из арбалета в качестве подготовленного действия, его цель не получает бонуса к КБ за Ловкость.</p>\n<p class=\"indent\"><span class=\"textHeader\">Быстрый снайпер (Экс):</span> На 9-ом уровне арбалетчик получает бонус, равный половине своего уровня, к проверкам Скрытности, когда стреляет из укрытия. Если арбалетчик атакован дистанционной атакой, то он может в качестве прерывающего действия выстрелить из своего арбалета, если тот заряжен.</p>\n<p class=\"indent\"><span class=\"textHeader\">Смертельный выстрел++ (Экс):</span> На 11-ом уровне когда арбалетчик стреляет из арбалета в качестве подготовленного действия, он прибавляет свой бонус Ловкости к броскам урона (минимум 1).</p>\n<p class=\"indent\"><span class=\"textHeader\">Безопасный выстрел (Экс):</span> На 13-ом уровне арбалетчик не провоцирует внеочередные атаки, когда стреляет из арбалета в ближнем бою.</p>\n<p class=\"indent\"><span class=\"textHeader\">Тщательное прицеливание (Экс):</span> На 15-ом уровне арбалетчик получает Тщательное прицеливание в качестве бонусной черты.</p>\n<p class=\"indent\"><span class=\"textHeader\">Выстрел-метеор (Экс):</span> На 17-ом уровне в качестве основного действия арбалетчик может совершить одну атаку арбалетом со штрафом -4. Если эта атака успешна, то она наносит урон как обычно, а также производит боевой манёвр таран или сбивание с ног, считая броском боевого манёвра бросок попадания. Арбалетчик должен решить, какой боевой манёвр применить, до броска атаки.</p>\n<p class=\"indent\"><span class=\"textHeader\">Пронзающий выстрел (Экс):</span> На 19-ом уровне когда арбалетчик подтверждает критическое попадание из арбалета, болт пронзает цель насквозь и может поразить другую цель на линии стрельбы. Арбалетчик должен мочь провести прямую линию от своей занимаемой области сквозь обе цели, чтобы совершить эту дополнительную атаку. Дополнительная атака совершается со штрафом -4 и любыми другими модификаторами дальности. Если и эта атака является критической, то болт может дальше поражать другие цели, каждый раз увеличивая соответствующие штрафы.</p>\n<p class=\"indent\"><span class=\"textHeader\">Истинный мастер оружия (Экс):</span> На 20 уровне воин выбирает один из типов арбалета. Все критические удары этим оружием автоматически подтверждаются, а их критический множитель увеличивается на 1 (x2 превращается в x3 и т. д.).</p>\n<p class=\"indent\">Кроме того, этот тип оружия невозможно выбить у него из рук.</p>",
+  "infoLinks": null,
+  "skills": [
+    {
+      "name": "Верховая езда",
+      "alias": "ride",
+      "ability": {
+        "name": "Ловкость",
+        "alias": "dexterity",
+        "shortName": "Лвк",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Выживание",
+      "alias": "survival",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Дрессировка",
+      "alias": "handleAnimal",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Запугивание",
+      "alias": "intimidate",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (инженерное дело)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (подземелья)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Лазание",
+      "alias": "climb",
+      "ability": {
+        "name": "Сила",
+        "alias": "strength",
+        "shortName": "Сил",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Плавание",
+      "alias": "swim",
+      "ability": {
+        "name": "Сила",
+        "alias": "strength",
+        "shortName": "Сил",
+        "isSkillArmorPenalty": true
+      }
+    },
+    {
+      "name": "Профессия",
+      "alias": "profession",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Ремесло",
+      "alias": "craft",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    }
+  ],
+  "parentClass": {
+    "name": "Воин",
+    "alias": "fighter"
+  },
+  "book": {
+    "alias": "advancedPlayerGuide",
+    "name": "Advanced Player's Guide",
+    "order": 0,
+    "abbreviation": "APG"
+  },
+  "helpers": [
+    {
+      "name": "Антон Лобанов",
+      "alias": "https://vk.com/planswalker",
+      "isMain": null
+    },
+    {
+      "name": "Булат Хафизов",
+      "alias": "https://vk.com/id_iforgotmyid",
+      "isMain": null
+    },
+    {
+      "name": "Григорий Шишкин",
+      "alias": "https://vk.com/saniiro",
+      "isMain": null
+    },
+    {
+      "name": "Евгений Юрьевич",
+      "alias": "https://vk.com/vincentpraise",
+      "isMain": null
+    },
+    {
+      "name": "Марк Ивасев",
+      "alias": "https://vk.com/id228751848",
+      "isMain": null
+    },
+    {
+      "name": "Никита Денисов",
+      "alias": "https://vk.com/wajtan",
+      "isMain": true
+    },
+    {
+      "name": "Сергей Шарапов",
+      "alias": "https://vk.com/standing_by",
+      "isMain": null
+    },
+    {
+      "name": "Юлия Ребриева",
+      "alias": "https://vk.com/id72908988",
+      "isMain": null
+    }
+  ]
+}

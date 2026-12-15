@@ -1,0 +1,162 @@
+{
+  "name": "Божественный Стратег",
+  "description": "Божественный стратег ведет армии верующих не с передовой, а благодаря своей умной стратегии и тактической проницательности.",
+  "archetypeFeatures": "<p class=\"indent\"><b>Сферы:</b> божественный стратег получает только одну <a href=\"/god/domain\" class=\"link\">сферу</a>.</p>\n<p class=\"indent\"><b>Мастер Тактик (Экс):</b> Божественный стратег всегда может действовать в раунде неожиданности, даже если он не в состоянии сделать проверку <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы заметить врагов, хотя его считают застигнутым врасплох, пока он не действует. Кроме того, божественный стратег получает бонус на проверку инициативы, равный 1/2 его уровня жреца. На 20-м уровне бросок инициативы божественного стратега автоматически становится естественной 20. Союзники, способные видеть и слышать божественного стратега, получают бонус к проверке инициативы, равный 1/4 уровня божественного стратега. Это языковая способность.</p>\n<p class=\"indent\">Эта способность заменяет навык Божественная Сила.</p>\n<p class=\"indent\"><b>Поддержка Заклинателя (Св):</b> Божественный стратег может использовать действие помощь другому, чтобы помочь другому божественному заклинателю, предоставляя +2 ситуативный бонус на проверки уровня заклинателя и проверки концентрации до начала следующего хода божественного стратега. Этот бонус увеличивается на +1 на 4-м уровне и каждые четыре уровня после этого (максимум до +7 на 20-м уровне). Союзник-заклинатель должен оставаться рядом с божественным стратегом, чтобы получить эту выгоду. Поддержка Заклинателя может помочь мистическим заклинателям или персонажам, использующим магические предметы, но они получают только половину обычного бонуса.</p>\n<p class=\"indent\"><b>Тактическая Экспертиза (Экс):</b> На 8-м уровне божественный стратег знает, как наилучшим образом использовать тактические возможности. Всякий раз, когда он берёт в тиски противника или совершает против него внеочередную атаку, он может добавить свой Бонус <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> (если есть) в качестве бонуса на бросок атаки. Кроме того, один раз в день в качестве быстрого действия он может добавить свой модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> в качестве бонуса на любой бросок <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a>, сделанный как часть подготовленного действия. Он может использовать эту способность один раз в день для каждых двух уровней после восьмого.</p>",
+  "alignment": "Мировоззрение жреца не может отличаться от мировоззрения его божества более чем на один шаг",
+  "hitDie": 8,
+  "startingWealth": "<a href=\"/dice?notation=4d6&roll\" class=\"link\">4d6</a> x 10 зм (140 зм в среднем)",
+  "skillRanksPerLevel": 2,
+  "tableFeatures": "<div class=\"tableBlock\">\n    <div class=\"tableHeader\">Божественный Стратег<a href=\"#\" class=\"changeFraction\">показать дробные бонусы</a></div>\n    <table class=\"fullPageTable commonTable\">\n        <thead>\n            <tr>\n                <td rowspan=\"2\">Уровень</td>\n                <td rowspan=\"2\">БМА</td>\n                <td rowspan=\"2\">Стойкость</td>\n                <td rowspan=\"2\">Реакция</td>\n                <td rowspan=\"2\">Воля</td>\n                <td rowspan=\"2\">Прочее</td>\n                <td colspan=\"10\">Заклинания в день (по кругам)</td>\n            </tr>\n            <tr>\n                <td>0</td>\n                <td>1</td>\n                <td>2</td>\n                <td>3</td>\n                <td>4</td>\n                <td>5</td>\n                <td>6</td>\n                <td>7</td>\n                <td>8</td>\n                <td>9</td>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>1</td>\n                <td>+0<span class=\"fraction hidden\">,75</span></td>\n                <td>+2<span class=\"fraction hidden\">,5</span></td>\n                <td>+0<span class=\"fraction hidden\">,33</span></td>\n                <td>+2<span class=\"fraction hidden\">,5</span></td>\n                <td>Аура, Мастер Тактик, <a href=\"/god/domain\" class=\"link\">сферы</a>, молитвы, Поддержка Заклинателя +2</td>\n                <td>3</td>\n                <td>1+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>2</td>\n                <td>+1<span class=\"fraction hidden\">,5</span></td>\n                <td>+3</td>\n                <td>+0<span class=\"fraction hidden\">,66</span></td>\n                <td>+3</td>\n                <td></td>\n                <td>4</td>\n                <td>2+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>3</td>\n                <td>+2<span class=\"fraction hidden\">,25</span></td>\n                <td>+3<span class=\"fraction hidden\">,5</span></td>\n                <td>+1</td>\n                <td>+3<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>4</td>\n                <td>2+1</td>\n                <td>1+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>4</td>\n                <td>+3</td>\n                <td>+4</td>\n                <td>+1<span class=\"fraction hidden\">,33</span></td>\n                <td>+4</td>\n                <td>Поддержка Заклинателя +3</td>\n                <td>4</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>5</td>\n                <td>+3<span class=\"fraction hidden\">,75</span></td>\n                <td>+4<span class=\"fraction hidden\">,5</span></td>\n                <td>+1<span class=\"fraction hidden\">,66</span></td>\n                <td>+4<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>4</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>1+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>6</td>\n                <td>+4<span class=\"fraction hidden\">,5</span></td>\n                <td>+5</td>\n                <td>+2</td>\n                <td>+5</td>\n                <td></td>\n                <td>4</td>\n                <td>3+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>7</td>\n                <td>+5<span class=\"fraction hidden\">,25</span></td>\n                <td>+5<span class=\"fraction hidden\">,5</span></td>\n                <td>+2<span class=\"fraction hidden\">,33</span></td>\n                <td>+5<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>1+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>8</td>\n                <td>+6/+1</td>\n                <td>+6</td>\n                <td>+2<span class=\"fraction hidden\">,66</span></td>\n                <td>+6</td>\n                <td>Поддержка Заклинателя +4, Тактическая Экспертиза 1/день</td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>9</td>\n                <td>+6<span class=\"fraction hidden\">,75</span>/+1<span class=\"fraction hidden\">,75</span></td>\n                <td>+6<span class=\"fraction hidden\">,5</span></td>\n                <td>+3</td>\n                <td>+6<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>1+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>10</td>\n                <td>+7<span class=\"fraction hidden\">,5</span>/+2<span class=\"fraction hidden\">,5</span></td>\n                <td>+7</td>\n                <td>+3<span class=\"fraction hidden\">,33</span></td>\n                <td>+7</td>\n                <td>Тактическая Экспертиза 2/день</td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>11</td>\n                <td>+8<span class=\"fraction hidden\">,25</span>/+3<span class=\"fraction hidden\">,25</span></td>\n                <td>+7<span class=\"fraction hidden\">,5</span></td>\n                <td>+3<span class=\"fraction hidden\">,66</span></td>\n                <td>+7<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>1+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>12</td>\n                <td>+9/4</td>\n                <td>+8</td>\n                <td>+4</td>\n                <td>+8</td>\n                <td>Поддержка Заклинателя +5, Тактическая Экспертиза 3/день</td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>-</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>13</td>\n                <td>+9<span class=\"fraction hidden\">,75</span>/+4<span class=\"fraction hidden\">,75</span></td>\n                <td>+8<span class=\"fraction hidden\">,5</span></td>\n                <td>+4<span class=\"fraction hidden\">,33</span></td>\n                <td>+8<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>1+1</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>14</td>\n                <td>+10<span class=\"fraction hidden\">,5</span>/+5<span class=\"fraction hidden\">,5</span></td>\n                <td>+9</td>\n                <td>+4<span class=\"fraction hidden\">,66</span></td>\n                <td>+9</td>\n                <td>Тактическая Экспертиза 4/день</td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>-</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>15</td>\n                <td>+11<span class=\"fraction hidden\">,25</span>/+6<span class=\"fraction hidden\">,25</span>/+1<span class=\"fraction hidden\">,25</span></td>\n                <td>+9<span class=\"fraction hidden\">,5</span></td>\n                <td>+5</td>\n                <td>+9<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>1+1</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>16</td>\n                <td>+12/+7/+2</td>\n                <td>+10</td>\n                <td>+5<span class=\"fraction hidden\">,33</span></td>\n                <td>+10</td>\n                <td>Поддержка Заклинателя +6, Тактическая Экспертиза 5/день</td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>-</td>\n            </tr>\n            <tr>\n                <td>17</td>\n                <td>+12<span class=\"fraction hidden\">,75</span>/+7<span class=\"fraction hidden\">,75</span>/+2<span class=\"fraction hidden\">,75</span></td>\n                <td>+10<span class=\"fraction hidden\">,5</span></td>\n                <td>+5<span class=\"fraction hidden\">,66</span></td>\n                <td>+10<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n                <td>1+1</td>\n            </tr>\n            <tr>\n                <td>18</td>\n                <td>+13<span class=\"fraction hidden\">,5</span>/+8<span class=\"fraction hidden\">,5</span>/+3<span class=\"fraction hidden\">,5</span></td>\n                <td>+11</td>\n                <td>+6</td>\n                <td>+11</td>\n                <td>Тактическая Экспертиза 6/день</td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>3+1</td>\n                <td>2+1</td>\n            </tr>\n            <tr>\n                <td>19</td>\n                <td>+14<span class=\"fraction hidden\">,25</span>/+9<span class=\"fraction hidden\">,25</span>/+4<span class=\"fraction hidden\">,25</span></td>\n                <td>+11<span class=\"fraction hidden\">,5</span></td>\n                <td>+6<span class=\"fraction hidden\">,33</span></td>\n                <td>+11<span class=\"fraction hidden\">,5</span></td>\n                <td></td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>3+1</td>\n                <td>3+1</td>\n            </tr>\n            <tr>\n                <td>20</td>\n                <td>+15/+10/+5</td>\n                <td>+12</td>\n                <td>+6<span class=\"fraction hidden\">,66</span></td>\n                <td>+12</td>\n                <td>Поддержка Заклинателя +7, Тактическая Экспертиза 7/день</td>\n                <td>4</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n                <td>4+1</td>\n            </tr>\n        </tbody>\n    </table>\n</div>",
+  "tableSpellCount": "",
+  "features": "<p class=\"indent\"><span class=\"textHeader\">Ношение брони и обращение с оружием:</span> Жрец умеет обращаться со всем простым оружием, использовать легкие и средние доспехи, а также щиты (кроме башенных). Жрецы также умеют обращаться с любимым оружием своего божества.</p>\n<p class=\"indent\"><span class=\"textHeader\">Аура (Экс):</span> Жрец хаотичного, злого, доброго или принципиального божества имеет особую ауру, соответствующую мировоззрению божества (см. заклинание определение мировоззрения: зло).</p>\n<p class=\"indent\"><span class=\"textHeader\">Заклинания:</span> Жрец умеет творить сакральные заклинания из <a href=\"/spell/list/cleric\">списка</a>. Мировоззрение может мешать ему применять заклинания, противоречащие его морали и этике. Жрец выбирает и готовит заклинания заранее. Чтобы изучить, подготовить и сотворить заклинание, он должен иметь значение Мудрости не менее 10 + круг заклинания. СЛ испытания против эффекта заклинания жреца равна 10 + круг заклинания + модификатор его Мудрости. Подобно другим заклинателям, жрец может применять ограниченное количество заклинаний каждого круга в день. Его базовый дневной запас заклинаний приведен в таблице «Жрец». Кроме того, он получает дополнительные заклинания в день, если у него достаточно высокая Мудрость (см. таблицу «Модификаторы характеристики и дополнительные заклинания»).</p>\n<p class=\"indent\">Для получения заклинаний жрецы медитируют или молятся. Каждый жрец должен выбрать время суток, когда он тратит 1 час на медитацию или молитву, восстанавливая свой ежедневный запас заклинаний. Он может подготовить и применить любое заклинание из списка жреца, если оно относится к доступному ему кругу, но выбирает заклинания только при подготовке во время ежедневной медитации.</p>\n<p class=\"indent\"><b>Мастер Тактик (Экс):</b> Божественный стратег всегда может действовать в раунде неожиданности, даже если он не в состоянии сделать проверку <a href=\"/skill/perception\" class=\"link\">Внимания</a>, чтобы заметить врагов, хотя его считают застигнутым врасплох, пока он не действует. Кроме того, божественный стратег получает бонус на проверку инициативы, равный 1/2 его уровня жреца. На 20-м уровне бросок инициативы божественного стратега автоматически становится естественной 20. Союзники, способные видеть и слышать божественного стратега, получают бонус к проверке инициативы, равный 1/4 уровня божественного стратега. Это языковая способность.</p>\n<p class=\"indent\"><span class=\"textHeader\"><a href=\"/god/domain\" class=\"link\">Сфера</a>:</span> Выбор божества влияет на мировоззрение жреца, его магические силы, ценности и то, как его видят окружающие. Жрец может выбрать только ту мировоззренческую сферу (Хаоса, Зла, Добра или Принципиальности), которая соответствует его собственному мировоззрению. Если жрец не служит какому-то определенному божеству, он все равно выбирает одну сферу, соответствующую его духовным склонностям и способностям (но только с одобрения ведущего). Ограничение на выбор сферы мировоззрения при этом сохраняется. Сфера дарует жрецу особые силы, зависящие от его уровня, а также ряд дополнительных заклинаний. Жрец получает одну ячейку для заклинаний сферы на каждом доступном ему круге начиная с 1. Каждый день он подготавливает в этой ячейке заклинание своей сферы. Если заклинание сферы не входит в общий список заклинаний жреца, он может подготовить его только в этой специальной ячейке. Заклинания в ячейках сферы не могут использоваться для спонтанного сотворения заклинаний.</p>\n<p class=\"indent\">Жрец также получает указанные в описании <a href=\"/god/domain\" class=\"link\">сферы</a> особые дарованные силы, если он достиг требуемого уровня. Если не указано иное, применение дарованной силы требует основного действия.</p>\n<p class=\"indent\"><span class=\"textHeader\">Молитвы:</span> Каждый день жрец может подготовить некоторое число молитв (заклинаний 0 круга) в соответствии с таблицей «Жрец». Эти заклинания действуют так же, как и любые другие, но они не тратятся при применении, и их можно использовать сколько угодно раз.</p>\n<p class=\"indent\"><span class=\"textHeader\">Спонтанное сотворение:</span> Добрый жрец (или нейтральный жрец доброго божества) может превращать подготовленные заклинания в исцеляющие без специальной подготовки. При этом он тратит любое подготовленное заклинание, не являющееся молитвой или заклинанием <a href=\"/god/domain\" class=\"link\">сферы</a>, чтобы сотворить любое заклинание исцеление ранений (легких, серьезных и т. д., включая массовые) того же или младшего круга. Злой жрец (или нейтральный жрец злого божества) не может спонтанно творить заклинания исцеления, но он способен спонтанно творить заклинания нанесение ранений (легких, серьезных и т. д., включая массовые).</p>\n<p class=\"indent\">Нейтральный жрец нейтрального божества сам выбирает, что он будет применять спонтанно: заклинания исцеления или нанесения ранений. Этот выбор делается на 1 уровне, и изменить его впоследствии нельзя. Он также определяет, будет ли проводником позитивной или негативной энергии.</p>\n<p class=\"indent\">Этот выбор делается при получении 1 уровня в классе жреца, и в дальнейшем изменить его нельзя.</p>\n<p class=\"indent\"><span class=\"textHeader\">Добрые, злые, принципиальные и хаотичные заклинания:</span> Жрец не может творить заклинания, связанные с мировоззрением, противоположным его собственному или мировоззрению его божества (если у него такое есть). Заклинания с мировоззренческим аспектом имеют соответствующий дескриптор (добро, зло, принципиальность, хаос) в своих описаниях.</p>\n<p class=\"indent\"><span class=\"textHeader\">Дополнительные языки:</span> Жрец может выбирать в качестве дополнительных языков небесный, демонический и дьявольский (языки добрых, хаотичных злых и принципиальных злых потусторонних существ соответственно). Эти языки даются в дополнение к списку возможных для его народа.</p>\n<p class=\"indent\"><b>Поддержка Заклинателя (Св):</b> Божественный стратег может использовать действие помощь другому, чтобы помочь другому божественному заклинателю, предоставляя +2 ситуативный бонус на проверки уровня заклинателя и проверки концентрации до начала следующего хода божественного стратега. Этот бонус увеличивается на +1 на 4-м уровне и каждые четыре уровня после этого (максимум до +7 на 20-м уровне). Союзник-заклинатель должен оставаться рядом с божественным стратегом, чтобы получить эту выгоду. Поддержка Заклинателя может помочь мистическим заклинателям или персонажам, использующим магические предметы, но они получают только половину обычного бонуса.</p>\n<p class=\"indent\"><b>Тактическая Экспертиза (Экс):</b> На 8-м уровне божественный стратег знает, как наилучшим образом использовать тактические возможности. Всякий раз, когда он берёт в тиски противника или совершает против него внеочередную атаку, он может добавить свой Бонус <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> (если есть) в качестве бонуса на бросок атаки. Кроме того, один раз в день в качестве быстрого действия он может добавить свой модификатор <a href=\"/ability/intelligence\" class=\"link\">Интеллекта</a> в качестве бонуса на любой бросок <a href=\"/dice?notation=d20&roll\" class=\"link\">d20</a>, сделанный как часть подготовленного действия. Он может использовать эту способность один раз в день для каждых двух уровней после восьмого.</p>\n<h2 class=\"commonPage\">Бывшие жрецы</h2>\n<p class=\"indent\">Жрец, сильно отошедший от предписанного его верой пути, теряет способность применять заклинания и все классовые особенности, кроме умения обращаться с простым оружием и носить доспехи и щиты. Он не сможет получать уровни жреца, пока не искупит свои прегрешения (см. заклинание покаяние).</p>",
+  "infoLinks": null,
+  "skills": [
+    {
+      "name": "Дипломатия",
+      "alias": "diplomacy",
+      "ability": {
+        "name": "Харизма",
+        "alias": "charisma",
+        "shortName": "Хар",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (высший свет)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (история)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (магия)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (планы)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Знание (религия)",
+      "alias": "knowledge",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Колдовство",
+      "alias": "spellcraft",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Лечение",
+      "alias": "heal",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Оценка",
+      "alias": "appraise",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Проницательность",
+      "alias": "senseMotive",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Профессия",
+      "alias": "profession",
+      "ability": {
+        "name": "Мудрость",
+        "alias": "wisdom",
+        "shortName": "Мдр",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Ремесло",
+      "alias": "craft",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    },
+    {
+      "name": "Языкознание",
+      "alias": "linguistics",
+      "ability": {
+        "name": "Интеллект",
+        "alias": "intelligence",
+        "shortName": "Инт",
+        "isSkillArmorPenalty": false
+      }
+    }
+  ],
+  "parentClass": {
+    "name": "Жрец",
+    "alias": "cleric"
+  },
+  "book": {
+    "alias": "ultimateCombat",
+    "name": "Ultimate Combat",
+    "order": 0,
+    "abbreviation": "UC"
+  },
+  "helpers": [
+    {
+      "name": "Максим Максименко",
+      "alias": "https://vk.com/maxmerug",
+      "isMain": true
+    }
+  ]
+}
